@@ -22,9 +22,11 @@
       if (t) dersler.push([D.ikon, D.ad, Math.round((100 * d) / t), t]);
     }
     const okuma = (K.okuma || []).slice(-3);
-    return { K, pzt, gunler, soru, aktif, hikaye, enIyi, dersler, zayif: zayif.sort((a, b) => a[2] - b[2]).slice(0, 4), guclu: guclu.slice(0, 4), okuma, bekleyen: (K.hatalar || []).length };
+    const usta = window.USTA && APP_TEST.tumKonular ? USTA.ozet(K, APP_TEST.tumKonular()) : null; // ustalık yıldızları (ustalik-kucuk.js)
+    return { geri, usta, K, pzt, gunler, soru, aktif, hikaye, enIyi, dersler, zayif: zayif.sort((a, b) => a[2] - b[2]).slice(0, 4), guclu: guclu.slice(0, 4), okuma, bekleyen: (K.hatalar || []).length };
   }
 
+  const geriYok = (o) => o.geri === 0; // "bu hafta" bilgisi yalnızca içinde bulunulan haftada anlamlı
   function metin(o) {
     const S = window.SINIF || {}, ad = o.K.ad || "Çocuğum";
     const bas = o.pzt.toLocaleDateString("tr-TR", { day: "numeric", month: "long" });
@@ -34,6 +36,11 @@
     if (o.dersler.length) t += `\n📊 Derslere göre başarı:\n` + o.dersler.map((d) => `${d[0]} ${d[1]}: %${d[2]}`).join("\n") + "\n";
     if (o.guclu.length) t += `\n💪 Çok iyi olduğu konular: ` + o.guclu.map((x) => x[1]).join(", ") + "\n";
     if (o.zayif.length) t += `\n🎯 Tekrar etmesi iyi olur: ` + o.zayif.map((x) => `${x[1]} (%${x[2]})`).join(", ") + "\n";
+    if (o.usta && o.usta.top[1] + o.usta.top[2] + o.usta.top[3]) {
+      t += `\n🌟 Ustalık yıldızları: 👑 ${o.usta.top[3]} konuda usta, ⭐⭐ ${o.usta.top[2]} konuyu öğrendi, ⭐ ${o.usta.top[1]} konuyla tanıştı\n`;
+      if (geriYok(o) && o.usta.buHafta.length) t += `🏅 Bu hafta usta olduğu konular: ` + o.usta.buHafta.map((x) => x.k.ad).join(", ") + "\n";
+      if (o.usta.tazele.length) t += `🔔 Tekrar zamanı gelen konu: ${o.usta.tazele.length} (` + o.usta.tazele.slice(0, 3).map((x) => x.k.ad).join(", ") + (o.usta.tazele.length > 3 ? "…" : "") + ")\n";
+    }
     if (o.okuma.length) t += `\n⏱ Son okuma hızı: ${o.okuma[o.okuma.length - 1].hiz} kelime/dk\n`;
     if (o.bekleyen) t += `🔁 Tekrar bekleyen hatalı soru: ${o.bekleyen}\n`;
     t += o.aktif >= 5 ? "\n🌟 Harika bir hafta! Düzenli çalışmaya devam." : o.aktif >= 3 ? "\n👍 İyi gidiyor. Her gün biraz oynamak en iyisi." : "\n🙂 Bu hafta biraz az çalışıldı. Günde 10–15 dakika yeterli.";

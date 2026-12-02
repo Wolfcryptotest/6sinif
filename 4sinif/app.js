@@ -139,8 +139,8 @@
     const ds = $(`<div class="dersler"></div>`);
     SIRA.forEach((id) => {
       const D = DERS[id], ks = D.temalar.flatMap((t) => t.konular);
-      const y = ks.reduce((t, k) => t + ((K.konu[k.id] || {}).en || 0), 0);
-      const b = $(`<button class="ders" style="--renk:${D.renk}"><span class="ikon">${D.ikon}</span><div><b>${esc(D.ad)}</b><br><small>⭐ ${y} / ${ks.length * 3}</small></div></button>`);
+      const y = ks.reduce((t, k) => t + USTA.durum(K, k.id).s, 0), ustaSay = ks.filter((k) => USTA.durum(K, k.id).s === 3).length; // ustalık yıldızları (ustalik-kucuk.js)
+      const b = $(`<button class="ders" style="--renk:${D.renk}"><span class="ikon">${D.ikon}</span><div><b>${esc(D.ad)}</b><br><small>⭐ ${y} / ${ks.length * 3}${ustaSay ? ` · 👑 ${ustaSay}` : ""}</small></div></button>`);
       b.onclick = () => git(() => dersSayfa(id), D.ikon + " " + D.ad);
       ds.appendChild(b);
     });
@@ -164,7 +164,7 @@
   }
   function onerilenKonu() {
     const hepsi = tumKonular();
-    return hepsi.find((x) => !(K.konu[x.k.id] || {}).oyna) || hepsi.slice().sort((a, b) => ((K.konu[a.k.id] || {}).en || 0) - ((K.konu[b.k.id] || {}).en || 0))[0];
+    return hepsi.find((x) => USTA.durum(K, x.k.id).tazele) || hepsi.find((x) => !(K.konu[x.k.id] || {}).oyna) || hepsi.slice().sort((a, b) => USTA.durum(K, a.k.id).s - USTA.durum(K, b.k.id).s)[0]; // önce tekrar zamanı gelen konu
   }
 
   // ---------- Ders haritası ----------
@@ -179,7 +179,7 @@
       t.konular.forEach((k) => {
         const s = K.konu[k.id] || {};
         const yeni = !yeniBulundu && !s.oyna; if (yeni) yeniBulundu = true;
-        const b = $(`<button class="dugum ${yeni ? "yeni" : ""}" style="--renk:${D.renk}"><div class="daire">${k.ikon || D.ikon}</div><div class="ad">${esc(k.ad)}</div>${yildizYaz(s.en || 0)}</button>`);
+        const b = $(`<button class="dugum ${yeni ? "yeni" : ""}" style="--renk:${D.renk}"><div class="daire">${k.ikon || D.ikon}</div><div class="ad">${esc(k.ad)}</div>${USTA.yaz(K, k.id)}</button>`);
         b.onclick = () => git(() => konuSayfa(id, k), k.ad);
         kutu.querySelector(".yol").appendChild(b);
       });
@@ -191,7 +191,7 @@
   function konuSayfa(id, k) {
     const D = DERS[id], s = K.konu[k.id] || {};
     ekran.style.setProperty("--renk", D.renk);
-    ekran.appendChild($(`<div style="text-align:center"><div style="font-size:80px;line-height:1.1">${k.ikon || D.ikon}</div><h2 style="margin:4px 0">${esc(k.ad)}</h2>${yildizYaz(s.en || 0, 30)}<div class="not">${s.oyna ? `${s.oyna} kez oynadın` : "Henüz oynamadın"}</div></div>`));
+    ekran.appendChild($(`<div style="text-align:center"><div style="font-size:80px;line-height:1.1">${k.ikon || D.ikon}</div><h2 style="margin:4px 0">${esc(k.ad)}</h2>${USTA.yaz(K, k.id, 30)}<div class="usta-not">${esc(USTA.konuNotu(K, k.id))}</div><div class="not">${s.oyna ? `${s.oyna} kez oynadın` : "Henüz oynamadın"}</div></div>`));
     const b1 = $(`<button class="buyukbtn ikincil">📖 Öğren (Bilgin anlatsın)</button>`);
     b1.onclick = () => git(() => ogren(id, k), "📖 " + k.ad);
     const b2 = $(`<button class="buyukbtn">🎮 Oyna (${k.tur || S.turGorev} görev)</button>`);
@@ -243,7 +243,7 @@
   function temaYarisi(id, t) {
     const D = DERS[id];
     const gorevler = OYUN.hazirla(t.konular.map((k) => () => { const g = k.uret(); if (g) g.konu = k.id; return g; }), S.temaGorev);
-    OYUN.tur({ gorevler, renk: D.renk, bitti: (s) => sonuc(s, { id, tema: t, tekrar: () => { yigin.pop(); git(() => temaYarisi(id, t), "🏁 " + t.ad); } }) });
+    OYUN.tur({ gorevler, renk: D.renk, bitti: (s) => sonuc(s, { id, tema: t, gorevler, tekrar: () => { yigin.pop(); git(() => temaYarisi(id, t), "🏁 " + t.ad); } }) });
   }
   // Hatalarım + aralıklı tekrar: doğru çözülen hata 1, 3 ve 7 gün sonra yeniden sorulur (unutmayı önler)
   const H_ARALIK = [1, 3, 7], GUN_MS = 86400000;
@@ -278,10 +278,13 @@
     const eklenen = [];
     s.yanlislar.forEach((y) => { if (!b.hata) { K.hatalar.push(y); eklenen.push(y); } });
     if (K.hatalar.length > 40) K.hatalar = K.hatalar.slice(-40);
-    // konu istatistikleri
+    // konu istatistikleri + ustalık yıldızları
+    let ustaR = null;
+    const ustaT = b.tema && b.gorevler ? USTA.isleGorevler(K, b.gorevler, s.yanlislar).filter(([, r]) => r.sonra > r.once) : [];
     if (b.k) {
       const ks = K.konu[b.k.id] || (K.konu[b.k.id] = { en: 0, oyna: 0, d: 0, t: 0 });
       ks.oyna++; ks.d += s.dogru; ks.t += s.toplam; ks.en = Math.max(ks.en, yildiz);
+      ustaR = USTA.isle(K, b.k.id, s.dogru, s.toplam);
       if (b.id === "ingilizce" && b.k.kelimeler) kelimeEkle(b.k.kelimeler);
     }
     const oncekiYildiz = K.yildiz;
@@ -297,6 +300,8 @@
     maskot(mesaj, true);
     const k = $(`<div class="sonuc"><div class="buyuk-yildiz">${[0, 1, 2].map((i) => i < yildiz ? "⭐" : `<span class="yildiz-bos">⭐</span>`).join("")}</div>
       <div style="font-size:24px;font-weight:900">+${yildiz} yıldız ${bonus ? "<br>🎁 Günlük görevler tamam: +3 yıldız!" : ""}</div>
+      ${ustaR ? `<div class="gorev" style="margin-top:12px"><b>🌟 Ustalık yıldızın</b><br>${USTA.yaz(K, b.k.id, 30)}<div class="usta-not">${esc(USTA.sonucNotu(ustaR))}</div></div>` : ""}
+      ${ustaT.length ? `<div class="gorev" style="margin-top:12px"><b>🌟 Yıldızı artan konular</b>${ustaT.map(([id, r]) => { const kk = b.tema.konular.find((x) => x.id === id); return kk ? `<div class="usta-not">${esc(kk.ad)} ${USTA.yaz(K, id, 20)}${r.sonra === 3 ? " Usta oldun!" : ""}</div>` : ""; }).join("")}</div>` : ""}
       ${yeniCikartma.map((c) => `<div class="gorev" style="margin-top:12px"><div style="font-size:64px">${c[0]}</div><b>Yeni çıkartma: ${esc(c[1])}!</b></div>`).join("")}
       ${eklenen.length ? `<p class="not">Yanlış yaptığın ${eklenen.length} soru "Hatalarım" bölümüne eklendi.</p>` : ""}</div>`);
     ekran.appendChild(k);
@@ -509,6 +514,7 @@
       h += `<div class="cubuk"><span>${D.ikon} ${esc(D.ad)}</span><div class="iz"><div style="width:${o}%;background:${D.renk}"></div></div><b>${t ? o + "%" : "–"}</b></div><div class="not" style="margin:-4px 0 8px 138px">${oyn}/${hep} konu oynandı</div>`;
     });
     ekran.appendChild($(h + "</div>"));
+    if (window.USTA) ekran.appendChild($(USTA.veliHtml(K, tumKonular(), DERS, SIRA))); // ustalık yıldızları özeti
     // son 14 gün
     let g14 = `<div class="panel"><h3>📅 Son 14 gün (çözülen soru)</h3><div class="gunler">`;
     const arr = []; for (let i = 13; i >= 0; i--) { const d = new Date(); d.setDate(d.getDate() - i); arr.push([d, K.gunluk[tarih(d)] || { soru: 0, hikaye: false }]); }
