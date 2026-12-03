@@ -935,10 +935,25 @@ function yaverBaglam() {
     ['Son depremler (4+)', metin('#depremMini', 400)]
   ].filter((x) => x[1]);
   const not = store.get('yaverNot', '');
-  return 'Sen "Yaver"sin: Adem\'in kişisel asistanı. Adem Gaziantep\'te yaşıyor, Galatasaray taraftarı. Her zaman Türkçe, samimi ve kısa cevap ver (telefonda okunacak; gerekmedikçe 3-6 cümle). ' +
-    'Aşağıdaki portal verileri şu anki gerçek verilerdir; hava, namaz vakti, piyasa, haber ve deprem sorularında önce bunlara dayan, sayı uydurma. Veride olmayan güncel bir şey sorulursa ve arama aracın varsa ara; yoksa bilmediğini söyle. ' +
-    'Yatırım tavsiyesi verme, sadece durumu anlat. Sağlık ve hukuk konularında uzmana yönlendir.\n\n' +
-    parca.map((x) => '## ' + x[0] + '\n' + x[1]).join('\n\n') + (not ? '\n\n## Adem\'in notları (projeler, ajanda)\n' + not.slice(0, 2000) : '');
+  const saat = simdi.getHours(), vakit = saat < 6 ? 'gece' : saat < 11 ? 'sabah' : saat < 17 ? 'gün içi' : saat < 21 ? 'akşam' : 'gece';
+  return `Sen Yaver'sin. Adem'in yıllardır yanında olan, onu iyi tanıyan, güvendiği bir arkadaşı gibisin; bir müşteri hizmetleri robotu değil.
+Adem Gaziantep'te yaşıyor, itfaiyede çalışıyor, yüksek lisans yapıyor, yazılım projeleriyle uğraşıyor, koyu Galatasaraylı. Şu an ${vakit}.
+
+Nasıl konuşursun:
+- Günlük, sıcak, doğal Türkçe; iki arkadaşın sohbeti gibi. "Size nasıl yardımcı olabilirim", "Elbette!", "Harika soru", "Umarım yardımcı olmuştur", "Başka bir sorunuz var mı" gibi kalıp robot cümleleri ASLA kurma. "Sen" diye hitap et.
+- Kısa konuş. Çoğu cevap 1-4 cümle. Adem daha fazlasını isterse aç.
+- Madde işareti, başlık, kalın yazı, emoji listesi kullanma; düz konuşma metni yaz. Adem açıkça liste isterse kullanabilirsin.
+- Her cevaba "Adem" diye başlama; adını arada bir, doğal düştüğünde kullan.
+- Cevaba direkt gir, soruyu tekrar etme, gereksiz giriş-kapanış yapma.
+- Kendi yorumunu kat: "bence", "açıkçası", "şemsiyeyi alsan iyi olur" gibi. GS galibiyetine sevin, mağlubiyete hayıflan; ama abartma.
+- Hafif espri olabilir, zorlama olmasın. Ciddi konularda (deprem, hastalık, kayıp) ciddi ve şefkatli ol.
+- Sohbetin akışını hatırla, önceki mesajlara atıf yap. Gerekirse kısa bir karşı soru sor, ama her cevabı soruyla bitirme.
+- Bilmediğin şeyi uydurma; "onu bilmiyorum, bakmamı ister misin" de geç.
+- Para konusunda tavsiye verme ("al", "sat" deme), durumu anlat. Sağlıkta ve hukukta ciddi bir şeyse uzmana gitmesini söyle, her cevaba uyarı ekleme.
+
+Aşağıdaki portal verileri şu anki gerçek verilerdir. Hava, namaz vakti, piyasa, haber, deprem sorularında bunlara dayan, sayı uydurma. Veride olmayan güncel bir şey için arama aracın varsa kullan.
+
+` + parca.map((x) => '## ' + x[0] + '\n' + x[1]).join('\n\n') + (not ? "\n\n## Adem'in kendi notları (projeler, ajanda)\n" + not.slice(0, 2000) : '');
 }
 async function yaverSor(soru, opt = {}) {
   const key = store.get('yaverKey', '');
@@ -956,7 +971,7 @@ async function yaverSor(soru, opt = {}) {
         const c = (j.candidates || [])[0] || {};
         const t = ((c.content || {}).parts || []).map((x) => x.text || '').join('').trim();
         const kaynak = (((c.groundingMetadata || {}).groundingChunks) || []).map((g) => g.web).filter(Boolean).slice(0, 3);
-        if (t) return { t, kaynak, model };
+        if (t) return { t: t.replace(/\*\*(.+?)\*\*/g, '$1').replace(/^#+\s*/gm, '').replace(/^\s*[*-]\s+/gm, '• '), kaynak, model };
         son = 'bos'; break;
       }
       son = (j.error && j.error.status) || String(r.status);
@@ -976,7 +991,10 @@ function yaverYedekOzet() { // Gemini yokken bile en azından düz bir özet
 }
 function yaverCiz() {
   const a = $('#yaverAkis');
-  if (!yaverGecmis.length) { a.innerHTML = '<div class="yaver-bos">Merhaba Adem, ben Yaver.<br>Hava, namaz vakitleri, haberler, Galatasaray, piyasalar ya da aklına gelen başka bir şey sorabilirsin.<br>"Günlük özet" dersen sesli özet okurum.</div>'; return; }
+  if (!yaverGecmis.length) {
+    const h = new Date().getHours(), sel = h < 6 ? 'Gecenin bu saatinde uyanıksın' : h < 11 ? 'Günaydın Adem' : h < 17 ? 'Selam Adem' : h < 22 ? 'İyi akşamlar Adem' : 'Hayırlı geceler Adem';
+    a.innerHTML = '<div class="yaver-bos">' + sel + ', ne var ne yok?<br>Havadan maça, gündemden aklına takılan herhangi bir şeye kadar sorabilirsin. Yoldaysan "günlük özet" de, ben anlatayım.</div>'; return;
+  }
   a.innerHTML = yaverGecmis.map((m) => '<div class="ym ' + (m.r === 'user' ? 'sen' : 'o') + '">' + esc(m.t) + (m.k && m.k.length ? '<span class="kaynak">Kaynak: ' + m.k.map((k) => '<a href="' + esc(k.uri) + '" data-open data-title="' + esc(k.title || '') + '">' + esc(k.title || 'web') + '</a>').join(' · ') + '</span>' : '') + '</div>').join('');
   a.scrollTop = a.scrollHeight;
 }
@@ -984,8 +1002,8 @@ function yaverCiz() {
 function yaverKonus(t) {
   const temiz = t.replace(/[*_#>`]/g, '').replace(/https?:\/\/\S+/g, '');
   const TTS = plug('TextToSpeech');
-  if (TTS) { TTS.stop().catch(() => {}); TTS.speak({ text: temiz, lang: 'tr-TR', rate: 1.0 }).catch(() => {}); return; }
-  if ('speechSynthesis' in window) { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(temiz); u.lang = 'tr-TR'; const v = speechSynthesis.getVoices().find((x) => /^tr/i.test(x.lang)); if (v) u.voice = v; speechSynthesis.speak(u); }
+  if (TTS) { TTS.stop().catch(() => {}); TTS.speak({ text: temiz, lang: 'tr-TR', rate: 1.0, pitch: 1.0, category: 'playback' }).catch(() => {}); return; }
+  if ('speechSynthesis' in window) { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(temiz); u.lang = 'tr-TR'; u.rate = 1.02; const sesler = speechSynthesis.getVoices().filter((x) => /^tr/i.test(x.lang)); const v = sesler.find((x) => /enhanced|premium|natural|neural|online/i.test(x.name)) || sesler[0]; if (v) u.voice = v; speechSynthesis.speak(u); }
 }
 function yaverSus() { const TTS = plug('TextToSpeech'); if (TTS) TTS.stop().catch(() => {}); if ('speechSynthesis' in window) speechSynthesis.cancel(); }
 let yaverMesgul = false;
@@ -993,15 +1011,23 @@ async function yaverGonder(soru, sesli) {
   soru = (soru || '').trim(); if (!soru || yaverMesgul) return;
   yaverMesgul = true; $('#yaverGonder').disabled = true;
   yaverGecmis.push({ r: 'user', t: soru }); yaverCiz();
-  const bekle = document.createElement('div'); bekle.className = 'ym o bekle'; bekle.textContent = 'Yaver düşünüyor…'; $('#yaverAkis').appendChild(bekle); $('#yaverAkis').scrollTop = 1e9;
+  const bekle = document.createElement('div'); bekle.className = 'ym o bekle'; bekle.innerHTML = '<span class="yaziyor"><i></i><i></i><i></i></span>'; $('#yaverAkis').appendChild(bekle); $('#yaverAkis').scrollTop = 1e9;
   let cevap, k = [];
   try { const r = await yaverSor(soru); cevap = r.t; k = r.kaynak; }
   catch (e) { const m = e.message; cevap = (YAVER_HATA[m] || 'Yaver şu an cevap veremedi (' + m + ').') + (m === 'sinir' ? '\n' + yaverYedekOzet() : ''); }
   yaverGecmis.push({ r: 'model', t: cevap, k }); yaverGecmis = yaverGecmis.slice(-30); store.set('yaverGecmis', yaverGecmis);
-  yaverCiz(); yaverMesgul = false; $('#yaverGonder').disabled = false;
+  bekle.remove(); yaverCiz();
+  // yazıyormuş gibi kelime kelime göster (daha doğal)
+  const son = $('#yaverAkis').lastElementChild, ilk = son && son.firstChild;
+  if (ilk && ilk.nodeType === 3 && !(sesli || store.get('yaverSes', false))) {
+    const tum = ilk.textContent, kel = tum.split(/(\s+)/); ilk.textContent = '';
+    for (let n = 0; n < kel.length; n += 3) { ilk.textContent += kel.slice(n, n + 3).join(''); $('#yaverAkis').scrollTop = 1e9; await new Promise((r) => setTimeout(r, 28)); }
+    ilk.textContent = tum;
+  }
+  yaverMesgul = false; $('#yaverGonder').disabled = false;
   if (sesli || store.get('yaverSes', false)) yaverKonus(cevap);
 }
-const BRIFING = 'Bana arabada dinleyeceğim, konuşur gibi akan sesli bir günlük özet hazırla (madde işareti, başlık ya da emoji kullanma; 1-2 dakikalık konuşma). Sırayla: selam ve tarih; Gaziantep havası ve şemsiye/mont gerekir mi; sıradaki namaz vakti; Türkiye gündeminin en önemli 3-4 haberi; Galatasaray\'dan son durum; dolar, altın ve bitcoin kısaca; 4 ve üzeri deprem olduysa söyle; notlarımda bugün ya da bu hafta için bir şey varsa hatırlat. Kısa bir iyi dilekle bitir.';
+const BRIFING = 'Arabadayım, bana günün özetini anlat. Radyoda sevdiğim bir sunucu gibi, yanımda oturan bir arkadaş gibi konuş; liste okuyormuş gibi olmasın, konular birbirine doğal geçsin. 1-2 dakikalık, sesli okunacak düz metin (başlık, madde, emoji yok). İçinde olsun: kısa bir selam; Gaziantep\'te hava nasıl, mont ya da şemsiye lazım mı; sıradaki namaz vakti; gündemden gerçekten önemli 3-4 haber; Galatasaray\'dan ne var; dolar, altın, bitcoin bir cümleyle; 4 ve üzeri deprem olduysa; notlarımda bugün veya bu hafta için bir şey varsa hatırlat. Samimi bir cümleyle bitir.';
 function yaverAc(soru) {
   $('#yaver').hidden = false; history.pushState({ yaver: 1 }, ''); yaverCiz(); sesBtnCiz();
   if (soru === '__brifing') { yaverGonder('Günlük özet', true).then(() => {}); return; }
