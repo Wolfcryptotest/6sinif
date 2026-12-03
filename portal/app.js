@@ -40,7 +40,8 @@ const APPS_DEFAULT = [
   ['YouTube', 'https://m.youtube.com', '#e62117', '▶'],
   ['TRT Dinle', 'https://www.trtdinle.com', '#0b4ea2', 'TRT'],
   ['TikTok', 'https://www.tiktok.com', '#010101', 'Tk'],
-  ['WhatsApp', 'https://wa.me/', '#25d366', 'W', 'disari'],
+  ['WhatsApp', 'https://web.whatsapp.com', '#25d366', 'W'],
+  ['BiP', 'https://web.bip.com', '#00a3e0', 'BiP'],
   ['Telegram', 'https://web.telegram.org/k/', '#229ed9', 'Tg'],
   ['NSosyal', 'https://nsosyal.com', '#e30a17', 'N'],
   ['LinkedIn', 'https://www.linkedin.com', '#0a66c2', 'in'],
@@ -103,13 +104,19 @@ async function getText(url, maxAgeMin = 10) {
 }
 const getJSON = async (u, m) => JSON.parse(await getText(u, m));
 
-function openUrl(url, title, disari) {
+const MASAUSTU_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+const MASAUSTU_SITE = /(^|\.)web\.whatsapp\.com$|(^|\.)web\.bip\.com$|(^|\.)web\.telegram\.org$/;
+function openUrl(url, title, disari, uygulama) {
   const IAB = plug('InAppBrowser');
   if (disari) { window.location.href = url; return; }
   if (isNative && IAB) {
-    IAB.openWebView({ url, title: title || '', toolbarType: 'navigation', showReloadButton: true, isPresentAfterPageLoad: false, enabledSafeBottomMargin: true,
-      preShowScript: TEMIZLE_JS, preShowScriptInjectionTime: 'documentStart', blockedHosts: REKLAM_HOST })
-      .catch(() => window.open(url, '_blank'));
+    let host = ''; try { host = new URL(url).hostname; } catch (e) { /* geç */ }
+    const o = { url, title: title || '', toolbarType: 'navigation', showReloadButton: true, isPresentAfterPageLoad: false, enabledSafeBottomMargin: true, preventDeeplink: true };
+    // WhatsApp/BiP/Telegram Web telefonda/tablette "uygulamayı indir" der: bilgisayar tarayıcısı gibi görün
+    if (MASAUSTU_SITE.test(host)) o.headers = { 'User-Agent': MASAUSTU_UA };
+    // Reklam/çerez temizliği yalnız haber sitelerinde (sosyal medya sayfalarını bozmasın)
+    if (!uygulama) Object.assign(o, { preShowScript: TEMIZLE_JS, preShowScriptInjectionTime: 'documentStart', blockedHosts: REKLAM_HOST });
+    IAB.openWebView(o).catch(() => window.open(url, '_blank'));
   } else window.open(url, '_blank', 'noopener');
 }
 /* ---------- Uygulama içi tarayıcıda reklam/çerez temizliği ---------- */
@@ -414,7 +421,15 @@ async function quakeAlert() {
 }
 
 /* ================= SOSYAL ================= */
-function apps() { return store.get('apps', null) || APPS_DEFAULT.map((a) => ({ ad: a[0], url: a[1], renk: a[2], kisa: a[3], disari: !!a[4] })); }
+function apps() {
+  let l = store.get('apps', null);
+  if (l && !store.get('appsWeb1', 0)) { // eski kayıt: WhatsApp dışarı açılıyordu → uygulama içinde WhatsApp Web, BiP eklendi
+    l = l.map((a) => /wa\.me/.test(a.url) ? { ...a, url: 'https://web.whatsapp.com', disari: false } : a);
+    if (!l.some((a) => /bip\.com/.test(a.url))) { const i = l.findIndex((a) => /whatsapp/.test(a.url)); l.splice(i + 1, 0, { ad: 'BiP', url: 'https://web.bip.com', renk: '#00a3e0', kisa: 'BiP' }); }
+    store.set('apps', l); store.set('appsWeb1', 1);
+  }
+  return l || APPS_DEFAULT.map((a) => ({ ad: a[0], url: a[1], renk: a[2], kisa: a[3] }));
+}
 let editMode = false;
 function renderApps() {
   const list = apps();
@@ -426,7 +441,7 @@ $('#apps').addEventListener('click', (e) => {
   const del = e.target.closest('[data-del]');
   if (del) { const l = apps(); l.splice(+del.dataset.del, 1); store.set('apps', l); renderApps(); return; }
   const b = e.target.closest('.app[data-i]'); if (!b || editMode) return;
-  const a = apps()[+b.dataset.i]; openUrl(a.url, a.ad, a.disari);
+  const a = apps()[+b.dataset.i]; openUrl(a.url, a.ad, false, true);
 });
 $('#addApp').addEventListener('submit', (e) => {
   e.preventDefault(); const f = new FormData(e.target), ad = String(f.get('ad')).trim(), url = String(f.get('url')).trim();
@@ -909,6 +924,7 @@ quick('#sporLinks', SPOR_LINK); quick('#sehirLinks', SEHIR_LINK);
 chips('#haberChips', HABER, '#haberList', 'haberSel');
 chips('#sporChips', SPOR, '#sporList', 'sporSel');
 renderApps(); initSettings();
+if (WEB) $('#v-sosyal .lead').textContent = 'Web sürümünde WhatsApp, Instagram gibi siteler güvenlik gereği sayfa içine gömülemez, yeni sekmede açılır. Uygulama içinde açılması için masaüstü Wolf Portal ya da telefon/tablet uygulamasını kullan.';
 $('#yakinOnly').addEventListener('change', renderQuakes);
 loadHome();
 go(store.get('tab', 'ana'));
