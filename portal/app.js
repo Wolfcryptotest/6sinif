@@ -4,18 +4,17 @@
 const CITY = { ad: 'Gaziantep', lat: 37.0662, lon: 37.3833 };
 const GN = (q) => 'https://news.google.com/rss/search?q=' + encodeURIComponent(q) + '&hl=tr&gl=TR&ceid=TR:tr';
 const GT = (t) => 'https://news.google.com/rss/headlines/section/topic/' + t + '?hl=tr&gl=TR&ceid=TR:tr';
+// Az ama kapsamlı bölüm: her bölüm birkaç kaynağı birleştirir; aynı haber tek satıra iner ("4 kaynak").
+// Spor haberleri Gündem/Siyaset'te gösterilmez (Spor sekmesinde var).
 const HABER = [
-  ['Manşet', 'https://news.google.com/rss?hl=tr&gl=TR&ceid=TR:tr'],
-  ['Türkiye', GT('NATION')],
-  ['Gaziantep', GN('Gaziantep when:3d')],
-  ['Gündem', GN('Türkiye gündem son dakika')],
-  ['Siyaset', GN('siyaset OR TBMM OR meclis OR "parti genel başkanı" when:2d')],
-  ['Dünya', GT('WORLD')], ['Ekonomi', GT('BUSINESS')],
-  ['Teknoloji', GT('TECHNOLOGY')],
-  ['Kripto', GN('kripto para bitcoin')],
-  ['BBC Türkçe', 'https://feeds.bbci.co.uk/turkce/rss.xml'],
-  ['AA', 'https://www.aa.com.tr/tr/rss/default?cat=guncel']
+  ['Gündem', ['https://news.google.com/rss?hl=tr&gl=TR&ceid=TR:tr', GT('NATION'), 'https://www.aa.com.tr/tr/rss/default?cat=guncel', 'https://www.trthaber.com/manset_articles.rss', 'https://www.ntv.com.tr/gundem.rss', 'https://www.hurriyet.com.tr/rss/gundem'], { sporsuz: true }],
+  ['Siyaset', [GN('siyaset OR TBMM OR meclis OR "genel başkanı" OR bakan when:2d'), GN('Cumhurbaşkanı OR muhalefet OR milletvekili when:2d')], { sporsuz: true }],
+  ['Ekonomi', [GT('BUSINESS'), GN('dolar OR altın OR borsa OR faiz OR enflasyon when:2d'), GN('bitcoin OR kripto when:2d')], { sporsuz: true }],
+  ['Dünya', [GT('WORLD'), 'https://feeds.bbci.co.uk/turkce/rss.xml'], { sporsuz: true }],
+  ['Gaziantep', [GN('Gaziantep when:3d')], { gun: 4 }],
+  ['Teknoloji', [GT('TECHNOLOGY'), GT('SCIENCE')], { sporsuz: true }]
 ];
+const SPOR_RE = /(^|[^a-zçğıöşü])(maç|maçı|maçın|gol|golü|derbi|transfer|teknik direktör|futbol|basketbol|voleybol|süper lig|şampiyonlar ligi|avrupa ligi|pfdk|tff|uefa|galatasaray|fenerbahçe|beşiktaş|trabzonspor|başakşehir|göztepe|samsunspor|gaziantep fk|milli takım|hakem|penaltı|tribün|kulüb|teknik heyet|futbolcu|forvet|kaleci|stadyum|nba|euroleague|formula 1)/i;
 const SPOR = [
   ['Galatasaray', GN('Galatasaray')], ['GS Transfer', GN('Galatasaray transfer')],
   ['Süper Lig', GN('Süper Lig')], ['Gaziantep FK', GN('Gaziantep FK')], ['Tüm spor', GT('SPORTS')]
@@ -27,7 +26,6 @@ const SPOR_LINK = [
   ['Galatasaray.org', 'Resmi site', 'https://www.galatasaray.org']
 ];
 const SEHIR_LINK = [
-  ['MGM tahmini', 'Meteoroloji (resmi)', 'https://www.mgm.gov.tr/tahmin/il-ve-ilceler.aspx?il=Gaziantep'],
   ['Nöbetçi eczane', 'Gaziantep', 'https://www.haberturk.com/nobetci-eczaneler/gaziantep'],
   ['Su kesintisi', 'GASKİ', 'https://www.gaski.gov.tr'],
   ['Elektrik kesintisi', 'Toroslar EDAŞ', 'https://www.toroslaredas.com.tr'],
@@ -267,17 +265,34 @@ function parseRSS(xml) {
 }
 function newsHTML(items, n) {
   if (!items.length) return '<li class="empty">Haber bulunamadı.</li>';
-  return items.slice(0, n).map((x) => '<li><a data-open href="' + esc(x.link) + '" data-title="' + esc(x.src) + '"><div class="t">' + esc(x.title) + '</div><div class="s">' + esc([x.src, ago(x.date)].filter(Boolean).join(' · ')) + '</div></a></li>').join('');
+  return items.slice(0, n).map((x) => '<li><a data-open href="' + esc(x.link) + '" data-title="' + esc(x.src) + '"><div class="t">' + esc(x.t) + '</div><div class="s">' + (x.n > 1 ? '<span class="n">' + x.n + ' kaynak</span>' : '') + esc([x.src, ago(new Date(x.son))].filter(Boolean).join(' · ')) + '</div></a></li>').join('');
 }
-async function loadFeed(url, el, n) {
+// Bir ya da birkaç RSS'i birleştirir, eski/spor haberleri ayıklar, aynı olayı farklı sitelerden tek satırda toplar.
+async function haberTopla(url, opt = {}) {
+  const all = [];
+  await Promise.all([].concat(url).map(async (u) => {
+    try { const host = new URL(u).hostname.replace(/^www\.|^feeds\./, ''); parseRSS(await getText(u)).forEach((x) => { x.host = host; all.push(x); }); } catch (e) { /* kaynak geç */ }
+  }));
+  if (!all.length) throw new Error('bos');
+  const sinir = Date.now() - (opt.gun || 2) * 864e5;
+  const seen = new Set();
+  const items = all.filter((x) => {
+    if (x.date > 0 && x.date < sinir) return false;
+    if (opt.sporsuz && SPOR_RE.test(x.title)) return false;
+    const k = x.title.toLocaleLowerCase('tr').replace(/[^a-zçğıöşü0-9]/g, '');
+    if (seen.has(k)) return false; seen.add(k); return true;
+  });
+  return kumele(items, true).sort((a, b) => b.son - a.son);
+}
+async function loadFeed(url, el, n, opt) {
   el.innerHTML = '<li><div class="skeleton"></div></li><li><div class="skeleton"></div></li>';
-  try { const items = parseRSS(await getText(url)); items.sort((a, b) => (b.date || 0) - (a.date || 0)); el.innerHTML = newsHTML(items, n); return items; }
+  try { const k = await haberTopla(url, opt); el.innerHTML = newsHTML(k, n); return k; }
   catch (e) { el.innerHTML = '<li class="empty">Haberler şu an yüklenemedi. Aşağı çekip yenile.</li>'; return []; }
 }
 function chips(boxSel, list, listSel, key) {
   const box = $(boxSel), sel = store.get(key, 0);
   box.innerHTML = list.map((c, i) => '<button data-i="' + i + '"' + (i === sel ? ' class="on"' : '') + '>' + esc(c[0]) + '</button>').join('');
-  const run = (i) => { box.querySelectorAll('button').forEach((b) => b.classList.toggle('on', +b.dataset.i === i)); store.set(key, i); loadFeed(list[i][1], $(listSel), 40); };
+  const run = (i) => { box.querySelectorAll('button').forEach((b) => b.classList.toggle('on', +b.dataset.i === i)); store.set(key, i); loadFeed(list[i][1], $(listSel), 30, list[i][2]); };
   box.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) run(+b.dataset.i); });
   run(Math.min(sel, list.length - 1));
 }
@@ -357,12 +372,11 @@ async function loadWeather() {
     hero.className = 'hero' + (night ? ' night' : '') + (rain ? ' rain' : '');
     hero.innerHTML = '<div class="hero-in"><div><div class="city">' + CITY.ad + ' · şimdi</div><div class="temp">' + Math.round(c.temperature_2m) + '°</div><div class="desc">' + WX(c.weather_code) + '</div></div>' + sky(c.weather_code, night) +
       '<div class="meta">Hissedilen ' + Math.round(c.apparent_temperature) + '° · Nem %' + c.relative_humidity_2m + ' · Rüzgâr ' + Math.round(c.wind_speed_10m) + ' km/s</div></div>' +
-      '<div class="hero-days">' + d.time.slice(0, 5).map((t, i) => '<div>' + (i ? GUN[new Date(t + 'T12:00').getDay()] : 'Bugün') + '<b>' + Math.round(d.temperature_2m_max[i]) + '°</b>' + Math.round(d.temperature_2m_min[i]) + '°</div>').join('') + '</div>';
+      '';
     const nowH = new Date().getHours(), todayStr = d.time[0];
     let start = w.hourly.time.findIndex((t) => t === todayStr + 'T' + pad(nowH) + ':00'); if (start < 0) start = 0;
     hero.insertAdjacentHTML('beforeend', '<div class="hava-ozet">' + esc(havaOzet(w.hourly, start, d)) + '</div>');
-    $('#hours').innerHTML = saatlikHTML(w.hourly, start, 24, d);
-    hero.insertAdjacentHTML('beforeend', '<div class="hero-saat">' + saatlikHTML(w.hourly, start, 12, d) + '</div>');
+    hero.insertAdjacentHTML('beforeend', '<div class="hero-saat">' + saatlikHTML(w.hourly, start, 24, d) + '</div>');
     const lo = Math.min(...d.temperature_2m_min), hi = Math.max(...d.temperature_2m_max), span = Math.max(1, hi - lo);
     $('#days').innerHTML = d.time.map((t, i) => {
       const l = (d.temperature_2m_min[i] - lo) / span * 100, r = (d.temperature_2m_max[i] - lo) / span * 100;
@@ -388,21 +402,20 @@ async function loadPrayer() {
       }
     }
     renderPrayer(); schedulePrayerNotifs();
-  } catch (e) { $('#vakitlerMini').innerHTML = '<div class="empty">Vakitler yüklenemedi.</div>'; }
+  } catch (e) { $('#vakitTable').innerHTML = '<div class="empty">Vakitler yüklenemedi.</div>'; }
 }
 function dayOf(d) { return DAYS.find((x) => x.date.toDateString() === d.toDateString()); }
 function renderPrayer() {
   const now = new Date(), today = dayOf(now), tom = dayOf(new Date(now.getTime() + 864e5));
   if (!today) return;
   let cur = -1; VAKIT.forEach(([k], i) => { if (today.t[k] <= now) cur = i; });
-  const mini = VAKIT.map(([k, ad], i) => '<div' + (i === cur ? ' class="now"' : '') + '>' + ad + '<b>' + pad(today.t[k].getHours()) + ':' + pad(today.t[k].getMinutes()) + '</b></div>').join('');
-  $('#vakitlerMini').innerHTML = mini;
+  $('#hicri').textContent = today.hicri || '';
   $('#vakitTable').innerHTML = VAKIT.map(([k, ad], i) => '<div class="' + (i === cur ? 'now' : '') + '">' + ad + '</div><div class="t ' + (i === cur ? 'now' : '') + '">' + pad(today.t[k].getHours()) + ':' + pad(today.t[k].getMinutes()) + '</div>').join('');
   $('#today').textContent = tarihYaz(now);
   let next = null, nextAd = '';
   for (const [k, ad] of VAKIT) if (today.t[k] > now) { next = today.t[k]; nextAd = ad; break; }
   if (!next && tom) { next = tom.t.Fajr; nextAd = 'İmsak'; }
-  if (next) { const m = Math.max(0, Math.round((next - now) / 60000)); $('#nextEzan').innerHTML = esc(nextAd) + ' <b>' + (m >= 60 ? Math.floor(m / 60) + ' sa ' : '') + (m % 60) + ' dk</b>'; }
+  if (next) { const m = Math.max(0, Math.round((next - now) / 60000)), kalan = (m >= 60 ? Math.floor(m / 60) + ' sa ' : '') + (m % 60) + ' dk'; $('#nextEzan').innerHTML = esc(nextAd) + ' <b>' + kalan + '</b>'; $('#siradaki').innerHTML = 'Sıradaki: <b>' + esc(nextAd) + ' ' + pad(next.getHours()) + ':' + pad(next.getMinutes()) + '</b> · ' + kalan + ' kaldı'; }
 }
 async function schedulePrayerNotifs() {
   const LN = plug('LocalNotifications'); if (!isNative || !LN) return;
@@ -753,16 +766,16 @@ const OZET_KAYNAK = [
 const DUR = new Set('ve ile için bir bu da de ki mi mu mı en çok daha olan oldu olarak gibi sonra ne var yok son dakika ilk yeni göre kadar karşı üzere ise ama her şu o diye etti eden edildi açıklama açıkladı'.split(' '));
 const kok = (w) => w.slice(0, 6);
 function kelimeler(t) { return new Set(t.toLocaleLowerCase('tr').replace(/[^a-zçğıöşü0-9 ]/g, ' ').split(/\s+/).filter((w) => w.length > 2 && !DUR.has(w)).map(kok)); }
-function kumele(items) {
+function kumele(items, hepsi) {
   const k = [];
   for (const it of items) {
-    const w = kelimeler(it.title); if (w.size < 2) continue;
+    const w = kelimeler(it.title); if (w.size < 2) { if (hepsi) k.push({ w, items: [it], src: new Set([it.src || it.host]), son: it.date, ilk: it }); continue; }
     let best = null, bs = 0;
     for (const c of k) { let ort = 0; for (const x of w) if (c.w.has(x)) ort++; const sk = ort / Math.min(w.size, c.w.size); if (ort >= 2 && sk > bs) { bs = sk; best = c; } }
     if (best && bs >= 0.45) { best.items.push(it); best.src.add(it.src || it.host); for (const x of w) best.w.add(x); if (it.date > best.son) best.son = it.date; }
     else k.push({ w, items: [it], src: new Set([it.src || it.host]), son: it.date, ilk: it });
   }
-  return k.map((c) => ({ t: c.ilk.title, link: c.ilk.link, src: c.ilk.src, n: c.src.size, son: c.son })).sort((a, b) => b.n - a.n || b.son - a.son);
+  return k.map((c) => ({ t: c.ilk.title, link: c.ilk.link, src: c.ilk.src || c.ilk.host, n: c.src.size, son: +c.son || 0 })).sort((a, b) => b.n - a.n || b.son - a.son);
 }
 async function saatOzet() {
   const now = Date.now(), all = [];
@@ -998,22 +1011,54 @@ document.addEventListener('click', (e) => { if (e.target.closest('[data-go="dinl
 
 
 /* ================= YAVER: Gemini (ücretsiz katman) ile sohbet eden kişisel asistan ================= */
-// Model adları: önce "en son Flash", sınıra takılırsa daha hafif modeller. Anahtar yalnız bu cihazda (store) durur.
-const YAVER_MODELLER = ['gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-3.5-flash-lite'];
+// Model sırası: Gemini Flash → Flash-Lite → Gemma. Ücretsiz katmanda Flash'ın günlük hakkı az (≈20), Gemma'nınki çok yüksek;
+// biri dolunca otomatik sonrakine geçilir. Anahtarın gerçekte hangi modelleri açtığı Google'dan bir kez sorulur (günde bir).
+const YAVER_MODELLER = ['gemini-flash-latest', 'gemini-flash-lite-latest'];
 const YAVER_URL = 'https://generativelanguage.googleapis.com/v1beta/models/';
 let yaverGecmis = store.get('yaverGecmis', []); // [{r:'user'|'model', t:'...'}]
 const metin = (sel, n = 900) => { const el = $(sel); return el ? el.innerText.replace(/\n{2,}/g, '\n').trim().slice(0, n) : ''; };
+// Günlük kota Pasifik gece yarısı yenilenir (Türkiye kışın 11:00 = 08:00 UTC).
+function kotaYenilenme() { const d = new Date(); d.setUTCHours(8, 0, 0, 0); if (d <= new Date()) d.setUTCDate(d.getUTCDate() + 1); return +d; }
+const yaverDolu = () => { const o = store.get('yaverDolu', {}), now = Date.now(), y = {}; for (const k in o) if (o[k] > now) y[k] = o[k]; return y; };
+function yaverDoluYaz(model, sure) { const o = yaverDolu(); o[model] = sure || kotaYenilenme(); store.set('yaverDolu', o); }
+function yaverSay() { const g = new Date().toDateString(), s = store.get('yaverSayac', {}); const n = s.g === g ? s.n + 1 : 1; store.set('yaverSayac', { g, n }); }
+async function yaverModeller(key) {
+  const c = store.get('yaverModelListe', null);
+  if (c && c.key === key.slice(-6) && Date.now() - c.t < 864e5 && c.m.length) return c.m;
+  let m = YAVER_MODELLER.slice();
+  try {
+    const r = await fetch(YAVER_URL + '?pageSize=200', { headers: { 'x-goog-api-key': key } });
+    if (r.ok) {
+      const ad = ((await r.json()).models || []).filter((x) => (x.supportedGenerationMethods || []).includes('generateContent')).map((x) => x.name.replace(/^models\//, ''))
+        .filter((n) => !/image|tts|audio|live|embed|vision|robotics|computer|native|thinking|exp|learnlm|aqa|veo|imagen|nano/i.test(n));
+      const flash = ad.filter((n) => /^gemini-.*flash(?!-lite)/.test(n) && !/latest/.test(n)).sort().reverse().slice(0, 2);
+      const lite = ad.filter((n) => /^gemini-.*flash-lite/.test(n) && !/latest/.test(n)).sort().reverse().slice(0, 2);
+      const boy = (n) => +((n.match(/(\d+)b/) || [])[1] || 0);
+      const gemma = ad.filter((n) => /^gemma-/.test(n) && boy(n) >= 4).sort((a, b) => b.localeCompare(a) || boy(b) - boy(a)).slice(0, 3);
+      m = [...new Set(m.filter((n) => ad.includes(n)).concat(flash, lite, gemma))];
+      if (!m.length) m = YAVER_MODELLER.slice();
+      store.set('yaverModelListe', { key: key.slice(-6), t: Date.now(), m });
+    }
+  } catch (e) { /* listeyi alamazsak sabit sırayla dene */ }
+  return m;
+}
+// 429 ayrıntısı: günlük mü, dakikalık mı, bu model ücretsizde hiç yok mu (limit 0)?
+function kotaNe(j) {
+  const det = ((j.error || {}).details) || [], msg = (j.error || {}).message || '';
+  const ids = det.flatMap((d) => (d.violations || []).map((v) => v.quotaId || '')).join(' ');
+  const rd = det.map((d) => d.retryDelay).filter(Boolean)[0];
+  return { gun: /PerDay/i.test(ids) || /per day/i.test(msg), sifir: /limit:\s*0\b/.test(msg), bekle: rd ? parseFloat(rd) : 0 };
+}
 function yaverBaglam() {
   const simdi = new Date();
   const parca = [
     ['Tarih ve saat', simdi.toLocaleString('tr-TR', { dateStyle: 'full', timeStyle: 'short' }) + ' (' + metin('#today', 120) + ')'],
     ['Gaziantep hava (şimdi ve bugün)', metin('#heroWeather', 400)],
-    ['Gaziantep saatlik hava', metin('#hours', 500)],
     ['Gaziantep 7 günlük hava', metin('#days', 500)],
-    ['Namaz vakitleri', metin('#vakitlerMini', 300) + ' · Sıradaki: ' + metin('#nextEzan', 60)],
+    ['Namaz vakitleri', metin('#vakitTable', 300) + ' · Sıradaki: ' + metin('#nextEzan', 60)],
     ['Piyasalar', metin('#piyasa', 400)],
     ["Türkiye'de bu saat (en çok kaynağın verdiği haberler)", metin('#saatList', 1500)],
-    ['Manşetler', metin('#mansetMini', 900)],
+    ['Gündem haberleri', metin('#haberList', 900)],
     ['Galatasaray haberleri', metin('#gsMini', 900)],
     ['Son depremler (4+)', metin('#depremMini', 400)]
   ].filter((x) => x[1]);
@@ -1041,32 +1086,54 @@ Aşağıdaki portal verileri şu anki gerçek verilerdir. Hava, namaz vakti, piy
 async function yaverSor(soru, opt = {}) {
   const key = store.get('yaverKey', '');
   if (!key) throw new Error('anahtar');
-  const contents = (opt.sistem ? [] : yaverGecmis.slice(-12).map((m) => ({ role: m.r, parts: [{ text: m.t }] }))).concat([{ role: 'user', parts: [{ text: soru }] }]);
-  const govde = (arama) => JSON.stringify({ systemInstruction: { parts: [{ text: opt.sistem || yaverBaglam() }] }, contents, ...(arama ? { tools: [{ google_search: {} }] } : {}) });
-  let son = '';
-  for (const model of YAVER_MODELLER) {
-    for (const arama of [true, false]) { // önce Google aramalı dene; desteklenmiyorsa aramasız
+  const sistem = opt.sistem || yaverBaglam();
+  const gecmis = (opt.sistem ? [] : yaverGecmis.slice(-12).map((m) => ({ role: m.r, parts: [{ text: m.t }] }))).concat([{ role: 'user', parts: [{ text: soru }] }]);
+  const govde = (model, arama) => {
+    if (/^gemma/.test(model)) { // Gemma: sistem talimatı ve arama aracı yok; talimat ilk mesajın başına
+      const c = gecmis.map((x) => ({ role: x.role, parts: x.parts.map((p) => ({ ...p })) }));
+      c[0].parts[0].text = sistem + '\n\n---\n\n' + c[0].parts[0].text; return JSON.stringify({ contents: c });
+    }
+    return JSON.stringify({ systemInstruction: { parts: [{ text: sistem }] }, contents: gecmis, ...(arama ? { tools: [{ google_search: {} }] } : {}) });
+  };
+  const dolu = yaverDolu(), modeller = (await yaverModeller(key)).filter((m) => !dolu[m]);
+  if (!modeller.length) throw new Error('sinir');
+  let dakika = false, son = '';
+  for (const model of modeller) {
+    let arama = !opt.aramasiz && !/^gemma/.test(model), tekrar = false;
+    for (let deneme = 0; deneme < 3; deneme++) {
       let r;
-      try { r = await fetch(YAVER_URL + model + ':generateContent', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key }, body: govde(arama && !opt.aramasiz) }); }
+      try { r = await fetch(YAVER_URL + model + ':generateContent', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key }, body: govde(model, arama) }); }
       catch (e) { throw new Error('ag'); }
+      yaverSay();
       const j = await r.json().catch(() => ({}));
       if (r.ok) {
         const c = (j.candidates || [])[0] || {};
-        const t = ((c.content || {}).parts || []).map((x) => x.text || '').join('').trim();
+        const t = ((c.content || {}).parts || []).filter((x) => !x.thought).map((x) => x.text || '').join('').trim();
         const kaynak = (((c.groundingMetadata || {}).groundingChunks) || []).map((g) => g.web).filter(Boolean).slice(0, 3);
         if (t) return { t: t.replace(/\*\*(.+?)\*\*/g, '$1').replace(/^#+\s*/gm, '').replace(/^\s*[*-]\s+/gm, '• '), kaynak, model };
         son = 'bos'; break;
       }
       son = (j.error && j.error.status) || String(r.status);
-      if (r.status === 400 && /API key|API_KEY/i.test(JSON.stringify(j))) throw new Error('anahtar-gecersiz');
-      if (r.status === 403) throw new Error('anahtar-gecersiz');
-      if (r.status === 429 || r.status === 404) break; // sınır ya da model yok → sonraki model
-      if (!arama || opt.aramasiz) break; // aramasız da olmadı
+      if ((r.status === 400 && /API key|API_KEY/i.test(JSON.stringify(j))) || r.status === 401) throw new Error('anahtar-gecersiz');
+      if (r.status === 403 && /API key|PERMISSION|leaked/i.test(JSON.stringify(j))) throw new Error('anahtar-gecersiz');
+      if (r.status === 429) {
+        if (arama) { arama = false; continue; } // arama hakkı bitmiş olabilir; aramasız aynı model
+        const q = kotaNe(j);
+        if (q.sifir) { yaverDoluYaz(model, Date.now() + 7 * 864e5); break; } // bu model ücretsizde kapalı
+        if (q.gun) { yaverDoluYaz(model); break; }
+        dakika = true;
+        if (!tekrar && q.bekle && q.bekle <= 15) { tekrar = true; await new Promise((ok) => setTimeout(ok, q.bekle * 1000 + 300)); continue; }
+        break; // dakikalık sınır: sonraki model (her modelin sınırı ayrı)
+      }
+      if (r.status === 400 && arama) { arama = false; continue; } // model aramayı desteklemiyor
+      if (r.status === 503 || r.status === 500) { if (!tekrar) { tekrar = true; await new Promise((ok) => setTimeout(ok, 1500)); continue; } }
+      break; // 404 (model yok) ve diğerleri → sonraki model
     }
   }
-  throw new Error(son === '429' || son === 'RESOURCE_EXHAUSTED' ? 'sinir' : 'hata:' + son);
+  if (dakika) throw new Error('yogun');
+  throw new Error(Object.keys(yaverDolu()).length >= modeller.length ? 'sinir' : 'hata:' + son);
 }
-const YAVER_HATA = { anahtar: 'Yaver için önce Ayarlar\'dan Gemini anahtarını kaydet (aistudio.google.com → Get API key, ücretsiz).', 'anahtar-gecersiz': 'Gemini anahtarı kabul edilmedi. Ayarlar\'dan anahtarı kontrol et.', ag: 'İnternete ulaşılamadı.', sinir: 'Gemini\'nin bugünkü ücretsiz kotası doldu. Gece yarısından (Türkiye saatiyle sabah 11) sonra yeniden açılır. Bu arada sana portaldaki bilgilerle kısa bir özet:' };
+const YAVER_HATA = { anahtar: 'Yaver için önce Ayarlar\'dan Gemini anahtarını kaydet (aistudio.google.com → Get API key, ücretsiz).', 'anahtar-gecersiz': 'Gemini anahtarı kabul edilmedi. Ayarlar\'dan anahtarı kontrol et.', ag: 'İnternete ulaşılamadı.', sinir: 'Bugünkü ücretsiz hakların bitti (Flash, Flash-Lite ve Gemma modellerinin hepsi). Saat 11:00\'de yenilenir. Bu arada portaldaki bilgilerle kısa bir özet:', yogun: 'Kısa sürede çok soru gitti, Google bir dakikalık bekleme istedi. Bir dakika sonra tekrar sor.' };
 function yaverYedekOzet() { // Gemini yokken bile en azından düz bir özet
   const h = metin('#heroWeather', 200).split('\n').slice(0, 3).join(', ').replace(/\.+$/, '');
   const n = metin('#saatList', 600).split('\n').filter((x) => x.length > 25 && !/kaynak/.test(x)).slice(0, 3);
@@ -1113,7 +1180,7 @@ async function yaverGonder(soru, sesli) {
   const bekle = document.createElement('div'); bekle.className = 'ym o bekle'; bekle.innerHTML = '<span class="yaziyor"><i></i><i></i><i></i></span>'; $('#yaverAkis').appendChild(bekle); $('#yaverAkis').scrollTop = 1e9;
   let cevap, k = [];
   try { const r = await yaverSor(soru); cevap = r.t; k = r.kaynak; }
-  catch (e) { const m = e.message; cevap = (YAVER_HATA[m] || 'Yaver şu an cevap veremedi (' + m + ').') + (m === 'sinir' ? '\n' + yaverYedekOzet() : ''); }
+  catch (e) { const m = e.message; cevap = (YAVER_HATA[m] || 'Yaver şu an cevap veremedi (' + m + ').') + (m === 'sinir' || m === 'yogun' ? '\n' + yaverYedekOzet() : ''); }
   yaverGecmis.push({ r: 'model', t: cevap, k }); yaverGecmis = yaverGecmis.slice(-30); store.set('yaverGecmis', yaverGecmis);
   bekle.remove(); yaverCiz();
   // yazıyormuş gibi kelime kelime göster (daha doğal)
@@ -1163,11 +1230,17 @@ $('#yaverSoru').addEventListener('input', (e) => { e.target.style.height = 'auto
 // Ayarlar
 (() => {
   const k = $('#yaverKey'), d = $('#yaverKeyDurum');
-  const durum = () => { d.textContent = store.get('yaverKey', '') ? 'Anahtar kayıtlı ✓' : 'Henüz anahtar yok.'; };
+  const durum = () => {
+    if (!store.get('yaverKey', '')) { d.textContent = 'Henüz anahtar yok.'; return; }
+    const sc = store.get('yaverSayac', {}), n = sc.g === new Date().toDateString() ? sc.n : 0, dl = Object.keys(yaverDolu());
+    const ml = (store.get('yaverModelListe', null) || {}).m || YAVER_MODELLER;
+    d.textContent = 'Anahtar kayıtlı ✓ · Bugün ' + n + ' istek · Modeller: ' + ml.map((m) => m + (dl.includes(m) ? ' (bugün dolu)' : '')).join(', ');
+  };
+  $('#openSettings').addEventListener('click', durum);
   durum(); $('#yaverSes').checked = store.get('yaverSes', false); $('#yaverNot').value = store.get('yaverNot', '');
   $('#yaverKeyKaydet').onclick = async () => {
     const v = k.value.trim(); if (!v) { store.set('yaverKey', ''); durum(); return; }
-    store.set('yaverKey', v); k.value = ''; d.textContent = 'Deneniyor…';
+    store.set('yaverKey', v); store.set('yaverModelListe', null); store.set('yaverDolu', {}); k.value = ''; d.textContent = 'Deneniyor…';
     try { const r = await _yaverSor('Sadece "Hazırım" yaz.', { aramasiz: true }); d.textContent = 'Anahtar kayıtlı ✓ Yaver çalışıyor (' + r.model + ').'; }
     catch (e) { d.textContent = YAVER_HATA[e.message] || ('Kaydedildi ama deneme başarısız: ' + e.message); }
   };
@@ -1222,7 +1295,8 @@ function greet() { // karşılama yalnız açılışta birkaç saniye, sonra sad
 async function loadHome() {
   saatOzet(); videoHaber();
   loadWeather(); loadPrayer(); loadMarket(); loadQuakes();
-  loadFeed(HABER[0][1], $('#mansetMini'), 5); loadFeed(SPOR[0][1], $('#gsMini'), 4);
+  loadFeed(SPOR[0][1], $('#gsMini'), 4);
+  const mgm = document.querySelector('.mgm'); if (mgm) mgm.onclick = () => openUrl(mgm.dataset.u, 'MGM');
 }
 greet();
 $('#today').textContent = tarihYaz(new Date());

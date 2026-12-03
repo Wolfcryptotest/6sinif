@@ -288,3 +288,14 @@ input,select{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:
 .hero-saat{margin-top:10px;background:rgba(0,0,0,.18);border-radius:12px;padding:6px 2px 2px}
 .hero-saat .egri text{fill:#fff}
 .hero-saat .sh{color:rgba(255,255,255,.8)}
+/* 7 sekme (Namaz en sağda) */
+.tabs.t7{grid-template-columns:repeat(7,1fr)}
+.tabs.t7 button{font-size:10.5px;white-space:nowrap;letter-spacing:-.1px}
+.tabs.t7 svg{width:23px;height:23px}
+/* Haber: kaç kaynağın verdiği */
+.news .s .n{display:inline-block;border-radius:999px;background:var(--red);color:#fff;font-size:11px;font-weight:700;padding:0 7px;margin-right:6px;line-height:17px}
+.link.mgm{margin-top:8px;padding:0}
+/* Namaz sekmesi */
+.siradaki{font-size:15px;margin:2px 0 8px;color:var(--mute)}
+.siradaki b{color:var(--ink);font-size:17px}
+.namaz-kart .vakit-table div{font-size:17px;padding:11px 4px}
