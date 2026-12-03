@@ -267,6 +267,7 @@ function sky(c, night) {
   }
   return '<svg class="sky" viewBox="0 0 110 110" aria-hidden="true">' + s + '</svg>';
 }
+const HAVA_MODEL = ['ecmwf_ifs025', 'icon_seamless', 'gfs_seamless', 'ukmo_seamless', 'meteofrance_seamless'];
 const GUN = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
 async function loadWeather() {
   const u = 'https://api.open-meteo.com/v1/forecast?latitude=' + CITY.lat + '&longitude=' + CITY.lon +
@@ -275,6 +276,18 @@ async function loadWeather() {
     '&timezone=Europe%2FIstanbul&forecast_days=7';
   try {
     const w = await getJSON(u, 20), c = w.current, d = w.daily, night = !c.is_day;
+    // Sıcaklıklar: ECMWF, ICON (Almanya), GFS (ABD), UKMO (İngiltere), Météo-France modellerinin ortancası.
+    // Tek modelin sapması sonucu bozmaz; yağış olasılığı Open-Meteo'nun topluluk tahmininden gelir.
+    try {
+      const mu = 'https://api.open-meteo.com/v1/forecast?latitude=' + CITY.lat + '&longitude=' + CITY.lon + '&hourly=temperature_2m&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=Europe%2FIstanbul&forecast_days=7&models=' + HAVA_MODEL.join(',');
+      const m = await getJSON(mu, 30);
+      const ort = (o, k, i) => { const a = HAVA_MODEL.map((x) => (o[k + '_' + x] || [])[i]).filter((v) => v != null).sort((p, q) => p - q); return a.length ? (a.length % 2 ? a[a.length >> 1] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2) : null; };
+      w.hourly.temperature_2m = w.hourly.time.map((t, i) => { const j = m.hourly.time.indexOf(t); const v = j < 0 ? null : ort(m.hourly, 'temperature_2m', j); return v == null ? w.hourly.temperature_2m[i] : v; });
+      d.time.forEach((t, i) => { const j = m.daily.time.indexOf(t); if (j < 0) return;
+        const hi = ort(m.daily, 'temperature_2m_max', j), lo = ort(m.daily, 'temperature_2m_min', j);
+        if (hi != null) d.temperature_2m_max[i] = hi; if (lo != null) d.temperature_2m_min[i] = lo;
+        const ec = (m.daily['weather_code_ecmwf_ifs025'] || [])[j]; if (ec != null) d.weather_code[i] = ec; });
+    } catch (e) { /* tek model ile devam */ }
     const rain = c.weather_code >= 51;
     const hero = $('#heroWeather');
     hero.className = 'hero' + (night ? ' night' : '') + (rain ? ' rain' : '');
@@ -370,9 +383,9 @@ async function loadMarket() {
 let QUAKES = [];
 function isoTR(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes()) + ':' + pad(d.getSeconds()); }
 async function loadQuakes() {
-  const end = new Date(), start = new Date(end.getTime() - 3 * 864e5);
+  const end = new Date(), start = new Date(end.getTime() - 30 * 864e5); // yalnız 4 ve üzeri, son 30 gün
   try {
-    const a = await getJSON('https://deprem.afad.gov.tr/apiv2/event/filter?start=' + encodeURIComponent(isoTR(start)) + '&end=' + encodeURIComponent(isoTR(end)) + '&orderby=timedesc&limit=100', 5);
+    const a = await getJSON('https://deprem.afad.gov.tr/apiv2/event/filter?start=' + encodeURIComponent(isoTR(start)) + '&end=' + encodeURIComponent(isoTR(end)) + '&minmag=4&orderby=timedesc&limit=100', 5);
     QUAKES = a.map((q) => ({ id: 'a' + q.eventID, yer: q.location || [q.district, q.province].filter(Boolean).join(', '), mag: +q.magnitude, derin: +q.depth, lat: +q.latitude, lon: +q.longitude, date: new Date(String(q.date || q.eventDate).replace(' ', 'T')) }));
   } catch (e) {
     try {
@@ -380,6 +393,7 @@ async function loadQuakes() {
       QUAKES = (k.result || []).map((q) => ({ id: 'k' + (q.earthquake_id || q.date_time), yer: q.title, mag: +q.mag, derin: +q.depth, lat: q.geojson ? q.geojson.coordinates[1] : 0, lon: q.geojson ? q.geojson.coordinates[0] : 0, date: new Date(String(q.date_time || q.date).replace(/\./g, '-').replace(' ', 'T')) }));
     } catch (e2) { QUAKES = []; }
   }
+  QUAKES = QUAKES.filter((q) => q.mag >= 4);
   QUAKES.forEach((q) => { q.km = Math.round(km(CITY.lat, CITY.lon, q.lat, q.lon)); });
   renderQuakes(); quakeAlert();
 }
@@ -388,7 +402,7 @@ function renderQuakes() {
   const only = $('#yakinOnly').checked, list = QUAKES.filter((q) => !only || q.km <= 250);
   $('#quakes').innerHTML = list.length ? list.slice(0, 40).map(qRow).join('') : '<li class="empty">Kayıt yok.</li>';
   const near = QUAKES.filter((q) => q.km <= 250)[0], big = QUAKES.slice().sort((a, b) => b.mag - a.mag)[0];
-  $('#depremMini').innerHTML = (near || big) ? '<ul class="quakes">' + [near, big].filter((x, i, s) => x && s.indexOf(x) === i).map(qRow).join('') + '</ul><p class="note">İlki Gaziantep\'e en yakın son deprem, diğeri son 3 günün en büyüğü.</p>' : '<div class="empty">Deprem verisi yüklenemedi.</div>';
+  $('#depremMini').innerHTML = (near || big) ? '<ul class="quakes">' + [near, big].filter((x, i, s) => x && s.indexOf(x) === i).map(qRow).join('') + '</ul><p class="note">Yalnız 4 ve üzeri depremler. İlki Gaziantep\'e 250 km içindeki son deprem, diğeri son 30 günün en büyüğü.</p>' : '<div class="empty">Son 30 günde 4 ve üzeri deprem yok.</div>';
 }
 async function quakeAlert() {
   const LN = plug('LocalNotifications'); if (!isNative || !LN || !store.get('quakeNotif', false)) return;
@@ -805,7 +819,7 @@ if (WEB) {
 function greet() { const h = new Date().getHours(); $('#hello').textContent = (h < 5 ? 'İyi geceler' : h < 12 ? 'Günaydın' : h < 18 ? 'İyi günler' : 'İyi akşamlar') + ' Adem'; }
 async function loadHome() {
   saatOzet(); videoHaber();
-  loadWeather(); loadModels(); loadPrayer(); loadMarket(); loadQuakes();
+  loadWeather(); loadPrayer(); loadMarket(); loadQuakes();
   loadFeed(HABER[0][1], $('#mansetMini'), 5); loadFeed(SPOR[0][1], $('#gsMini'), 4);
 }
 greet();
