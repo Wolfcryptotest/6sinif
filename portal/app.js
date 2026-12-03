@@ -85,13 +85,14 @@ const CORS_OK = /raw\.githubusercontent\.com|open-meteo\.com|jsdelivr\.net|binan
 // Web sürümü: GitHub Actions saatte bir haber kaynaklarını çekip 'portal-veri' dalına koyar (vekil gerekmez).
 const VERI_URL = 'https://raw.githubusercontent.com/Wolfcryptotest/6sinif/portal-veri/';
 const veriAd = (u) => { let h = 0x811c9dc5; for (let i = 0; i < u.length; i++) { h ^= u.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(16).padStart(8, '0') + '.txt'; };
-// Veri 90 dk'dan eskiyse kullanılmaz, kaynaklardan canlı çekilir.
-const VERI = WEB ? fetch(VERI_URL + 'liste.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : null).then((j) => j && Date.now() - Date.parse(j.zaman) < 90 * 60000 ? new Set(j.urls) : null).catch(() => null) : Promise.resolve(null);
+// Veri tazeyse (90 dk) önce o; eskiyse önce canlı kaynaklar, en son eski veri.
+const VERI = WEB ? fetch(VERI_URL + 'liste.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : null).then((j) => j && { set: new Set(j.urls), taze: Date.now() - Date.parse(j.zaman) < 90 * 60000 }).catch(() => null) : Promise.resolve(null);
 async function getText(url, maxAgeMin = 10) {
   const key = 'c:' + url, c = store.get(key, null);
   if (c && Date.now() - c.t < maxAgeMin * 60000) return c.v;
   const e = encodeURIComponent(url), vekil = store.get('vekil', ''), veri = WEB && !CORS_OK.test(url) ? await VERI : null;
-  const tries = isNative ? [url] : (veri && veri.has(url) ? [VERI_URL + veriAd(url)] : []).concat((!WEB || CORS_OK.test(url)) ? [url] : [], vekil ? [vekil + e] : [], ['https://corsproxy.io/?url=' + e, 'https://api.allorigins.win/raw?url=' + e, 'https://api.codetabs.com/v1/proxy?quest=' + e]);
+  const vd = veri && veri.set.has(url) ? [VERI_URL + veriAd(url)] : [];
+  const tries = isNative ? [url] : (veri && veri.taze ? vd : []).concat((!WEB || CORS_OK.test(url)) ? [url] : [], vekil ? [vekil + e] : [], ['https://corsproxy.io/?url=' + e, 'https://api.allorigins.win/raw?url=' + e, 'https://api.codetabs.com/v1/proxy?quest=' + e], veri && !veri.taze ? vd : []);
   for (const u of tries) {
     try {
       const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), isNative ? 12000 : 7000);
