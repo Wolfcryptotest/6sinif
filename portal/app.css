@@ -91,9 +91,7 @@ main{padding:12px 12px calc(84px + var(--safe-b));max-width:760px;margin:0 auto}
 input,select{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 .btn{border:0;background:var(--wine);color:#fff;border-radius:12px;padding:12px 16px;font-weight:600;min-height:44px}
 
-.hours{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;margin-bottom:6px}
-.hours div{flex:none;width:54px;text-align:center;font-size:12px;color:var(--mute);border:1px solid var(--line);border-radius:10px;padding:6px 0}
-.hours b{display:block;color:var(--ink);font-size:14px}
+.hours{overflow:hidden;margin-bottom:6px}
 .days .d{display:grid;grid-template-columns:5.5em 28px 1fr auto;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
 .days .bar{height:6px;border-radius:3px;background:linear-gradient(90deg,#5aa0e6,#f4a43b);opacity:.85}
 .days .r{font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -274,3 +272,19 @@ input,select{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:
 .yaver-kur{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:10px 0}
 .yaver-kur b{display:block;font-size:17px;margin-bottom:4px}
 .yaver-kur .btn{width:100%;margin-top:10px}
+
+/* Saatlik tahmin: eğri + simge + yağış */
+.saatlik{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px}
+.saatlik .sk{display:inline-block;min-width:100%}
+.saatlik .egri{display:block;color:#f0a24a}
+.saatlik .egri text{font-size:13px;font-weight:700;fill:var(--ink)}
+.saatlik .sr{display:flex}
+.saatlik .sh{flex:none;width:58px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;color:var(--mute)}
+.saatlik .sh svg{width:30px;height:30px}
+.saatlik .sy{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:36px;color:#5aa9ff;font-weight:600}
+.saatlik .sy i{display:block;width:8px;border-radius:3px;background:#5aa9ff;opacity:.55;margin-bottom:2px}
+.saatlik .sy.cok i{opacity:1}
+.hours .sh{border:0}
+.hero-saat{margin-top:10px;background:rgba(0,0,0,.18);border-radius:12px;padding:6px 2px 2px}
+.hero-saat .egri text{fill:#fff}
+.hero-saat .sh{color:rgba(255,255,255,.8)}

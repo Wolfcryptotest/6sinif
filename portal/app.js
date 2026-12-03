@@ -305,10 +305,21 @@ function sky(c, night) {
 }
 const HAVA_MODEL = ['ecmwf_ifs025', 'icon_seamless', 'gfs_seamless', 'ukmo_seamless', 'meteofrance_seamless'];
 const GUN = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
+function saatlikHTML(h, start, n, d) { // saat saat: sıcaklık eğrisi + simge + yağış çubuğu
+  const idx = []; for (let i = start; i < Math.min(start + n, h.time.length); i++) idx.push(i);
+  const T = idx.map((i) => h.temperature_2m[i]), lo = Math.min(...T), hi = Math.max(...T), sp = Math.max(1, hi - lo), W = 58, H = 46;
+  const gunduz = (t) => { const g = d.time.indexOf(t.slice(0, 10)); if (g < 0) { const hh = +t.slice(11, 13); return hh >= 7 && hh < 18; } return t >= d.sunrise[g].slice(0, 13) && t < d.sunset[g].slice(0, 13); };
+  const nokta = T.map((v, k) => [k * W + W / 2, 8 + (1 - (v - lo) / sp) * (H - 16)]);
+  const svg = '<svg class="egri" width="' + idx.length * W + '" height="' + H + '" viewBox="0 0 ' + idx.length * W + ' ' + H + '"><polyline points="' + nokta.map((p) => p.join(',')).join(' ') + '" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>' +
+    nokta.map((p, k) => '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="3" fill="currentColor"/><text x="' + p[0] + '" y="' + (p[1] - 7 < 9 ? p[1] + 16 : p[1] - 7) + '" text-anchor="middle">' + Math.round(T[k]) + '°</text>').join('') + '</svg>';
+  const hucre = idx.map((i, k) => { const p = h.precipitation_probability[i] || 0, t = h.time[i];
+    return '<div class="sh"><span class="st">' + (k ? t.slice(11, 13) + ':00' : 'Şimdi') + '</span>' + sky(h.weather_code[i], !gunduz(t)) + '<span class="sy' + (p >= 50 ? ' cok' : '') + '"><i style="height:' + Math.max(2, p * 0.22) + 'px"></i>' + (p >= 10 ? '%' + p : '') + '</span></div>'; }).join('');
+  return '<div class="saatlik"><div class="sk">' + svg + '<div class="sr">' + hucre + '</div></div></div>';
+}
 function havaOzet(h, start, d) { // önümüzdeki 24 saatin kısa özeti: en soğuk/sıcak an, yağış, don uyarısı
   const T = h.temperature_2m.slice(start, start + 24), P = h.precipitation_probability.slice(start, start + 24), Z = h.time.slice(start, start + 24);
   if (!T.length) return '';
-  const saat = (i) => Z[i].slice(11, 13) + ':00', gece = (i) => { const hh = +Z[i].slice(11, 13); return Z[i].slice(0, 10) !== Z[0].slice(0, 10) ? (hh < 12 ? 'yarın ' : '') : ''; };
+  const saat = (i) => Z[i].slice(11, 13) + ':00', gece = (i) => (Z[i].slice(0, 10) !== Z[0].slice(0, 10) ? 'yarın ' : '');
   const iMin = T.indexOf(Math.min(...T)), iMax = T.indexOf(Math.max(...T));
   const parcalar = [];
   parcalar.push('En soğuk ' + gece(iMin) + saat(iMin) + ' civarı ' + Math.round(T[iMin]) + '°');
@@ -350,7 +361,8 @@ async function loadWeather() {
     const nowH = new Date().getHours(), todayStr = d.time[0];
     let start = w.hourly.time.findIndex((t) => t === todayStr + 'T' + pad(nowH) + ':00'); if (start < 0) start = 0;
     hero.insertAdjacentHTML('beforeend', '<div class="hava-ozet">' + esc(havaOzet(w.hourly, start, d)) + '</div>');
-    $('#hours').innerHTML = w.hourly.time.slice(start, start + 24).map((t, k) => { const i = start + k; return '<div>' + (k ? t.slice(11, 13) : 'Şimdi') + '<b>' + Math.round(w.hourly.temperature_2m[i]) + '°</b>' + (w.hourly.precipitation_probability[i] >= 20 ? '%' + w.hourly.precipitation_probability[i] : '&nbsp;') + '</div>'; }).join('');
+    $('#hours').innerHTML = saatlikHTML(w.hourly, start, 24, d);
+    hero.insertAdjacentHTML('beforeend', '<div class="hero-saat">' + saatlikHTML(w.hourly, start, 12, d) + '</div>');
     const lo = Math.min(...d.temperature_2m_min), hi = Math.max(...d.temperature_2m_max), span = Math.max(1, hi - lo);
     $('#days').innerHTML = d.time.map((t, i) => {
       const l = (d.temperature_2m_min[i] - lo) / span * 100, r = (d.temperature_2m_max[i] - lo) / span * 100;
