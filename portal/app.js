@@ -105,6 +105,9 @@ async function getText(url, maxAgeMin = 10, opt = {}) {
 const getJSON = async (u, m) => JSON.parse(await getText(u, m));
 
 const MASAUSTU_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+const IPHONE_UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1';
+// WhatsApp Web ve BiP Web yalnız bilgisayar ekranına göre çizilir: sayfayı 1000 px genişlikte çizip ekrana sığdır (kesilmesin, parmakla yakınlaştırılabilsin)
+const SIGDIR_JS = `(function(){function f(){try{var h=document.head||document.documentElement;document.querySelectorAll('meta[name=viewport]').forEach(function(m){m.remove()});var m=document.createElement('meta');m.name='viewport';m.content='width=1000, user-scalable=yes';h.appendChild(m);}catch(e){}}f();document.addEventListener('DOMContentLoaded',f);setTimeout(f,1500);})();`;
 const MASAUSTU_SITE = /(^|\.)web\.whatsapp\.com$|(^|\.)web\.bip\.com$|(^|\.)web\.telegram\.org$/;
 function openUrl(url, title, disari, uygulama) {
   const IAB = plug('InAppBrowser');
@@ -114,6 +117,9 @@ function openUrl(url, title, disari, uygulama) {
     const o = { url, title: title || '', toolbarType: 'navigation', showReloadButton: true, isPresentAfterPageLoad: false, enabledSafeBottomMargin: true, preventDeeplink: true };
     // WhatsApp/BiP/Telegram Web telefonda/tablette "uygulamayı indir" der: bilgisayar tarayıcısı gibi görün
     if (MASAUSTU_SITE.test(host)) o.headers = { 'User-Agent': MASAUSTU_UA };
+    if (/(^|\.)web\.(whatsapp|bip)\.com$/.test(host)) Object.assign(o, { preShowScript: SIGDIR_JS, preShowScriptInjectionTime: 'documentStart' });
+    // X, uygulama içi tarayıcının kimliğini tanımayınca boş sayfa gösteriyor: normal iPhone Safari gibi görün
+    if (/(^|\.)(x|twitter)\.com$/.test(host)) o.headers = { 'User-Agent': IPHONE_UA };
     // TRT Dinle: bilgisayar sürümünü aç, "uygulamada aç / indir" yönlendirmelerini engelle (oynatıcı uygulama içinde kalsın)
     if (/(^|\.)trtdinle\.com$/.test(host)) { o.headers = { 'User-Agent': MASAUSTU_UA }; o.blockedHosts = ['*.adjust.com', '*.adj.st', 'app.adjust.com', 'apps.apple.com', 'itunes.apple.com', '*.app.link', 'play.google.com', '*.onelink.me']; uygulama = true; }
     // Reklam/çerez temizliği yalnız haber sitelerinde (sosyal medya sayfalarını bozmasın)
