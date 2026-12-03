@@ -63,6 +63,7 @@ window.OYUN = (function () {
     const ekran = document.getElementById("ekran");
     const gorevler = ayar.gorevler, renk = ayar.renk || "var(--ana)";
     let i = 0, dogru = 0; const yanlislar = [], durum = [];
+    let bas = Date.now(); // soru gösterildiği an (acele/dikkat teşhisi için)
 
     function ust() {
       return `<div class="ust-bar">${gorevler.map((_, k) => `<i class="${durum[k] === true ? "d" : durum[k] === false ? "y" : k === i ? "s" : ""}"></i>`).join("")}</div>`;
@@ -84,6 +85,7 @@ window.OYUN = (function () {
       if (g.gorsel) govde.appendChild($(`<div class="gorsel">${g.gorsel}</div>`));
       (CIZ[g.tip] || CIZ.secim)(g, govde, (tamam, dogruMetni) => cevapla(g, tamam, dogruMetni));
       if (APP.sesAcik() || (g.ses && g.sesOnce)) setTimeout(() => oku(g.ses && g.sesOnce), 250);
+      bas = Date.now();
     }
     function cevapla(g, tamam, dogruMetni) {
       durum[i] = tamam;
@@ -93,10 +95,12 @@ window.OYUN = (function () {
       let metin = "";
       if (!tamam && dogruMetni) metin += `Doğru cevap: <b style="display:inline;font-size:22px">${esc(dogruMetni)}</b><br>`;
       if (g.cozum) metin += esc(g.cozum);
+      const ht = !tamam && window.USTA && USTA.hataTuru ? USTA.hataTuru(g, Date.now() - bas) : null; // 👀 dikkat / 📖 bilmiyor (ustalik-kucuk.js)
+      if (ht) metin += `<div class="hata-turu" style="margin-top:8px;font-size:17px">${esc(ht.not)}</div>`;
       const gb = $(`<div class="geri-bildirim ${tamam ? "iyi" : "kotu"}"><div class="ic"><div style="font-size:52px">${tamam ? "🦉" : "🤗"}</div><div class="metin"><b>${baslik}</b>${metin}</div><button>Devam ➜</button></div></div>`);
       document.body.appendChild(gb);
       const enMi = g.cevapSes && /[a-z]/i.test(dogruMetni || "") && !/[çğıöşüÇĞİÖŞÜ]/.test(dogruMetni || "");
-      APP.konus(baslik + (!tamam && dogruMetni && !enMi && !g.em ? " Doğru cevap: " + dogruMetni : ""), () => { if (g.cevapSes) APP.konusEn(g.cevapSes); });
+      APP.konus(baslik + (!tamam && dogruMetni && !enMi && !g.em ? " Doğru cevap: " + dogruMetni : "") + (ht && ht.tur === "d" ? (ht.acele ? " Acele etme, önce dinle." : " Biraz dikkat!") : ""), () => { if (g.cevapSes) APP.konusEn(g.cevapSes); });
       ekran.querySelectorAll("button").forEach((b) => { if (!b.classList.contains("ses-dugme")) b.disabled = true; });
       gb.querySelector("button").onclick = () => { gb.remove(); i++; goster(); window.scrollTo(0, 0); };
     }

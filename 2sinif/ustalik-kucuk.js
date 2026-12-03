@@ -117,9 +117,63 @@
     });
     if (o.buHafta.length) h += `<div style="margin-top:10px">🏅 Bu hafta usta olduğu konular: ${o.buHafta.map((x) => `${DERS[x.d].ikon} ${esc(x.k.ad)}`).join(", ")}</div>`;
     h += `<div style="margin-top:10px"><b>🔔 Tekrar zamanı gelen konular</b><br>${o.tazele.length ? o.tazele.slice(0, 8).map((x) => `• ${DERS[x.d].ikon} ${esc(x.k.ad)} ${x.s === 3 ? "(usta — unutmasın diye)" : "(öğrendi — ustalık için)"}`).join("<br>") + (o.tazele.length > 8 ? `<br>… ve ${o.tazele.length - 8} konu daha` : "") : "Şimdilik yok 👍"}</div>`;
+    h += hataVeliHtml(K, liste, DERS);
     h += `<div class="not" style="margin-top:8px">⭐ konuyu oynadı · ⭐⭐ bir turda en az %80 doğru · ⭐⭐⭐ 👑 başka bir günde yine en az %80 (kalıcı öğrendi). Usta olunan konular 7, 14, 30 ve 60 gün sonra tekrar sorulur; %50'nin altına düşülürse bir yıldız geri gider.</div></div>`;
     return h;
   }
 
-  window.USTA = { durum, isle, isleGorevler, yaz, konuNotu, sonucNotu, ozet, veliHtml, AD };
+  // 🔍 Basit hata türü (sade): yanlış cevap ya "👀 dikkat" ya "📖 henüz bilmiyor" sayılır.
+  //   dikkat: soru gösterildikten sonra 2,5 saniyeden kısa sürede cevaplandı (acele) ya da konu zaten ⭐⭐/👑 (biliyordu, kaçırdı)
+  //   bilmiyor: diğer yanlışlar (konu henüz öğreniliyor)
+  // Veri: K.hataTur = { konuId: { d, b } } ve K.gunluk[gün].hd / .hb — yalnızca cihazda. Kayıt tur sonunda kaydedilir.
+  const ACELE_MS = 2500;
+  function hataTuru(g, sureMs) {
+    const A = window.APP_TEST, K = A && A.K && A.K();
+    if (!K || !g) return null;
+    const acele = sureMs > 0 && sureMs < ACELE_MS;
+    const biliyor = !!(g.konu && g.konu !== "hikaye" && durum(K, g.konu).s >= 2);
+    const tur = acele || biliyor ? "d" : "b";
+    try {
+      if (g.konu && g.konu !== "hikaye") { K.hataTur = K.hataTur || {}; const x = K.hataTur[g.konu] || (K.hataTur[g.konu] = { d: 0, b: 0 }); x[tur]++; }
+      if (A.gun) { const gn = A.gun(); gn[tur === "d" ? "hd" : "hb"] = (gn[tur === "d" ? "hd" : "hb"] || 0) + 1; }
+    } catch (e) {}
+    const not = tur === "b" ? "📖 Bunu yeni öğreniyoruz. Doğru cevabı aklında tut, sonra yine soracağım."
+      : acele ? "👀 Çok hızlı seçtin! Önce soruyu dinle, sonra dikkatle seç." : "👀 Sen bunu biliyorsun! Biraz dikkat, gerisi kolay.";
+    return { tur, acele, not };
+  }
+  // Son n günün dikkat / bilmiyor sayıları (K.gunluk'tan)
+  function hataGunler(K, n, bitis) {
+    let d = 0, b = 0;
+    const son = bitis ? new Date(bitis) : new Date();
+    for (let i = 0; i < n; i++) { const t = new Date(son); t.setDate(t.getDate() - i); const g = (K.gunluk || {})[tarih(t)]; if (g) { d += g.hd || 0; b += g.hb || 0; } }
+    return { d, b };
+  }
+  // Veli için kısa yorum
+  function hataYorum(d, b) {
+    if (!d && !b) return "";
+    if (d > b) return "Yanlışlarının çoğu acele ya da dikkat dağınıklığından. Soruyu sonuna kadar dinlemesini, sonra seçmesini hatırlatın.";
+    if (b > d) return "Yanlışlarının çoğu yeni öğrendiği konularda; bu normaldir. Konunun bilgi kartlarını birlikte açıp kısa tekrarlar yapmak yeterli.";
+    return "Dikkat ve öğrenme kaynaklı yanlışlar dengede. Kısa ve sakin tekrarlar iyi gelir.";
+  }
+  function hataVeliHtml(K, liste, DERS) {
+    const s = hataGunler(K, 7);
+    const ht = K.hataTur || {}, adi = {};
+    (liste || []).forEach(({ d, k }) => (adi[k.id] = [DERS[d] ? DERS[d].ikon : "", k.ad]));
+    const sirala = (al) => Object.entries(ht).filter(([id, x]) => adi[id] && x[al] >= 2).sort((a, b) => b[1][al] - a[1][al]).slice(0, 3).map(([id, x]) => `${adi[id][0]} ${esc(adi[id][1])} (${x[al]})`);
+    const dk = sirala("d"), bk = sirala("b");
+    let h = `<div style="margin-top:12px"><b>🔍 Yanlışların türü (son 7 gün)</b><br>`;
+    if (!s.d && !s.b) h += "Bu hafta yanlış yok ya da henüz oynanmadı 👍";
+    else {
+      const top = s.d + s.b, w = (100 * s.d) / top;
+      h += `<div style="font-size:16px;margin:4px 0">👀 Dikkat: <b>${s.d}</b> · 📖 Henüz bilmiyor: <b>${s.b}</b></div>
+        <div style="display:flex;height:12px;border-radius:8px;overflow:hidden;background:#60a5fa"><i style="width:${w}%;background:#f59e0b"></i></div>
+        <div style="margin-top:6px">${esc(hataYorum(s.d, s.b))}</div>`;
+    }
+    if (bk.length) h += `<div style="margin-top:6px">📖 En çok öğrenmekte zorlandığı: ${bk.join(", ")}</div>`;
+    if (dk.length) h += `<div style="margin-top:4px">👀 En çok dikkat hatası: ${dk.join(", ")}</div>`;
+    h += `<div class="not" style="margin-top:6px">👀 dikkat: 2,5 saniyeden hızlı verilen ya da zaten öğrendiği (⭐⭐) konudaki yanlış cevap · 📖 henüz bilmiyor: öğrenmekte olduğu konudaki yanlış cevap.</div></div>`;
+    return h;
+  }
+
+  window.USTA = { durum, isle, isleGorevler, yaz, konuNotu, sonucNotu, ozet, veliHtml, AD, hataTuru, hataGunler, hataYorum, hataVeliHtml };
 })();

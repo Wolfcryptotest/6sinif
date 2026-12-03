@@ -41,6 +41,8 @@
       if (geriYok(o) && o.usta.buHafta.length) t += `🏅 Bu hafta usta olduğu konular: ` + o.usta.buHafta.map((x) => x.k.ad).join(", ") + "\n";
       if (o.usta.tazele.length) t += `🔔 Tekrar zamanı gelen konu: ${o.usta.tazele.length} (` + o.usta.tazele.slice(0, 3).map((x) => x.k.ad).join(", ") + (o.usta.tazele.length > 3 ? "…" : "") + ")\n";
     }
+    const hd = o.gunler.reduce((x, [, g]) => x + (g.hd || 0), 0), hb = o.gunler.reduce((x, [, g]) => x + (g.hb || 0), 0);
+    if (hd + hb) t += `\n🔍 Yanlışların türü: 👀 dikkat ${hd} · 📖 henüz bilmiyor ${hb}\n` + (window.USTA && USTA.hataYorum ? USTA.hataYorum(hd, hb) + "\n" : "");
     if (o.okuma.length) t += `\n⏱ Son okuma hızı: ${o.okuma[o.okuma.length - 1].hiz} kelime/dk\n`;
     if (o.bekleyen) t += `🔁 Tekrar bekleyen hatalı soru: ${o.bekleyen}\n`;
     t += o.aktif >= 5 ? "\n🌟 Harika bir hafta! Düzenli çalışmaya devam." : o.aktif >= 3 ? "\n👍 İyi gidiyor. Her gün biraz oynamak en iyisi." : "\n🙂 Bu hafta biraz az çalışıldı. Günde 10–15 dakika yeterli.";
