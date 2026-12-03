@@ -79,14 +79,16 @@ function km(a, b, c, d) {
   return 12742 * Math.asin(Math.sqrt(x));
 }
 
+const CORS_OK = /open-meteo\.com|jsdelivr\.net|binance\.vision|ntfy\.sh|radio-browser|aladhan|frankfurter|orhanaydogdu/;
 // Uygulamada CapacitorHttp fetch'i yerelde çalıştırır (CORS yok). Tarayıcıda denerken yedek vekil kullanılır.
 async function getText(url, maxAgeMin = 10) {
   const key = 'c:' + url, c = store.get(key, null);
   if (c && Date.now() - c.t < maxAgeMin * 60000) return c.v;
-  const tries = isNative ? [url] : [url, 'https://api.allorigins.win/raw?url=' + encodeURIComponent(url), 'https://corsproxy.io/?url=' + encodeURIComponent(url), 'https://api.codetabs.com/v1/proxy?quest=' + encodeURIComponent(url)];
+  const e = encodeURIComponent(url), vekil = store.get('vekil', '');
+  const tries = isNative ? [url] : ((!WEB || CORS_OK.test(url)) ? [url] : []).concat(vekil ? [vekil + e] : [], ['https://corsproxy.io/?url=' + e, 'https://api.allorigins.win/raw?url=' + e, 'https://api.codetabs.com/v1/proxy?quest=' + e]);
   for (const u of tries) {
     try {
-      const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 12000);
+      const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), isNative ? 12000 : 7000);
       const r = await fetch(u, { signal: ctl.signal }); clearTimeout(tm);
       if (!r.ok) continue;
       const v = await r.text(); store.set(key, { t: Date.now(), v }); return v;
@@ -247,9 +249,12 @@ async function loadMarket() {
   const box = $('#piyasa'); const out = [];
   let usd = null, eur = null;
   try {
-    const x = new DOMParser().parseFromString(await getText('https://www.tcmb.gov.tr/kurlar/today.xml', 60), 'text/xml');
-    const kur = (k) => parseFloat((x.querySelector('Currency[Kod="' + k + '"] ForexSelling') || {}).textContent);
-    usd = kur('USD'); eur = kur('EUR');
+    if (WEB) { const f = await getJSON('https://api.frankfurter.app/latest?from=USD&to=TRY,EUR', 60); usd = f.rates.TRY; eur = f.rates.TRY / f.rates.EUR; }
+    else {
+      const x = new DOMParser().parseFromString(await getText('https://www.tcmb.gov.tr/kurlar/today.xml', 60), 'text/xml');
+      const kur = (k) => parseFloat((x.querySelector('Currency[Kod="' + k + '"] ForexSelling') || {}).textContent);
+      usd = kur('USD'); eur = kur('EUR');
+    }
     if (usd) out.push(['Dolar', fmt(usd, 4) + ' ₺', null]); if (eur) out.push(['Euro', fmt(eur, 4) + ' ₺', null]);
   } catch (e) { /* TCMB yoksa geç */ }
   try {
@@ -543,7 +548,8 @@ function kumele(items) {
 }
 async function saatOzet() {
   const now = Date.now(), all = [];
-  await Promise.all(OZET_KAYNAK.map(async (u) => {
+  const kaynaklar = WEB && !store.get('vekil', '') ? OZET_KAYNAK.slice(0, 3) : OZET_KAYNAK;
+  await Promise.all(kaynaklar.map(async (u) => {
     try { const host = new URL(u).hostname.replace(/^www\.|^feeds\./, ''); parseRSS(await getText(u, 8)).forEach((x) => { x.host = host; all.push(x); }); } catch (e) { /* kaynak geç */ }
   }));
   const seen = new Set(), uniq = all.filter((x) => { const k = x.title.toLocaleLowerCase('tr'); if (seen.has(k)) return false; seen.add(k); return true; });
