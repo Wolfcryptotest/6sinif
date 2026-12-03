@@ -187,3 +187,24 @@ input,select{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:
 .wg-box .note{color:#f3d9dd}
 .wg-box .btn{background:var(--gold);color:#1b1a1c}
 .wg-foot{font-size:12px;max-width:320px}
+
+/* Okuma modu: reklamsız, çerez uyarısız haber */
+.okuyucu{position:fixed;inset:0;z-index:20;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch}
+.okuyucu[hidden]{display:none}
+.ok-bar{position:sticky;top:0;display:flex;align-items:center;gap:8px;padding:calc(10px + env(safe-area-inset-top)) 12px 10px;background:var(--card);border-bottom:1px solid var(--line);z-index:1}
+.ok-bar span{flex:1;font-size:13px;opacity:.7;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:center}
+.ok-bar button{background:none;border:1px solid var(--line);color:inherit;border-radius:10px;padding:7px 10px;font:inherit;font-size:14px}
+#okIcerik{max-width:720px;margin:0 auto;padding:16px 18px calc(40px + env(safe-area-inset-bottom));font-size:var(--okf,18px);line-height:1.6}
+#okIcerik h1{font-size:1.35em;line-height:1.3;margin:4px 0 12px}
+#okIcerik img{width:100%;border-radius:12px;margin:8px 0}
+#okIcerik p{margin:0 0 1em}
+#okIcerik .ozet{font-weight:600}
+#okIcerik .not{opacity:.6;font-size:14px}
+
+.wg-kod{margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.18)}
+.wg-kod-row{display:flex;gap:8px;justify-content:center}
+.wg-kod-row input{width:9ch;font-size:26px;letter-spacing:.18em;text-align:center;padding:8px 10px;border-radius:12px;border:0}
+#wgMisafir{color:inherit}
+.pckod{margin-top:10px;text-align:center;padding:12px;border-radius:14px;background:var(--bg)}
+.pckod b{display:block;font-size:34px;letter-spacing:.15em}
+.pckod span{font-size:13px;color:var(--mute)}

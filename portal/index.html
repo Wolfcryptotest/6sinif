@@ -123,7 +123,7 @@
       <select id="dinEvery"><option value="0">Kapalı</option><option value="1">1 dakikada bir</option><option value="5">5 dakikada bir</option><option value="15">15 dakikada bir</option><option value="60">Saatte bir</option></select></label>
     <label class="row"><span>Meal</span>
       <select id="dinMeal"><option value="tur-diyanetisleri">Diyanet İşleri</option><option value="tur-elmalilihamdiya">Elmalılı Hamdi Yazır</option><option value="tur-elmallsadelesti">Elmalılı (sadeleştirilmiş)</option><option value="tur-hasanbasricanta">Hasan Basri Çantay</option><option value="tur-suleymanates">Süleyman Ateş</option></select></label>
-    <div class="row" style="display:block"><button class="btn" id="pcScan" style="width:100%">Bilgisayarı aç (karekod okut)</button><p class="note" id="pcList"></p></div>
+    <div class="row" style="display:block"><button class="btn" id="pcScan" style="width:100%">Bilgisayarı aç (karekod okut)</button><button class="btn ghost" id="pcKod" style="width:100%;margin-top:8px">Bilgisayara 6 haneli kod ver</button><div id="pcKodBox" class="pckod" hidden><b id="pcKodNo"></b><span id="pcKodSn"></span></div><p class="note" id="pcList"></p></div>
     <p class="note" id="notifStatus"></p>
     <button class="btn" id="closeSettings">Kapat</button>
   </div>
@@ -135,9 +135,19 @@
     <div id="wgQr" class="wg-qr"></div>
     <p>Telefonda <b>Wolf Portal → Ayarlar → Bilgisayarı aç</b> ile bu kodu okut.</p>
     <p class="note" id="wgCount"></p>
-    <button class="btn" id="wgNew">Yeni kod</button>
+    <button class="btn" id="wgNew">Yeni karekod</button>
+    <div class="wg-kod">
+      <p>ya da telefonda <b>Ayarlar → Bilgisayara kod ver</b> ile çıkan 6 haneli kodu yaz:</p>
+      <div class="wg-kod-row"><input id="wgKod" inputmode="numeric" autocomplete="one-time-code" maxlength="7" placeholder="••• •••" aria-label="6 haneli kod"><button class="btn" id="wgKodAc">Aç</button></div>
+      <p class="note" id="wgKodMsg"></p>
+    </div>
+    <p class="note"><a href="#" id="wgMisafir">Telefonsuz misafir olarak aç</a> (ayarların gelmez)</p>
     <p class="note wg-foot">Ayarların telefondan şifreli gelir ve yalnız bu sekmede tutulur. Sekmeyi kapatınca ya da 10 dakika boşta kalınca silinir.</p>
   </div>
+</div>
+<div class="okuyucu" id="okuyucu" hidden>
+  <div class="ok-bar"><button id="okKapat" aria-label="Kapat">‹ Geri</button><span id="okKaynak"></span><button id="okBoyut" aria-label="Yazı boyutu">A±</button><button id="okAc">Sitede aç</button></div>
+  <article id="okIcerik"></article>
 </div>
 <div class="scanner" id="scanner" hidden>
   <video id="scanVideo" playsinline muted></video>

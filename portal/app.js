@@ -107,14 +107,108 @@ function openUrl(url, title, disari) {
   const IAB = plug('InAppBrowser');
   if (disari) { window.location.href = url; return; }
   if (isNative && IAB) {
-    IAB.openWebView({ url, title: title || '', toolbarType: 'navigation', showReloadButton: true, isPresentAfterPageLoad: false, enabledSafeBottomMargin: true })
+    IAB.openWebView({ url, title: title || '', toolbarType: 'navigation', showReloadButton: true, isPresentAfterPageLoad: false, enabledSafeBottomMargin: true,
+      preShowScript: TEMIZLE_JS, preShowScriptInjectionTime: 'documentStart', blockedHosts: REKLAM_HOST })
       .catch(() => window.open(url, '_blank'));
   } else window.open(url, '_blank', 'noopener');
 }
+/* ---------- Uygulama içi tarayıcıda reklam/çerez temizliği ---------- */
+const REKLAM_HOST = ['*.doubleclick.net', '*.googlesyndication.com', '*.googleadservices.com', 'adservice.google.com', '*.adnxs.com', '*.criteo.com', '*.taboola.com', '*.outbrain.com', '*.teads.tv', '*.smartadserver.com', '*.admatic.com.tr', '*.ad.gt', '*.pubmatic.com', '*.rubiconproject.com', '*.amazon-adsystem.com', '*.seedtag.com', '*.yieldlove.com', '*.adform.net'];
+const TEMIZLE_JS = `(function(){try{
+var css='[id*="cookie" i],[class*="cookie" i],[id*="consent" i],[class*="consent" i],[class*="cerez" i],[id*="cerez" i],[class*="gdpr" i],[class*="kvkk" i],#onetrust-banner-sdk,#onetrust-consent-sdk,.fc-consent-root,#usercentrics-root,[class*="cmp-" i],ins.adsbygoogle,[id^="google_ads"],[id^="div-gpt-ad"],[class*="reklam" i],[id*="reklam" i],[class*="advert" i],[class*="ad-container" i],[class*="ads-" i],[class*="-ads" i],[class*="sticky-ad" i],[class*="interstitial" i],[class*="smart-banner" i],[class*="app-banner" i],[class*="download-app" i],iframe[src*="doubleclick"],iframe[src*="googlesyndication"]{display:none!important;visibility:hidden!important;height:0!important}html,body{overflow:auto!important;position:static!important}';
+var st=document.createElement('style');st.textContent=css;(document.head||document.documentElement).appendChild(st);
+var re=/^\\s*(reddet|tümünü reddet|hepsini reddet|reject all|reject|decline|kabul etmiyorum|sadece zorunlu|yalnızca zorunlu|zorunlu çerezler)\\s*$/i;
+function tik(){document.querySelectorAll('button,a,[role=button]').forEach(function(b){var t=(b.innerText||'').trim();if(t.length<40&&re.test(t)&&!b.dataset.wt){b.dataset.wt=1;try{b.click()}catch(e){}}});}
+var n=0,iv=setInterval(function(){tik();if(++n>30)clearInterval(iv)},700);
+}catch(e){}})();`;
+
+/* ---------- Okuma modu: haberi uygulamanın içinde, reklamsız göster ---------- */
+const OKU = !WEB; // telefon ve masaüstü (doğrudan erişim var); web'de site yeni sekmede açılır
+async function gercekLink(u) {
+  let url; try { url = new URL(u); } catch (e) { return u; }
+  if (url.hostname !== 'news.google.com') return u;
+  const id = url.pathname.split('/').pop();
+  const kay = store.get('gl', {}); if (kay[id]) return kay[id];
+  try { // eski biçim: kimliğin içinde adres açıkça durur
+    const b = atob(id.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((id.length + 3) % 4));
+    const m = b.match(/https?:\/\/[\x21-\x7e]+/); if (m && !/^AU_yqL/.test(b.slice(4))) { kay[id] = m[0]; store.set('gl', kay); return m[0]; }
+  } catch (e) { /* yeni biçim */ }
+  const html = await (await fetch('https://news.google.com/rss/articles/' + id)).text();
+  const sg = (html.match(/data-n-a-sg="([^"]+)"/) || [])[1], ts = (html.match(/data-n-a-ts="([^"]+)"/) || [])[1];
+  if (!sg || !ts) return u;
+  const req = [[['Fbv4je', JSON.stringify(['garturlreq', [['X', 'X', ['X', 'X'], null, null, 1, 1, 'US:en', null, 1, null, null, null, null, null, 0, 1], 'X', 'X', 1, [1, 1, 1], 1, 1, null, 0, 0, null, 0], id, Number(ts), sg]), null, 'generic']]];
+  const r = await fetch('https://news.google.com/_/DotsSplashUi/data/batchexecute', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' }, body: 'f.req=' + encodeURIComponent(JSON.stringify(req)) });
+  const t = await r.text(); const j = JSON.parse(t.slice(t.indexOf('\n\n') + 2));
+  const gercek = JSON.parse(j[0][2])[1];
+  if (/^https?:/.test(gercek)) { const k = Object.keys(kay); if (k.length > 300) delete kay[k[0]]; kay[id] = gercek; store.set('gl', kay); return gercek; }
+  return u;
+}
+function makaleCikar(html, adres) {
+  const d = new DOMParser().parseFromString(html, 'text/html');
+  const meta = (n) => (d.querySelector('meta[property="' + n + '"],meta[name="' + n + '"]') || {}).content || '';
+  const out = { baslik: meta('og:title') || d.title || '', resim: meta('og:image'), ozet: meta('og:description') || meta('description'), par: [] };
+  // 1) Çoğu Türk haber sitesi metni JSON-LD "articleBody" olarak verir
+  d.querySelectorAll('script[type="application/ld+json"]').forEach((sc) => {
+    if (out.par.length) return;
+    try {
+      const bul = (o) => { if (!o || typeof o !== 'object') return null; if (Array.isArray(o)) { for (const x of o) { const r = bul(x); if (r) return r; } return null; } if (typeof o.articleBody === 'string' && o.articleBody.length > 200) return o; return bul(o['@graph']); };
+      const a = bul(JSON.parse(sc.textContent));
+      if (a) { const tmp = new DOMParser().parseFromString('<div>' + a.articleBody + '</div>', 'text/html').body.textContent; out.par = tmp.split(/\n+|(?<=[.!?])\s{2,}/).map((x) => x.trim()).filter((x) => x.length > 1); if (a.headline) out.baslik = a.headline; }
+    } catch (e) { /* geç */ }
+  });
+  // 2) Yoksa: paragrafların toplandığı kutu (her paragraf ebeveynine tam, dedesine yarım puan verir)
+  if (!out.par.length && d.body) {
+    d.querySelectorAll('script,style,noscript,iframe,form,nav,header,footer,aside,button,[class*="reklam" i],[class*="related" i],[class*="share" i],[class*="comment" i],[class*="cookie" i],[class*="newsletter" i]').forEach((x) => x.remove());
+    const puan = new Map();
+    d.body.querySelectorAll('p').forEach((p) => {
+      const n = p.textContent.replace(/\s+/g, ' ').trim().length; if (n < 40) return;
+      const a = p.parentElement, b = a && a.parentElement;
+      if (a) puan.set(a, (puan.get(a) || 0) + n); if (b) puan.set(b, (puan.get(b) || 0) + n / 2);
+    });
+    let best = null, bs = 0; puan.forEach((v, el) => { if (v > bs) { bs = v; best = el; } });
+    if (best) best.querySelectorAll('p, h2, h3').forEach((p) => { const t = p.textContent.replace(/\s+/g, ' ').trim(); if (t.length > 1 && !out.par.includes(t)) out.par.push((p.tagName === 'P' ? '' : '## ') + t); });
+  }
+  try { if (out.resim) out.resim = new URL(out.resim, adres).href; } catch (e) { out.resim = ''; }
+  return out;
+}
+async function sayfaMetni(r) { // windows-1254 / iso-8859-9 sitelerde Türkçe karakterler bozulmasın
+  const tip = r.headers.get('content-type') || '';
+  let buf; try { buf = await r.arrayBuffer(); } catch (e) { return ''; }
+  let cs = (tip.match(/charset=([\w-]+)/i) || [])[1];
+  if (!cs) { const bas = new TextDecoder('latin1').decode(buf.slice(0, 4000)); cs = (bas.match(/<meta[^>]+charset=["']?([\w-]+)/i) || [])[1]; }
+  try { return new TextDecoder((cs || 'utf-8').toLowerCase()).decode(buf); } catch (e) { return new TextDecoder().decode(buf); }
+}
+let okAdres = '';
+async function okuyucu(link, kaynak) {
+  const box = $('#okuyucu'), ic = $('#okIcerik');
+  okAdres = link; $('#okKaynak').textContent = kaynak || ''; ic.innerHTML = '<div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>';
+  box.hidden = false; box.scrollTop = 0; history.pushState({ ok: 1 }, '');
+  try {
+    const adres = await gercekLink(link); okAdres = adres;
+    if (!kaynak) $('#okKaynak').textContent = new URL(adres).hostname.replace(/^www\./, '');
+    const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 12000);
+    const html = await sayfaMetni(await fetch(adres, { signal: ctl.signal })); clearTimeout(tm);
+    const m = makaleCikar(html, adres), uzun = m.par.join(' ').length;
+    if (uzun < 200) throw new Error('metin yok');
+    ic.innerHTML = '<h1>' + esc(m.baslik) + '</h1>' + (m.resim ? '<img alt="" src="' + esc(m.resim) + '">' : '') + (m.ozet && !m.par[0].startsWith(m.ozet.slice(0, 40)) ? '<p class="ozet">' + esc(m.ozet) + '</p>' : '') +
+      m.par.map((p) => p.startsWith('## ') ? '<h3>' + esc(p.slice(3)) + '</h3>' : '<p>' + esc(p) + '</p>').join('') + '<p class="not">Okuma modu · reklamlar ve çerez uyarıları gizlendi. Fotoğraf ve video için "Sitede aç".</p>';
+  } catch (e) {
+    okKapat(true); openUrl(okAdres, kaynak); // okunamadıysa siteyi temizleyiciyle aç
+  }
+}
+function okKapat(gecmisi) { const box = $('#okuyucu'); if (box.hidden) return; box.hidden = true; $('#okIcerik').innerHTML = ''; if (gecmisi !== false && history.state && history.state.ok) history.back(); }
+window.addEventListener('popstate', () => okKapat(false));
 document.addEventListener('click', (e) => {
+  if (e.target.closest('#okKapat')) return okKapat();
+  if (e.target.closest('#okAc')) return openUrl(okAdres, $('#okKaynak').textContent);
+  if (e.target.closest('#okBoyut')) { const f = ({ 16: 18, 18: 21, 21: 16 })[store.get('okf', 18)] || 18; store.set('okf', f); $('#okIcerik').style.setProperty('--okf', f + 'px'); return; }
   const a = e.target.closest('a[data-open]');
-  if (a) { e.preventDefault(); openUrl(a.href, a.dataset.title || ''); }
+  if (!a) return;
+  e.preventDefault();
+  const yt = /youtube\.com|youtu\.be/.test(a.href);
+  if (OKU && !yt && !a.hasAttribute('data-site')) okuyucu(a.href, a.dataset.title || ''); else openUrl(a.href, a.dataset.title || '');
 });
+document.addEventListener('DOMContentLoaded', () => { const o = $('#okIcerik'); if (o) o.style.setProperty('--okf', store.get('okf', 18) + 'px'); });
 
 /* ================= SEKMELER ================= */
 function go(v) {
@@ -474,6 +568,35 @@ function renderPcs() {
   $('#pcList').innerHTML = l.length ? 'Eşleşen bilgisayarlar: ' + l.map((p, i) => esc(p.ad || 'Bilgisayar') + ' <a href="#" data-pcdel="' + i + '">(kaldır)</a>').join(', ') : 'Henüz eşleşen bilgisayar yok. Bilgisayarda Ayarlar → Telefonla kilit → Telefonla eşleştir.';
 }
 $('#pcList').addEventListener('click', (e) => { const a = e.target.closest('[data-pcdel]'); if (!a) return; e.preventDefault(); const l = pcs(); l.splice(+a.dataset.pcdel, 1); store.set('pcs', l); renderPcs(); });
+function ayarPaketi() {
+  const AYAR = ['ytChans', 'ytSort', 'dinMeal', 'dinEvery', 'kuranPos', 'hadisPos', 'haberSel', 'sporSel', 'apps', 'vhIds'];
+  const paket = {}; AYAR.forEach((k) => { const v = store.get(k, null); if (v != null) paket[k] = v; });
+  let json = JSON.stringify(paket); if (json.length > 2400) { delete paket.vhIds; delete paket.apps; }
+  return paket; // eşleşme anahtarları ('pcs') ASLA gönderilmez
+}
+const b64uEnc = (b) => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const KOD_SURE = 30; // saniye
+async function kodTuret(kod) { // 6 haneli koddan kanal adı + AES anahtarı (PBKDF2)
+  const temel = await crypto.subtle.importKey('raw', new TextEncoder().encode(kod), 'PBKDF2', false, ['deriveBits']);
+  const bits = new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: new TextEncoder().encode('wolf-web-kod-v1'), iterations: 150000, hash: 'SHA-256' }, temel, 384));
+  const topic = 'wolfkod-' + Array.from(bits.slice(0, 16), (b) => b.toString(16).padStart(2, '0')).join('');
+  const key = await crypto.subtle.importKey('raw', bits.slice(16), { name: 'AES-GCM' }, false, ['encrypt', 'decrypt']);
+  return { topic, key };
+}
+let kodSayac = null;
+async function pcKodVer() {
+  const kod = String(crypto.getRandomValues(new Uint32Array(1))[0] % 1000000).padStart(6, '0');
+  const box = $('#pcKodBox'); box.hidden = false; $('#pcKodNo').textContent = kod.slice(0, 3) + ' ' + kod.slice(3); $('#pcKodSn').textContent = 'Hazırlanıyor…';
+  try {
+    const { topic, key } = await kodTuret(kod), iv = crypto.getRandomValues(new Uint8Array(12));
+    const paket = ayarPaketi(); paket._t = Date.now();
+    const ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, new TextEncoder().encode(JSON.stringify(paket)));
+    await fetch(RELAY + topic, { method: 'POST', body: 'k:' + b64uEnc(iv) + ':' + b64uEnc(ct) });
+  } catch (e) { $('#pcKodSn').textContent = 'Gönderilemedi, interneti kontrol et'; return; }
+  let kalan = KOD_SURE; clearInterval(kodSayac);
+  const yaz = () => { $('#pcKodSn').textContent = kalan > 0 ? 'Bilgisayarda bu kodu yaz · ' + kalan + ' sn' : 'Süresi doldu'; if (kalan-- <= 0) { clearInterval(kodSayac); setTimeout(() => { box.hidden = true; }, 1500); } };
+  yaz(); kodSayac = setInterval(yaz, 1000);
+}
 async function handleCode(txt) {
   let d; try { d = JSON.parse(txt); } catch (e) { return false; }
   if (d.t === 'wolf-pair' && d.topic && d.k) {
@@ -482,14 +605,13 @@ async function handleCode(txt) {
     toast((d.ad || 'Bilgisayar') + ' eşleşti'); renderPcs(); return true;
   }
   if (d.t === 'wolf-web' && d.topic && d.sid && d.pk) {
-    const AYAR = ['ytChans', 'ytSort', 'dinMeal', 'dinEvery', 'kuranPos', 'hadisPos', 'haberSel', 'sporSel', 'apps', 'vhIds'];
-    const paket = {}; AYAR.forEach((k) => { const v = store.get(k, null); if (v != null) paket[k] = v; });
+    const paket = ayarPaketi();
     const b64u = (b) => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
     const kp = await crypto.subtle.generateKey({ name: 'ECDH', namedCurve: 'P-256' }, true, ['deriveKey']);
     const pagePub = await crypto.subtle.importKey('raw', fromB64u(d.pk), { name: 'ECDH', namedCurve: 'P-256' }, false, []);
     const aes = await crypto.subtle.deriveKey({ name: 'ECDH', public: pagePub }, kp.privateKey, { name: 'AES-GCM', length: 256 }, false, ['encrypt']);
     const iv = crypto.getRandomValues(new Uint8Array(12));
-    let json = JSON.stringify(paket); if (json.length > 2400) { delete paket.vhIds; delete paket.apps; json = JSON.stringify(paket); }
+    const json = JSON.stringify(paket);
     const ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, aes, new TextEncoder().encode(json));
     const myPub = await crypto.subtle.exportKey('raw', kp.publicKey);
     await fetch(RELAY + d.topic, { method: 'POST', body: 'w:' + d.sid + ':' + b64u(myPub) + ':' + b64u(iv) + ':' + b64u(ct) });
@@ -507,18 +629,21 @@ let scanStream = null, scanRaf = 0;
 function stopScan() { cancelAnimationFrame(scanRaf); if (scanStream) scanStream.getTracks().forEach((t) => t.stop()); scanStream = null; $('#scanner').hidden = true; }
 async function startScan() {
   if (!window.jsQR) { toast('Okuyucu yüklenemedi'); return; }
-  try { scanStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' }, audio: false }); }
+  try { scanStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment', width: { ideal: 1920 }, height: { ideal: 1080 }, advanced: [{ focusMode: 'continuous' }] }, audio: false }); }
   catch (e) { toast('Kamera izni gerekli. Telefon ayarlarından Wolf Portal\'a kamera izni ver.'); return; }
   $('#settings').hidden = true; $('#scanner').hidden = false;
   const v = $('#scanVideo'); v.srcObject = scanStream; await v.play().catch(() => {});
   const c = document.createElement('canvas'), ctx = c.getContext('2d', { willReadFrequently: true });
-  let busy = false;
+  let busy = false, tur = 0;
   const tick = async () => {
     if (!scanStream) return;
     if (v.readyState >= 2 && !busy) {
-      const w = Math.min(640, v.videoWidth), h = Math.round(v.videoHeight * w / v.videoWidth); c.width = w; c.height = h;
-      ctx.drawImage(v, 0, 0, w, h);
-      const code = window.jsQR(ctx.getImageData(0, 0, w, h).data, w, h, { inversionAttempts: 'dontInvert' });
+      // Ortadaki kareyi yüksek çözünürlükte tara (yoğun karekodlar için), arada küçültülmüş tüm görüntüyü dene
+      tur++; const vw = v.videoWidth, vh = v.videoHeight, kenar = Math.min(vw, vh) * 0.8;
+      const tam = tur % 3 === 2, sx = tam ? 0 : (vw - kenar) / 2, sy = tam ? 0 : (vh - kenar) / 2, sw = tam ? vw : kenar, sh = tam ? vh : kenar;
+      const w = Math.round(Math.min(tam ? 800 : 900, sw)), h = Math.round(sh * w / sw); c.width = w; c.height = h;
+      ctx.drawImage(v, sx, sy, sw, sh, 0, 0, w, h);
+      const code = window.jsQR(ctx.getImageData(0, 0, w, h).data, w, h, { inversionAttempts: tur % 4 === 3 ? 'attemptBoth' : 'dontInvert' });
       if (code && code.data) { busy = true; try { if (await handleCode(code.data)) { stopScan(); return; } } catch (e) { toast('Gönderilemedi, interneti kontrol et'); } busy = false; }
     }
     scanRaf = requestAnimationFrame(tick);
@@ -526,7 +651,7 @@ async function startScan() {
   tick();
 }
 if (/[?&]test=1/.test(location.search)) window.__wolfHandleCode = handleCode;
-$('#pcScan').onclick = startScan; $('#scanClose').onclick = stopScan;
+$('#pcScan').onclick = startScan; $('#pcKod').onclick = pcKodVer; $('#scanClose').onclick = stopScan;
 renderPcs();
 
 
@@ -628,8 +753,8 @@ if (WEB) {
       const pub = b64u(await crypto.subtle.exportKey('raw', kp.publicKey));
       const topic = 'wolfweb-' + b64u(crypto.getRandomValues(new Uint8Array(12))).replace(/[-_]/g, 'x');
       const sid = b64u(crypto.getRandomValues(new Uint8Array(8))).replace(/[-_]/g, 'x');
-      const q = qrcode(0, 'M'); q.addData(JSON.stringify({ t: 'wolf-web', topic, sid, pk: pub })); q.make();
-      $('#wgQr').innerHTML = q.createSvgTag({ cellSize: 6, margin: 1, scalable: true });
+      const q = qrcode(0, 'L'); q.addData(JSON.stringify({ t: 'wolf-web', topic, sid, pk: pub })); q.make();
+      $('#wgQr').innerHTML = q.createSvgTag({ cellSize: 8, margin: 3, scalable: true });
       const since = Math.floor(Date.now() / 1000) - 5; let kalan = 120;
       cd = setInterval(() => { kalan--; $('#wgCount').textContent = kalan > 0 ? 'Kod ' + kalan + ' sn geçerli' : 'Yenileniyor…'; if (kalan <= 0) yeniKod(); }, 1000);
       poll = setInterval(async () => {
@@ -650,6 +775,29 @@ if (WEB) {
       }, 2000);
     };
     $('#wgNew').onclick = yeniKod; yeniKod();
+    const kodGir = async () => {
+      const kod = $('#wgKod').value.replace(/\D/g, ''); const msg = $('#wgKodMsg');
+      if (kod.length !== 6) { msg.textContent = '6 haneli kodu yaz'; return; }
+      msg.textContent = 'Kontrol ediliyor…'; $('#wgKodAc').disabled = true;
+      try {
+        const { topic, key } = await kodTuret(kod);
+        const lines = (await (await fetch(RELAY + topic + '/json?poll=1&since=' + (KOD_SURE + 15) + 's')).text()).split('\n').filter(Boolean);
+        for (const l of lines.reverse()) {
+          const m = JSON.parse(l); if (m.event !== 'message') continue;
+          const p = String(m.message).split(':'); if (p[0] !== 'k') continue;
+          const paket = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromB64u(p[1]) }, key, fromB64u(p[2]))));
+          if (!paket._t || Date.now() - paket._t > (KOD_SURE + 10) * 1000) continue;
+          delete paket._t; clearInterval(poll); clearInterval(cd);
+          Object.entries(paket).forEach(([k, v]) => store.set(k, v));
+          store.set('webOk', Date.now()); location.reload(); return;
+        }
+        msg.textContent = 'Kod yanlış ya da süresi geçti. Telefonda yeni kod al.';
+      } catch (e) { msg.textContent = 'Kod yanlış ya da süresi geçti. Telefonda yeni kod al.'; }
+      $('#wgKodAc').disabled = false;
+    };
+    $('#wgKodAc').onclick = kodGir;
+    $('#wgKod').addEventListener('input', (e) => { const v = e.target.value.replace(/\D/g, '').slice(0, 6); e.target.value = v; if (v.length === 6) kodGir(); });
+    $('#wgMisafir').onclick = (e) => { e.preventDefault(); store.set('webOk', Date.now()); store.set('misafir', 1); location.reload(); };
   }
 }
 
