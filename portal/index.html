@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a0b1c">
+<title>Wolf Portal</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <div class="hello" id="hello">Merhaba Adem</div>
+    <div class="date" id="today"></div>
+  </div>
+  <button class="next-ezan" id="nextEzan" data-go="sehir" aria-label="Sıradaki ezan">—</button>
+  <button class="icon-btn" id="webExit" aria-label="Çıkış" title="Çıkış" hidden>
+    <svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></svg>
+  </button>
+  <button class="icon-btn" id="openSettings" aria-label="Ayarlar">
+    <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm8.6 4.7.1-1.2-.1-1.2 2-1.6-2-3.4-2.4 1a8 8 0 0 0-2-1.2L15.9 3h-3.8l-.4 2.6a8 8 0 0 0-2 1.2l-2.4-1-2 3.4 2 1.6-.1 1.2.1 1.2-2 1.6 2 3.4 2.4-1a8 8 0 0 0 2 1.2l.4 2.6h3.8l.4-2.6a8 8 0 0 0 2-1.2l2.4 1 2-3.4-2-1.6Z"/></svg>
+  </button>
+</header>
+
+<main id="main">
+  <!-- ANA SAYFA -->
+  <section class="view active" id="v-ana">
+    <div class="card ozet" id="saatCard">
+      <div class="card-head"><h2 id="saatBaslik">Türkiye'de bu saat</h2><button class="link" id="saatYenile">Yenile</button></div>
+      <ol class="ozet-list" id="saatList"><li><div class="skeleton"></div></li></ol>
+      <p class="note">Son bir saatte en çok haber sitesinin verdiği haberler; sayı, kaç ayrı kaynağın haberi verdiğini gösterir.</p>
+    </div>
+    <div class="hero" id="heroWeather"><div class="skeleton tall"></div></div>
+    <div class="card"><h2>Namaz vakitleri · Gaziantep</h2><div class="vakitler" id="vakitlerMini"><div class="skeleton"></div></div></div>
+    <div class="card din" id="kuranCard">
+      <div class="card-head"><h2>Kur'an-ı Kerim</h2><span class="note" id="kuranPos"></span></div>
+      <p class="ar" id="kuranAr" dir="rtl" lang="ar"></p>
+      <p class="meal" id="kuranTr"></p>
+      <div class="din-bar"><button class="btn sm ghost" id="kuranPrev">‹ Önceki</button><select id="kuranSure" aria-label="Sure"></select><button class="btn sm" id="kuranNext">Sonraki ›</button></div>
+      <p class="note">Çift tıklayınca sonraki ayete geçer. <span id="kuranMealAd"></span></p>
+    </div>
+    <div class="card din" id="hadisCard">
+      <div class="card-head"><h2>Hadis-i Şerif</h2><span class="note" id="hadisPos"></span></div>
+      <p class="meal" id="hadisTr"></p>
+      <div class="din-bar"><button class="btn sm ghost" id="hadisPrev">‹ Önceki</button><button class="btn sm" id="hadisNext">Sonraki ›</button></div>
+      <p class="note">İmam Nevevî'nin Kırk Hadis'i. Çift tıklayınca sonraki hadise geçer.</p>
+    </div>
+    <div class="card vh">
+      <div class="card-head"><h2>Video haber</h2><span class="note">son 24 saat</span></div>
+      <div class="vh-row" id="vhList"><div class="skeleton tall"></div></div>
+    </div>
+    <details class="card gun" id="gunCard">
+      <summary><h2 style="display:inline">Günün özeti</h2> <span class="note" id="gunSay"></span></summary>
+      <div id="gunList"></div>
+      <p class="note">Uygulama açık kaldıkça (bilgisayarda arka planda da) her saatin öne çıkan haberleri buraya eklenir; 7 gün saklanır.</p>
+    </details>
+    <div class="card"><h2>Piyasalar</h2><div class="ticker" id="piyasa"><div class="skeleton"></div></div><p class="note">Gram altın, PAXG ve dolar kurundan yaklaşık hesaplanır.</p></div>
+    <div class="card"><div class="card-head"><h2>Manşet</h2><button class="link" data-go="haber">Tümü</button></div><ul class="news" id="mansetMini"></ul></div>
+    <div class="card gs"><div class="card-head"><h2>Galatasaray</h2><button class="link" data-go="spor">Tümü</button></div><ul class="news" id="gsMini"></ul></div>
+    <div class="card"><div class="card-head"><h2>Son deprem</h2><button class="link" data-go="sehir">Liste</button></div><div id="depremMini"></div></div>
+  </section>
+
+  <!-- HABERLER -->
+  <section class="view" id="v-haber">
+    <div class="chips" id="haberChips"></div>
+    <ul class="news big" id="haberList"></ul>
+  </section>
+
+  <!-- SPOR -->
+  <section class="view" id="v-spor">
+    <div class="chips" id="sporChips"></div>
+    <div class="quick" id="sporLinks"></div>
+    <ul class="news big" id="sporList"></ul>
+  </section>
+
+  <!-- SOSYAL -->
+  <section class="view" id="v-sosyal">
+    <div class="card yt">
+      <div class="card-head"><h2>YouTube · kanallarım</h2><button class="link" id="ytSubs">Abonelik akışı</button></div>
+      <div class="chips" id="ytSort"><button data-s="hiz" class="on">Hızla yükselen</button><button data-s="yeni">En yeni</button><button data-s="cok">En çok izlenen</button></div>
+      <ul class="vids" id="ytList"></ul>
+      <form id="ytAdd" class="yt-add"><input name="k" placeholder="Kanal ekle: @kanaladi ya da kanal linki" required><button class="btn sm">Ekle</button></form>
+      <p class="note" id="ytNote">"Hızla yükselen": yayınlandığından beri saatte aldığı izlenmeye göre sıralanır. Kanalları kaldırmak için kanal adına uzun bas / sağ tıkla.</p>
+    </div>
+    <p class="lead">Dokun, uygulamanın içinde açılsın. Bir kere giriş yapman yeterli, oturum açık kalır.</p>
+    <div class="apps" id="apps"></div>
+    <details class="card add">
+      <summary>Kendi bağlantını ekle</summary>
+      <form id="addApp">
+        <label>Ad<input name="ad" required maxlength="20" placeholder="Örn. Sahibinden"></label>
+        <label>Adres<input name="url" required type="url" placeholder="https://..."></label>
+        <button class="btn">Ekle</button>
+      </form>
+    </details>
+  </section>
+
+  <!-- ŞEHİR -->
+  <section class="view" id="v-sehir">
+    <div class="card"><h2>Gaziantep · 7 günlük hava</h2><div class="hours" id="hours"></div><div class="days" id="days"><div class="skeleton tall"></div></div></div>
+    <div class="card"><div class="card-head"><h2>Tahmin modelleri karşılaştırması</h2><span class="note">en yüksek / en düşük °C · yağış mm</span></div><div class="scroll"><table class="models" id="models"></table></div><p class="note" id="modelsNote">ECMWF (Avrupa Orta Vadeli Hava Tahminleri Merkezi), ICON (Alman Meteoroloji Servisi) ve GFS (ABD NOAA) modelleri yan yana. Modeller ne kadar uyumluysa tahmine güven o kadar yüksek.</p></div>
+    <div class="card"><h2>Bugünün vakitleri</h2><div class="vakit-table" id="vakitTable"></div><p class="note">Diyanet hesaplama yöntemiyle (Aladhan). Dakikalık fark olabilir.</p></div>
+    <div class="card"><div class="card-head"><h2>Son depremler</h2><label class="switch-sm"><input type="checkbox" id="yakinOnly"> Yalnız 250 km içi</label></div><ul class="quakes" id="quakes"></ul><p class="note">Kaynak: AFAD (yedek: Kandilli).</p></div>
+    <div class="card"><h2>Şehir hizmetleri</h2><div class="quick" id="sehirLinks"></div></div>
+  </section>
+</main>
+
+<nav class="tabs" id="tabs">
+  <button data-go="ana" class="on"><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>Ana Sayfa</button>
+  <button data-go="haber"><svg viewBox="0 0 24 24"><path d="M4 4h13v16H6a2 2 0 0 1-2-2zm13 4h3v10a2 2 0 0 1-2 2h-1M7 8h7M7 12h7M7 16h4"/></svg>Haberler</button>
+  <button data-go="spor"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m12 7 4 3-1.5 5h-5L8 10z"/></svg>Spor</button>
+  <button data-go="sosyal"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>Sosyal</button>
+  <button data-go="sehir"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Gaziantep</button>
+</nav>
+
+<div class="sheet" id="settings" hidden>
+  <div class="sheet-box">
+    <h2>Ayarlar</h2>
+    <label class="row"><span>Ezan vakti bildirimleri</span><input type="checkbox" id="ezanNotif"></label>
+    <label class="row"><span>Bildirim, vakitten kaç dakika önce</span>
+      <select id="ezanOffset"><option value="0">Tam vaktinde</option><option value="5">5 dk önce</option><option value="10">10 dk önce</option><option value="15">15 dk önce</option></select></label>
+    <label class="row"><span>Deprem uyarısı (yakında, 4.0+)</span><input type="checkbox" id="quakeNotif"></label>
+    <label class="row"><span>Ayet ve hadis kendiliğinden değişsin</span>
+      <select id="dinEvery"><option value="0">Kapalı</option><option value="1">1 dakikada bir</option><option value="5">5 dakikada bir</option><option value="15">15 dakikada bir</option><option value="60">Saatte bir</option></select></label>
+    <label class="row"><span>Meal</span>
+      <select id="dinMeal"><option value="tur-diyanetisleri">Diyanet İşleri</option><option value="tur-elmalilihamdiya">Elmalılı Hamdi Yazır</option><option value="tur-elmallsadelesti">Elmalılı (sadeleştirilmiş)</option><option value="tur-hasanbasricanta">Hasan Basri Çantay</option><option value="tur-suleymanates">Süleyman Ateş</option></select></label>
+    <div class="row" style="display:block"><button class="btn" id="pcScan" style="width:100%">Bilgisayarı aç (karekod okut)</button><p class="note" id="pcList"></p></div>
+    <p class="note" id="notifStatus"></p>
+    <button class="btn" id="closeSettings">Kapat</button>
+  </div>
+</div>
+<div class="webgate" id="webGate" hidden>
+  <div class="wg-box">
+    <div class="wg-logo">W</div>
+    <h1>Wolf Portal</h1>
+    <div id="wgQr" class="wg-qr"></div>
+    <p>Telefonda <b>Wolf Portal → Ayarlar → Bilgisayarı aç</b> ile bu kodu okut.</p>
+    <p class="note" id="wgCount"></p>
+    <button class="btn" id="wgNew">Yeni kod</button>
+    <p class="note wg-foot">Ayarların telefondan şifreli gelir ve yalnız bu sekmede tutulur. Sekmeyi kapatınca ya da 10 dakika boşta kalınca silinir.</p>
+  </div>
+</div>
+<div class="scanner" id="scanner" hidden>
+  <video id="scanVideo" playsinline muted></video>
+  <div class="scan-frame"></div>
+  <p class="scan-tip" id="scanTip">Bilgisayardaki karekodu çerçeveye getir</p>
+  <button class="btn" id="scanClose">Kapat</button>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script src="vendor/jsQR.js"></script>
+<script src="vendor/qrcode.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

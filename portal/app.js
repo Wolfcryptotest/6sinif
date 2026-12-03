@@ -1,0 +1,670 @@
+{
+'use strict';
+/* ================= AYARLAR ================= */
+const CITY = { ad: 'Gaziantep', lat: 37.0662, lon: 37.3833 };
+const GN = (q) => 'https://news.google.com/rss/search?q=' + encodeURIComponent(q) + '&hl=tr&gl=TR&ceid=TR:tr';
+const GT = (t) => 'https://news.google.com/rss/headlines/section/topic/' + t + '?hl=tr&gl=TR&ceid=TR:tr';
+const HABER = [
+  ['Manşet', 'https://news.google.com/rss?hl=tr&gl=TR&ceid=TR:tr'],
+  ['Türkiye', GT('NATION')], ['Dünya', GT('WORLD')], ['Ekonomi', GT('BUSINESS')],
+  ['Teknoloji', GT('TECHNOLOGY')], ['Gaziantep', GN('Gaziantep')],
+  ['Kripto', GN('kripto para bitcoin')],
+  ['BBC Türkçe', 'https://feeds.bbci.co.uk/turkce/rss.xml'],
+  ['AA', 'https://www.aa.com.tr/tr/rss/default?cat=guncel']
+];
+const SPOR = [
+  ['Galatasaray', GN('Galatasaray')], ['GS Transfer', GN('Galatasaray transfer')],
+  ['Süper Lig', GN('Süper Lig')], ['Gaziantep FK', GN('Gaziantep FK')], ['Tüm spor', GT('SPORTS')]
+];
+const SPOR_LINK = [
+  ['Puan durumu', 'Süper Lig', 'https://www.tff.org/default.aspx?pageID=198'],
+  ['GS fikstür', 'Fanatik', 'https://www.fanatik.com.tr/galatasaray/futbol'],
+  ['Canlı skor', 'Maçkolik', 'https://www.mackolik.com/canli-sonuclar'],
+  ['Galatasaray.org', 'Resmi site', 'https://www.galatasaray.org']
+];
+const SEHIR_LINK = [
+  ['MGM tahmini', 'Meteoroloji (resmi)', 'https://www.mgm.gov.tr/tahmin/il-ve-ilceler.aspx?il=Gaziantep'],
+  ['Nöbetçi eczane', 'Gaziantep', 'https://www.haberturk.com/nobetci-eczaneler/gaziantep'],
+  ['Su kesintisi', 'GASKİ', 'https://www.gaski.gov.tr'],
+  ['Elektrik kesintisi', 'Toroslar EDAŞ', 'https://www.toroslaredas.com.tr'],
+  ['Büyükşehir', 'Duyurular', 'https://www.gaziantep.bel.tr'],
+  ['e-Devlet', 'turkiye.gov.tr', 'https://www.turkiye.gov.tr'],
+  ['MHRS', 'Hastane randevusu', 'https://www.mhrs.gov.tr'],
+  ['Trafik', 'Google Haritalar', 'https://www.google.com/maps/@37.0662,37.3833,13z/data=!5m1!1e1'],
+  ['AFAD deprem', 'Resmi liste', 'https://deprem.afad.gov.tr/last-earthquakes']
+];
+const APPS_DEFAULT = [
+  ['Instagram', 'https://www.instagram.com', '#d6249f', 'IG'],
+  ['Facebook', 'https://m.facebook.com', '#1877f2', 'f'],
+  ['X', 'https://x.com', '#111', 'X'],
+  ['YouTube', 'https://m.youtube.com', '#e62117', '▶'],
+  ['TRT Dinle', 'https://www.trtdinle.com', '#0b4ea2', 'TRT'],
+  ['TikTok', 'https://www.tiktok.com', '#010101', 'Tk'],
+  ['WhatsApp', 'https://wa.me/', '#25d366', 'W', 'disari'],
+  ['Telegram', 'https://web.telegram.org/k/', '#229ed9', 'Tg'],
+  ['NSosyal', 'https://nsosyal.com', '#e30a17', 'N'],
+  ['LinkedIn', 'https://www.linkedin.com', '#0a66c2', 'in'],
+  ['Gmail', 'https://mail.google.com', '#ea4335', 'M'],
+  ['Binance', 'https://www.binance.com/tr', '#f0b90b', 'B'],
+  ['TradingView', 'https://tr.tradingview.com', '#131722', 'TV'],
+  ['GitHub', 'https://github.com', '#24292f', 'GH'],
+  ['Galatasaray', 'https://www.galatasaray.org', '#a90f24', 'GS']
+];
+const VAKIT = [['Fajr', 'İmsak'], ['Sunrise', 'Güneş'], ['Dhuhr', 'Öğle'], ['Asr', 'İkindi'], ['Maghrib', 'Akşam'], ['Isha', 'Yatsı']];
+const HICRI = ['Muharrem', 'Safer', 'Rebiülevvel', 'Rebiülahir', 'Cemaziyelevvel', 'Cemaziyelahir', 'Recep', 'Şaban', 'Ramazan', 'Şevval', 'Zilkade', 'Zilhicce'];
+
+/* ================= YARDIMCILAR ================= */
+const $ = (s) => document.querySelector(s);
+const isNative = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
+const WEB = /github\.io$/.test(location.hostname) || /[?&]web=1/.test(location.search);
+const ST = WEB ? window.sessionStorage : window.localStorage;
+const plug = (n) => (window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins[n]) || null;
+const esc = (v) => String(v == null ? '' : v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const pad = (n) => String(n).padStart(2, '0');
+const store = {
+  get(k, d) { try { const v = ST.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { ST.setItem(k, JSON.stringify(v)); } catch (e) { /* yer yoksa geç */ } }
+};
+const fmt = (n, d = 2) => Number(n).toLocaleString('tr-TR', { minimumFractionDigits: d, maximumFractionDigits: d });
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => { t.hidden = true; }, 2600); }
+function ago(d) {
+  const m = Math.round((Date.now() - d.getTime()) / 60000);
+  if (!isFinite(m)) return '';
+  if (m < 1) return 'şimdi'; if (m < 60) return m + ' dk önce';
+  const h = Math.round(m / 60); if (h < 24) return h + ' sa önce';
+  return Math.round(h / 24) + ' gün önce';
+}
+function km(a, b, c, d) {
+  const r = Math.PI / 180, x = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(x));
+}
+
+// Uygulamada CapacitorHttp fetch'i yerelde çalıştırır (CORS yok). Tarayıcıda denerken yedek vekil kullanılır.
+async function getText(url, maxAgeMin = 10) {
+  const key = 'c:' + url, c = store.get(key, null);
+  if (c && Date.now() - c.t < maxAgeMin * 60000) return c.v;
+  const tries = isNative ? [url] : [url, 'https://api.allorigins.win/raw?url=' + encodeURIComponent(url), 'https://corsproxy.io/?url=' + encodeURIComponent(url), 'https://api.codetabs.com/v1/proxy?quest=' + encodeURIComponent(url)];
+  for (const u of tries) {
+    try {
+      const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 12000);
+      const r = await fetch(u, { signal: ctl.signal }); clearTimeout(tm);
+      if (!r.ok) continue;
+      const v = await r.text(); store.set(key, { t: Date.now(), v }); return v;
+    } catch (e) { /* sıradakini dene */ }
+  }
+  if (c) return c.v; // internet yoksa son kayıt
+  throw new Error('yüklenemedi');
+}
+const getJSON = async (u, m) => JSON.parse(await getText(u, m));
+
+function openUrl(url, title, disari) {
+  const IAB = plug('InAppBrowser');
+  if (disari) { window.location.href = url; return; }
+  if (isNative && IAB) {
+    IAB.openWebView({ url, title: title || '', toolbarType: 'navigation', showReloadButton: true, isPresentAfterPageLoad: false, enabledSafeBottomMargin: true })
+      .catch(() => window.open(url, '_blank'));
+  } else window.open(url, '_blank', 'noopener');
+}
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[data-open]');
+  if (a) { e.preventDefault(); openUrl(a.href, a.dataset.title || ''); }
+});
+
+/* ================= SEKMELER ================= */
+function go(v) {
+  document.querySelectorAll('.view').forEach((s) => s.classList.toggle('active', s.id === 'v-' + v));
+  document.querySelectorAll('#tabs button').forEach((b) => b.classList.toggle('on', b.dataset.go === v));
+  store.set('tab', v); window.scrollTo(0, 0);
+}
+document.addEventListener('click', (e) => { const b = e.target.closest('[data-go]'); if (b) go(b.dataset.go); });
+
+/* ================= HABERLER ================= */
+function parseRSS(xml) {
+  const doc = new DOMParser().parseFromString(xml, 'text/xml');
+  return [...doc.querySelectorAll('item')].map((it) => {
+    const g = (s) => (it.querySelector(s) || {}).textContent || '';
+    let title = g('title'), src = g('source');
+    if (!src && / - [^-]+$/.test(title)) src = title.split(' - ').pop();
+    if (src && title.endsWith(' - ' + src)) title = title.slice(0, -(src.length + 3));
+    return { title: title.trim(), link: g('link').trim(), src: src.trim(), date: new Date(g('pubDate')) };
+  }).filter((x) => x.title && /^https?:/.test(x.link));
+}
+function newsHTML(items, n) {
+  if (!items.length) return '<li class="empty">Haber bulunamadı.</li>';
+  return items.slice(0, n).map((x) => '<li><a data-open href="' + esc(x.link) + '" data-title="' + esc(x.src) + '"><div class="t">' + esc(x.title) + '</div><div class="s">' + esc([x.src, ago(x.date)].filter(Boolean).join(' · ')) + '</div></a></li>').join('');
+}
+async function loadFeed(url, el, n) {
+  el.innerHTML = '<li><div class="skeleton"></div></li><li><div class="skeleton"></div></li>';
+  try { const items = parseRSS(await getText(url)); items.sort((a, b) => (b.date || 0) - (a.date || 0)); el.innerHTML = newsHTML(items, n); return items; }
+  catch (e) { el.innerHTML = '<li class="empty">Haberler şu an yüklenemedi. Aşağı çekip yenile.</li>'; return []; }
+}
+function chips(boxSel, list, listSel, key) {
+  const box = $(boxSel), sel = store.get(key, 0);
+  box.innerHTML = list.map((c, i) => '<button data-i="' + i + '"' + (i === sel ? ' class="on"' : '') + '>' + esc(c[0]) + '</button>').join('');
+  const run = (i) => { box.querySelectorAll('button').forEach((b) => b.classList.toggle('on', +b.dataset.i === i)); store.set(key, i); loadFeed(list[i][1], $(listSel), 40); };
+  box.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) run(+b.dataset.i); });
+  run(Math.min(sel, list.length - 1));
+}
+function quick(sel, links) {
+  $(sel).innerHTML = links.map((l) => '<button data-u="' + esc(l[2]) + '" data-t="' + esc(l[0]) + '">' + esc(l[0]) + '<small>' + esc(l[1]) + '</small></button>').join('');
+  $(sel).addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) openUrl(b.dataset.u, b.dataset.t); });
+}
+
+/* ================= HAVA ================= */
+const WX = (c) => c === 0 ? 'Açık' : c <= 1 ? 'Az bulutlu' : c === 2 ? 'Parçalı bulutlu' : c === 3 ? 'Kapalı' : c <= 48 ? 'Sisli' : c <= 57 ? 'Çisenti' : c <= 67 ? 'Yağmurlu' : c <= 77 ? 'Karlı' : c <= 82 ? 'Sağanak' : c <= 86 ? 'Kar sağanağı' : 'Gök gürültülü';
+function sky(c, night) {
+  const sun = night ? '<circle cx="40" cy="38" r="16" fill="#e8e6d8"/><circle cx="48" cy="32" r="14" fill="var(--skyBg,#1a2040)"/>' : '<circle cx="40" cy="38" r="17" fill="#ffd34d"/>';
+  const cloud = (x, y, f) => '<g transform="translate(' + x + ' ' + y + ')" fill="' + f + '"><ellipse cx="30" cy="22" rx="30" ry="16"/><circle cx="20" cy="14" r="13"/><circle cx="38" cy="10" r="16"/></g>';
+  let s = '';
+  if (c <= 1) s = sun + (c === 1 ? cloud(46, 54, '#ffffffcc') : '');
+  else if (c === 2) s = sun + cloud(34, 46, '#fff');
+  else if (c === 3 || c <= 48) s = cloud(14, 30, '#d9e0e8') + cloud(36, 46, '#fff');
+  else {
+    s = cloud(20, 26, '#e3e8ee');
+    const snow = c >= 71 && c <= 77 || c === 85 || c === 86;
+    for (let i = 0; i < 4; i++) s += snow ? '<circle cx="' + (34 + i * 12) + '" cy="' + (78 + (i % 2) * 8) + '" r="3" fill="#fff"/>' : '<path d="M' + (36 + i * 12) + ' 74l-5 12" stroke="#9fd0ff" stroke-width="3" stroke-linecap="round"/>';
+    if (c >= 95) s += '<path d="M62 70l-8 14h8l-6 12" stroke="#ffd34d" stroke-width="3" fill="none"/>';
+  }
+  return '<svg class="sky" viewBox="0 0 110 110" aria-hidden="true">' + s + '</svg>';
+}
+const GUN = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
+async function loadWeather() {
+  const u = 'https://api.open-meteo.com/v1/forecast?latitude=' + CITY.lat + '&longitude=' + CITY.lon +
+    '&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,is_day' +
+    '&hourly=temperature_2m,weather_code,precipitation_probability&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset' +
+    '&timezone=Europe%2FIstanbul&forecast_days=7';
+  try {
+    const w = await getJSON(u, 20), c = w.current, d = w.daily, night = !c.is_day;
+    const rain = c.weather_code >= 51;
+    const hero = $('#heroWeather');
+    hero.className = 'hero' + (night ? ' night' : '') + (rain ? ' rain' : '');
+    hero.innerHTML = '<div class="hero-in"><div><div class="city">' + CITY.ad + ' · şimdi</div><div class="temp">' + Math.round(c.temperature_2m) + '°</div><div class="desc">' + WX(c.weather_code) + '</div></div>' + sky(c.weather_code, night) +
+      '<div class="meta">Hissedilen ' + Math.round(c.apparent_temperature) + '° · Nem %' + c.relative_humidity_2m + ' · Rüzgâr ' + Math.round(c.wind_speed_10m) + ' km/s</div></div>' +
+      '<div class="hero-days">' + d.time.slice(0, 5).map((t, i) => '<div>' + (i ? GUN[new Date(t + 'T12:00').getDay()] : 'Bugün') + '<b>' + Math.round(d.temperature_2m_max[i]) + '°</b>' + Math.round(d.temperature_2m_min[i]) + '°</div>').join('') + '</div>';
+    const nowH = new Date().getHours(), todayStr = d.time[0];
+    let start = w.hourly.time.findIndex((t) => t === todayStr + 'T' + pad(nowH) + ':00'); if (start < 0) start = 0;
+    $('#hours').innerHTML = w.hourly.time.slice(start, start + 24).map((t, k) => { const i = start + k; return '<div>' + (k ? t.slice(11, 13) : 'Şimdi') + '<b>' + Math.round(w.hourly.temperature_2m[i]) + '°</b>' + (w.hourly.precipitation_probability[i] >= 20 ? '%' + w.hourly.precipitation_probability[i] : '&nbsp;') + '</div>'; }).join('');
+    const lo = Math.min(...d.temperature_2m_min), hi = Math.max(...d.temperature_2m_max), span = Math.max(1, hi - lo);
+    $('#days').innerHTML = d.time.map((t, i) => {
+      const l = (d.temperature_2m_min[i] - lo) / span * 100, r = (d.temperature_2m_max[i] - lo) / span * 100;
+      return '<div class="d"><span>' + (i ? GUN[new Date(t + 'T12:00').getDay()] : 'Bugün') + (d.precipitation_probability_max[i] >= 30 ? ' <small class="note">%' + d.precipitation_probability_max[i] + '</small>' : '') + '</span>' + sky(d.weather_code[i], false) +
+        '<div style="position:relative;height:6px"><div class="bar" style="position:absolute;left:' + l + '%;right:' + (100 - r) + '%;top:0;bottom:0"></div></div><span class="r">' + Math.round(d.temperature_2m_min[i]) + '° / ' + Math.round(d.temperature_2m_max[i]) + '°</span></div>';
+    }).join('');
+  } catch (e) { $('#heroWeather').innerHTML = '<div class="hero-in"><div>Hava durumu yüklenemedi.</div></div>'; }
+}
+
+/* ================= EZAN ================= */
+let DAYS = []; // [{date: Date(gün), t: {Fajr: Date,...}, hicri}]
+async function loadPrayer() {
+  const now = new Date(), months = [[now.getFullYear(), now.getMonth() + 1]];
+  if (now.getDate() > 22) { const n = new Date(now.getFullYear(), now.getMonth() + 1, 1); months.push([n.getFullYear(), n.getMonth() + 1]); }
+  try {
+    DAYS = [];
+    for (const [y, m] of months) {
+      const j = await getJSON('https://api.aladhan.com/v1/calendarByCity/' + y + '/' + m + '?city=' + CITY.ad + '&country=Turkey&method=13', 720);
+      for (const day of j.data) {
+        const [dd, mm, yy] = day.date.gregorian.date.split('-').map(Number), t = {};
+        for (const [k] of VAKIT) { const [h, mi] = day.timings[k].slice(0, 5).split(':').map(Number); t[k] = new Date(yy, mm - 1, dd, h, mi); }
+        DAYS.push({ date: new Date(yy, mm - 1, dd), t, hicri: day.date.hijri.day + ' ' + HICRI[day.date.hijri.month.number - 1] + ' ' + day.date.hijri.year });
+      }
+    }
+    renderPrayer(); schedulePrayerNotifs();
+  } catch (e) { $('#vakitlerMini').innerHTML = '<div class="empty">Vakitler yüklenemedi.</div>'; }
+}
+function dayOf(d) { return DAYS.find((x) => x.date.toDateString() === d.toDateString()); }
+function renderPrayer() {
+  const now = new Date(), today = dayOf(now), tom = dayOf(new Date(now.getTime() + 864e5));
+  if (!today) return;
+  let cur = -1; VAKIT.forEach(([k], i) => { if (today.t[k] <= now) cur = i; });
+  const mini = VAKIT.map(([k, ad], i) => '<div' + (i === cur ? ' class="now"' : '') + '>' + ad + '<b>' + pad(today.t[k].getHours()) + ':' + pad(today.t[k].getMinutes()) + '</b></div>').join('');
+  $('#vakitlerMini').innerHTML = mini;
+  $('#vakitTable').innerHTML = VAKIT.map(([k, ad], i) => '<div class="' + (i === cur ? 'now' : '') + '">' + ad + '</div><div class="t ' + (i === cur ? 'now' : '') + '">' + pad(today.t[k].getHours()) + ':' + pad(today.t[k].getMinutes()) + '</div>').join('');
+  $('#today').textContent = now.toLocaleDateString('tr-TR', { weekday: 'long', day: 'numeric', month: 'long' }) + ' · ' + today.hicri;
+  let next = null, nextAd = '';
+  for (const [k, ad] of VAKIT) if (today.t[k] > now) { next = today.t[k]; nextAd = ad; break; }
+  if (!next && tom) { next = tom.t.Fajr; nextAd = 'İmsak'; }
+  if (next) { const m = Math.max(0, Math.round((next - now) / 60000)); $('#nextEzan').innerHTML = esc(nextAd) + ' <b>' + (m >= 60 ? Math.floor(m / 60) + ' sa ' : '') + (m % 60) + ' dk</b>'; }
+}
+async function schedulePrayerNotifs() {
+  const LN = plug('LocalNotifications'); if (!isNative || !LN) return;
+  try {
+    const pend = await LN.getPending();
+    const ours = (pend.notifications || []).filter((n) => n.id < 900000000);
+    if (ours.length) await LN.cancel({ notifications: ours.map((n) => ({ id: n.id })) });
+    if (!store.get('ezanNotif', false)) return;
+    const off = +store.get('ezanOffset', 0), now = Date.now(), list = [];
+    DAYS.forEach((d, di) => VAKIT.forEach(([k, ad], i) => {
+      if (k === 'Sunrise') return;
+      const at = new Date(d.t[k].getTime() - off * 60000);
+      if (at.getTime() > now && at.getTime() < now + 6 * 864e5) list.push({ id: (di + 1) * 10 + i, title: ad + (off ? ' vaktine ' + off + ' dk var' : ' vakti'), body: CITY.ad + ' · ' + pad(d.t[k].getHours()) + ':' + pad(d.t[k].getMinutes()), schedule: { at, allowWhileIdle: true } });
+    }));
+    if (list.length) await LN.schedule({ notifications: list.slice(0, 60) });
+  } catch (e) { /* izin yoksa sessiz geç */ }
+}
+
+/* ================= PİYASA ================= */
+async function loadMarket() {
+  const box = $('#piyasa'); const out = [];
+  let usd = null, eur = null;
+  try {
+    const x = new DOMParser().parseFromString(await getText('https://www.tcmb.gov.tr/kurlar/today.xml', 60), 'text/xml');
+    const kur = (k) => parseFloat((x.querySelector('Currency[Kod="' + k + '"] ForexSelling') || {}).textContent);
+    usd = kur('USD'); eur = kur('EUR');
+    if (usd) out.push(['Dolar', fmt(usd, 4) + ' ₺', null]); if (eur) out.push(['Euro', fmt(eur, 4) + ' ₺', null]);
+  } catch (e) { /* TCMB yoksa geç */ }
+  try {
+    const syms = encodeURIComponent('["BTCUSDT","ETHUSDT","PAXGUSDT"]');
+    const arr = await getJSON('https://data-api.binance.vision/api/v3/ticker/24hr?symbols=' + syms, 2);
+    const by = {}; arr.forEach((a) => { by[a.symbol] = a; });
+    if (by.PAXGUSDT && usd) out.push(['Gram altın', fmt(+by.PAXGUSDT.lastPrice * usd / 31.1035, 0) + ' ₺', +by.PAXGUSDT.priceChangePercent]);
+    if (by.BTCUSDT) out.push(['Bitcoin', '$' + fmt(+by.BTCUSDT.lastPrice, 0), +by.BTCUSDT.priceChangePercent]);
+    if (by.ETHUSDT) out.push(['Ethereum', '$' + fmt(+by.ETHUSDT.lastPrice, 0), +by.ETHUSDT.priceChangePercent]);
+  } catch (e) { /* binance yoksa geç */ }
+  box.innerHTML = out.length ? out.map(([a, v, ch]) => '<div class="tk"><span>' + a + '</span><b>' + v + '</b>' + (ch == null ? '<i>&nbsp;</i>' : '<i class="' + (ch >= 0 ? 'up' : 'down') + '">' + (ch >= 0 ? '▲ %' : '▼ %') + fmt(Math.abs(ch), 2) + '</i>') + '</div>').join('') : '<div class="empty">Piyasa verisi yüklenemedi.</div>';
+}
+
+/* ================= DEPREM ================= */
+let QUAKES = [];
+function isoTR(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes()) + ':' + pad(d.getSeconds()); }
+async function loadQuakes() {
+  const end = new Date(), start = new Date(end.getTime() - 3 * 864e5);
+  try {
+    const a = await getJSON('https://deprem.afad.gov.tr/apiv2/event/filter?start=' + encodeURIComponent(isoTR(start)) + '&end=' + encodeURIComponent(isoTR(end)) + '&orderby=timedesc&limit=100', 5);
+    QUAKES = a.map((q) => ({ id: 'a' + q.eventID, yer: q.location || [q.district, q.province].filter(Boolean).join(', '), mag: +q.magnitude, derin: +q.depth, lat: +q.latitude, lon: +q.longitude, date: new Date(String(q.date || q.eventDate).replace(' ', 'T')) }));
+  } catch (e) {
+    try {
+      const k = await getJSON('https://api.orhanaydogdu.com.tr/deprem/kandilli/live', 5);
+      QUAKES = (k.result || []).map((q) => ({ id: 'k' + (q.earthquake_id || q.date_time), yer: q.title, mag: +q.mag, derin: +q.depth, lat: q.geojson ? q.geojson.coordinates[1] : 0, lon: q.geojson ? q.geojson.coordinates[0] : 0, date: new Date(String(q.date_time || q.date).replace(/\./g, '-').replace(' ', 'T')) }));
+    } catch (e2) { QUAKES = []; }
+  }
+  QUAKES.forEach((q) => { q.km = Math.round(km(CITY.lat, CITY.lon, q.lat, q.lon)); });
+  renderQuakes(); quakeAlert();
+}
+const qRow = (q) => '<li><div class="mag ' + (q.mag >= 5 ? 'm5' : q.mag >= 4 ? 'm4' : q.mag >= 3 ? 'm3' : '') + '">' + fmt(q.mag, 1) + '</div><div><div>' + esc(q.yer) + '</div><div class="s">' + esc(ago(q.date)) + ' · ' + q.derin + ' km derinlik · ' + CITY.ad + '\'e ' + q.km + ' km</div></div></li>';
+function renderQuakes() {
+  const only = $('#yakinOnly').checked, list = QUAKES.filter((q) => !only || q.km <= 250);
+  $('#quakes').innerHTML = list.length ? list.slice(0, 40).map(qRow).join('') : '<li class="empty">Kayıt yok.</li>';
+  const near = QUAKES.filter((q) => q.km <= 250)[0], big = QUAKES.slice().sort((a, b) => b.mag - a.mag)[0];
+  $('#depremMini').innerHTML = (near || big) ? '<ul class="quakes">' + [near, big].filter((x, i, s) => x && s.indexOf(x) === i).map(qRow).join('') + '</ul><p class="note">İlki Gaziantep\'e en yakın son deprem, diğeri son 3 günün en büyüğü.</p>' : '<div class="empty">Deprem verisi yüklenemedi.</div>';
+}
+async function quakeAlert() {
+  const LN = plug('LocalNotifications'); if (!isNative || !LN || !store.get('quakeNotif', false)) return;
+  const seen = store.get('seenQuake', ''), hit = QUAKES.find((q) => q.km <= 250 && q.mag >= 4 && Date.now() - q.date < 6 * 36e5);
+  if (hit && hit.id !== seen) {
+    store.set('seenQuake', hit.id);
+    try { await LN.schedule({ notifications: [{ id: 900000001, title: 'Deprem ' + fmt(hit.mag, 1), body: hit.yer + ' · ' + hit.km + ' km uzakta' }] }); } catch (e) { /* geç */ }
+  }
+}
+
+/* ================= SOSYAL ================= */
+function apps() { return store.get('apps', null) || APPS_DEFAULT.map((a) => ({ ad: a[0], url: a[1], renk: a[2], kisa: a[3], disari: !!a[4] })); }
+let editMode = false;
+function renderApps() {
+  const list = apps();
+  $('#apps').innerHTML = list.map((a, i) => '<button class="app" data-i="' + i + '"><span class="ic" style="background:' + esc(a.renk) + '">' + esc(a.kisa) + '</span>' + esc(a.ad) + (editMode ? '<span class="x" data-del="' + i + '">×</span>' : '') + '</button>').join('') +
+    '<button class="app" id="editApps"><span class="ic" style="background:#8a847d">' + (editMode ? '✓' : '✎') + '</span>' + (editMode ? 'Bitti' : 'Düzenle') + '</button>';
+}
+$('#apps').addEventListener('click', (e) => {
+  if (e.target.closest('#editApps')) { editMode = !editMode; renderApps(); return; }
+  const del = e.target.closest('[data-del]');
+  if (del) { const l = apps(); l.splice(+del.dataset.del, 1); store.set('apps', l); renderApps(); return; }
+  const b = e.target.closest('.app[data-i]'); if (!b || editMode) return;
+  const a = apps()[+b.dataset.i]; openUrl(a.url, a.ad, a.disari);
+});
+$('#addApp').addEventListener('submit', (e) => {
+  e.preventDefault(); const f = new FormData(e.target), ad = String(f.get('ad')).trim(), url = String(f.get('url')).trim();
+  if (!/^https:\/\//.test(url)) { toast('Adres https:// ile başlamalı'); return; }
+  const cols = ['#a90f24', '#1f6feb', '#1f8a4c', '#8e44ad', '#d35400', '#2c3e50'];
+  const l = apps(); l.push({ ad, url, renk: cols[l.length % cols.length], kisa: ad.slice(0, 2), disari: false });
+  store.set('apps', l); e.target.reset(); renderApps(); toast(ad + ' eklendi');
+});
+
+/* ================= AYARLAR ================= */
+function initSettings() {
+  const s = $('#settings'), n = $('#ezanNotif'), o = $('#ezanOffset'), q = $('#quakeNotif'), st = $('#notifStatus');
+  n.checked = store.get('ezanNotif', false); o.value = String(store.get('ezanOffset', 0)); q.checked = store.get('quakeNotif', false);
+  st.textContent = isNative ? 'Deprem uyarısı uygulama açıldığında ya da yenilendiğinde kontrol edilir.' : 'Bildirimler yalnızca telefona kurulan uygulamada çalışır.';
+  const ask = async () => { const LN = plug('LocalNotifications'); if (!isNative || !LN) return true; try { const p = await LN.requestPermissions(); return p.display === 'granted'; } catch (e) { return false; } };
+  n.onchange = async () => { if (n.checked && !(await ask())) { n.checked = false; toast('Bildirim izni verilmedi'); } store.set('ezanNotif', n.checked); schedulePrayerNotifs(); if (n.checked) toast('Ezan bildirimleri açık'); };
+  o.onchange = () => { store.set('ezanOffset', +o.value); schedulePrayerNotifs(); };
+  q.onchange = async () => { if (q.checked && !(await ask())) { q.checked = false; } store.set('quakeNotif', q.checked); };
+  $('#openSettings').onclick = () => { s.hidden = false; };
+  $('#closeSettings').onclick = () => { s.hidden = true; };
+  s.onclick = (e) => { if (e.target === s) s.hidden = true; };
+}
+
+
+/* ================= HAVA: MODEL KARŞILAŞTIRMASI ================= */
+const MODELS = [['ecmwf_ifs025', 'ECMWF'], ['icon_seamless', 'ICON'], ['gfs_seamless', 'GFS']];
+async function loadModels() {
+  const u = 'https://api.open-meteo.com/v1/forecast?latitude=' + CITY.lat + '&longitude=' + CITY.lon + '&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=Europe%2FIstanbul&forecast_days=7&models=' + MODELS.map((m) => m[0]).join(',');
+  try {
+    const d = (await getJSON(u, 60)).daily;
+    const v = (k, m, i) => { const x = d[k + '_' + m]; return x ? x[i] : null; };
+    let html = '<tr><th>Gün</th>' + MODELS.map((m) => '<th>' + m[1] + '</th>').join('') + '<th>Güven</th></tr>';
+    d.time.forEach((t, i) => {
+      const maxs = MODELS.map((m) => v('temperature_2m_max', m[0], i)).filter((x) => x != null);
+      const spread = maxs.length ? Math.max(...maxs) - Math.min(...maxs) : 99;
+      const g = spread <= 2 ? ['ok', 'Yüksek'] : spread <= 4 ? ['mid', 'Orta'] : ['low', 'Düşük'];
+      html += '<tr><td>' + (i ? GUN[new Date(t + 'T12:00').getDay()] : 'Bugün') + '</td>' + MODELS.map((m) => {
+        const a = v('temperature_2m_max', m[0], i), b = v('temperature_2m_min', m[0], i), r = v('precipitation_sum', m[0], i);
+        return '<td>' + (a == null ? '–' : Math.round(a) + '° / ' + Math.round(b) + '°' + (r >= 0.5 ? ' · ' + fmt(r, 1) : '')) + '</td>';
+      }).join('') + '<td class="' + g[0] + '">' + g[1] + '</td></tr>';
+    });
+    $('#models').innerHTML = html;
+  } catch (e) { $('#models').innerHTML = '<tr><td>Model verisi yüklenemedi.</td></tr>'; }
+}
+
+/* ================= KUR'AN VE HADİS ================= */
+const AYET_SAY = [7,286,200,176,120,165,206,75,129,109,123,111,43,52,99,128,111,110,98,135,112,78,118,64,77,227,93,88,69,60,34,30,73,54,45,83,182,88,75,85,54,53,89,59,37,35,38,29,18,45,60,49,62,55,78,96,29,22,24,13,14,11,11,18,12,12,30,52,52,44,28,28,20,56,40,31,50,40,46,42,29,19,36,25,22,17,19,26,30,20,15,21,11,8,8,19,5,8,8,11,11,8,3,9,5,4,7,3,6,3,5,4,5,6];
+const SURE = 'Fâtiha,Bakara,Âl-i İmrân,Nisâ,Mâide,En\'âm,A\'râf,Enfâl,Tevbe,Yûnus,Hûd,Yûsuf,Ra\'d,İbrâhîm,Hicr,Nahl,İsrâ,Kehf,Meryem,Tâhâ,Enbiyâ,Hac,Mü\'minûn,Nûr,Furkân,Şuarâ,Neml,Kasas,Ankebût,Rûm,Lokmân,Secde,Ahzâb,Sebe\',Fâtır,Yâsîn,Sâffât,Sâd,Zümer,Mü\'min,Fussilet,Şûrâ,Zuhruf,Duhân,Câsiye,Ahkâf,Muhammed,Fetih,Hucurât,Kâf,Zâriyât,Tûr,Necm,Kamer,Rahmân,Vâkıa,Hadîd,Mücâdele,Haşr,Mümtehine,Saf,Cuma,Münâfikûn,Teğâbün,Talâk,Tahrîm,Mülk,Kalem,Hâkka,Meâric,Nûh,Cin,Müzzemmil,Müddessir,Kıyâme,İnsân,Mürselât,Nebe\',Nâziât,Abese,Tekvîr,İnfitâr,Mutaffifîn,İnşikâk,Bürûc,Târık,A\'lâ,Gâşiye,Fecr,Beled,Şems,Leyl,Duhâ,İnşirâh,Tîn,Alak,Kadr,Beyyine,Zilzâl,Âdiyât,Kâria,Tekâsür,Asr,Hümeze,Fîl,Kureyş,Mâûn,Kevser,Kâfirûn,Nasr,Tebbet,İhlâs,Felak,Nâs'.split(',');
+const QAPI = 'https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/';
+const HAPI = 'https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/tur-nawawi/';
+const HADIS_SAY = 42;
+let kpos = store.get('kuranPos', { s: 1, a: 1 }), hpos = store.get('hadisPos', 1);
+const toplamOnce = (s) => AYET_SAY.slice(0, s - 1).reduce((x, y) => x + y, 0);
+async function showAyet() {
+  const meal = store.get('dinMeal', 'tur-diyanetisleri');
+  $('#kuranPos').textContent = SURE[kpos.s - 1] + ' ' + kpos.a + ' · %' + fmt((toplamOnce(kpos.s) + kpos.a) / 6236 * 100, 1);
+  $('#kuranSure').value = String(kpos.s);
+  $('#kuranMealAd').textContent = 'Meal: ' + $('#dinMeal').selectedOptions[0].textContent + '.';
+  try {
+    const [ar, tr] = await Promise.all([getJSON(QAPI + 'ara-quranuthmanihaf/' + kpos.s + '/' + kpos.a + '.json', 99999), getJSON(QAPI + meal + '/' + kpos.s + '/' + kpos.a + '.json', 99999)]);
+    $('#kuranAr').textContent = ar.text; $('#kuranTr').textContent = tr.text;
+  } catch (e) { $('#kuranTr').textContent = 'Ayet yüklenemedi. İnternet bağlantısını kontrol et.'; }
+}
+function ayetGit(d) {
+  let { s, a } = kpos; a += d;
+  if (a > AYET_SAY[s - 1]) { s = s % 114 + 1; a = 1; }
+  if (a < 1) { s = s === 1 ? 114 : s - 1; a = AYET_SAY[s - 1]; }
+  kpos = { s, a }; store.set('kuranPos', kpos); showAyet();
+}
+async function showHadis() {
+  $('#hadisPos').textContent = hpos + ' / ' + HADIS_SAY;
+  try { const h = await getJSON(HAPI + hpos + '.json', 99999); $('#hadisTr').textContent = (h.hadiths && h.hadiths[0] && h.hadiths[0].text) || ''; }
+  catch (e) { $('#hadisTr').textContent = 'Hadis yüklenemedi. İnternet bağlantısını kontrol et.'; }
+}
+function hadisGit(d) { hpos = ((hpos - 1 + d + HADIS_SAY) % HADIS_SAY) + 1; store.set('hadisPos', hpos); showHadis(); }
+$('#kuranSure').innerHTML = SURE.map((n, i) => '<option value="' + (i + 1) + '">' + (i + 1) + '. ' + n + ' (' + AYET_SAY[i] + ')</option>').join('');
+$('#kuranSure').onchange = (e) => { kpos = { s: +e.target.value, a: 1 }; store.set('kuranPos', kpos); showAyet(); };
+$('#kuranNext').onclick = () => ayetGit(1); $('#kuranPrev').onclick = () => ayetGit(-1);
+$('#hadisNext').onclick = () => hadisGit(1); $('#hadisPrev').onclick = () => hadisGit(-1);
+$('#kuranCard').addEventListener('dblclick', (e) => { if (!e.target.closest('button,select')) { window.getSelection && window.getSelection().removeAllRanges(); ayetGit(1); } });
+$('#hadisCard').addEventListener('dblclick', (e) => { if (!e.target.closest('button,select')) { window.getSelection && window.getSelection().removeAllRanges(); hadisGit(1); } });
+let dinTimer = null;
+function dinSchedule() { clearInterval(dinTimer); const m = +store.get('dinEvery', 0); if (m) dinTimer = setInterval(() => { ayetGit(1); hadisGit(1); }, m * 60000); }
+$('#dinEvery').value = String(store.get('dinEvery', 0)); $('#dinMeal').value = store.get('dinMeal', 'tur-diyanetisleri');
+$('#dinEvery').onchange = (e) => { store.set('dinEvery', +e.target.value); dinSchedule(); };
+$('#dinMeal').onchange = (e) => { store.set('dinMeal', e.target.value); showAyet(); };
+if (SURE.length !== 114) console.error('sure listesi hatalı', SURE.length);
+showAyet(); showHadis(); dinSchedule();
+
+
+/* ================= YOUTUBE: TAKİP ETTİĞİM KANALLAR ================= */
+let ytSortBy = store.get('ytSort', 'hiz');
+const ytChans = () => store.get('ytChans', []);
+const kisaSayi = (n) => n >= 1e6 ? fmt(n / 1e6, 1) + ' Mn' : n >= 1e3 ? fmt(n / 1e3, n >= 1e4 ? 0 : 1) + ' B' : String(n);
+async function ytResolve(k) {
+  k = k.trim();
+  let m = k.match(/(UC[\w-]{22})/); if (m) return { id: m[1], ad: k };
+  m = k.match(/@([\w.\-]+)/) || [null, k.replace(/^https?:\/\/(www\.)?youtube\.com\//, '')];
+  const html = await getText('https://www.youtube.com/@' + m[1].replace(/^@/, ''), 99999);
+  const id = (html.match(/"channelId":"(UC[\w-]{22})"/) || html.match(/channel\/(UC[\w-]{22})/) || [])[1];
+  const ad = ((html.match(/<meta property="og:title" content="([^"]+)"/) || [])[1] || '@' + m[1]).replace(/&amp;/g, '&');
+  if (!id) throw new Error('kanal bulunamadı');
+  return { id, ad };
+}
+async function loadYT() {
+  const ul = $('#ytList'), ch = ytChans();
+  if (!ch.length) { ul.innerHTML = '<li class="note">Henüz kanal yok. Takip ettiğin kanalları aşağıdan ekle (ör. @GalatasaraySK).</li>'; return; }
+  ul.innerHTML = '<li><div class="skeleton"></div></li>';
+  const now = Date.now(), all = [];
+  await Promise.all(ch.map(async (c) => {
+    try {
+      const x = new DOMParser().parseFromString(await getText('https://www.youtube.com/feeds/videos.xml?channel_id=' + c.id, 15), 'text/xml');
+      for (const e of x.getElementsByTagName('entry')) {
+        const g = (t) => (e.getElementsByTagName(t)[0] || {});
+        const vid = g('yt:videoId').textContent, pub = new Date(g('published').textContent);
+        const views = +(g('media:statistics').getAttribute ? g('media:statistics').getAttribute('views') : 0) || 0;
+        const saat = Math.max(1, (now - pub) / 36e5);
+        if (/\/shorts\//.test(g('link').getAttribute ? g('link').getAttribute('href') : '')) continue;
+        all.push({ vid, t: g('title').textContent, kanal: c.ad, pub, views, hiz: views / saat });
+      }
+    } catch (e) { /* kanal okunamadı */ }
+  }));
+  const recent = all.filter((v) => now - v.pub < 14 * 864e5);
+  const list = (ytSortBy === 'yeni' ? all.sort((a, b) => b.pub - a.pub) : ytSortBy === 'cok' ? recent.sort((a, b) => b.views - a.views) : recent.sort((a, b) => b.hiz - a.hiz)).slice(0, 25);
+  const top = list.length ? Math.max(...list.map((v) => v.hiz)) : 0;
+  ul.innerHTML = list.length ? list.map((v) => '<li><a data-open data-title="YouTube" href="https://www.youtube.com/watch?v=' + esc(v.vid) + '"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + esc(v.vid) + '/mqdefault.jpg"><div><div class="t">' + esc(v.t) + '</div><div class="s">' + esc(v.kanal) + ' · ' + kisaSayi(v.views) + ' izlenme · ' + esc(ago(v.pub)) + '</div><div class="s' + (v.hiz >= top * 0.5 && v.hiz > 50 ? ' hot' : '') + '">saatte ' + kisaSayi(Math.round(v.hiz)) + ' izlenme</div></div></a></li>').join('') : '<li class="note">Son 14 günde video yok.</li>';
+  $('#ytNote').innerHTML = '<span class="chans">' + ch.map((c, i) => '<span data-del="' + i + '" title="Kaldırmak için çift tıkla">' + esc(c.ad) + ' ×</span>').join('') + '</span>"Hızla yükselen": yayınlandığından beri saatte aldığı izlenmeye göre (son 14 gün). Kanalı kaldırmak için adına çift tıkla.';
+}
+$('#ytSort').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; ytSortBy = b.dataset.s; store.set('ytSort', ytSortBy); $('#ytSort').querySelectorAll('button').forEach((x) => x.classList.toggle('on', x === b)); loadYT(); });
+$('#ytSort').querySelectorAll('button').forEach((x) => x.classList.toggle('on', x.dataset.s === ytSortBy));
+$('#ytAdd').addEventListener('submit', async (e) => {
+  e.preventDefault(); const k = new FormData(e.target).get('k'); toast('Kanal aranıyor…');
+  try { const c = await ytResolve(String(k)); const l = ytChans(); if (!l.some((x) => x.id === c.id)) { l.push(c); store.set('ytChans', l); } e.target.reset(); toast(c.ad + ' eklendi'); loadYT(); }
+  catch (err) { toast('Kanal bulunamadı. @kanaladi ya da kanal linkini dene.'); }
+});
+$('#ytNote').addEventListener('dblclick', (e) => { const d = e.target.closest('[data-del]'); if (!d) return; const l = ytChans(); const c = l.splice(+d.dataset.del, 1)[0]; store.set('ytChans', l); toast(c.ad + ' kaldırıldı'); loadYT(); });
+$('#ytSubs').onclick = () => openUrl('https://www.youtube.com/feed/subscriptions', 'YouTube');
+loadYT();
+
+
+/* ================= BİLGİSAYARI TELEFONLA AÇ ================= */
+const RELAY = 'https://ntfy.sh/';
+const pcs = () => store.get('pcs', []);
+const fromB64u = (s) => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((s.length + 3) % 4)), (c) => c.charCodeAt(0));
+async function hmacHex(keyB64u, msg) {
+  const k = await crypto.subtle.importKey('raw', fromB64u(keyB64u), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const sig = new Uint8Array(await crypto.subtle.sign('HMAC', k, new TextEncoder().encode(msg)));
+  return Array.from(sig, (b) => b.toString(16).padStart(2, '0')).join('');
+}
+function renderPcs() {
+  const l = pcs();
+  $('#pcList').innerHTML = l.length ? 'Eşleşen bilgisayarlar: ' + l.map((p, i) => esc(p.ad || 'Bilgisayar') + ' <a href="#" data-pcdel="' + i + '">(kaldır)</a>').join(', ') : 'Henüz eşleşen bilgisayar yok. Bilgisayarda Ayarlar → Telefonla kilit → Telefonla eşleştir.';
+}
+$('#pcList').addEventListener('click', (e) => { const a = e.target.closest('[data-pcdel]'); if (!a) return; e.preventDefault(); const l = pcs(); l.splice(+a.dataset.pcdel, 1); store.set('pcs', l); renderPcs(); });
+async function handleCode(txt) {
+  let d; try { d = JSON.parse(txt); } catch (e) { return false; }
+  if (d.t === 'wolf-pair' && d.topic && d.k) {
+    const l = pcs().filter((p) => p.topic !== d.topic); l.push({ topic: d.topic, k: d.k, ad: d.ad || 'Bilgisayar' }); store.set('pcs', l);
+    await fetch(RELAY + d.topic, { method: 'POST', body: 'p:' + await hmacHex(d.k, 'pair:' + d.topic) });
+    toast((d.ad || 'Bilgisayar') + ' eşleşti'); renderPcs(); return true;
+  }
+  if (d.t === 'wolf-web' && d.topic && d.sid && d.pk) {
+    const AYAR = ['ytChans', 'ytSort', 'dinMeal', 'dinEvery', 'kuranPos', 'hadisPos', 'haberSel', 'sporSel', 'apps', 'vhIds'];
+    const paket = {}; AYAR.forEach((k) => { const v = store.get(k, null); if (v != null) paket[k] = v; });
+    const b64u = (b) => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    const kp = await crypto.subtle.generateKey({ name: 'ECDH', namedCurve: 'P-256' }, true, ['deriveKey']);
+    const pagePub = await crypto.subtle.importKey('raw', fromB64u(d.pk), { name: 'ECDH', namedCurve: 'P-256' }, false, []);
+    const aes = await crypto.subtle.deriveKey({ name: 'ECDH', public: pagePub }, kp.privateKey, { name: 'AES-GCM', length: 256 }, false, ['encrypt']);
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    let json = JSON.stringify(paket); if (json.length > 2400) { delete paket.vhIds; delete paket.apps; json = JSON.stringify(paket); }
+    const ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, aes, new TextEncoder().encode(json));
+    const myPub = await crypto.subtle.exportKey('raw', kp.publicKey);
+    await fetch(RELAY + d.topic, { method: 'POST', body: 'w:' + d.sid + ':' + b64u(myPub) + ':' + b64u(iv) + ':' + b64u(ct) });
+    toast('Web portalı açılıyor…'); return true;
+  }
+  if (d.t === 'wolf-unlock' && d.topic && d.sid && d.n) {
+    const p = pcs().find((x) => x.topic === d.topic);
+    if (!p) { toast('Bu bilgisayar eşleşmemiş. Önce bilgisayarda "Telefonla eşleştir".'); return true; }
+    await fetch(RELAY + d.topic, { method: 'POST', body: 'u:' + d.sid + ':' + await hmacHex(p.k, d.sid + ':' + d.n) });
+    toast(p.ad + ' açılıyor…'); return true;
+  }
+  return false;
+}
+let scanStream = null, scanRaf = 0;
+function stopScan() { cancelAnimationFrame(scanRaf); if (scanStream) scanStream.getTracks().forEach((t) => t.stop()); scanStream = null; $('#scanner').hidden = true; }
+async function startScan() {
+  if (!window.jsQR) { toast('Okuyucu yüklenemedi'); return; }
+  try { scanStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' }, audio: false }); }
+  catch (e) { toast('Kamera izni gerekli. Telefon ayarlarından Wolf Portal\'a kamera izni ver.'); return; }
+  $('#settings').hidden = true; $('#scanner').hidden = false;
+  const v = $('#scanVideo'); v.srcObject = scanStream; await v.play().catch(() => {});
+  const c = document.createElement('canvas'), ctx = c.getContext('2d', { willReadFrequently: true });
+  let busy = false;
+  const tick = async () => {
+    if (!scanStream) return;
+    if (v.readyState >= 2 && !busy) {
+      const w = Math.min(640, v.videoWidth), h = Math.round(v.videoHeight * w / v.videoWidth); c.width = w; c.height = h;
+      ctx.drawImage(v, 0, 0, w, h);
+      const code = window.jsQR(ctx.getImageData(0, 0, w, h).data, w, h, { inversionAttempts: 'dontInvert' });
+      if (code && code.data) { busy = true; try { if (await handleCode(code.data)) { stopScan(); return; } } catch (e) { toast('Gönderilemedi, interneti kontrol et'); } busy = false; }
+    }
+    scanRaf = requestAnimationFrame(tick);
+  };
+  tick();
+}
+if (/[?&]test=1/.test(location.search)) window.__wolfHandleCode = handleCode;
+$('#pcScan').onclick = startScan; $('#scanClose').onclick = stopScan;
+renderPcs();
+
+
+/* ================= TÜRKİYE'DE BU SAAT + GÜN ÖZETİ ================= */
+const OZET_KAYNAK = [
+  GT('NATION'), 'https://news.google.com/rss?hl=tr&gl=TR&ceid=TR:tr', GN('when:1h Türkiye'),
+  'https://www.aa.com.tr/tr/rss/default?cat=guncel', 'https://feeds.bbci.co.uk/turkce/rss.xml',
+  'https://www.trthaber.com/manset_articles.rss', 'https://www.ntv.com.tr/gundem.rss',
+  'https://www.cnnturk.com/feed/rss/all/news', 'https://www.haberturk.com/rss', 'https://www.hurriyet.com.tr/rss/gundem'
+];
+const DUR = new Set('ve ile için bir bu da de ki mi mu mı en çok daha olan oldu olarak gibi sonra ne var yok son dakika ilk yeni göre kadar karşı üzere ise ama her şu o diye etti eden edildi açıklama açıkladı'.split(' '));
+const kok = (w) => w.slice(0, 6);
+function kelimeler(t) { return new Set(t.toLocaleLowerCase('tr').replace(/[^a-zçğıöşü0-9 ]/g, ' ').split(/\s+/).filter((w) => w.length > 2 && !DUR.has(w)).map(kok)); }
+function kumele(items) {
+  const k = [];
+  for (const it of items) {
+    const w = kelimeler(it.title); if (w.size < 2) continue;
+    let best = null, bs = 0;
+    for (const c of k) { let ort = 0; for (const x of w) if (c.w.has(x)) ort++; const sk = ort / Math.min(w.size, c.w.size); if (ort >= 2 && sk > bs) { bs = sk; best = c; } }
+    if (best && bs >= 0.45) { best.items.push(it); best.src.add(it.src || it.host); for (const x of w) best.w.add(x); if (it.date > best.son) best.son = it.date; }
+    else k.push({ w, items: [it], src: new Set([it.src || it.host]), son: it.date, ilk: it });
+  }
+  return k.map((c) => ({ t: c.ilk.title, link: c.ilk.link, src: c.ilk.src, n: c.src.size, son: c.son })).sort((a, b) => b.n - a.n || b.son - a.son);
+}
+async function saatOzet() {
+  const now = Date.now(), all = [];
+  await Promise.all(OZET_KAYNAK.map(async (u) => {
+    try { const host = new URL(u).hostname.replace(/^www\.|^feeds\./, ''); parseRSS(await getText(u, 8)).forEach((x) => { x.host = host; all.push(x); }); } catch (e) { /* kaynak geç */ }
+  }));
+  const seen = new Set(), uniq = all.filter((x) => { const k = x.title.toLocaleLowerCase('tr'); if (seen.has(k)) return false; seen.add(k); return true; });
+  let pencere = 60, son = uniq.filter((x) => now - x.date < pencere * 60000);
+  if (son.length < 12) { pencere = 180; son = uniq.filter((x) => now - x.date < pencere * 60000); }
+  const top = kumele(son).slice(0, 5);
+  const saat = new Date(); $('#saatBaslik').textContent = "Türkiye'de bu saat · " + pad(saat.getHours()) + ':' + pad(saat.getMinutes());
+  $('#saatList').innerHTML = top.length ? top.map((c) => '<li><a data-open data-title="' + esc(c.src) + '" href="' + esc(c.link) + '">' + esc(c.t) + '</a><div class="s"><span class="n">' + c.n + '</span>kaynak · ' + esc(ago(new Date(c.son))) + (c.src ? ' · ' + esc(c.src) : '') + '</div></li>').join('') : '<li class="empty">Haberler yüklenemedi.</li>';
+  if (top.length) gunEkle(top.slice(0, 3));
+}
+const gunAnahtar = (d) => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+function gunEkle(top) {
+  const g = store.get('gunOzet', {}), d = new Date(), gun = gunAnahtar(d), sa = pad(d.getHours()) + ':00';
+  g[gun] = g[gun] || {};
+  const onceki = new Set(Object.values(g[gun]).flat().map((x) => x.t));
+  const yeni = top.filter((x) => !onceki.has(x.t)).map((x) => ({ t: x.t, link: x.link, n: x.n }));
+  if (yeni.length || !g[gun][sa]) g[gun][sa] = (g[gun][sa] || []).concat(yeni).slice(0, 4);
+  const gunler = Object.keys(g).sort().slice(-7); const g2 = {}; gunler.forEach((k) => { g2[k] = g[k]; });
+  store.set('gunOzet', g2); gunCiz();
+}
+function gunCiz() {
+  const g = store.get('gunOzet', {}), bugun = g[gunAnahtar(new Date())] || {};
+  const saatler = Object.keys(bugun).sort().reverse().filter((h) => bugun[h].length);
+  const say = saatler.reduce((a, h) => a + bugun[h].length, 0);
+  $('#gunSay').textContent = say ? say + ' başlık, ' + saatler.length + ' saat' : 'henüz boş';
+  $('#gunList').innerHTML = saatler.length ? saatler.map((h) => '<h3>' + h + '</h3><ul>' + bugun[h].map((x) => '<li><a data-open href="' + esc(x.link) + '">' + esc(x.t) + '</a> <span class="note">(' + x.n + ' kaynak)</span></li>').join('') + '</ul>').join('') : '<p class="note">Gün içinde saat saat dolacak.</p>';
+}
+$('#saatYenile').onclick = () => { for (const u of OZET_KAYNAK) { try { ST.removeItem('c:' + u); } catch (e) { /* geç */ } } saatOzet(); };
+
+/* ================= VİDEO HABER (haber kanallarının son videoları) ================= */
+const HABER_KANAL = ['@trthaber', '@ntv', '@haberturktv', '@cnnturk', '@aHaber', '@HalkTV', '@SozcuTelevizyonu'];
+async function videoHaber() {
+  const box = $('#vhList'), ids = store.get('vhIds', {}), now = Date.now(), all = [];
+  await Promise.all(HABER_KANAL.map(async (h) => {
+    try {
+      if (!ids[h]) { const c = await ytResolve(h); ids[h] = c; store.set('vhIds', ids); }
+      const c = ids[h];
+      const x = new DOMParser().parseFromString(await getText('https://www.youtube.com/feeds/videos.xml?channel_id=' + c.id, 15), 'text/xml');
+      for (const e of x.getElementsByTagName('entry')) {
+        const g = (t) => (e.getElementsByTagName(t)[0] || {});
+        const pub = new Date(g('published').textContent); if (now - pub > 864e5) continue;
+        const href = g('link').getAttribute ? g('link').getAttribute('href') : '';
+        all.push({ vid: g('yt:videoId').textContent, t: g('title').textContent, kanal: c.ad, pub, kisa: /\/shorts\//.test(href) });
+      }
+    } catch (e) { /* kanal geç */ }
+  }));
+  all.sort((a, b) => b.pub - a.pub);
+  box.innerHTML = all.length ? all.slice(0, 24).map((v) => '<a data-open data-title="YouTube" href="https://www.youtube.com/' + (v.kisa ? 'shorts/' : 'watch?v=') + esc(v.vid) + '"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + esc(v.vid) + '/mqdefault.jpg"><div class="t">' + (v.kisa ? '<span class="k">Kısa</span>' : '') + esc(v.t) + '</div><div class="s">' + esc(v.kanal) + ' · ' + esc(ago(v.pub)) + '</div></a>').join('') : '<p class="note">Video haber yüklenemedi.</p>';
+}
+gunCiz();
+
+
+/* ================= WEB SÜRÜMÜ: KAREKOD KAPISI ================= */
+if (WEB) {
+  $('#pcScan').parentElement.hidden = true; $('#webExit').hidden = false;
+  const IDLE = 10 * 60000;
+  const cikis = () => { try { sessionStorage.clear(); } catch (e) { /* geç */ } location.reload(); };
+  $('#webExit').onclick = cikis;
+  let son = Date.now();
+  ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach((ev) => window.addEventListener(ev, () => { son = Date.now(); }, { passive: true }));
+  const ok = store.get('webOk', 0);
+  if (ok && Date.now() - ok < IDLE) {
+    setInterval(() => { if (Date.now() - son > IDLE) cikis(); else store.set('webOk', Date.now()); }, 30000);
+  } else {
+    const gate = $('#webGate'); gate.hidden = false; document.body.style.overflow = 'hidden';
+    const b64u = (b) => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    let poll = null, cd = null;
+    const yeniKod = async () => {
+      clearInterval(poll); clearInterval(cd);
+      const kp = await crypto.subtle.generateKey({ name: 'ECDH', namedCurve: 'P-256' }, false, ['deriveKey']);
+      const pub = b64u(await crypto.subtle.exportKey('raw', kp.publicKey));
+      const topic = 'wolfweb-' + b64u(crypto.getRandomValues(new Uint8Array(12))).replace(/[-_]/g, 'x');
+      const sid = b64u(crypto.getRandomValues(new Uint8Array(8))).replace(/[-_]/g, 'x');
+      const q = qrcode(0, 'M'); q.addData(JSON.stringify({ t: 'wolf-web', topic, sid, pk: pub })); q.make();
+      $('#wgQr').innerHTML = q.createSvgTag({ cellSize: 6, margin: 1, scalable: true });
+      const since = Math.floor(Date.now() / 1000) - 5; let kalan = 120;
+      cd = setInterval(() => { kalan--; $('#wgCount').textContent = kalan > 0 ? 'Kod ' + kalan + ' sn geçerli' : 'Yenileniyor…'; if (kalan <= 0) yeniKod(); }, 1000);
+      poll = setInterval(async () => {
+        try {
+          const lines = (await (await fetch(RELAY + topic + '/json?poll=1&since=' + since)).text()).split('\n').filter(Boolean);
+          for (const l of lines) {
+            const m = JSON.parse(l); if (m.event !== 'message') continue;
+            const p = String(m.message).split(':'); if (p[0] !== 'w' || p[1] !== sid) continue;
+            const phonePub = await crypto.subtle.importKey('raw', fromB64u(p[2]), { name: 'ECDH', namedCurve: 'P-256' }, false, []);
+            const aes = await crypto.subtle.deriveKey({ name: 'ECDH', public: phonePub }, kp.privateKey, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+            const json = new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromB64u(p[3]) }, aes, fromB64u(p[4])));
+            const paket = JSON.parse(json);
+            clearInterval(poll); clearInterval(cd);
+            Object.entries(paket).forEach(([k, v]) => store.set(k, v));
+            store.set('webOk', Date.now()); location.reload(); return;
+          }
+        } catch (e) { /* bir sonraki turda tekrar dener */ }
+      }, 2000);
+    };
+    $('#wgNew').onclick = yeniKod; yeniKod();
+  }
+}
+
+/* ================= BAŞLAT ================= */
+function greet() { const h = new Date().getHours(); $('#hello').textContent = (h < 5 ? 'İyi geceler' : h < 12 ? 'Günaydın' : h < 18 ? 'İyi günler' : 'İyi akşamlar') + ' Adem'; }
+async function loadHome() {
+  saatOzet(); videoHaber();
+  loadWeather(); loadModels(); loadPrayer(); loadMarket(); loadQuakes();
+  loadFeed(HABER[0][1], $('#mansetMini'), 5); loadFeed(SPOR[0][1], $('#gsMini'), 4);
+}
+greet();
+$('#today').textContent = new Date().toLocaleDateString('tr-TR', { weekday: 'long', day: 'numeric', month: 'long' });
+quick('#sporLinks', SPOR_LINK); quick('#sehirLinks', SEHIR_LINK);
+chips('#haberChips', HABER, '#haberList', 'haberSel');
+chips('#sporChips', SPOR, '#sporList', 'sporSel');
+renderApps(); initSettings();
+$('#yakinOnly').addEventListener('change', renderQuakes);
+loadHome();
+go(store.get('tab', 'ana'));
+setInterval(() => { greet(); renderPrayer(); }, 30000);
+setInterval(() => { loadMarket(); }, 120000);
+setInterval(() => { saatOzet(); }, 10 * 60000);
+setInterval(() => { videoHaber(); }, 30 * 60000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { renderPrayer(); loadMarket(); loadQuakes(); } });
+// Aşağı çekince yenile
+let y0 = null;
+window.addEventListener('touchstart', (e) => { y0 = window.scrollY === 0 ? e.touches[0].clientY : null; }, { passive: true });
+window.addEventListener('touchend', (e) => { if (y0 != null && e.changedTouches[0].clientY - y0 > 110) { toast('Yenileniyor…'); for (const k of Object.keys(ST)) if (k.startsWith('c:')) ST.removeItem(k); loadHome(); const a = document.querySelector('#haberChips .on'), b = document.querySelector('#sporChips .on'); if (a) a.click(); if (b) b.click(); } y0 = null; }, { passive: true });
+}
