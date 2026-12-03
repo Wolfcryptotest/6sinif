@@ -46,7 +46,7 @@
       <div id="gunList"></div>
       <p class="note">Uygulama açık kaldıkça (bilgisayarda arka planda da) her saatin öne çıkan haberleri buraya eklenir; 7 gün saklanır.</p>
     </details>
-    <div class="card"><h2>Piyasalar</h2><div class="ticker" id="piyasa"><div class="skeleton"></div></div><p class="note">Gram altın, PAXG ve dolar kurundan yaklaşık hesaplanır.</p></div>
+    <div class="card"><div class="card-head"><h2>Piyasalar</h2><span><button class="link" data-app="binance">Binance ›</button> <button class="link" data-app="tradingview">TradingView ›</button></span></div><div class="ticker" id="piyasa"><div class="skeleton"></div></div><p class="note">Gram altın, PAXG ve dolar kurundan yaklaşık hesaplanır.</p></div>
     <div class="card gs"><div class="card-head"><h2>Galatasaray</h2><button class="link" data-go="spor">Tümü</button></div><div id="gsSiradaki"></div><ul class="news" id="gsMini"></ul></div>
     <div class="card"><div class="card-head"><h2>Son deprem</h2><button class="link" data-go="sehir">Liste</button></div><div id="depremMini"></div></div>
   </section>
@@ -88,22 +88,25 @@
     </div>
   </section>
   <section class="view" id="v-sosyal">
-    <div class="card yt">
+    <div class="seg" id="sosyalSeg"><button data-so="uyg" class="on">Uygulamalar</button><button data-so="yt">▶ YouTube</button></div>
+    <div class="so" data-so="uyg">
+      <p class="lead">Dokun, uygulamanın içinde açılsın. Bir kere giriş yapman yeterli, oturum açık kalır.</p>
+      <div id="apps"></div>
+      <details class="card add">
+        <summary>Kendi bağlantını ekle</summary>
+        <form id="addApp">
+          <label>Ad<input name="ad" required maxlength="20" placeholder="Örn. Sahibinden"></label>
+          <label>Adres<input name="url" required type="url" placeholder="https://..."></label>
+          <button class="btn">Ekle</button>
+        </form>
+      </details>
+    </div>
+    <div class="so card yt" data-so="yt" hidden>
       <div class="card-head"><h2>YouTube · kanallarım</h2><span><button class="link" id="ytDuzenle">Kanallar</button><button class="link" id="ytSubs">YouTube ›</button></span></div>
       <div class="chips" id="ytSort"><button data-s="hiz" class="on">Hızla yükselen</button><button data-s="yeni">En yeni</button><button data-s="cok">En çok izlenen</button></div>
       <ul class="vids" id="ytList"></ul>
       <p class="note" id="ytNote"></p>
     </div>
-    <p class="lead">Dokun, uygulamanın içinde açılsın. Bir kere giriş yapman yeterli, oturum açık kalır.</p>
-    <div class="apps" id="apps"></div>
-    <details class="card add">
-      <summary>Kendi bağlantını ekle</summary>
-      <form id="addApp">
-        <label>Ad<input name="ad" required maxlength="20" placeholder="Örn. Sahibinden"></label>
-        <label>Adres<input name="url" required type="url" placeholder="https://..."></label>
-        <button class="btn">Ekle</button>
-      </form>
-    </details>
   </section>
 
   <!-- NAMAZ -->

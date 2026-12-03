@@ -508,11 +508,31 @@ function apps() {
   return l || APPS_DEFAULT.map((a) => ({ ad: a[0], url: a[1], renk: a[2], kisa: a[3] }));
 }
 let editMode = false;
+// Uygulamalar adrese göre gruplanır (kayıtlı eski listeler de doğru gruba düşer)
+const APP_GRUP = [
+  ['Mesajlaşma ve e-posta', /whatsapp|bip\.com|telegram|mail\.google|outlook|signal/],
+  ['Sosyal medya', /instagram|facebook|(^|\.)x\.com|twitter|tiktok|linkedin|nsosyal|threads|reddit/],
+  ['Video ve müzik', /youtube|trtdinle|spotify|netflix|twitch|tabii/],
+  ['Piyasa ve kripto', /binance|tradingview|btcturk|paribu|investing|coinmarketcap|coingecko|okx|bybit/],
+  ['Diğer', /./]
+];
+const appGrup = (u) => { let h = ''; try { h = new URL(u).hostname; } catch (e) { h = u; } return APP_GRUP.findIndex((g) => g[1].test(h)); };
 function renderApps() {
-  const list = apps();
-  $('#apps').innerHTML = list.map((a, i) => '<button class="app" data-i="' + i + '"><span class="ic" style="background:' + esc(a.renk) + '">' + esc(a.kisa) + '</span>' + esc(a.ad) + (editMode ? '<span class="x" data-del="' + i + '">×</span>' : '') + '</button>').join('') +
-    '<button class="app" id="editApps"><span class="ic" style="background:#8a847d">' + (editMode ? '✓' : '✎') + '</span>' + (editMode ? 'Bitti' : 'Düzenle') + '</button>';
+  const list = apps(), gruplar = APP_GRUP.map(() => []);
+  list.forEach((a, i) => gruplar[appGrup(a.url)].push('<button class="app" data-i="' + i + '"><span class="ic" style="background:' + esc(a.renk) + '">' + esc(a.kisa) + '</span>' + esc(a.ad) + (editMode ? '<span class="x" data-del="' + i + '">×</span>' : '') + '</button>'));
+  gruplar[gruplar.length - 1].push('<button class="app" id="editApps"><span class="ic" style="background:#8a847d">' + (editMode ? '✓' : '✎') + '</span>' + (editMode ? 'Bitti' : 'Düzenle') + '</button>');
+  $('#apps').innerHTML = gruplar.map((g, k) => g.length ? '<h3 class="app-grup">' + APP_GRUP[k][0] + '</h3><div class="apps">' + g.join('') + '</div>' : '').join('');
 }
+// Ana sayfadaki kısayollar (ör. Piyasalar → Binance)
+document.addEventListener('click', (e) => { const b = e.target.closest('[data-app]'); if (!b) return; const a = apps().find((x) => x.ad.toLowerCase().replace(/\s/g, '') === b.dataset.app) || APPS_DEFAULT.map((x) => ({ ad: x[0], url: x[1] })).find((x) => x.ad.toLowerCase().replace(/\s/g, '') === b.dataset.app); if (a) openUrl(a.url, a.ad, false, true); });
+// Sosyal alt sekmeleri: Uygulamalar / YouTube
+function sosyalAlt(a) {
+  store.set('sosyalAlt', a);
+  $('#sosyalSeg').querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.so === a));
+  document.querySelectorAll('#v-sosyal .so').forEach((d) => { d.hidden = d.dataset.so !== a; });
+}
+$('#sosyalSeg').addEventListener('click', (e) => { const b = e.target.closest('button[data-so]'); if (b) sosyalAlt(b.dataset.so); });
+sosyalAlt(store.get('sosyalAlt', 'uyg'));
 $('#apps').addEventListener('click', (e) => {
   if (e.target.closest('#editApps')) { editMode = !editMode; renderApps(); return; }
   const del = e.target.closest('[data-del]');
