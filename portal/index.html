@@ -10,7 +10,7 @@
 <body>
 <header class="top">
   <div>
-    <div class="hello" id="hello">Merhaba Adem</div>
+    <div class="hello" id="hello">Wolf Portal</div>
     <div class="date" id="today"></div>
   </div>
   <button class="next-ezan" id="nextEzan" data-go="sehir" aria-label="Sıradaki ezan">—</button>
@@ -79,18 +79,27 @@
   </section>
 
   <!-- SOSYAL -->
-  <section class="view" id="v-sosyal">
-    <div class="card dinle">
+  <section class="view" id="v-dinle">
+    <div class="seg" id="dinleSeg"><button data-alt="muzik" class="on">🎵 Müzik</button><button data-alt="radyo">📻 Radyo</button><button data-alt="kitap">📖 Sesli kitap</button></div>
+    <div class="card dinle" data-alt="muzik">
+      <div class="card-head"><h2>Müzik</h2><button class="link" id="mTrt">TRT Dinle müzik ›</button></div>
+      <div class="chips" id="mFilters"></div>
+      <ul class="stations" id="mList"><li class="note">Bir tür seç.</li></ul>
+      <p class="note">Reklamsız ve ücretsiz müzik yayınları (türlerine göre radyo istasyonları). Albüm ve şarkı dinlemek için TRT Dinle ya da YouTube.</p>
+    </div>
+    <div class="card dinle" data-alt="radyo">
       <div class="card-head"><h2>Radyo</h2><button class="link" id="trtAc">TRT Dinle ›</button></div>
       <div class="chips" id="rFilters"></div>
       <input class="arama" id="rSearch" type="search" placeholder="İstasyon ara (ör. Power, Kral, TRT FM)">
       <ul class="stations" id="rList"><li class="note">Yükleniyor…</li></ul>
     </div>
-    <div class="card dinle">
+    <div class="card dinle" data-alt="kitap">
       <div class="card-head"><h2>Sesli kitap</h2><button class="link" id="kTrt">TRT sesli kitaplar ›</button></div>
       <input class="arama" id="kSearch" type="search" placeholder="Kitap ya da yazar ara (LibriVox, ücretsiz)">
       <div id="kBody"><ul class="stations"><li class="note">Türkçe sesli kitapların çoğu TRT Dinle'de (Küçük Prens, 100 Temel Eser). LibriVox'ta ücretsiz klasikler var.</li></ul></div>
     </div>
+  </section>
+  <section class="view" id="v-sosyal">
     <div class="card yt">
       <div class="card-head"><h2>YouTube · kanallarım</h2><button class="link" id="ytSubs">Abonelik akışı</button></div>
       <div class="chips" id="ytSort"><button data-s="hiz" class="on">Hızla yükselen</button><button data-s="yeni">En yeni</button><button data-s="cok">En çok izlenen</button></div>
@@ -124,6 +133,7 @@
   <button data-go="haber"><svg viewBox="0 0 24 24"><path d="M4 4h13v16H6a2 2 0 0 1-2-2zm13 4h3v10a2 2 0 0 1-2 2h-1M7 8h7M7 12h7M7 16h4"/></svg>Haberler</button>
   <button data-go="spor"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m12 7 4 3-1.5 5h-5L8 10z"/></svg>Spor</button>
   <button data-go="sosyal"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>Sosyal</button>
+  <button data-go="dinle"><svg viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></svg>Dinle</button>
   <button data-go="sehir"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Gaziantep</button>
 </nav>
 

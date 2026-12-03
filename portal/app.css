@@ -107,7 +107,7 @@ input,select{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:
 .switch-sm{font-size:12.5px;color:var(--mute);display:flex;gap:6px;align-items:center}
 .switch-sm input{width:18px;height:18px}
 
-.tabs{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-template-columns:repeat(5,1fr);background:var(--card);border-top:1px solid var(--line);padding-bottom:var(--safe-b)}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-template-columns:repeat(6,1fr);background:var(--card);border-top:1px solid var(--line);padding-bottom:var(--safe-b)}
 .tabs button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;padding:8px 0 7px;color:var(--mute);min-height:56px}
 .tabs svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
 .tabs button.on{color:var(--red)}
@@ -250,3 +250,22 @@ input,select{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:
 
 #yaverKey{width:100%;box-sizing:border-box;margin:6px 0 0}
 .yaver-tus{display:flex;gap:8px}.yaver-tus .btn{flex:1;margin-top:8px}
+
+/* Üst şerit: tek satır, sade */
+.top>div:first-child{flex:1;min-width:0}
+.hello{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:opacity .4s}
+.date{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hello.karsila{font-size:19px}
+.top .next-ezan{white-space:nowrap}
+@media (max-width:420px){.hello{font-size:17px}.yaver-btn{padding:7px 10px}.top{gap:6px}}
+/* Dinle sekmesi */
+.seg{display:flex;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;margin:0 0 12px;position:sticky;top:calc(58px + var(--safe-t));z-index:3}
+.seg button{flex:1;border:0;background:none;color:var(--mute);font:inherit;font-weight:600;font-size:14px;padding:9px 4px;border-radius:10px}
+.seg button.on{background:var(--wine);color:#fff}
+#v-dinle .card[data-alt]{display:none}
+#v-dinle .card[data-alt].on{display:block}
+/* Okuma modu özeti */
+.ok-ozet{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--wine);border-radius:12px;padding:10px 14px;margin:6px 0 16px;font-size:.92em}
+.ok-ozet b{display:block;margin-bottom:4px;font-size:.85em;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.ok-ozet ul{margin:0;padding-left:18px}.ok-ozet li{margin:3px 0}
+.icon-btn[hidden]{display:none}

@@ -6,10 +6,12 @@ const GN = (q) => 'https://news.google.com/rss/search?q=' + encodeURIComponent(q
 const GT = (t) => 'https://news.google.com/rss/headlines/section/topic/' + t + '?hl=tr&gl=TR&ceid=TR:tr';
 const HABER = [
   ['Manşet', 'https://news.google.com/rss?hl=tr&gl=TR&ceid=TR:tr'],
+  ['Türkiye', GT('NATION')],
+  ['Gaziantep', GN('Gaziantep when:3d')],
   ['Gündem', GN('Türkiye gündem son dakika')],
   ['Siyaset', GN('siyaset OR TBMM OR meclis OR "parti genel başkanı" when:2d')],
-  ['Türkiye', GT('NATION')], ['Dünya', GT('WORLD')], ['Ekonomi', GT('BUSINESS')],
-  ['Teknoloji', GT('TECHNOLOGY')], ['Gaziantep', GN('Gaziantep')],
+  ['Dünya', GT('WORLD')], ['Ekonomi', GT('BUSINESS')],
+  ['Teknoloji', GT('TECHNOLOGY')],
   ['Kripto', GN('kripto para bitcoin')],
   ['BBC Türkçe', 'https://feeds.bbci.co.uk/turkce/rss.xml'],
   ['AA', 'https://www.aa.com.tr/tr/rss/default?cat=guncel']
@@ -189,6 +191,25 @@ async function sayfaMetni(r) { // windows-1254 / iso-8859-9 sitelerde Türkçe k
   if (!cs) { const bas = new TextDecoder('latin1').decode(buf.slice(0, 4000)); cs = (bas.match(/<meta[^>]+charset=["']?([\w-]+)/i) || [])[1]; }
   try { return new TextDecoder((cs || 'utf-8').toLowerCase()).decode(buf); } catch (e) { return new TextDecoder().decode(buf); }
 }
+function yerelOzet(par) { // anahtar yokken: en çok tekrar eden kelimeleri taşıyan 4 cümle (sırası korunur)
+  const cumle = par.join(' ').split(/(?<=[.!?])\s+/).filter((c) => c.length > 40 && c.length < 400);
+  const kel = {}; const durak = /^(ve|ile|bir|bu|da|de|için|olan|olarak|gibi|daha|çok|en|ki|mi|ne|ise|ama|şu|o|her|kadar|sonra|önce|dedi|ifade|etti|eden)$/;
+  cumle.forEach((c) => c.toLocaleLowerCase('tr').match(/[a-zçğıöşü]{4,}/g)?.forEach((w) => { if (!durak.test(w)) kel[w] = (kel[w] || 0) + 1; }));
+  const puan = cumle.map((c, i) => ({ c, i, p: (c.toLocaleLowerCase('tr').match(/[a-zçğıöşü]{4,}/g) || []).reduce((t, w) => t + (kel[w] || 0), 0) / Math.sqrt(c.length) + (i < 2 ? 2 : 0) }));
+  return puan.sort((a, b) => b.p - a.p).slice(0, 4).sort((a, b) => a.i - b.i).map((x) => x.c);
+}
+async function haberOzet(m) {
+  const kutu = $('#okOzet'); if (!kutu) return;
+  const yaz = (maddeler, kim) => { if (!$('#okOzet')) return; kutu.innerHTML = '<b>Kısa özet' + (kim ? ' · ' + kim : '') + '</b><ul>' + maddeler.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>'; };
+  if (store.get('yaverKey', '')) {
+    try {
+      const r = await _yaverSor('Başlık: ' + m.baslik + '\n\nMetin:\n' + m.par.join('\n').slice(0, 12000), { aramasiz: true, sistem: 'Türkçe haber özetleyicisin. Verilen haberi 3-5 kısa maddeyle özetle: kim, ne dedi/ne oldu, hangi konulara değindi, önemli rakam ve kararlar. Her madde tek cümle, en fazla 20 kelime. Yorum katma, metinde olmayanı ekleme. Sadece maddeleri yaz, her satır "- " ile başlasın.' });
+      const md = r.t.split('\n').map((x) => x.replace(/^[\s•*\-–]+/, '').trim()).filter((x) => x.length > 3);
+      if (md.length) { yaz(md.slice(0, 6), 'Yaver'); return; }
+    } catch (e) { /* yerel özete düş */ }
+  }
+  const y = yerelOzet(m.par); if (y.length) yaz(y, 'otomatik'); else kutu.remove();
+}
 let okAdres = '';
 async function okuyucu(link, kaynak) {
   const box = $('#okuyucu'), ic = $('#okIcerik');
@@ -202,7 +223,9 @@ async function okuyucu(link, kaynak) {
     const m = makaleCikar(html, adres), uzun = m.par.join(' ').length;
     if (uzun < 200) throw new Error('metin yok');
     ic.innerHTML = '<h1>' + esc(m.baslik) + '</h1>' + (m.resim ? '<img alt="" src="' + esc(m.resim) + '">' : '') + (m.ozet && !m.par[0].startsWith(m.ozet.slice(0, 40)) ? '<p class="ozet">' + esc(m.ozet) + '</p>' : '') +
+      (uzun > 1400 ? '<div class="ok-ozet" id="okOzet"><b>Kısa özet</b><span class="note">Hazırlanıyor…</span></div>' : '') +
       m.par.map((p) => p.startsWith('## ') ? '<h3>' + esc(p.slice(3)) + '</h3>' : '<p>' + esc(p) + '</p>').join('') + '<p class="not">Okuma modu · reklamlar ve çerez uyarıları gizlendi. Fotoğraf ve video için "Sitede aç".</p>';
+    if (uzun > 1400) haberOzet(m);
   } catch (e) {
     okKapat(true); openUrl(okAdres, kaynak); // okunamadıysa siteyi temizleyiciyle aç
   }
@@ -837,7 +860,7 @@ if (WEB) {
 
 /* ================= RADYO VE SESLİ KİTAP (telefon, web, masaüstü portalı) ================= */
 const RB = 'https://all.api.radio-browser.info/json/stations/search?hidebroken=true&order=clickcount&reverse=true&limit=60&countrycode=TR';
-const RFILT = [['pop', 'Popüler', ''], ['fav', 'Favoriler', null], ['trt', 'TRT', '&name=TRT'], ['gaziantep', 'Gaziantep', '&state=Gaziantep'], ['turku', 'Türkü', '&tag=turku'], ['arabesk', 'Arabesk', '&tag=arabesk'], ['dini', 'Dini', '&tag=religious'], ['haber', 'Haber', '&tag=news']];
+const RFILT = [['pop', 'Popüler', ''], ['fav', 'Favoriler', null], ['trt', 'TRT', '&name=TRT'], ['haber', 'Haber', '&tag=news'], ['spor', 'Spor', '&tag=sports'], ['dini', 'Dini', '&tag=religious'], ['gaziantep', 'Gaziantep', '&state=Gaziantep']];
 const RADIO = { list: [], filter: store.get('rFilt', 'pop'), cur: null };
 const rFavs = () => store.get('radioFav', []);
 function rFilters() { $('#rFilters').innerHTML = RFILT.map((f) => '<button data-f="' + f[0] + '"' + (RADIO.filter === f[0] ? ' class="on"' : '') + '>' + f[1] + '</button>').join(''); }
@@ -912,8 +935,34 @@ let kT = null;
 $('#kSearch').addEventListener('input', () => { clearTimeout(kT); const q = $('#kSearch').value.trim(); kT = setTimeout(() => loadBooks(q.length >= 3 ? q : ''), 600); });
 audio.addEventListener('loadedmetadata', () => { const c = RADIO.cur; if (c && c.kitap) { const p = store.get('kitapPos', {})[c.id]; if (p && p < audio.duration - 5) audio.currentTime = p; } });
 setInterval(() => { const c = RADIO.cur; if (c && c.kitap && !audio.paused) { const p = store.get('kitapPos', {}); p[c.id] = Math.floor(audio.currentTime); store.set('kitapPos', p); } }, 5000);
-let dinleYuklendi = false;
-document.addEventListener('click', (e) => { const b = e.target.closest('[data-go="sosyal"]'); if (b && !dinleYuklendi) { dinleYuklendi = true; loadRadio(); loadBooks(''); } });
+
+/* ---- Müzik: türe göre müzik yayınları ---- */
+const MFILT = [['pop', 'Türkçe Pop', '&tag=pop'], ['turku', 'Türkü', '&tag=turku'], ['arabesk', 'Arabesk', '&tag=arabesk'], ['tsm', 'Türk Sanat', '&tag=turkish%20classical'], ['rock', 'Rock', '&tag=rock'], ['slow', 'Slow', '&tag=slow'], ['klasik', 'Klasik', '&tag=classical&countrycode='], ['caz', 'Caz', '&tag=jazz&countrycode='], ['lofi', 'Rahatlama', '&tag=lounge&countrycode='], ['cocuk', 'Çocuk', '&tag=kids&countrycode=']];
+const MUZIK = { filter: store.get('mFilt', 'pop'), list: [] };
+async function loadMuzik() {
+  $('#mFilters').innerHTML = MFILT.map((f) => '<button data-f="' + f[0] + '"' + (MUZIK.filter === f[0] ? ' class="on"' : '') + '>' + f[1] + '</button>').join('');
+  const f = MFILT.find((x) => x[0] === MUZIK.filter) || MFILT[0];
+  $('#mList').innerHTML = '<li class="note">Yükleniyor…</li>';
+  try {
+    const url = RB.replace('countrycode=TR', '') + f[2] + (f[2].includes('countrycode=') ? '' : '&countrycode=TR');
+    const arr = JSON.parse(await getText(url.replace(/&&+/g, '&').replace(/&countrycode=(&|$)/, '$1'), 120)), seen = new Set();
+    MUZIK.list = arr.filter((x) => x.url_resolved && (!WEB || /^https:/.test(x.url_resolved)) && !seen.has(x.name.trim().toLowerCase()) && seen.add(x.name.trim().toLowerCase()))
+      .slice(0, 40).map((x) => ({ id: x.stationuuid, ad: x.name.trim(), url: x.url_resolved, logo: x.favicon, etiket: (x.tags || '').split(',').slice(0, 3).join(', '), sehir: x.country || '' }));
+    $('#mList').innerHTML = MUZIK.list.length ? MUZIK.list.map((x) => '<li data-id="' + esc(x.id) + '"' + (RADIO.cur && RADIO.cur.id === x.id ? ' class="on"' : '') + '><span class="logo2">' + esc(x.ad[0] || '?') + (/^https:/.test(x.logo || '') ? '<img loading="lazy" src="' + esc(x.logo) + '" alt="" onerror="this.remove()">' : '') + '</span><span class="t"><b>' + esc(x.ad) + '</b><small>' + esc([x.sehir, x.etiket].filter(Boolean).join(' · ')) + '</small></span></li>').join('') : '<li class="note">Bu türde yayın bulunamadı.</li>';
+  } catch (e) { $('#mList').innerHTML = '<li class="note">Liste yüklenemedi.</li>'; }
+}
+$('#mFilters').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { MUZIK.filter = b.dataset.f; store.set('mFilt', MUZIK.filter); loadMuzik(); } });
+$('#mList').addEventListener('click', (e) => { const li = e.target.closest('li[data-id]'); if (li) { oynat(MUZIK.list.find((s) => s.id === li.dataset.id)); $('#mList').querySelectorAll('li').forEach((x) => x.classList.toggle('on', x === li)); } });
+$('#mTrt').onclick = () => openUrl('https://www.trtdinle.com/muzik', 'TRT Dinle');
+const dinleYukle = { muzik: () => loadMuzik(), radyo: () => loadRadio(), kitap: () => loadBooks('') }, dinleHazir = {};
+function dinleAlt(a) {
+  store.set('dinleAlt', a);
+  $('#dinleSeg').querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.alt === a));
+  document.querySelectorAll('#v-dinle .card[data-alt]').forEach((c) => c.classList.toggle('on', c.dataset.alt === a));
+  if (!dinleHazir[a]) { dinleHazir[a] = 1; dinleYukle[a](); }
+}
+$('#dinleSeg').addEventListener('click', (e) => { const b = e.target.closest('button[data-alt]'); if (b) dinleAlt(b.dataset.alt); });
+document.addEventListener('click', (e) => { if (e.target.closest('[data-go="dinle"]')) dinleAlt(store.get('dinleAlt', 'muzik')); });
 
 
 /* ================= YAVER: Gemini (ücretsiz katman) ile sohbet eden kişisel asistan ================= */
@@ -960,8 +1009,8 @@ Aşağıdaki portal verileri şu anki gerçek verilerdir. Hava, namaz vakti, piy
 async function yaverSor(soru, opt = {}) {
   const key = store.get('yaverKey', '');
   if (!key) throw new Error('anahtar');
-  const contents = yaverGecmis.slice(-12).map((m) => ({ role: m.r, parts: [{ text: m.t }] })).concat([{ role: 'user', parts: [{ text: soru }] }]);
-  const govde = (arama) => JSON.stringify({ systemInstruction: { parts: [{ text: yaverBaglam() }] }, contents, ...(arama ? { tools: [{ google_search: {} }] } : {}) });
+  const contents = (opt.sistem ? [] : yaverGecmis.slice(-12).map((m) => ({ role: m.r, parts: [{ text: m.t }] }))).concat([{ role: 'user', parts: [{ text: soru }] }]);
+  const govde = (arama) => JSON.stringify({ systemInstruction: { parts: [{ text: opt.sistem || yaverBaglam() }] }, contents, ...(arama ? { tools: [{ google_search: {} }] } : {}) });
   let son = '';
   for (const model of YAVER_MODELLER) {
     for (const arama of [true, false]) { // önce Google aramalı dene; desteklenmiyorsa aramasız
@@ -1116,7 +1165,11 @@ setTimeout(guncellemeKontrol, 3000); setTimeout(() => { const el = $('#surumBilg
 document.addEventListener('visibilitychange', () => { if (!document.hidden) guncellemeKontrol(); });
 
 /* ================= BAŞLAT ================= */
-function greet() { const h = new Date().getHours(); $('#hello').textContent = (h < 5 ? 'İyi geceler' : h < 12 ? 'Günaydın' : h < 18 ? 'İyi günler' : 'İyi akşamlar') + ' Adem'; }
+function greet() { // karşılama yalnız açılışta birkaç saniye, sonra sade "Wolf Portal"
+  const el = $('#hello'), h = new Date().getHours();
+  el.textContent = (h < 5 ? 'İyi geceler' : h < 12 ? 'Günaydın' : h < 18 ? 'İyi günler' : 'İyi akşamlar') + ' Adem'; el.classList.add('karsila');
+  setTimeout(() => { el.style.opacity = 0; setTimeout(() => { el.textContent = 'Wolf Portal'; el.classList.remove('karsila'); el.style.opacity = 1; }, 400); }, 3500);
+}
 async function loadHome() {
   saatOzet(); videoHaber();
   loadWeather(); loadPrayer(); loadMarket(); loadQuakes();
@@ -1132,8 +1185,8 @@ if (WEB) $('#v-sosyal .lead').textContent = 'Web sürümünde WhatsApp, Instagra
 $('#yakinOnly').addEventListener('change', renderQuakes);
 loadHome();
 go(store.get('tab', 'ana'));
-if (store.get('tab', 'ana') === 'sosyal') { dinleYuklendi = true; loadRadio(); loadBooks(''); }
-setInterval(() => { greet(); renderPrayer(); }, 30000);
+if (store.get('tab', 'ana') === 'dinle') dinleAlt(store.get('dinleAlt', 'muzik'));
+setInterval(() => { renderPrayer(); }, 30000);
 setInterval(() => { loadMarket(); }, 120000);
 setInterval(() => { saatOzet(); }, 10 * 60000);
 setInterval(() => { videoHaber(); }, 30 * 60000);
