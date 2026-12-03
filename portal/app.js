@@ -120,6 +120,8 @@ function openUrl(url, title, disari, uygulama) {
     const o = { url, title: title || '', toolbarType: 'navigation', showReloadButton: true, isPresentAfterPageLoad: false, enabledSafeBottomMargin: true, preventDeeplink: true };
     // WhatsApp/BiP/Telegram Web telefonda/tablette "uygulamayı indir" der: bilgisayar tarayıcısı gibi görün
     if (MASAUSTU_SITE.test(host)) o.headers = { 'User-Agent': MASAUSTU_UA };
+    // TRT Dinle: bilgisayar sürümünü aç, "uygulamada aç / indir" yönlendirmelerini engelle (oynatıcı uygulama içinde kalsın)
+    if (/(^|\.)trtdinle\.com$/.test(host)) { o.headers = { 'User-Agent': MASAUSTU_UA }; o.blockedHosts = ['*.adjust.com', '*.adj.st', 'app.adjust.com', 'apps.apple.com', 'itunes.apple.com', '*.app.link', 'play.google.com', '*.onelink.me']; uygulama = true; }
     // Reklam/çerez temizliği yalnız haber sitelerinde (sosyal medya sayfalarını bozmasın)
     if (!uygulama) Object.assign(o, { preShowScript: TEMIZLE_JS, preShowScriptInjectionTime: 'documentStart', blockedHosts: REKLAM_HOST });
     IAB.openWebView(o).catch(() => window.open(url, '_blank'));
@@ -900,8 +902,8 @@ function oynat(x) {
 $('#pToggle').onclick = () => { if (audio.paused) { audio.play(); $('#pToggle').textContent = '❚❚'; } else { audio.pause(); $('#pToggle').textContent = '▶'; } };
 $('#pClose').onclick = () => { audio.pause(); audio.removeAttribute('src'); audio.load(); RADIO.cur = null; $('#player').hidden = true; renderRadio(); };
 audio.addEventListener('error', () => { if (RADIO.cur && audio.getAttribute('src')) toast(RADIO.cur.ad + ' yayınına ulaşılamadı'); });
-$('#trtAc').onclick = () => openUrl('https://www.trtdinle.com/radyolar', 'TRT Dinle');
-$('#kTrt').onclick = () => openUrl('https://www.trtdinle.com/sesli-kitaplar', 'TRT Dinle');
+$('#trtAc').onclick = () => openUrl('https://www.trtdinle.com/radyolar', 'TRT Dinle', false, true);
+$('#kTrt').onclick = () => openUrl('https://www.trtdinle.com/sesli-kitaplar', 'TRT Dinle', false, true);
 
 const KITAP = { books: [], book: null };
 const LV = 'https://librivox.org/api/feed/audiobooks/?format=json&extended=1&limit=30';
@@ -953,7 +955,7 @@ async function loadMuzik() {
 }
 $('#mFilters').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { MUZIK.filter = b.dataset.f; store.set('mFilt', MUZIK.filter); loadMuzik(); } });
 $('#mList').addEventListener('click', (e) => { const li = e.target.closest('li[data-id]'); if (li) { oynat(MUZIK.list.find((s) => s.id === li.dataset.id)); $('#mList').querySelectorAll('li').forEach((x) => x.classList.toggle('on', x === li)); } });
-$('#mTrt').onclick = () => openUrl('https://www.trtdinle.com/muzik', 'TRT Dinle');
+$('#mTrt').onclick = () => openUrl('https://www.trtdinle.com/muzik', 'TRT Dinle', false, true);
 const dinleYukle = { muzik: () => loadMuzik(), radyo: () => loadRadio(), kitap: () => loadBooks('') }, dinleHazir = {};
 function dinleAlt(a) {
   store.set('dinleAlt', a);
