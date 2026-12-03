@@ -6,6 +6,8 @@ const GN = (q) => 'https://news.google.com/rss/search?q=' + encodeURIComponent(q
 const GT = (t) => 'https://news.google.com/rss/headlines/section/topic/' + t + '?hl=tr&gl=TR&ceid=TR:tr';
 const HABER = [
   ['Manşet', 'https://news.google.com/rss?hl=tr&gl=TR&ceid=TR:tr'],
+  ['Gündem', GN('Türkiye gündem son dakika')],
+  ['Siyaset', GN('siyaset OR TBMM OR meclis OR "parti genel başkanı" when:2d')],
   ['Türkiye', GT('NATION')], ['Dünya', GT('WORLD')], ['Ekonomi', GT('BUSINESS')],
   ['Teknoloji', GT('TECHNOLOGY')], ['Gaziantep', GN('Gaziantep')],
   ['Kripto', GN('kripto para bitcoin')],
@@ -741,7 +743,7 @@ function gunCiz() {
 $('#saatYenile').onclick = () => { for (const u of OZET_KAYNAK) { try { ST.removeItem('c:' + u); } catch (e) { /* geç */ } } saatOzet(); };
 
 /* ================= VİDEO HABER (haber kanallarının son videoları) ================= */
-const HABER_KANAL = ['@trthaber', '@ntv', '@haberturktv', '@cnnturk', '@aHaber', '@HalkTV', '@SozcuTelevizyonu'];
+const HABER_KANAL = ['@trthaber', '@ntv', '@haberturktv', '@cnnturk', '@aHaber', '@SozcuTelevizyonu'];
 async function videoHaber() {
   const box = $('#vhList'), ids = store.get('vhIds', {}), now = Date.now(), all = [];
   await Promise.all(HABER_KANAL.map(async (h) => {
@@ -1075,6 +1077,27 @@ $('#yaverSoru').addEventListener('input', (e) => { e.target.style.height = 'auto
   $('#yaverSes').onchange = (e) => { store.set('yaverSes', e.target.checked); sesBtnCiz(); };
   $('#yaverNot').addEventListener('input', (e) => store.set('yaverNot', e.target.value));
 })();
+
+
+/* ================= KENDİNİ GÜNCELLEME (telefon/tablet) ================= */
+// Ekran/özellik değişiklikleri web'den paket olarak iner; bozuk paket 15 sn içinde "hazırım" demezse eski sürüme döner.
+const PAKET_URL = 'https://wolfcryptotest.github.io/6sinif/portal/paket/';
+async function guncellemeKontrol() {
+  const U = plug('CapacitorUpdater'); if (!isNative || !U) return;
+  try { await U.notifyAppReady(); } catch (e) { /* geç */ }
+  try {
+    const r = await (await fetch(PAKET_URL + 'surum.json?t=' + Date.now(), { cache: 'no-store' })).json();
+    if (!r || !r.surum || !r.url || r.surum <= (window.PAKET_SURUM || '')) return;
+    if ((r.native || 1) > (window.NATIVE_SURUM || 1)) { store.set('yenidenYukle', r.surum); return; } // bu değişiklik uygulamanın yeniden yüklenmesini istiyor
+    if (store.get('paketDenendi', '') === r.surum) return; // aynı paket bir kez geri döndüyse tekrar zorlama
+    store.set('paketDenendi', r.surum);
+    const b = await U.download({ url: r.url, version: r.surum });
+    toast('Wolf Portal güncellendi, yenileniyor…');
+    setTimeout(() => U.set({ id: b.id }).catch(() => {}), 1200);
+  } catch (e) { /* çevrimdışı ya da sunucu yok: sonra yine denenir */ }
+}
+setTimeout(guncellemeKontrol, 3000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) guncellemeKontrol(); });
 
 /* ================= BAŞLAT ================= */
 function greet() { const h = new Date().getHours(); $('#hello').textContent = (h < 5 ? 'İyi geceler' : h < 12 ? 'Günaydın' : h < 18 ? 'İyi günler' : 'İyi akşamlar') + ' Adem'; }

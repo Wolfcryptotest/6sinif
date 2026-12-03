@@ -1,0 +1,1 @@
+window.PAKET_SURUM = '202612031407'; window.NATIVE_SURUM = 1;
