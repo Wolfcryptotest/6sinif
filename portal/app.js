@@ -305,6 +305,23 @@ function sky(c, night) {
 }
 const HAVA_MODEL = ['ecmwf_ifs025', 'icon_seamless', 'gfs_seamless', 'ukmo_seamless', 'meteofrance_seamless'];
 const GUN = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
+function havaOzet(h, start, d) { // önümüzdeki 24 saatin kısa özeti: en soğuk/sıcak an, yağış, don uyarısı
+  const T = h.temperature_2m.slice(start, start + 24), P = h.precipitation_probability.slice(start, start + 24), Z = h.time.slice(start, start + 24);
+  if (!T.length) return '';
+  const saat = (i) => Z[i].slice(11, 13) + ':00', gece = (i) => { const hh = +Z[i].slice(11, 13); return Z[i].slice(0, 10) !== Z[0].slice(0, 10) ? (hh < 12 ? 'yarın ' : '') : ''; };
+  const iMin = T.indexOf(Math.min(...T)), iMax = T.indexOf(Math.max(...T));
+  const parcalar = [];
+  parcalar.push('En soğuk ' + gece(iMin) + saat(iMin) + ' civarı ' + Math.round(T[iMin]) + '°');
+  if (iMax !== 0) parcalar.push('en sıcak ' + gece(iMax) + saat(iMax) + ' ' + Math.round(T[iMax]) + '°');
+  const yag = P.map((p, i) => [p, i]).filter((x) => x[0] >= 50);
+  if (yag.length) parcalar.push('yağış ihtimali ' + gece(yag[0][1]) + saat(yag[0][1]) + ' sonrası %' + Math.max(...yag.map((x) => x[0])));
+  else if (Math.max(...P) < 20) parcalar.push('yağış beklenmiyor');
+  let s = parcalar.join(', ') + '.';
+  if (T[iMin] <= 0) s += ' Don ve buzlanma olabilir, sabah yollara dikkat.';
+  else if (T[iMin] <= 3) s += ' Gece çok soğuk, kalın giyin.';
+  if (yag.length) s += ' Şemsiye almakta fayda var.';
+  return s;
+}
 async function loadWeather() {
   const u = 'https://api.open-meteo.com/v1/forecast?latitude=' + CITY.lat + '&longitude=' + CITY.lon +
     '&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,is_day' +
@@ -332,6 +349,7 @@ async function loadWeather() {
       '<div class="hero-days">' + d.time.slice(0, 5).map((t, i) => '<div>' + (i ? GUN[new Date(t + 'T12:00').getDay()] : 'Bugün') + '<b>' + Math.round(d.temperature_2m_max[i]) + '°</b>' + Math.round(d.temperature_2m_min[i]) + '°</div>').join('') + '</div>';
     const nowH = new Date().getHours(), todayStr = d.time[0];
     let start = w.hourly.time.findIndex((t) => t === todayStr + 'T' + pad(nowH) + ':00'); if (start < 0) start = 0;
+    hero.insertAdjacentHTML('beforeend', '<div class="hava-ozet">' + esc(havaOzet(w.hourly, start, d)) + '</div>');
     $('#hours').innerHTML = w.hourly.time.slice(start, start + 24).map((t, k) => { const i = start + k; return '<div>' + (k ? t.slice(11, 13) : 'Şimdi') + '<b>' + Math.round(w.hourly.temperature_2m[i]) + '°</b>' + (w.hourly.precipitation_probability[i] >= 20 ? '%' + w.hourly.precipitation_probability[i] : '&nbsp;') + '</div>'; }).join('');
     const lo = Math.min(...d.temperature_2m_min), hi = Math.max(...d.temperature_2m_max), span = Math.max(1, hi - lo);
     $('#days').innerHTML = d.time.map((t, i) => {
@@ -1044,6 +1062,21 @@ function yaverYedekOzet() { // Gemini yokken bile en azından düz bir özet
 }
 function yaverCiz() {
   const a = $('#yaverAkis');
+  if (!store.get('yaverKey', '')) {
+    a.innerHTML = '<div class="yaver-kur"><b>Yaver\'i çalıştırmak için bir kez anahtar gerekiyor</b><p>Ücretsiz Gemini anahtarını kopyalayıp buraya yapıştır, gerisi hazır.</p>' +
+      '<button class="btn" id="yk1">1 · Anahtar sayfasını aç</button><p class="note">Açılan sayfada "Wolf Portal Yaver" anahtarına dokun, kopyala simgesine bas, sonra bu ekrana geri dön.</p>' +
+      '<button class="btn" id="yk2">2 · Panodan yapıştır ve kaydet</button><p class="note" id="yk3"></p></div>';
+    $('#yk1').onclick = () => openUrl('https://aistudio.google.com/apikey', 'Gemini anahtarı', false, true);
+    $('#yk2').onclick = async () => {
+      const m = $('#yk3'); let t = '';
+      try { t = (await navigator.clipboard.readText()).trim(); } catch (e) { m.textContent = 'Panoya erişilemedi. Ayarlar\'daki kutuya uzun basıp Yapıştır de.'; return; }
+      if (!/^(AIza|AQ\.)[\w.-]{20,}$/.test(t)) { m.textContent = 'Panoda Gemini anahtarı yok. Önce 1. adımda anahtarı kopyala.'; return; }
+      store.set('yaverKey', t); m.textContent = 'Deneniyor…';
+      try { const r = await _yaverSor('Sadece "Hazırım" yaz.', { aramasiz: true }); m.textContent = 'Yaver çalışıyor ✓'; yaverGecmis = []; store.set('yaverGecmis', []); setTimeout(yaverCiz, 900); const d = $('#yaverKeyDurum'); if (d) d.textContent = 'Anahtar kayıtlı ✓ (' + r.model + ')'; }
+      catch (e) { m.textContent = YAVER_HATA[e.message] || ('Anahtar kaydedildi ama deneme başarısız: ' + e.message); }
+    };
+    return;
+  }
   if (!yaverGecmis.length) {
     const h = new Date().getHours(), sel = h < 6 ? 'Gecenin bu saatinde uyanıksın' : h < 11 ? 'Günaydın Adem' : h < 17 ? 'Selam Adem' : h < 22 ? 'İyi akşamlar Adem' : 'Hayırlı geceler Adem';
     a.innerHTML = '<div class="yaver-bos">' + sel + ', ne var ne yok?<br>Havadan maça, gündemden aklına takılan herhangi bir şeye kadar sorabilirsin. Yoldaysan "günlük özet" de, ben anlatayım.</div>'; return;
@@ -1062,6 +1095,7 @@ function yaverSus() { const TTS = plug('TextToSpeech'); if (TTS) TTS.stop().catc
 let yaverMesgul = false;
 async function yaverGonder(soru, sesli) {
   soru = (soru || '').trim(); if (!soru || yaverMesgul) return;
+  if (!store.get('yaverKey', '')) { yaverCiz(); return; }
   yaverMesgul = true; $('#yaverGonder').disabled = true;
   yaverGecmis.push({ r: 'user', t: soru }); yaverCiz();
   const bekle = document.createElement('div'); bekle.className = 'ym o bekle'; bekle.innerHTML = '<span class="yaziyor"><i></i><i></i><i></i></span>'; $('#yaverAkis').appendChild(bekle); $('#yaverAkis').scrollTop = 1e9;
