@@ -79,13 +79,17 @@ function km(a, b, c, d) {
   return 12742 * Math.asin(Math.sqrt(x));
 }
 
-const CORS_OK = /open-meteo\.com|jsdelivr\.net|binance\.vision|ntfy\.sh|radio-browser|aladhan|frankfurter|orhanaydogdu/;
+const CORS_OK = /raw\.githubusercontent\.com|open-meteo\.com|jsdelivr\.net|binance\.vision|ntfy\.sh|radio-browser|aladhan|frankfurter|orhanaydogdu/;
 // Uygulamada CapacitorHttp fetch'i yerelde çalıştırır (CORS yok). Tarayıcıda denerken yedek vekil kullanılır.
+// Web sürümü: GitHub Actions saatte bir haber kaynaklarını çekip 'portal-veri' dalına koyar (vekil gerekmez).
+const VERI_URL = 'https://raw.githubusercontent.com/Wolfcryptotest/6sinif/portal-veri/';
+const veriAd = (u) => { let h = 0x811c9dc5; for (let i = 0; i < u.length; i++) { h ^= u.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(16).padStart(8, '0') + '.txt'; };
+const VERI = WEB ? fetch(VERI_URL + 'liste.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : null).then((j) => j && new Set(j.urls)).catch(() => null) : Promise.resolve(null);
 async function getText(url, maxAgeMin = 10) {
   const key = 'c:' + url, c = store.get(key, null);
   if (c && Date.now() - c.t < maxAgeMin * 60000) return c.v;
-  const e = encodeURIComponent(url), vekil = store.get('vekil', '');
-  const tries = isNative ? [url] : ((!WEB || CORS_OK.test(url)) ? [url] : []).concat(vekil ? [vekil + e] : [], ['https://corsproxy.io/?url=' + e, 'https://api.allorigins.win/raw?url=' + e, 'https://api.codetabs.com/v1/proxy?quest=' + e]);
+  const e = encodeURIComponent(url), vekil = store.get('vekil', ''), veri = WEB && !CORS_OK.test(url) ? await VERI : null;
+  const tries = isNative ? [url] : (veri && veri.has(url) ? [VERI_URL + veriAd(url)] : []).concat((!WEB || CORS_OK.test(url)) ? [url] : [], vekil ? [vekil + e] : [], ['https://corsproxy.io/?url=' + e, 'https://api.allorigins.win/raw?url=' + e, 'https://api.codetabs.com/v1/proxy?quest=' + e]);
   for (const u of tries) {
     try {
       const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), isNative ? 12000 : 7000);
@@ -413,6 +417,7 @@ async function ytResolve(k) {
   k = k.trim();
   let m = k.match(/(UC[\w-]{22})/); if (m) return { id: m[1], ad: k };
   m = k.match(/@([\w.\-]+)/) || [null, k.replace(/^https?:\/\/(www\.)?youtube\.com\//, '')];
+  if (WEB) { try { const kj = JSON.parse(await getText(VERI_URL + 'kanal.json', 720)); const kk = kj[m[1].replace(/^@/, '').toLowerCase()]; if (kk) return kk; } catch (e) { /* vekille dene */ } }
   const html = await getText('https://www.youtube.com/@' + m[1].replace(/^@/, ''), 99999);
   const id = (html.match(/"channelId":"(UC[\w-]{22})"/) || html.match(/channel\/(UC[\w-]{22})/) || [])[1];
   const ad = ((html.match(/<meta property="og:title" content="([^"]+)"/) || [])[1] || '@' + m[1]).replace(/&amp;/g, '&');
@@ -548,7 +553,7 @@ function kumele(items) {
 }
 async function saatOzet() {
   const now = Date.now(), all = [];
-  const kaynaklar = WEB && !store.get('vekil', '') ? OZET_KAYNAK.slice(0, 3) : OZET_KAYNAK;
+  const kaynaklar = WEB && !store.get('vekil', '') && !(await VERI) ? OZET_KAYNAK.slice(0, 3) : OZET_KAYNAK;
   await Promise.all(kaynaklar.map(async (u) => {
     try { const host = new URL(u).hostname.replace(/^www\.|^feeds\./, ''); parseRSS(await getText(u, 8)).forEach((x) => { x.host = host; all.push(x); }); } catch (e) { /* kaynak geç */ }
   }));

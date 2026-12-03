@@ -1,0 +1,30 @@
+name: Wolf Portal veri
+# Wolf Portal web sürümü (portal/) için haberleri saatte bir çekip 'portal-veri' dalına yazar.
+# main'e dokunmaz: site denetimi ve Pages tetiklenmez; dal tek commit olarak üzerine yazılır (geçmiş büyümez).
+on:
+  schedule:
+    - cron: "4 * * * *"
+    - cron: "34 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: portal-veri, cancel-in-progress: true }
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Önceki veriyi al (yedek olarak)
+        run: mkdir -p veri && (git fetch --depth=1 origin portal-veri && git --work-tree=veri checkout FETCH_HEAD -- . && git reset -q) || true
+      - name: Kaynakları çek
+        run: node araclar/portal-veri.mjs veri
+      - name: Dala yaz
+        run: |
+          cd veri
+          git init -q -b portal-veri
+          git -c user.name=portal-bot -c user.email=portal-bot@users.noreply.github.com add -A
+          git -c user.name=portal-bot -c user.email=portal-bot@users.noreply.github.com commit -qm "veri $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" portal-veri
