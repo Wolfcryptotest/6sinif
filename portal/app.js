@@ -366,7 +366,7 @@ function renderPrayer() {
   const mini = VAKIT.map(([k, ad], i) => '<div' + (i === cur ? ' class="now"' : '') + '>' + ad + '<b>' + pad(today.t[k].getHours()) + ':' + pad(today.t[k].getMinutes()) + '</b></div>').join('');
   $('#vakitlerMini').innerHTML = mini;
   $('#vakitTable').innerHTML = VAKIT.map(([k, ad], i) => '<div class="' + (i === cur ? 'now' : '') + '">' + ad + '</div><div class="t ' + (i === cur ? 'now' : '') + '">' + pad(today.t[k].getHours()) + ':' + pad(today.t[k].getMinutes()) + '</div>').join('');
-  $('#today').textContent = now.toLocaleDateString('tr-TR', { weekday: 'long', day: 'numeric', month: 'long' }) + ' · ' + today.hicri;
+  $('#today').textContent = tarihYaz(now);
   let next = null, nextAd = '';
   for (const [k, ad] of VAKIT) if (today.t[k] > now) { next = today.t[k]; nextAd = ad; break; }
   if (!next && tom) { next = tom.t.Fajr; nextAd = 'İmsak'; }
@@ -1165,6 +1165,7 @@ setTimeout(guncellemeKontrol, 3000); setTimeout(() => { const el = $('#surumBilg
 document.addEventListener('visibilitychange', () => { if (!document.hidden) guncellemeKontrol(); });
 
 /* ================= BAŞLAT ================= */
+const tarihYaz = (d) => d.toLocaleDateString('tr-TR', { day: '2-digit', month: '2-digit', year: 'numeric' }) + ' ' + d.toLocaleDateString('tr-TR', { weekday: 'long' }); // 03.12.2026 Perşembe
 function greet() { // karşılama yalnız açılışta birkaç saniye, sonra sade "Wolf Portal"
   const el = $('#hello'), h = new Date().getHours();
   el.textContent = (h < 5 ? 'İyi geceler' : h < 12 ? 'Günaydın' : h < 18 ? 'İyi günler' : 'İyi akşamlar') + ' Adem'; el.classList.add('karsila');
@@ -1176,7 +1177,7 @@ async function loadHome() {
   loadFeed(HABER[0][1], $('#mansetMini'), 5); loadFeed(SPOR[0][1], $('#gsMini'), 4);
 }
 greet();
-$('#today').textContent = new Date().toLocaleDateString('tr-TR', { weekday: 'long', day: 'numeric', month: 'long' });
+$('#today').textContent = tarihYaz(new Date());
 quick('#sporLinks', SPOR_LINK); quick('#sehirLinks', SEHIR_LINK);
 chips('#haberChips', HABER, '#haberList', 'haberSel');
 chips('#sporChips', SPOR, '#sporList', 'sporSel');
