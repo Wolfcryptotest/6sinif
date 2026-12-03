@@ -47,7 +47,7 @@
       <p class="note">Uygulama açık kaldıkça (bilgisayarda arka planda da) her saatin öne çıkan haberleri buraya eklenir; 7 gün saklanır.</p>
     </details>
     <div class="card"><h2>Piyasalar</h2><div class="ticker" id="piyasa"><div class="skeleton"></div></div><p class="note">Gram altın, PAXG ve dolar kurundan yaklaşık hesaplanır.</p></div>
-    <div class="card gs"><div class="card-head"><h2>Galatasaray</h2><button class="link" data-go="spor">Tümü</button></div><ul class="news" id="gsMini"></ul></div>
+    <div class="card gs"><div class="card-head"><h2>Galatasaray</h2><button class="link" data-go="spor">Tümü</button></div><div id="gsSiradaki"></div><ul class="news" id="gsMini"></ul></div>
     <div class="card"><div class="card-head"><h2>Son deprem</h2><button class="link" data-go="sehir">Liste</button></div><div id="depremMini"></div></div>
   </section>
 
@@ -59,9 +59,11 @@
 
   <!-- SPOR -->
   <section class="view" id="v-spor">
-    <div class="chips" id="sporChips"></div>
-    <div class="quick" id="sporLinks"></div>
-    <ul class="news big" id="sporList"></ul>
+    <div class="seg" id="sporSeg"><button data-sp="haber" class="on">Haberler</button><button data-sp="puan">Puan</button><button data-sp="fikstur">GS Fikstür</button><button data-sp="maclar">Maçlar</button></div>
+    <div class="sp" data-sp="haber"><div class="chips" id="sporChips"></div><ul class="news big" id="sporList"></ul></div>
+    <div class="sp card" data-sp="puan" hidden><div class="card-head"><h2>Süper Lig puan durumu</h2><span class="note" id="puanSezon"></span></div><div class="scroll"><table class="puan" id="puanTablo"><tr><td><div class="skeleton"></div></td></tr></table></div><p class="note">O: oynanan · G/B/M: galibiyet, beraberlik, mağlubiyet · Av: averaj · P: puan. Renkli çizgi Avrupa ve düşme hattını gösterir.</p></div>
+    <div class="sp" data-sp="fikstur" hidden><div class="card"><h2>Sıradaki maçlar</h2><ul class="maclar" id="gsSonraki"><li><div class="skeleton"></div></li></ul></div><div class="card"><h2>Son maçlar</h2><ul class="maclar" id="gsSonuc"><li><div class="skeleton"></div></li></ul></div></div>
+    <div class="sp card" data-sp="maclar" hidden><div class="card-head"><h2>Süper Lig · bu hafta</h2><button class="link" id="maclarYenile">Yenile</button></div><ul class="maclar" id="ligMaclar"><li><div class="skeleton"></div></li></ul><p class="note">Canlı maçlarda skor dakikada bir yenilenir.</p></div>
   </section>
 
   <!-- SOSYAL -->
@@ -87,11 +89,10 @@
   </section>
   <section class="view" id="v-sosyal">
     <div class="card yt">
-      <div class="card-head"><h2>YouTube · kanallarım</h2><button class="link" id="ytSubs">Abonelik akışı</button></div>
+      <div class="card-head"><h2>YouTube · kanallarım</h2><span><button class="link" id="ytDuzenle">Kanallar</button><button class="link" id="ytSubs">YouTube ›</button></span></div>
       <div class="chips" id="ytSort"><button data-s="hiz" class="on">Hızla yükselen</button><button data-s="yeni">En yeni</button><button data-s="cok">En çok izlenen</button></div>
       <ul class="vids" id="ytList"></ul>
-      <form id="ytAdd" class="yt-add"><input name="k" placeholder="Kanal ekle: @kanaladi ya da kanal linki" required><button class="btn sm">Ekle</button></form>
-      <p class="note" id="ytNote">"Hızla yükselen": yayınlandığından beri saatte aldığı izlenmeye göre sıralanır. Kanalları kaldırmak için kanal adına uzun bas / sağ tıkla.</p>
+      <p class="note" id="ytNote"></p>
     </div>
     <p class="lead">Dokun, uygulamanın içinde açılsın. Bir kere giriş yapman yeterli, oturum açık kalır.</p>
     <div class="apps" id="apps"></div>
@@ -142,25 +143,38 @@
 
 <div class="sheet" id="settings" hidden>
   <div class="sheet-box">
-    <h2>Ayarlar</h2>
+    <div class="sheet-head"><h2>Ayarlar</h2><button class="link" id="closeSettingsX">Bitti</button></div>
+    <nav class="ayar-nav" id="ayarNav"><a href="#a-bildirim">Bildirim</a><a href="#a-youtube">YouTube</a><a href="#a-yaver">Yaver</a><a href="#a-din">Kur'an</a><a href="#a-pc">Bilgisayar</a></nav>
+    <section class="ayar" id="a-bildirim"><h3>Bildirimler</h3>
     <label class="row"><span>Ezan vakti bildirimleri</span><input type="checkbox" id="ezanNotif"></label>
     <label class="row"><span>Bildirim, vakitten kaç dakika önce</span>
       <select id="ezanOffset"><option value="0">Tam vaktinde</option><option value="5">5 dk önce</option><option value="10">10 dk önce</option><option value="15">15 dk önce</option></select></label>
     <label class="row"><span>Deprem uyarısı (yakında, 4.0+)</span><input type="checkbox" id="quakeNotif"></label>
-    <label class="row"><span>Ayet ve hadis kendiliğinden değişsin</span>
-      <select id="dinEvery"><option value="0">Kapalı</option><option value="1">1 dakikada bir</option><option value="5">5 dakikada bir</option><option value="15">15 dakikada bir</option><option value="60">Saatte bir</option></select></label>
-    <label class="row"><span>Meal</span>
-      <select id="dinMeal"><option value="tur-diyanetisleri">Diyanet İşleri</option><option value="tur-elmalilihamdiya">Elmalılı Hamdi Yazır</option><option value="tur-elmallsadelesti">Elmalılı (sadeleştirilmiş)</option><option value="tur-hasanbasricanta">Hasan Basri Çantay</option><option value="tur-suleymanates">Süleyman Ateş</option></select></label>
-    <div class="row" style="display:block"><button class="btn" id="pcScan" style="width:100%">Bilgisayarı aç (karekod okut)</button><button class="btn ghost" id="pcKod" style="width:100%;margin-top:8px">Bilgisayara 6 haneli kod ver</button><div id="pcKodBox" class="pckod" hidden><b id="pcKodNo"></b><span id="pcKodSn"></span></div><p class="note" id="pcList"></p></div>
+    </section>
+    <section class="ayar" id="a-youtube"><h3>YouTube kanallarım</h3>
+      <p class="note">Sosyal sekmesindeki video listesi bu kanallardan gelir. Kaldırmak için kanalın yanındaki × işaretine dokun.</p>
+      <form id="ytAdd" class="yt-add"><input name="k" placeholder="@kanaladi ya da kanal linki" required autocapitalize="off"><button class="btn sm">Ekle</button></form>
+      <div class="chans" id="ytChans"></div>
+    </section>
+    <section class="ayar" id="a-yaver"><h3>Yaver asistan</h3>
     <div class="row" style="display:block">
-      <b>Yaver asistan</b>
-      <p class="note">Google AI Studio'dan (aistudio.google.com → Get API key) aldığın ücretsiz Gemini anahtarını buraya yapıştır. Anahtar yalnız bu cihazda saklanır, başka yere gönderilmez.</p>
+            <p class="note">Google AI Studio'dan (aistudio.google.com → Get API key) aldığın ücretsiz Gemini anahtarını buraya yapıştır. Anahtar yalnız bu cihazda saklanır, başka yere gönderilmez.</p>
       <input class="arama" id="yaverKey" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Gemini API anahtarı"><div class="yaver-tus"><button class="btn" id="yaverYapistir">📋 Panodan yapıştır ve kaydet</button><button class="btn ghost" id="yaverKeyKaydet">Kaydet</button></div>
       <p class="note" id="yaverKeyDurum"></p>
       <label class="row"><span>Yaver cevaplarını sesli okusun</span><input type="checkbox" id="yaverSes"></label>
       <p class="note" style="margin-bottom:4px">Yaver'in bilmesini istediğin notlar (projelerin, ajandan, önemli günler). Günlük özette bunları da hatırlatır:</p>
       <textarea class="arama" id="yaverNot" rows="4" placeholder="Ör. Lans projesi: rapor cuma teslim. Cumartesi Emir'in maçı."></textarea>
     </div>
+    </section>
+    <section class="ayar" id="a-din"><h3>Kur'an ve hadis</h3>
+    <label class="row"><span>Ayet ve hadis kendiliğinden değişsin</span>
+      <select id="dinEvery"><option value="0">Kapalı</option><option value="1">1 dakikada bir</option><option value="5">5 dakikada bir</option><option value="15">15 dakikada bir</option><option value="60">Saatte bir</option></select></label>
+    <label class="row"><span>Meal</span>
+      <select id="dinMeal"><option value="tur-diyanetisleri">Diyanet İşleri</option><option value="tur-elmalilihamdiya">Elmalılı Hamdi Yazır</option><option value="tur-elmallsadelesti">Elmalılı (sadeleştirilmiş)</option><option value="tur-hasanbasricanta">Hasan Basri Çantay</option><option value="tur-suleymanates">Süleyman Ateş</option></select></label>
+    </section>
+    <section class="ayar" id="a-pc"><h3>Bilgisayar ve web girişi</h3>
+    <div class="row" style="display:block"><button class="btn" id="pcScan" style="width:100%">Bilgisayarı aç (karekod okut)</button><button class="btn ghost" id="pcKod" style="width:100%;margin-top:8px">Bilgisayara 6 haneli kod ver</button><div id="pcKodBox" class="pckod" hidden><b id="pcKodNo"></b><span id="pcKodSn"></span></div><p class="note" id="pcList"></p></div>
+    </section>
     <p class="note" id="notifStatus"></p>
     <p class="note" id="surumBilgi"></p>
     <button class="btn" id="closeSettings">Kapat</button>

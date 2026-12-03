@@ -19,12 +19,7 @@ const SPOR = [
   ['Galatasaray', GN('Galatasaray')], ['GS Transfer', GN('Galatasaray transfer')],
   ['Süper Lig', GN('Süper Lig')], ['Gaziantep FK', GN('Gaziantep FK')], ['Tüm spor', GT('SPORTS')]
 ];
-const SPOR_LINK = [
-  ['Puan durumu', 'Süper Lig', 'https://www.tff.org/default.aspx?pageID=198'],
-  ['GS fikstür', 'Fanatik', 'https://www.fanatik.com.tr/galatasaray/futbol'],
-  ['Canlı skor', 'Maçkolik', 'https://www.mackolik.com/canli-sonuclar'],
-  ['Galatasaray.org', 'Resmi site', 'https://www.galatasaray.org']
-];
+const SPOR_LINK = []; // puan durumu ve fikstür artık uygulamanın içinde (Spor sekmesi)
 const SEHIR_LINK = [
   ['Nöbetçi eczane', 'Gaziantep', 'https://www.haberturk.com/nobetci-eczaneler/gaziantep'],
   ['Su kesintisi', 'GASKİ', 'https://www.gaski.gov.tr'],
@@ -82,15 +77,16 @@ function km(a, b, c, d) {
   return 12742 * Math.asin(Math.sqrt(x));
 }
 
-const CORS_OK = /raw\.githubusercontent\.com|open-meteo\.com|jsdelivr\.net|binance\.vision|ntfy\.sh|radio-browser|aladhan|frankfurter|orhanaydogdu/;
+const CORS_OK = /espn\.com|raw\.githubusercontent\.com|open-meteo\.com|jsdelivr\.net|binance\.vision|ntfy\.sh|radio-browser|aladhan|frankfurter|orhanaydogdu/;
 // Uygulamada CapacitorHttp fetch'i yerelde çalıştırır (CORS yok). Tarayıcıda denerken yedek vekil kullanılır.
 // Web sürümü: GitHub Actions saatte bir haber kaynaklarını çekip 'portal-veri' dalına koyar (vekil gerekmez).
 const VERI_URL = 'https://raw.githubusercontent.com/Wolfcryptotest/6sinif/portal-veri/';
 const veriAd = (u) => { let h = 0x811c9dc5; for (let i = 0; i < u.length; i++) { h ^= u.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(16).padStart(8, '0') + '.txt'; };
 // Veri tazeyse (90 dk) önce o; eskiyse önce canlı kaynaklar, en son eski veri.
 const VERI = WEB ? fetch(VERI_URL + 'liste.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : null).then((j) => j && { set: new Set(j.urls), taze: Date.now() - Date.parse(j.zaman) < 90 * 60000 }).catch(() => null) : Promise.resolve(null);
-async function getText(url, maxAgeMin = 10) {
-  const key = 'c:' + url, c = store.get(key, null);
+const BELLEK = new Map(); // büyük/çok sayıda yanıt (YouTube) telefon belleğini doldurmasın diye yalnız oturumda tutulur
+async function getText(url, maxAgeMin = 10, opt = {}) {
+  const key = 'c:' + url, c = opt.bellek ? BELLEK.get(key) || null : store.get(key, null);
   if (c && Date.now() - c.t < maxAgeMin * 60000) return c.v;
   const e = encodeURIComponent(url), vekil = store.get('vekil', ''), veri = WEB && !CORS_OK.test(url) ? await VERI : null;
   const vd = veri && veri.set.has(url) ? [VERI_URL + veriAd(url)] : [];
@@ -100,7 +96,7 @@ async function getText(url, maxAgeMin = 10) {
       const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), isNative ? 12000 : 7000);
       const r = await fetch(u, { signal: ctl.signal }); clearTimeout(tm);
       if (!r.ok) continue;
-      const v = await r.text(); store.set(key, { t: Date.now(), v }); return v;
+      const v = await r.text(); if (opt.bellek) BELLEK.set(key, { t: Date.now(), v }); else store.set(key, { t: Date.now(), v }); return v;
     } catch (e) { /* sıradakini dene */ }
   }
   if (c) return c.v; // internet yoksa son kayıt
@@ -260,12 +256,19 @@ function parseRSS(xml) {
     let title = g('title'), src = g('source');
     if (!src && / - [^-]+$/.test(title)) src = title.split(' - ').pop();
     if (src && title.endsWith(' - ' + src)) title = title.slice(0, -(src.length + 3));
-    return { title: title.trim(), link: g('link').trim(), src: src.trim(), date: new Date(g('pubDate')) };
+    const tag = (n) => it.getElementsByTagName(n)[0];
+    const enc = it.querySelector('enclosure'), mc = tag('media:content') || tag('media:thumbnail'), ce = tag('content:encoded');
+    let img = (enc && /image|jpe?g|png|webp/i.test((enc.getAttribute('type') || '') + enc.getAttribute('url')) && enc.getAttribute('url')) || (mc && mc.getAttribute('url')) || '';
+    if (!img) { const m = ((g('description') || '') + (ce ? ce.textContent : '')).match(/<img[^>]+src=["']([^"']+)["']/i); if (m && !/googleusercontent|gstatic|pixel|1x1/.test(m[1])) img = m[1]; }
+    return { title: title.trim(), link: g('link').trim(), src: src.trim(), date: new Date(g('pubDate')), img: /^https:/.test(img) ? img : '' };
   }).filter((x) => x.title && /^https?:/.test(x.link));
 }
-function newsHTML(items, n) {
+function newsHTML(items, n, mansetli) {
   if (!items.length) return '<li class="empty">Haber bulunamadı.</li>';
-  return items.slice(0, n).map((x) => '<li><a data-open href="' + esc(x.link) + '" data-title="' + esc(x.src) + '"><div class="t">' + esc(x.t) + '</div><div class="s">' + (x.n > 1 ? '<span class="n">' + x.n + ' kaynak</span>' : '') + esc([x.src, ago(new Date(x.son))].filter(Boolean).join(' · ')) + '</div></a></li>').join('');
+  const ust = (x) => '<div class="s">' + (x.n > 1 ? '<span class="n">' + x.n + ' kaynak</span>' : '') + esc([x.src, ago(new Date(x.son))].filter(Boolean).join(' · ')) + '</div>';
+  return items.slice(0, n).map((x, i) => mansetli && i === 0 && x.img
+    ? '<li class="manset"><a data-open href="' + esc(x.link) + '" data-title="' + esc(x.src) + '"><img loading="lazy" alt="" src="' + esc(x.img) + '" onerror="this.remove()"><div class="t">' + esc(x.t) + '</div>' + ust(x) + '</a></li>'
+    : '<li><a data-open href="' + esc(x.link) + '" data-title="' + esc(x.src) + '"' + (x.img ? ' class="g"' : '') + '><div><div class="t">' + esc(x.t) + '</div>' + ust(x) + '</div>' + (x.img ? '<img loading="lazy" alt="" src="' + esc(x.img) + '" onerror="this.remove()">' : '') + '</a></li>').join('');
 }
 // Bir ya da birkaç RSS'i birleştirir, eski/spor haberleri ayıklar, aynı olayı farklı sitelerden tek satırda toplar.
 async function haberTopla(url, opt = {}) {
@@ -282,11 +285,13 @@ async function haberTopla(url, opt = {}) {
     const k = x.title.toLocaleLowerCase('tr').replace(/[^a-zçğıöşü0-9]/g, '');
     if (seen.has(k)) return false; seen.add(k); return true;
   });
-  return kumele(items, true).sort((a, b) => b.son - a.son);
+  const k = kumele(items, true).sort((a, b) => b.son - a.son);
+  const bas = k.slice(0, 12).filter((x) => x.img).sort((a, b) => b.n - a.n)[0]; // manşet: son haberlerden en çok kaynağın verdiği, fotoğraflı
+  return bas ? [bas].concat(k.filter((x) => x !== bas)) : k;
 }
 async function loadFeed(url, el, n, opt) {
   el.innerHTML = '<li><div class="skeleton"></div></li><li><div class="skeleton"></div></li>';
-  try { const k = await haberTopla(url, opt); el.innerHTML = newsHTML(k, n); return k; }
+  try { const k = await haberTopla(url, opt); el.innerHTML = newsHTML(k, n, n > 10); return k; }
   catch (e) { el.innerHTML = '<li class="empty">Haberler şu an yüklenemedi. Aşağı çekip yenile.</li>'; return []; }
 }
 function chips(boxSel, list, listSel, key) {
@@ -534,6 +539,8 @@ function initSettings() {
   q.onchange = async () => { if (q.checked && !(await ask())) { q.checked = false; } store.set('quakeNotif', q.checked); };
   $('#openSettings').onclick = () => { s.hidden = false; };
   $('#closeSettings').onclick = () => { s.hidden = true; };
+  $('#closeSettingsX').onclick = () => { s.hidden = true; };
+  $('#ayarNav').addEventListener('click', (e) => { const a = e.target.closest('a'); if (!a) return; e.preventDefault(); const t = document.querySelector(a.getAttribute('href')); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
   s.onclick = (e) => { if (e.target === s) s.hidden = true; };
 }
 
@@ -604,6 +611,82 @@ if (SURE.length !== 114) console.error('sure listesi hatalı', SURE.length);
 showAyet(); showHadis(); dinSchedule();
 
 
+/* ================= SPOR: PUAN DURUMU, FİKSTÜR, MAÇLAR (ESPN açık verisi) ================= */
+const ESPN = 'https://site.api.espn.com/apis/';
+const GS_ID = '432';
+const TR_TAKIM = { 'Besiktas': 'Beşiktaş', 'Fenerbahce': 'Fenerbahçe', 'Istanbul Basaksehir': 'Başakşehir', 'Kasimpasa': 'Kasımpaşa', 'Caykur Rizespor': 'Ç. Rizespor', 'Goztepe': 'Göztepe', 'Genclerbirligi': 'Gençlerbirliği', 'Erzurum BB': 'Erzurumspor', 'Eyupspor': 'Eyüpspor', 'Fatih Karagumruk': 'Karagümrük', 'Amed SFK': 'Amedspor', 'Çorum FK': 'Çorum FK', 'Gaziantep FK': 'Gaziantep FK', 'Kayserispor': 'Kayserispor', 'Antalyaspor': 'Antalyaspor', 'Konyaspor': 'Konyaspor', 'Samsunspor': 'Samsunspor', 'Alanyaspor': 'Alanyaspor', 'Kocaelispor': 'Kocaelispor', 'Trabzonspor': 'Trabzonspor', 'Galatasaray': 'Galatasaray', 'Sivasspor': 'Sivasspor', 'Hatayspor': 'Hatayspor', 'Bodrumspor': 'Bodrumspor', 'Adana Demirspor': 'Adana Demirspor', 'Pendikspor': 'Pendikspor', 'Ankaragucu': 'Ankaragücü', 'AEK Athens': 'AEK Atina' };
+const takim = (t) => TR_TAKIM[t.displayName] || TR_TAKIM[t.location] || t.shortDisplayName || t.displayName;
+const logo = (t) => { const l = (t.logos || [])[0]; const h = (l && l.href) || t.logo || ''; return h ? '<img class="lg" loading="lazy" alt="" src="' + esc(h.replace('/500/', '/500/')) + '">' : '<span class="lg"></span>'; };
+const LIG_AD = { 'tur.1': 'Süper Lig', 'uefa.champions': 'Şampiyonlar Ligi', 'uefa.europa': 'Avrupa Ligi', 'uefa.europa.conf': 'Konferans Ligi', 'tur.cup': 'Türkiye Kupası', 'tur.super_cup': 'Süper Kupa' };
+const skor = (c) => { const s = c.score; return s == null ? '' : typeof s === 'object' ? (s.displayValue != null ? s.displayValue : s.value) : s; };
+const gunSaat = (d) => d.toLocaleDateString('tr-TR', { day: 'numeric', month: 'short', weekday: 'short' }) + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+function macHTML(ev, opt = {}) {
+  const c = (ev.competitions || [])[0] || {}, st = (c.status || ev.status || {}).type || {}, d = new Date(ev.date);
+  const ev2 = (c.competitors || []).slice().sort((a, b) => (a.homeAway === 'home' ? -1 : 1));
+  if (ev2.length < 2) return '';
+  const [h, a] = ev2, oynandi = st.state === 'post', canli = st.state === 'in';
+  const lig = (ev.league && (LIG_AD[ev.league.slug] || ev.league.shortName)) || opt.lig || '';
+  const gsSonuc = oynandi && opt.gs ? (() => { const g = ev2.find((x) => x.id === GS_ID); if (!g) return ''; const o = ev2.find((x) => x !== g); const a1 = +skor(g), a2 = +skor(o); return a1 > a2 ? '<i class="sn g">G</i>' : a1 < a2 ? '<i class="sn m">M</i>' : '<i class="sn b">B</i>'; })() : '';
+  const orta = oynandi || canli ? '<b class="sk' + (canli ? ' canli' : '') + '">' + esc(skor(h)) + ' - ' + esc(skor(a)) + '</b>' : '<b class="sk saat">' + pad(d.getHours()) + ':' + pad(d.getMinutes()) + '</b>';
+  const alt = canli ? '<span class="canli">● ' + esc((c.status || {}).displayClock || st.shortDetail || 'Canlı') + '</span>' : esc(d.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', weekday: 'long' })) + (lig ? ' · ' + esc(lig) : '') + (!oynandi && c.venue ? ' · ' + esc(c.venue.fullName) : '');
+  return '<li class="mac' + (h.id === GS_ID || a.id === GS_ID ? ' gsmac' : '') + '"><div class="mt"><span class="tk1">' + esc(takim(h.team)) + '</span>' + logo(h.team) + orta + logo(a.team) + '<span class="tk2">' + esc(takim(a.team)) + '</span>' + gsSonuc + '</div><div class="ma">' + alt + '</div></li>';
+}
+async function loadPuan() {
+  const el = $('#puanTablo');
+  try {
+    const j = await getJSON(ESPN + 'v2/sports/soccer/tur.1/standings', 30);
+    const ch = (j.children || [])[0] || {}, en = ((ch.standings || {}).entries || []);
+    const st = (e, n) => { const x = (e.stats || []).find((s) => s.name === n); return x ? x.displayValue : ''; };
+    en.sort((a, b) => +st(a, 'rank') - +st(b, 'rank'));
+    $('#puanSezon').textContent = (ch.abbreviation || '').replace('-', '/');
+    el.innerHTML = '<tr><th>#</th><th class="l">Takım</th><th>O</th><th>G</th><th>B</th><th>M</th><th>Av</th><th>P</th></tr>' + en.map((e, i) => {
+      const renk = e.note && e.note.color ? ' style="box-shadow:inset 3px 0 0 ' + esc(e.note.color) + '"' : (i >= en.length - 3 ? ' style="box-shadow:inset 3px 0 0 #c62d2d"' : '');
+      return '<tr class="' + (e.team.id === GS_ID ? 'gs' : '') + '"' + renk + '><td>' + st(e, 'rank') + '</td><td class="l">' + logo(e.team) + esc(takim(e.team)) + '</td><td>' + st(e, 'gamesPlayed') + '</td><td>' + st(e, 'wins') + '</td><td>' + st(e, 'ties') + '</td><td>' + st(e, 'losses') + '</td><td>' + st(e, 'pointDifferential') + '</td><td><b>' + st(e, 'points') + '</b></td></tr>';
+    }).join('');
+  } catch (e) { el.innerHTML = '<tr><td class="empty">Puan durumu şu an yüklenemedi.</td></tr>'; }
+}
+async function gsMaclar() {
+  const [sonraki, gecmis] = await Promise.all([
+    getJSON(ESPN + 'site/v2/sports/soccer/all/teams/' + GS_ID + '/schedule?fixture=true', 30).then((j) => j.events || []).catch(() => null),
+    getJSON(ESPN + 'site/v2/sports/soccer/all/teams/' + GS_ID + '/schedule', 30).then((j) => (j.events || []).filter((e) => (((e.competitions || [])[0] || {}).status || {}).type && e.competitions[0].status.type.state === 'post')).catch(() => null)
+  ]);
+  return { sonraki, gecmis };
+}
+async function loadFikstur() {
+  const { sonraki, gecmis } = await gsMaclar();
+  $('#gsSonraki').innerHTML = sonraki ? (sonraki.slice(0, 8).map((e) => macHTML(e, { gs: 1 })).join('') || '<li class="empty">Planlanmış maç yok.</li>') : '<li class="empty">Fikstür yüklenemedi.</li>';
+  $('#gsSonuc').innerHTML = gecmis ? (gecmis.slice(-8).reverse().map((e) => macHTML(e, { gs: 1 })).join('') || '<li class="empty">Henüz maç yok.</li>') : '<li class="empty">Sonuçlar yüklenemedi.</li>';
+}
+async function gsSiradaki() { // ana sayfadaki Galatasaray kartı: sıradaki maç + geri sayım
+  const el = $('#gsSiradaki'); if (!el) return;
+  try {
+    const j = await getJSON(ESPN + 'site/v2/sports/soccer/all/teams/' + GS_ID + '/schedule?fixture=true', 30);
+    const ev = (j.events || [])[0]; if (!ev) { el.innerHTML = ''; return; }
+    const kalan = new Date(ev.date) - Date.now(), g = Math.floor(kalan / 864e5), sa = Math.floor(kalan / 36e5) % 24;
+    el.innerHTML = '<ul class="maclar tek">' + macHTML(ev, { gs: 1 }) + '</ul><p class="geri">' + (kalan > 0 ? (g ? g + ' gün ' : '') + sa + ' saat sonra' : 'Maç başladı') + '</p>';
+  } catch (e) { el.innerHTML = ''; }
+}
+let ligT = null;
+async function loadLigMaclar() {
+  const el = $('#ligMaclar');
+  try {
+    const j = await getJSON(ESPN + 'site/v2/sports/soccer/tur.1/scoreboard', 1);
+    const ev = (j.events || []).sort((a, b) => new Date(a.date) - new Date(b.date));
+    el.innerHTML = ev.map((e) => macHTML(e, { lig: 'Süper Lig' })).join('') || '<li class="empty">Bu hafta maç yok.</li>';
+    clearTimeout(ligT); if (ev.some((e) => (((e.competitions || [])[0] || {}).status || {}).type && e.competitions[0].status.type.state === 'in')) ligT = setTimeout(() => { if (store.get('sporAlt', 'haber') === 'maclar') loadLigMaclar(); }, 60000);
+  } catch (e) { el.innerHTML = '<li class="empty">Maçlar yüklenemedi.</li>'; }
+}
+const sporYukle = { puan: loadPuan, fikstur: loadFikstur, maclar: loadLigMaclar, haber: () => {} };
+function sporAlt(a) {
+  store.set('sporAlt', a);
+  $('#sporSeg').querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.sp === a));
+  document.querySelectorAll('#v-spor .sp').forEach((d) => { d.hidden = d.dataset.sp !== a; });
+  sporYukle[a]();
+}
+$('#sporSeg').addEventListener('click', (e) => { const b = e.target.closest('button[data-sp]'); if (b) sporAlt(b.dataset.sp); });
+$('#maclarYenile').onclick = () => { ST.removeItem('c:' + ESPN + 'site/v2/sports/soccer/tur.1/scoreboard'); loadLigMaclar(); };
+document.addEventListener('click', (e) => { const g = e.target.closest('#gsSiradaki'); if (g) { go('spor'); sporAlt('fikstur'); } });
+
 /* ================= YOUTUBE: TAKİP ETTİĞİM KANALLAR ================= */
 let ytSortBy = store.get('ytSort', 'hiz');
 const ytChans = () => store.get('ytChans', []);
@@ -613,7 +696,7 @@ async function ytResolve(k) {
   let m = k.match(/(UC[\w-]{22})/); if (m) return { id: m[1], ad: k };
   m = k.match(/@([\w.\-]+)/) || [null, k.replace(/^https?:\/\/(www\.)?youtube\.com\//, '')];
   if (WEB) { try { const kj = JSON.parse(await getText(VERI_URL + 'kanal.json', 720)); const kk = kj[m[1].replace(/^@/, '').toLowerCase()]; if (kk) return kk; } catch (e) { /* vekille dene */ } }
-  const html = await getText('https://www.youtube.com/@' + m[1].replace(/^@/, ''), 99999);
+  const html = await getText('https://www.youtube.com/@' + encodeURIComponent(m[1].replace(/^@/, '')), 99999, { bellek: true });
   const id = (html.match(/"channelId":"(UC[\w-]{22})"/) || html.match(/channel\/(UC[\w-]{22})/) || [])[1];
   const ad = ((html.match(/<meta property="og:title" content="([^"]+)"/) || [])[1] || '@' + m[1]).replace(/&amp;/g, '&');
   if (!id) throw new Error('kanal bulunamadı');
@@ -621,12 +704,13 @@ async function ytResolve(k) {
 }
 async function loadYT() {
   const ul = $('#ytList'), ch = ytChans();
-  if (!ch.length) { ul.innerHTML = '<li class="note">Henüz kanal yok. Takip ettiğin kanalları aşağıdan ekle (ör. @GalatasaraySK).</li>'; return; }
+  ytChansCiz();
+  if (!ch.length) { ul.innerHTML = '<li class="note">' + (store.get('ytBekleyen', []).length ? 'Abone olduğun kanallar ekleniyor…' : 'Henüz kanal yok. Ayarlar → YouTube kanallarım\'dan ekle.') + '</li>'; return; }
   ul.innerHTML = '<li><div class="skeleton"></div></li>';
   const now = Date.now(), all = [];
   await Promise.all(ch.map(async (c) => {
     try {
-      const x = new DOMParser().parseFromString(await getText('https://www.youtube.com/feeds/videos.xml?channel_id=' + c.id, 15), 'text/xml');
+      const x = new DOMParser().parseFromString(await getText('https://www.youtube.com/feeds/videos.xml?channel_id=' + c.id, 20, { bellek: true }), 'text/xml');
       for (const e of x.getElementsByTagName('entry')) {
         const g = (t) => (e.getElementsByTagName(t)[0] || {});
         const vid = g('yt:videoId').textContent, pub = new Date(g('published').textContent);
@@ -641,7 +725,7 @@ async function loadYT() {
   const list = (ytSortBy === 'yeni' ? all.sort((a, b) => b.pub - a.pub) : ytSortBy === 'cok' ? recent.sort((a, b) => b.views - a.views) : recent.sort((a, b) => b.hiz - a.hiz)).slice(0, 25);
   const top = list.length ? Math.max(...list.map((v) => v.hiz)) : 0;
   ul.innerHTML = list.length ? list.map((v) => '<li><a data-open data-title="YouTube" href="https://www.youtube.com/watch?v=' + esc(v.vid) + '"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + esc(v.vid) + '/mqdefault.jpg"><div><div class="t">' + esc(v.t) + '</div><div class="s">' + esc(v.kanal) + ' · ' + kisaSayi(v.views) + ' izlenme · ' + esc(ago(v.pub)) + '</div><div class="s' + (v.hiz >= top * 0.5 && v.hiz > 50 ? ' hot' : '') + '">saatte ' + kisaSayi(Math.round(v.hiz)) + ' izlenme</div></div></a></li>').join('') : '<li class="note">Son 14 günde video yok.</li>';
-  $('#ytNote').innerHTML = '<span class="chans">' + ch.map((c, i) => '<span data-del="' + i + '" title="Kaldırmak için çift tıkla">' + esc(c.ad) + ' ×</span>').join('') + '</span>"Hızla yükselen": yayınlandığından beri saatte aldığı izlenmeye göre (son 14 gün). Kanalı kaldırmak için adına çift tıkla.';
+  $('#ytNote').textContent = ch.length + ' kanal · "Hızla yükselen": yayınlandığından beri saatte aldığı izlenmeye göre (son 14 gün).';
 }
 $('#ytSort').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; ytSortBy = b.dataset.s; store.set('ytSort', ytSortBy); $('#ytSort').querySelectorAll('button').forEach((x) => x.classList.toggle('on', x === b)); loadYT(); });
 $('#ytSort').querySelectorAll('button').forEach((x) => x.classList.toggle('on', x.dataset.s === ytSortBy));
@@ -650,9 +734,32 @@ $('#ytAdd').addEventListener('submit', async (e) => {
   try { const c = await ytResolve(String(k)); const l = ytChans(); if (!l.some((x) => x.id === c.id)) { l.push(c); store.set('ytChans', l); } e.target.reset(); toast(c.ad + ' eklendi'); loadYT(); }
   catch (err) { toast('Kanal bulunamadı. @kanaladi ya da kanal linkini dene.'); }
 });
-$('#ytNote').addEventListener('dblclick', (e) => { const d = e.target.closest('[data-del]'); if (!d) return; const l = ytChans(); const c = l.splice(+d.dataset.del, 1)[0]; store.set('ytChans', l); toast(c.ad + ' kaldırıldı'); loadYT(); });
+function ytChansCiz() {
+  const el = $('#ytChans'); if (!el) return;
+  const l = ytChans(), bek = store.get('ytBekleyen', []);
+  el.innerHTML = (l.map((c, i) => '<span>' + esc(c.ad) + '<button data-del="' + i + '" aria-label="' + esc(c.ad) + ' kaldır">×</button></span>').join('') + (bek.length ? '<span class="bek">' + bek.length + ' kanal ekleniyor…</span>' : '')) || '<span class="bek">Henüz kanal yok.</span>';
+}
+$('#ytChans').addEventListener('click', (e) => { const d = e.target.closest('[data-del]'); if (!d) return; const l = ytChans(); const c = l.splice(+d.dataset.del, 1)[0]; store.set('ytChans', l); toast(c.ad + ' kaldırıldı'); loadYT(); });
+$('#ytDuzenle').onclick = () => { $('#settings').hidden = false; setTimeout(() => $('#a-youtube').scrollIntoView({ block: 'start' }), 60); };
+// Adem'in YouTube abonelikleri (3 Aralık 2026 ekran görüntülerinden); ilk açılışta arka planda kanal kimlikleri bulunur
+const YT_ABONE = ['aydinsule1', 'SavasKurtbaba', 'ridvankevrek', 'expertengineering340', 'MucizeDoktor', 'Fuzulev', 'OrhanUslu27', 'scalpertolga', 'teacherrakibe770', 'caylakkriptocu', 'ÇokGüzelHareketler', 'KriptonGezegeni', 'Ekoanalizz', 'matrikstrader', 'tarihocan', 'borsadanhisse', 'GoldenBayTourOfficial', 'furkanozbekyt', 'CoinMuhendisi', 'cryptokemal', 'Matcihaci', 'emredereyt', 'finanscıbaba', 'BesteNazSüllü', 'CilginProfesor', 'Wolfman_00', 'ahirgenclik', 'FilmHayaleti', 'ForexTURKEY', 'burakbozdagofficial', 'mehmetilgar9497', 'emirusahin', 'aksuevren', 'KivancOzbilgic', 'XOXBorsa', 'Mamiproo', 'KriptoLevo', 'erdalerdogan_7', 'dogancakirli', 'FİNANSVEBORSA', 'By.YesilbaG', 'izzetemmi5602', 'BGulkara', 'MesutCevik', 'dolubatarya', 'DogukanLive', 'MyTeciTv', 'otomobildunyası', 'teknikkariyer', 'mahsunkaraca'];
+if (!store.get('ytTohum1', false)) { store.set('ytTohum1', true); const var0 = new Set(ytChans().map((c) => (c.h || '').toLowerCase())); store.set('ytBekleyen', YT_ABONE.filter((h) => !var0.has(h.toLowerCase()))); }
+let ytTohumCalisiyor = false;
+async function ytTohumla() { // 3'er 3'er çözer, her 6 kanalda listeyi yeniler; yarıda kalırsa sonraki açılışta devam eder
+  if (ytTohumCalisiyor) return; ytTohumCalisiyor = true;
+  let say = 0;
+  while (store.get('ytBekleyen', []).length) {
+    const grup = store.get('ytBekleyen', []).slice(0, 3);
+    await Promise.all(grup.map(async (h) => {
+      try { const c = await ytResolve('@' + h); c.h = h; const l = ytChans(); if (!l.some((x) => x.id === c.id)) { l.push(c); store.set('ytChans', l); } } catch (e) { /* bulunamadı, geç */ }
+    }));
+    store.set('ytBekleyen', store.get('ytBekleyen', []).filter((h) => !grup.includes(h)));
+    ytChansCiz(); if ((say += grup.length) % 6 === 0) loadYT();
+  }
+  ytTohumCalisiyor = false; loadYT();
+}
 $('#ytSubs').onclick = () => openUrl('https://www.youtube.com/feed/subscriptions', 'YouTube');
-loadYT();
+loadYT(); if (store.get('ytBekleyen', []).length) setTimeout(ytTohumla, 4000);
 
 
 /* ================= BİLGİSAYARI TELEFONLA AÇ ================= */
@@ -775,7 +882,7 @@ function kumele(items, hepsi) {
     if (best && bs >= 0.45) { best.items.push(it); best.src.add(it.src || it.host); for (const x of w) best.w.add(x); if (it.date > best.son) best.son = it.date; }
     else k.push({ w, items: [it], src: new Set([it.src || it.host]), son: it.date, ilk: it });
   }
-  return k.map((c) => ({ t: c.ilk.title, link: c.ilk.link, src: c.ilk.src || c.ilk.host, n: c.src.size, son: +c.son || 0 })).sort((a, b) => b.n - a.n || b.son - a.son);
+  return k.map((c) => ({ t: c.ilk.title, link: c.ilk.link, src: c.ilk.src || c.ilk.host, n: c.src.size, son: +c.son || 0, img: (c.items.find((x) => x.img) || {}).img || '' })).sort((a, b) => b.n - a.n || b.son - a.son);
 }
 async function saatOzet() {
   const now = Date.now(), all = [];
@@ -788,7 +895,7 @@ async function saatOzet() {
   if (son.length < 12) { pencere = 180; son = uniq.filter((x) => now - x.date < pencere * 60000); }
   const top = kumele(son).slice(0, 5);
   const saat = new Date(); $('#saatBaslik').textContent = "Türkiye'de bu saat · " + pad(saat.getHours()) + ':' + pad(saat.getMinutes());
-  $('#saatList').innerHTML = top.length ? top.map((c) => '<li><a data-open data-title="' + esc(c.src) + '" href="' + esc(c.link) + '">' + esc(c.t) + '</a><div class="s"><span class="n">' + c.n + '</span>kaynak · ' + esc(ago(new Date(c.son))) + (c.src ? ' · ' + esc(c.src) : '') + '</div></li>').join('') : '<li class="empty">Haberler yüklenemedi.</li>';
+  $('#saatList').innerHTML = top.length ? top.map((c, i) => '<li>' + (i === 0 && c.img ? '<a data-open data-title="' + esc(c.src) + '" href="' + esc(c.link) + '" class="oimg"><img loading="lazy" alt="" src="' + esc(c.img) + '" onerror="this.parentNode.remove()"></a>' : '') + '<a data-open data-title="' + esc(c.src) + '" href="' + esc(c.link) + '">' + esc(c.t) + '</a><div class="s"><span class="n">' + c.n + '</span>kaynak · ' + esc(ago(new Date(c.son))) + (c.src ? ' · ' + esc(c.src) : '') + '</div></li>').join('') : '<li class="empty">Haberler yüklenemedi.</li>';
   if (top.length) gunEkle(top.slice(0, 3));
 }
 const gunAnahtar = (d) => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
@@ -818,7 +925,7 @@ async function videoHaber() {
     try {
       if (!ids[h]) { const c = await ytResolve(h); ids[h] = c; store.set('vhIds', ids); }
       const c = ids[h];
-      const x = new DOMParser().parseFromString(await getText('https://www.youtube.com/feeds/videos.xml?channel_id=' + c.id, 15), 'text/xml');
+      const x = new DOMParser().parseFromString(await getText('https://www.youtube.com/feeds/videos.xml?channel_id=' + c.id, 20, { bellek: true }), 'text/xml');
       for (const e of x.getElementsByTagName('entry')) {
         const g = (t) => (e.getElementsByTagName(t)[0] || {});
         const pub = new Date(g('published').textContent); if (now - pub > 864e5) continue;
@@ -1286,7 +1393,7 @@ setTimeout(guncellemeKontrol, 3000); setTimeout(() => { const el = $('#surumBilg
 document.addEventListener('visibilitychange', () => { if (!document.hidden) guncellemeKontrol(); });
 
 /* ================= BAŞLAT ================= */
-const tarihYaz = (d) => d.toLocaleDateString('tr-TR', { day: '2-digit', month: '2-digit', year: 'numeric' }) + ' ' + d.toLocaleDateString('tr-TR', { weekday: 'long' }); // 03.12.2026 Perşembe
+const tarihYaz = (d) => d.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', weekday: 'long' }); // 3 Aralık Perşembe
 function greet() { // karşılama yalnız açılışta birkaç saniye, sonra sade "Wolf Portal"
   const el = $('#hello'), h = new Date().getHours();
   el.textContent = (h < 5 ? 'İyi geceler' : h < 12 ? 'Günaydın' : h < 18 ? 'İyi günler' : 'İyi akşamlar') + ' Adem'; el.classList.add('karsila');
@@ -1295,12 +1402,12 @@ function greet() { // karşılama yalnız açılışta birkaç saniye, sonra sad
 async function loadHome() {
   saatOzet(); videoHaber();
   loadWeather(); loadPrayer(); loadMarket(); loadQuakes();
-  loadFeed(SPOR[0][1], $('#gsMini'), 4);
+  loadFeed(SPOR[0][1], $('#gsMini'), 4); gsSiradaki();
   const mgm = document.querySelector('.mgm'); if (mgm) mgm.onclick = () => openUrl(mgm.dataset.u, 'MGM');
 }
 greet();
 $('#today').textContent = tarihYaz(new Date());
-quick('#sporLinks', SPOR_LINK); quick('#sehirLinks', SEHIR_LINK);
+quick('#sehirLinks', SEHIR_LINK);
 chips('#haberChips', HABER, '#haberList', 'haberSel');
 chips('#sporChips', SPOR, '#sporList', 'sporSel');
 renderApps(); initSettings();
@@ -1309,6 +1416,7 @@ $('#yakinOnly').addEventListener('change', renderQuakes);
 loadHome();
 go(store.get('tab', 'ana'));
 if (store.get('tab', 'ana') === 'dinle') dinleAlt(store.get('dinleAlt', 'muzik'));
+sporAlt(store.get('sporAlt', 'haber'));
 setInterval(() => { renderPrayer(); }, 30000);
 setInterval(() => { loadMarket(); }, 120000);
 setInterval(() => { saatOzet(); }, 10 * 60000);

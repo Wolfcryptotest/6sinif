@@ -13,11 +13,11 @@ LAYOUT: tek sütun, alttan sekme çubuğu, kartlar.
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 button{font:inherit;color:inherit;cursor:pointer}
-.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:calc(10px + var(--safe-t)) 16px 10px;background:var(--wine);color:#fff}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;padding:calc(8px + var(--safe-t)) 12px 8px 16px;background:linear-gradient(180deg,#86101f,var(--wine));color:#fff;box-shadow:0 1px 0 rgba(0,0,0,.25)}
 .top>div{flex:1}
-.hello{font-weight:700;font-size:19px}
-.date{font-size:13px;opacity:.8}
-.next-ezan{border:0;background:rgba(255,255,255,.14);border-radius:999px;padding:7px 12px;font-size:13px;white-space:nowrap}
+.hello{font-weight:800;font-size:18px;letter-spacing:-.01em;white-space:nowrap}
+.date{font-size:12.5px;opacity:.78;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.next-ezan{border:0;background:rgba(255,255,255,.13);border-radius:999px;padding:6px 10px;font-size:12.5px;white-space:nowrap;flex:none}
 .next-ezan b{color:var(--gold)}
 .icon-btn{border:0;background:none;color:#fff;width:40px;height:40px;display:grid;place-items:center}
 main{padding:12px 12px calc(84px + var(--safe-b));max-width:760px;margin:0 auto}
@@ -299,3 +299,60 @@ input,select{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:
 .siradaki{font-size:15px;margin:2px 0 8px;color:var(--mute)}
 .siradaki b{color:var(--ink);font-size:17px}
 .namaz-kart .vakit-table div{font-size:17px;padding:11px 4px}
+
+/* ===== 2. tasarım turu: başlık, haber görselleri, spor, ayarlar ===== */
+.yaver-btn{flex:none;border:0;border-radius:999px;background:rgba(255,255,255,.13);color:#fff;font-weight:700;font-size:13px;padding:6px 11px}
+.icon-btn{width:36px;height:36px;flex:none}
+.card{box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.card h2{font-size:15.5px;font-weight:750}
+/* haber: sağda küçük fotoğraf, ilk haber büyük manşet */
+.news a.g{display:grid;grid-template-columns:1fr 92px;gap:12px;align-items:start}
+.news a.g img{width:92px;height:68px;object-fit:cover;border-radius:10px;background:var(--line)}
+.news li.manset a{padding-top:12px}
+.news li.manset img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:10px;background:var(--line)}
+.news li.manset .t{font-size:19px;line-height:1.3;font-weight:800;letter-spacing:-.01em}
+.news .t{line-height:1.32}
+.ozet-list .oimg{display:block;margin:2px 0 8px}
+.ozet-list .oimg img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:var(--line)}
+/* spor */
+.puan{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
+.puan th{font-size:11.5px;color:var(--mute);font-weight:600;padding:6px 4px;text-align:center}
+.puan td{padding:7px 4px;border-top:1px solid var(--line);text-align:center;white-space:nowrap}
+.puan .l{text-align:left}
+.puan td.l{display:flex;align-items:center;gap:8px;max-width:180px;overflow:hidden;text-overflow:ellipsis}
+.puan tr.gs td{background:light-dark(#fff3d6,#2a2114);font-weight:700}
+.lg{width:22px;height:22px;object-fit:contain;flex:none;display:inline-block}
+.maclar{list-style:none;margin:0;padding:0}
+.maclar li.mac{padding:10px 0;border-top:1px solid var(--line)}
+.maclar li.mac:first-child{border-top:0}
+.mt{display:grid;grid-template-columns:1fr 24px auto 24px 1fr auto;align-items:center;gap:8px;font-weight:600;font-size:14.5px}
+.mt .tk1{text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mt .tk2{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mt .sk{min-width:58px;text-align:center;background:light-dark(#f1ede7,#262327);border-radius:8px;padding:4px 6px;font-variant-numeric:tabular-nums}
+.mt .sk.saat{color:var(--red)}
+.mt .sk.canli{background:var(--bad);color:#fff}
+.ma{font-size:12px;color:var(--mute);text-align:center;margin-top:4px}
+.ma .canli{color:var(--bad);font-weight:700}
+.sn{font-style:normal;font-size:11px;font-weight:800;width:20px;height:20px;border-radius:6px;display:grid;place-items:center;color:#fff}
+.sn.g{background:var(--ok)}.sn.b{background:#8a8580}.sn.m{background:var(--bad)}
+.maclar.tek li.mac{border:0;padding:6px 0 2px}
+#gsSiradaki{cursor:pointer;background:light-dark(#fffaf0,#211b12);border:1px solid light-dark(#f3e2b8,#3a2f1c);border-radius:12px;padding:4px 10px 8px;margin:8px 0 6px}
+#gsSiradaki:empty{display:none}
+.geri{margin:2px 0 0;text-align:center;font-size:12.5px;font-weight:700;color:light-dark(#9a6b00,var(--gold))}
+.mt:has(.sn){grid-template-columns:1fr 24px auto 24px 1fr 20px}
+.mt:not(:has(.sn)){grid-template-columns:1fr 24px auto 24px 1fr}
+/* ayarlar */
+.sheet-head{display:flex;justify-content:space-between;align-items:center;position:sticky;top:-18px;background:var(--card);margin:-18px -18px 0;padding:14px 18px 6px;z-index:2}
+.sheet-head h2{margin:0;font-size:20px}
+.ayar-nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:4px 0 8px;position:sticky;top:30px;background:var(--card);z-index:2}
+.ayar-nav a{flex:none;font-size:13px;font-weight:600;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.ayar{border:1px solid var(--line);border-radius:14px;padding:4px 14px 12px;margin:10px 0;scroll-margin-top:80px}
+.ayar h3{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:12px 0 2px}
+.ayar .row:last-child{border-bottom:0}
+.ayar .yt-add{margin:10px 0}
+#ytChans{max-height:260px;overflow-y:auto}
+#ytChans span{display:inline-flex;align-items:center;gap:4px;cursor:default;padding:4px 4px 4px 10px}
+#ytChans button{border:0;background:var(--line);width:20px;height:20px;border-radius:50%;font-size:13px;line-height:1;padding:0}
+#ytChans .bek{border-style:dashed;color:var(--mute);padding:4px 10px}
+.sheet .yt-add .btn{width:auto;margin-top:0;flex:none}
+.sheet .yaver-tus .btn{font-size:14px}
