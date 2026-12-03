@@ -1074,6 +1074,12 @@ $('#yaverSoru').addEventListener('input', (e) => { e.target.style.height = 'auto
     try { const r = await _yaverSor('Sadece "Hazırım" yaz.', { aramasiz: true }); d.textContent = 'Anahtar kayıtlı ✓ Yaver çalışıyor (' + r.model + ').'; }
     catch (e) { d.textContent = YAVER_HATA[e.message] || ('Kaydedildi ama deneme başarısız: ' + e.message); }
   };
+  $('#yaverYapistir').onclick = async () => {
+    let t = '';
+    try { t = (await navigator.clipboard.readText()).trim(); } catch (e) { d.textContent = 'Panoya erişilemedi. Kutuya uzun basıp "Yapıştır" de, sonra Kaydet.'; k.focus(); return; }
+    if (!/^(AIza|AQ\.)[\w.-]{20,}$/.test(t)) { d.textContent = 'Panoda Gemini anahtarı yok. aistudio.google.com/apikey sayfasında anahtarı kopyala, sonra tekrar bas.'; return; }
+    k.value = t; $('#yaverKeyKaydet').click();
+  };
   $('#yaverSes').onchange = (e) => { store.set('yaverSes', e.target.checked); sesBtnCiz(); };
   $('#yaverNot').addEventListener('input', (e) => store.set('yaverNot', e.target.value));
 })();
@@ -1082,21 +1088,31 @@ $('#yaverSoru').addEventListener('input', (e) => { e.target.style.height = 'auto
 /* ================= KENDİNİ GÜNCELLEME (telefon/tablet) ================= */
 // Ekran/özellik değişiklikleri web'den paket olarak iner; bozuk paket 15 sn içinde "hazırım" demezse eski sürüme döner.
 const PAKET_URL = 'https://wolfcryptotest.github.io/6sinif/portal/paket/';
+function surumYaz(m) { store.set('guncDurum', m + ' · ' + new Date().toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' })); const el = $('#surumBilgi'); if (el) el.textContent = 'Sürüm ' + (window.PAKET_SURUM || '?') + ' · güncelleme: ' + store.get('guncDurum', ''); }
+let guncCalisiyor = false;
 async function guncellemeKontrol() {
-  const U = plug('CapacitorUpdater'); if (!isNative || !U) return;
+  const U = plug('CapacitorUpdater');
+  if (!isNative) return;
+  if (!U) { surumYaz('eklenti yok'); return; }
+  if (guncCalisiyor) return; guncCalisiyor = true;
   try { await U.notifyAppReady(); } catch (e) { /* geç */ }
   try {
     const r = await (await fetch(PAKET_URL + 'surum.json?t=' + Date.now(), { cache: 'no-store' })).json();
-    if (!r || !r.surum || !r.url || r.surum <= (window.PAKET_SURUM || '')) return;
-    if ((r.native || 1) > (window.NATIVE_SURUM || 1)) { store.set('yenidenYukle', r.surum); return; } // bu değişiklik uygulamanın yeniden yüklenmesini istiyor
-    if (store.get('paketDenendi', '') === r.surum) return; // aynı paket bir kez geri döndüyse tekrar zorlama
-    store.set('paketDenendi', r.surum);
-    const b = await U.download({ url: r.url, version: r.surum });
+    if (!r || !r.surum || !r.url) { surumYaz('sunucu cevabı boş'); return; }
+    if (r.surum <= (window.PAKET_SURUM || '')) { surumYaz('güncel'); return; }
+    if ((r.native || 1) > (window.NATIVE_SURUM || 1)) { surumYaz('yeniden kurulum gerekiyor'); return; }
+    const den = store.get('paketDenendi', {}); if (den.s === r.surum && den.n >= 3) { surumYaz('paket ' + r.surum + ' 3 kez açılamadı'); return; }
+    store.set('paketDenendi', { s: r.surum, n: den.s === r.surum ? den.n + 1 : 1 });
+    surumYaz('indiriliyor ' + r.surum);
+    if (!r.checksum) { surumYaz('paket doğrulama kodu yok'); return; }
+    const b = await U.download({ url: r.url, version: '1.0.' + r.surum, checksum: r.checksum });
+    surumYaz('indirildi, uygulanıyor');
     toast('Wolf Portal güncellendi, yenileniyor…');
-    setTimeout(() => U.set({ id: b.id }).catch(() => {}), 1200);
-  } catch (e) { /* çevrimdışı ya da sunucu yok: sonra yine denenir */ }
+    setTimeout(() => U.set({ id: b.id }).catch((e) => surumYaz('uygulanamadı: ' + (e.message || e))), 1200);
+  } catch (e) { surumYaz('hata: ' + String(e.message || e).slice(0, 80)); }
+  finally { guncCalisiyor = false; }
 }
-setTimeout(guncellemeKontrol, 3000);
+setTimeout(guncellemeKontrol, 3000); setTimeout(() => { const el = $('#surumBilgi'); if (el) el.textContent = 'Sürüm ' + (window.PAKET_SURUM || '?') + (store.get('guncDurum', '') ? ' · güncelleme: ' + store.get('guncDurum', '') : ''); }, 500);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) guncellemeKontrol(); });
 
 /* ================= BAŞLAT ================= */
