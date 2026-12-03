@@ -85,7 +85,8 @@ const CORS_OK = /raw\.githubusercontent\.com|open-meteo\.com|jsdelivr\.net|binan
 // Web sürümü: GitHub Actions saatte bir haber kaynaklarını çekip 'portal-veri' dalına koyar (vekil gerekmez).
 const VERI_URL = 'https://raw.githubusercontent.com/Wolfcryptotest/6sinif/portal-veri/';
 const veriAd = (u) => { let h = 0x811c9dc5; for (let i = 0; i < u.length; i++) { h ^= u.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(16).padStart(8, '0') + '.txt'; };
-const VERI = WEB ? fetch(VERI_URL + 'liste.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : null).then((j) => j && Date.now() - Date.parse(j.zaman) < 90 * 60000 ? new Set(j.urls) : null).catch(() => null) // 90 dk'dan eskiyse kullanma, canlı çek : Promise.resolve(null);
+// Veri 90 dk'dan eskiyse kullanılmaz, kaynaklardan canlı çekilir.
+const VERI = WEB ? fetch(VERI_URL + 'liste.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : null).then((j) => j && Date.now() - Date.parse(j.zaman) < 90 * 60000 ? new Set(j.urls) : null).catch(() => null) : Promise.resolve(null);
 async function getText(url, maxAgeMin = 10) {
   const key = 'c:' + url, c = store.get(key, null);
   if (c && Date.now() - c.t < maxAgeMin * 60000) return c.v;
