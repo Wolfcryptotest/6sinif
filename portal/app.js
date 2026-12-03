@@ -881,7 +881,7 @@ const LV = 'https://librivox.org/api/feed/audiobooks/?format=json&extended=1&lim
 async function loadBooks(q) {
   KITAP.book = null;
   $('#kBody').innerHTML = '<ul class="stations"><li class="note">Yükleniyor…</li></ul>';
-  const urls = q ? [LV + '&title=%5E' + encodeURIComponent(q), LV + '&author=%5E' + encodeURIComponent(q)] : [LV + '&language=Turkish', LV + '&since=' + Math.floor(Date.now() / 1000 - 60 * 864e2)];
+  const urls = q ? [LV + '&title=%5E' + encodeURIComponent(q), LV + '&author=%5E' + encodeURIComponent(q)] : [LV + '&language=Turkish', LV];
   const res = await Promise.all(urls.map((u) => getText(u, 720).then((t) => JSON.parse(t)).catch(() => ({ books: [] }))));
   const seen = new Set();
   KITAP.books = res.flatMap((r) => r.books || []).filter((b) => !seen.has(b.id) && seen.add(b.id)).map((b) => ({

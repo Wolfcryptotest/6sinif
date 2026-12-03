@@ -21,7 +21,8 @@ for (const h of HABER_KANAL) {
   } catch (e) { if (eski[k]) kanal[k] = eski[k]; console.log('kanal hata', h, e.message); }
 }
 fs.writeFileSync(out + '/kanal.json', JSON.stringify(kanal));
-const urls = [...new Set([...HABER, ...SPOR].map((x) => x[1]).concat(OZET_KAYNAK, Object.values(kanal).map((c) => 'https://www.youtube.com/feeds/videos.xml?channel_id=' + c.id)))];
+const LV = 'https://librivox.org/api/feed/audiobooks/?format=json&extended=1&limit=30';
+const urls = [...new Set([...HABER, ...SPOR].map((x) => x[1]).concat([LV + '&language=Turkish', LV], OZET_KAYNAK, Object.values(kanal).map((c) => 'https://www.youtube.com/feeds/videos.xml?channel_id=' + c.id)))];
 const tamam = [];
 await Promise.all(urls.map(async (u) => {
   try { const t = await al(u); if (t.length < 200) throw new Error('kısa'); fs.writeFileSync(out + '/' + ad(u), t); tamam.push(u); }
