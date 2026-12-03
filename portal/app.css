@@ -208,3 +208,19 @@ input,select{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:
 .pckod{margin-top:10px;text-align:center;padding:12px;border-radius:14px;background:var(--bg)}
 .pckod b{display:block;font-size:34px;letter-spacing:.15em}
 .pckod span{font-size:13px;color:var(--mute)}
+
+/* Radyo ve sesli kitap */
+.arama{width:100%;box-sizing:border-box;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:10px 12px;font:inherit;margin-bottom:8px}
+.stations{list-style:none;margin:0;padding:0;max-height:360px;overflow-y:auto}
+.stations li{display:flex;align-items:center;gap:10px;padding:9px 2px;border-bottom:1px solid var(--line);cursor:pointer}
+.stations li.on b{color:var(--wine)}
+.stations li.note{display:block;cursor:default;border:0}
+.stations .logo2{flex:none;width:38px;height:38px;border-radius:10px;background:var(--bg);display:grid;place-items:center;font-weight:700;overflow:hidden;position:relative}
+.stations .logo2 img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}
+.stations .t{flex:1;min-width:0}.stations .t b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stations .t small{display:block;color:var(--mute);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stations .fav{flex:none;background:none;border:0;font-size:22px;color:#e0a800;padding:4px 6px}
+.oynatici{position:fixed;left:10px;right:10px;bottom:calc(74px + var(--safe-b));z-index:8;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:16px;background:var(--wine);color:#fff;box-shadow:0 6px 20px rgba(0,0,0,.3);max-width:740px;margin:0 auto}
+.oynatici[hidden]{display:none}
+.oynatici span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.oynatici button{background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:10px;min-width:40px;height:40px;font-size:16px}

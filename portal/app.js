@@ -583,7 +583,7 @@ function renderPcs() {
 }
 $('#pcList').addEventListener('click', (e) => { const a = e.target.closest('[data-pcdel]'); if (!a) return; e.preventDefault(); const l = pcs(); l.splice(+a.dataset.pcdel, 1); store.set('pcs', l); renderPcs(); });
 function ayarPaketi() {
-  const AYAR = ['ytChans', 'ytSort', 'dinMeal', 'dinEvery', 'kuranPos', 'hadisPos', 'haberSel', 'sporSel', 'apps', 'vhIds'];
+  const AYAR = ['ytChans', 'ytSort', 'dinMeal', 'dinEvery', 'kuranPos', 'hadisPos', 'haberSel', 'sporSel', 'apps', 'vhIds', 'radioFav'];
   const paket = {}; AYAR.forEach((k) => { const v = store.get(k, null); if (v != null) paket[k] = v; });
   let json = JSON.stringify(paket); if (json.length > 2400) { delete paket.vhIds; delete paket.apps; }
   return paket; // eşleşme anahtarları ('pcs') ASLA gönderilmez
@@ -815,6 +815,87 @@ if (WEB) {
   }
 }
 
+
+/* ================= RADYO VE SESLİ KİTAP (telefon, web, masaüstü portalı) ================= */
+const RB = 'https://all.api.radio-browser.info/json/stations/search?hidebroken=true&order=clickcount&reverse=true&limit=60&countrycode=TR';
+const RFILT = [['pop', 'Popüler', ''], ['fav', 'Favoriler', null], ['trt', 'TRT', '&name=TRT'], ['gaziantep', 'Gaziantep', '&state=Gaziantep'], ['turku', 'Türkü', '&tag=turku'], ['arabesk', 'Arabesk', '&tag=arabesk'], ['dini', 'Dini', '&tag=religious'], ['haber', 'Haber', '&tag=news']];
+const RADIO = { list: [], filter: store.get('rFilt', 'pop'), cur: null };
+const rFavs = () => store.get('radioFav', []);
+function rFilters() { $('#rFilters').innerHTML = RFILT.map((f) => '<button data-f="' + f[0] + '"' + (RADIO.filter === f[0] ? ' class="on"' : '') + '>' + f[1] + '</button>').join(''); }
+async function loadRadio(extra) {
+  rFilters();
+  const f = RFILT.find((x) => x[0] === RADIO.filter) || RFILT[0];
+  if (f[2] === null) { RADIO.list = rFavs(); renderRadio(); return; }
+  $('#rList').innerHTML = '<li class="note">Yükleniyor…</li>';
+  try {
+    const arr = JSON.parse(await getText(RB + f[2] + (extra || ''), 60));
+    const seen = new Set();
+    RADIO.list = arr.filter((x) => x.url_resolved && (!WEB || /^https:/.test(x.url_resolved)) && !seen.has(x.name.trim().toLowerCase()) && seen.add(x.name.trim().toLowerCase()))
+      .map((x) => ({ id: x.stationuuid, ad: x.name.trim(), url: x.url_resolved, logo: x.favicon, etiket: (x.tags || '').split(',').slice(0, 3).join(', '), sehir: x.state || '' }));
+    renderRadio();
+  } catch (e) { $('#rList').innerHTML = '<li class="note">İstasyon listesi yüklenemedi.</li>'; }
+}
+function renderRadio() {
+  const q = $('#rSearch').value.trim().toLocaleLowerCase('tr'), fv = rFavs().map((x) => x.id);
+  const list = RADIO.list.filter((x) => !q || x.ad.toLocaleLowerCase('tr').includes(q));
+  $('#rList').innerHTML = list.length ? list.map((x) => '<li data-id="' + esc(x.id) + '"' + (RADIO.cur && RADIO.cur.id === x.id ? ' class="on"' : '') + '><span class="logo2">' + esc(x.ad[0] || '?') + (/^https:/.test(x.logo || '') ? '<img loading="lazy" src="' + esc(x.logo) + '" alt="" onerror="this.remove()">' : '') + '</span><span class="t"><b>' + esc(x.ad) + '</b><small>' + esc([x.sehir, x.etiket].filter(Boolean).join(' · ')) + '</small></span><button class="fav" data-fav="' + esc(x.id) + '" aria-label="Favori">' + (fv.includes(x.id) ? '★' : '☆') + '</button></li>').join('') : '<li class="note">' + (RADIO.filter === 'fav' ? 'Henüz favori yok. Bir istasyonun yıldızına bas.' : 'İstasyon bulunamadı.') + '</li>';
+}
+$('#rFilters').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { RADIO.filter = b.dataset.f; store.set('rFilt', RADIO.filter); loadRadio(); } });
+let rT = null;
+$('#rSearch').addEventListener('input', () => { renderRadio(); clearTimeout(rT); const q = $('#rSearch').value.trim(); if (q.length >= 3 && RADIO.filter === 'pop') rT = setTimeout(async () => { const keep = $('#rSearch').value; await loadRadio('&name=' + encodeURIComponent(q)); $('#rSearch').value = keep; renderRadio(); }, 600); });
+$('#rList').addEventListener('click', (e) => {
+  const fb = e.target.closest('[data-fav]');
+  if (fb) { const x = RADIO.list.find((s) => s.id === fb.dataset.fav); let l = rFavs(); l = l.some((s) => s.id === x.id) ? l.filter((s) => s.id !== x.id) : l.concat([x]); store.set('radioFav', l); renderRadio(); return; }
+  const li = e.target.closest('li[data-id]'); if (li) oynat(RADIO.list.find((s) => s.id === li.dataset.id));
+});
+const audio = $('#audio');
+function oynat(x) {
+  RADIO.cur = x;
+  audio.src = x.url; audio.play().then(() => { $('#pToggle').textContent = '❚❚'; }).catch(() => toast('Bu yayın şu an açılmadı, başka istasyon dene'));
+  $('#pName').textContent = x.ad; $('#player').hidden = false; renderRadio(); if (KITAP.book) renderBooks();
+  if ('mediaSession' in navigator) { try { navigator.mediaSession.metadata = new MediaMetadata({ title: x.ad, artist: x.kitap ? 'Sesli kitap' : 'Radyo' }); } catch (e) { /* geç */ } }
+}
+$('#pToggle').onclick = () => { if (audio.paused) { audio.play(); $('#pToggle').textContent = '❚❚'; } else { audio.pause(); $('#pToggle').textContent = '▶'; } };
+$('#pClose').onclick = () => { audio.pause(); audio.removeAttribute('src'); audio.load(); RADIO.cur = null; $('#player').hidden = true; renderRadio(); };
+audio.addEventListener('error', () => { if (RADIO.cur && audio.getAttribute('src')) toast(RADIO.cur.ad + ' yayınına ulaşılamadı'); });
+$('#trtAc').onclick = () => openUrl('https://www.trtdinle.com/radyolar', 'TRT Dinle');
+$('#kTrt').onclick = () => openUrl('https://www.trtdinle.com/sesli-kitaplar', 'TRT Dinle');
+
+const KITAP = { books: [], book: null };
+const LV = 'https://librivox.org/api/feed/audiobooks/?format=json&extended=1&limit=30';
+async function loadBooks(q) {
+  KITAP.book = null;
+  $('#kBody').innerHTML = '<ul class="stations"><li class="note">Yükleniyor…</li></ul>';
+  const urls = q ? [LV + '&title=%5E' + encodeURIComponent(q), LV + '&author=%5E' + encodeURIComponent(q)] : [LV + '&language=Turkish', LV + '&since=' + Math.floor(Date.now() / 1000 - 60 * 864e2)];
+  const res = await Promise.all(urls.map((u) => getText(u, 720).then((t) => JSON.parse(t)).catch(() => ({ books: [] }))));
+  const seen = new Set();
+  KITAP.books = res.flatMap((r) => r.books || []).filter((b) => !seen.has(b.id) && seen.add(b.id)).map((b) => ({
+    id: b.id, ad: b.title, yazar: (b.authors || []).map((a) => (a.first_name + ' ' + a.last_name).trim()).join(', '), dil: b.language || '',
+    bolumler: (b.sections || []).filter((x) => x.listen_url).map((x) => ({ id: 'lv' + x.id, ad: x.title || ('Bölüm ' + x.section_number), url: x.listen_url.replace(/^http:/, 'https:') }))
+  })).filter((b) => b.bolumler.length);
+  renderBooks();
+}
+function renderBooks() {
+  if (KITAP.book) {
+    const b = KITAP.book, pos = store.get('kitapPos', {});
+    $('#kBody').innerHTML = '<button class="link" id="kBack">‹ Listeye dön</button><p><b>' + esc(b.ad) + '</b><br><span class="note">' + esc([b.yazar, b.dil].filter(Boolean).join(' · ')) + '</span></p><ul class="stations">' +
+      b.bolumler.map((x, i) => '<li data-sec="' + i + '"' + (RADIO.cur && RADIO.cur.id === x.id ? ' class="on"' : '') + '><span class="logo2">' + (i + 1) + '</span><span class="t"><b>' + esc(x.ad) + '</b><small>' + (pos[x.id] ? 'Kaldığın yer: ' + Math.floor(pos[x.id] / 60) + ' dk' : '') + '</small></span></li>').join('') + '</ul>';
+    return;
+  }
+  $('#kBody').innerHTML = '<ul class="stations">' + (KITAP.books.length ? KITAP.books.map((b, i) => '<li data-book="' + i + '"><span class="logo2">' + esc((b.ad || '?')[0]) + '</span><span class="t"><b>' + esc(b.ad) + '</b><small>' + esc([b.yazar, b.dil, b.bolumler.length + ' bölüm'].filter(Boolean).join(' · ')) + '</small></span></li>').join('') : '<li class="note">Kitap bulunamadı. Türkçe sesli kitaplar için "TRT sesli kitaplar"a bas.</li>') + '</ul>';
+}
+$('#kBody').addEventListener('click', (e) => {
+  if (e.target.closest('#kBack')) { KITAP.book = null; renderBooks(); return; }
+  const bk = e.target.closest('[data-book]'); if (bk) { KITAP.book = KITAP.books[+bk.dataset.book]; renderBooks(); return; }
+  const sc = e.target.closest('[data-sec]'); if (sc) { const x = KITAP.book.bolumler[+sc.dataset.sec]; oynat({ id: x.id, ad: KITAP.book.ad + ' · ' + x.ad, url: x.url, kitap: true }); }
+});
+let kT = null;
+$('#kSearch').addEventListener('input', () => { clearTimeout(kT); const q = $('#kSearch').value.trim(); kT = setTimeout(() => loadBooks(q.length >= 3 ? q : ''), 600); });
+audio.addEventListener('loadedmetadata', () => { const c = RADIO.cur; if (c && c.kitap) { const p = store.get('kitapPos', {})[c.id]; if (p && p < audio.duration - 5) audio.currentTime = p; } });
+setInterval(() => { const c = RADIO.cur; if (c && c.kitap && !audio.paused) { const p = store.get('kitapPos', {}); p[c.id] = Math.floor(audio.currentTime); store.set('kitapPos', p); } }, 5000);
+let dinleYuklendi = false;
+document.addEventListener('click', (e) => { const b = e.target.closest('[data-go="sosyal"]'); if (b && !dinleYuklendi) { dinleYuklendi = true; loadRadio(); loadBooks(''); } });
+
 /* ================= BAŞLAT ================= */
 function greet() { const h = new Date().getHours(); $('#hello').textContent = (h < 5 ? 'İyi geceler' : h < 12 ? 'Günaydın' : h < 18 ? 'İyi günler' : 'İyi akşamlar') + ' Adem'; }
 async function loadHome() {
@@ -831,6 +912,7 @@ renderApps(); initSettings();
 $('#yakinOnly').addEventListener('change', renderQuakes);
 loadHome();
 go(store.get('tab', 'ana'));
+if (store.get('tab', 'ana') === 'sosyal') { dinleYuklendi = true; loadRadio(); loadBooks(''); }
 setInterval(() => { greet(); renderPrayer(); }, 30000);
 setInterval(() => { loadMarket(); }, 120000);
 setInterval(() => { saatOzet(); }, 10 * 60000);

@@ -75,6 +75,17 @@
 
   <!-- SOSYAL -->
   <section class="view" id="v-sosyal">
+    <div class="card dinle">
+      <div class="card-head"><h2>Radyo</h2><button class="link" id="trtAc">TRT Dinle ›</button></div>
+      <div class="chips" id="rFilters"></div>
+      <input class="arama" id="rSearch" type="search" placeholder="İstasyon ara (ör. Power, Kral, TRT FM)">
+      <ul class="stations" id="rList"><li class="note">Yükleniyor…</li></ul>
+    </div>
+    <div class="card dinle">
+      <div class="card-head"><h2>Sesli kitap</h2><button class="link" id="kTrt">TRT sesli kitaplar ›</button></div>
+      <input class="arama" id="kSearch" type="search" placeholder="Kitap ya da yazar ara (LibriVox, ücretsiz)">
+      <div id="kBody"><ul class="stations"><li class="note">Türkçe sesli kitapların çoğu TRT Dinle'de (Küçük Prens, 100 Temel Eser). LibriVox'ta ücretsiz klasikler var.</li></ul></div>
+    </div>
     <div class="card yt">
       <div class="card-head"><h2>YouTube · kanallarım</h2><button class="link" id="ytSubs">Abonelik akışı</button></div>
       <div class="chips" id="ytSort"><button data-s="hiz" class="on">Hızla yükselen</button><button data-s="yeni">En yeni</button><button data-s="cok">En çok izlenen</button></div>
@@ -144,6 +155,8 @@
     <p class="note wg-foot">Ayarların telefondan şifreli gelir ve yalnız bu sekmede tutulur. Sekmeyi kapatınca ya da 10 dakika boşta kalınca silinir.</p>
   </div>
 </div>
+<div class="oynatici" id="player" hidden><button id="pToggle" aria-label="Oynat/Durdur">❚❚</button><span id="pName"></span><button id="pClose" aria-label="Kapat">✕</button></div>
+<audio id="audio" preload="none" playsinline></audio>
 <div class="okuyucu" id="okuyucu" hidden>
   <div class="ok-bar"><button id="okKapat" aria-label="Kapat">‹ Geri</button><span id="okKaynak"></span><button id="okBoyut" aria-label="Yazı boyutu">A±</button><button id="okAc">Sitede aç</button></div>
   <article id="okIcerik"></article>
