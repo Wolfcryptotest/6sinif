@@ -224,3 +224,21 @@ input,select{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:
 .oynatici[hidden]{display:none}
 .oynatici span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
 .oynatici button{background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:10px;min-width:40px;height:40px;font-size:16px}
+
+/* Yaver asistan */
+.yaver-btn{background:rgba(255,255,255,.16);border:0;color:#fff;border-radius:999px;padding:8px 13px;font:inherit;font-weight:700;font-size:14px;margin-right:6px}
+.yaver-kart .chips{margin:0}
+.yaver{position:fixed;inset:0;z-index:21;background:var(--bg);display:flex;flex-direction:column}
+.yaver[hidden]{display:none}
+.yaver-akis{flex:1;overflow-y:auto;padding:14px 14px 8px;-webkit-overflow-scrolling:touch}
+.ym{max-width:86%;margin:0 0 10px;padding:10px 13px;border-radius:16px;line-height:1.5;white-space:pre-wrap;word-wrap:break-word}
+.ym.sen{margin-left:auto;background:var(--wine);color:#fff;border-bottom-right-radius:5px}
+.ym.o{background:var(--card);border:1px solid var(--line);border-bottom-left-radius:5px}
+.ym.o.bekle{opacity:.6}
+.ym .kaynak{display:block;margin-top:6px;font-size:12px;color:var(--mute)}
+.ym .kaynak a{color:inherit}
+.yaver-giris{display:flex;gap:8px;align-items:flex-end;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--card)}
+.yaver-giris textarea{flex:1;resize:none;max-height:120px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;padding:10px 12px;font:inherit}
+.yaver-giris #yaverMik{background:var(--bg);border:1px solid var(--line);border-radius:12px;font-size:18px;height:42px;width:42px}
+.yaver-giris #yaverMik.on{background:var(--wine)}
+.yaver-bos{color:var(--mute);text-align:center;margin-top:30px;line-height:1.6;padding:0 20px}

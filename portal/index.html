@@ -17,6 +17,7 @@
   <button class="icon-btn" id="webExit" aria-label="Çıkış" title="Çıkış" hidden>
     <svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></svg>
   </button>
+  <button class="yaver-btn" id="yaverAc" aria-label="Yaver asistan">Yaver</button>
   <button class="icon-btn" id="openSettings" aria-label="Ayarlar">
     <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm8.6 4.7.1-1.2-.1-1.2 2-1.6-2-3.4-2.4 1a8 8 0 0 0-2-1.2L15.9 3h-3.8l-.4 2.6a8 8 0 0 0-2 1.2l-2.4-1-2 3.4 2 1.6-.1 1.2.1 1.2-2 1.6 2 3.4 2.4-1a8 8 0 0 0 2 1.2l.4 2.6h3.8l.4-2.6a8 8 0 0 0 2-1.2l2.4 1 2-3.4-2-1.6Z"/></svg>
   </button>
@@ -25,6 +26,10 @@
 <main id="main">
   <!-- ANA SAYFA -->
   <section class="view active" id="v-ana">
+    <div class="card yaver-kart">
+      <div class="card-head"><h2>Yaver'e sor</h2><button class="link" id="yaverAc2">Sohbet ›</button></div>
+      <div class="chips" id="yaverHizli"><button data-s="__brifing">🔊 Günlük özet</button><button data-s="Bugün ve yarın Gaziantep'te hava nasıl, şemsiye lazım mı?">Hava</button><button data-s="Galatasaray'da son durum ne? Transfer ve maç haberlerini özetle.">Galatasaray</button><button data-s="Piyasalar bugün nasıl? Dolar, euro, altın ve bitcoin.">Piyasa</button></div>
+    </div>
     <div class="card ozet" id="saatCard">
       <div class="card-head"><h2 id="saatBaslik">Türkiye'de bu saat</h2><button class="link" id="saatYenile">Yenile</button></div>
       <ol class="ozet-list" id="saatList"><li><div class="skeleton"></div></li></ol>
@@ -134,6 +139,15 @@
     <label class="row"><span>Meal</span>
       <select id="dinMeal"><option value="tur-diyanetisleri">Diyanet İşleri</option><option value="tur-elmalilihamdiya">Elmalılı Hamdi Yazır</option><option value="tur-elmallsadelesti">Elmalılı (sadeleştirilmiş)</option><option value="tur-hasanbasricanta">Hasan Basri Çantay</option><option value="tur-suleymanates">Süleyman Ateş</option></select></label>
     <div class="row" style="display:block"><button class="btn" id="pcScan" style="width:100%">Bilgisayarı aç (karekod okut)</button><button class="btn ghost" id="pcKod" style="width:100%;margin-top:8px">Bilgisayara 6 haneli kod ver</button><div id="pcKodBox" class="pckod" hidden><b id="pcKodNo"></b><span id="pcKodSn"></span></div><p class="note" id="pcList"></p></div>
+    <div class="row" style="display:block">
+      <b>Yaver asistan</b>
+      <p class="note">Google AI Studio'dan (aistudio.google.com → Get API key) aldığın ücretsiz Gemini anahtarını buraya yapıştır. Anahtar yalnız bu cihazda saklanır, başka yere gönderilmez.</p>
+      <div class="wg-kod-row" style="justify-content:stretch"><input class="arama" id="yaverKey" type="password" autocomplete="off" placeholder="Gemini API anahtarı" style="margin:0"><button class="btn" id="yaverKeyKaydet">Kaydet</button></div>
+      <p class="note" id="yaverKeyDurum"></p>
+      <label class="row"><span>Yaver cevaplarını sesli okusun</span><input type="checkbox" id="yaverSes"></label>
+      <p class="note" style="margin-bottom:4px">Yaver'in bilmesini istediğin notlar (projelerin, ajandan, önemli günler). Günlük özette bunları da hatırlatır:</p>
+      <textarea class="arama" id="yaverNot" rows="4" placeholder="Ör. Lans projesi: rapor cuma teslim. Cumartesi Emir'in maçı."></textarea>
+    </div>
     <p class="note" id="notifStatus"></p>
     <button class="btn" id="closeSettings">Kapat</button>
   </div>
@@ -154,6 +168,11 @@
     <p class="note"><a href="#" id="wgMisafir">Telefonsuz misafir olarak aç</a> (ayarların gelmez)</p>
     <p class="note wg-foot">Ayarların telefondan şifreli gelir ve yalnız bu sekmede tutulur. Sekmeyi kapatınca ya da 10 dakika boşta kalınca silinir.</p>
   </div>
+</div>
+<div class="yaver" id="yaver" hidden>
+  <div class="ok-bar"><button id="yaverKapat">‹ Geri</button><span>Yaver</span><button id="yaverSesBtn" aria-label="Sesli okuma">🔈</button><button id="yaverTemizle">Yeni sohbet</button></div>
+  <div class="yaver-akis" id="yaverAkis"></div>
+  <form class="yaver-giris" id="yaverForm"><button type="button" id="yaverMik" aria-label="Sesle sor" hidden>🎤</button><textarea id="yaverSoru" rows="1" placeholder="Yaver'e bir şey sor…"></textarea><button class="btn" id="yaverGonder">Sor</button></form>
 </div>
 <div class="oynatici" id="player" hidden><button id="pToggle" aria-label="Oynat/Durdur">❚❚</button><span id="pName"></span><button id="pClose" aria-label="Kapat">✕</button></div>
 <audio id="audio" preload="none" playsinline></audio>

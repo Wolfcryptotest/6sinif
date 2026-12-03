@@ -600,7 +600,7 @@ function renderPcs() {
 }
 $('#pcList').addEventListener('click', (e) => { const a = e.target.closest('[data-pcdel]'); if (!a) return; e.preventDefault(); const l = pcs(); l.splice(+a.dataset.pcdel, 1); store.set('pcs', l); renderPcs(); });
 function ayarPaketi() {
-  const AYAR = ['ytChans', 'ytSort', 'dinMeal', 'dinEvery', 'kuranPos', 'hadisPos', 'haberSel', 'sporSel', 'apps', 'vhIds', 'radioFav'];
+  const AYAR = ['ytChans', 'ytSort', 'dinMeal', 'dinEvery', 'kuranPos', 'hadisPos', 'haberSel', 'sporSel', 'apps', 'vhIds', 'radioFav', 'yaverNot'];
   const paket = {}; AYAR.forEach((k) => { const v = store.get(k, null); if (v != null) paket[k] = v; });
   let json = JSON.stringify(paket); if (json.length > 2400) { delete paket.vhIds; delete paket.apps; }
   return paket; // eşleşme anahtarları ('pcs') ASLA gönderilmez
@@ -912,6 +912,143 @@ audio.addEventListener('loadedmetadata', () => { const c = RADIO.cur; if (c && c
 setInterval(() => { const c = RADIO.cur; if (c && c.kitap && !audio.paused) { const p = store.get('kitapPos', {}); p[c.id] = Math.floor(audio.currentTime); store.set('kitapPos', p); } }, 5000);
 let dinleYuklendi = false;
 document.addEventListener('click', (e) => { const b = e.target.closest('[data-go="sosyal"]'); if (b && !dinleYuklendi) { dinleYuklendi = true; loadRadio(); loadBooks(''); } });
+
+
+/* ================= YAVER: Gemini (ücretsiz katman) ile sohbet eden kişisel asistan ================= */
+// Model adları: önce "en son Flash", sınıra takılırsa daha hafif modeller. Anahtar yalnız bu cihazda (store) durur.
+const YAVER_MODELLER = ['gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-3.5-flash-lite'];
+const YAVER_URL = 'https://generativelanguage.googleapis.com/v1beta/models/';
+let yaverGecmis = store.get('yaverGecmis', []); // [{r:'user'|'model', t:'...'}]
+const metin = (sel, n = 900) => { const el = $(sel); return el ? el.innerText.replace(/\n{2,}/g, '\n').trim().slice(0, n) : ''; };
+function yaverBaglam() {
+  const simdi = new Date();
+  const parca = [
+    ['Tarih ve saat', simdi.toLocaleString('tr-TR', { dateStyle: 'full', timeStyle: 'short' }) + ' (' + metin('#today', 120) + ')'],
+    ['Gaziantep hava (şimdi ve bugün)', metin('#heroWeather', 400)],
+    ['Gaziantep saatlik hava', metin('#hours', 500)],
+    ['Gaziantep 7 günlük hava', metin('#days', 500)],
+    ['Namaz vakitleri', metin('#vakitlerMini', 300) + ' · Sıradaki: ' + metin('#nextEzan', 60)],
+    ['Piyasalar', metin('#piyasa', 400)],
+    ["Türkiye'de bu saat (en çok kaynağın verdiği haberler)", metin('#saatList', 1500)],
+    ['Manşetler', metin('#mansetMini', 900)],
+    ['Galatasaray haberleri', metin('#gsMini', 900)],
+    ['Son depremler (4+)', metin('#depremMini', 400)]
+  ].filter((x) => x[1]);
+  const not = store.get('yaverNot', '');
+  return 'Sen "Yaver"sin: Adem\'in kişisel asistanı. Adem Gaziantep\'te yaşıyor, Galatasaray taraftarı. Her zaman Türkçe, samimi ve kısa cevap ver (telefonda okunacak; gerekmedikçe 3-6 cümle). ' +
+    'Aşağıdaki portal verileri şu anki gerçek verilerdir; hava, namaz vakti, piyasa, haber ve deprem sorularında önce bunlara dayan, sayı uydurma. Veride olmayan güncel bir şey sorulursa ve arama aracın varsa ara; yoksa bilmediğini söyle. ' +
+    'Yatırım tavsiyesi verme, sadece durumu anlat. Sağlık ve hukuk konularında uzmana yönlendir.\n\n' +
+    parca.map((x) => '## ' + x[0] + '\n' + x[1]).join('\n\n') + (not ? '\n\n## Adem\'in notları (projeler, ajanda)\n' + not.slice(0, 2000) : '');
+}
+async function yaverSor(soru, opt = {}) {
+  const key = store.get('yaverKey', '');
+  if (!key) throw new Error('anahtar');
+  const contents = yaverGecmis.slice(-12).map((m) => ({ role: m.r, parts: [{ text: m.t }] })).concat([{ role: 'user', parts: [{ text: soru }] }]);
+  const govde = (arama) => JSON.stringify({ systemInstruction: { parts: [{ text: yaverBaglam() }] }, contents, ...(arama ? { tools: [{ google_search: {} }] } : {}) });
+  let son = '';
+  for (const model of YAVER_MODELLER) {
+    for (const arama of [true, false]) { // önce Google aramalı dene; desteklenmiyorsa aramasız
+      let r;
+      try { r = await fetch(YAVER_URL + model + ':generateContent', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key }, body: govde(arama && !opt.aramasiz) }); }
+      catch (e) { throw new Error('ag'); }
+      const j = await r.json().catch(() => ({}));
+      if (r.ok) {
+        const c = (j.candidates || [])[0] || {};
+        const t = ((c.content || {}).parts || []).map((x) => x.text || '').join('').trim();
+        const kaynak = (((c.groundingMetadata || {}).groundingChunks) || []).map((g) => g.web).filter(Boolean).slice(0, 3);
+        if (t) return { t, kaynak, model };
+        son = 'bos'; break;
+      }
+      son = (j.error && j.error.status) || String(r.status);
+      if (r.status === 400 && /API key|API_KEY/i.test(JSON.stringify(j))) throw new Error('anahtar-gecersiz');
+      if (r.status === 403) throw new Error('anahtar-gecersiz');
+      if (r.status === 429 || r.status === 404) break; // sınır ya da model yok → sonraki model
+      if (!arama || opt.aramasiz) break; // aramasız da olmadı
+    }
+  }
+  throw new Error(son === '429' || son === 'RESOURCE_EXHAUSTED' ? 'sinir' : 'hata:' + son);
+}
+const YAVER_HATA = { anahtar: 'Yaver için önce Ayarlar\'dan Gemini anahtarını kaydet (aistudio.google.com → Get API key, ücretsiz).', 'anahtar-gecersiz': 'Gemini anahtarı kabul edilmedi. Ayarlar\'dan anahtarı kontrol et.', ag: 'İnternete ulaşılamadı.', sinir: 'Gemini\'nin bugünkü ücretsiz kotası doldu. Gece yarısından (Türkiye saatiyle sabah 11) sonra yeniden açılır. Bu arada sana portaldaki bilgilerle kısa bir özet:' };
+function yaverYedekOzet() { // Gemini yokken bile en azından düz bir özet
+  const h = metin('#heroWeather', 200).split('\n').slice(0, 3).join(', ').replace(/\.+$/, '');
+  const n = metin('#saatList', 600).split('\n').filter((x) => x.length > 25 && !/kaynak/.test(x)).slice(0, 3);
+  return 'Hava: ' + h + '.\nSıradaki vakit: ' + metin('#nextEzan', 60) + '.\nÖne çıkanlar:\n• ' + n.join('\n• ');
+}
+function yaverCiz() {
+  const a = $('#yaverAkis');
+  if (!yaverGecmis.length) { a.innerHTML = '<div class="yaver-bos">Merhaba Adem, ben Yaver.<br>Hava, namaz vakitleri, haberler, Galatasaray, piyasalar ya da aklına gelen başka bir şey sorabilirsin.<br>"Günlük özet" dersen sesli özet okurum.</div>'; return; }
+  a.innerHTML = yaverGecmis.map((m) => '<div class="ym ' + (m.r === 'user' ? 'sen' : 'o') + '">' + esc(m.t) + (m.k && m.k.length ? '<span class="kaynak">Kaynak: ' + m.k.map((k) => '<a href="' + esc(k.uri) + '" data-open data-title="' + esc(k.title || '') + '">' + esc(k.title || 'web') + '</a>').join(' · ') + '</span>' : '') + '</div>').join('');
+  a.scrollTop = a.scrollHeight;
+}
+/* ---- sesli okuma: telefonda yerel ses motoru, değilse tarayıcınınki ---- */
+function yaverKonus(t) {
+  const temiz = t.replace(/[*_#>`]/g, '').replace(/https?:\/\/\S+/g, '');
+  const TTS = plug('TextToSpeech');
+  if (TTS) { TTS.stop().catch(() => {}); TTS.speak({ text: temiz, lang: 'tr-TR', rate: 1.0 }).catch(() => {}); return; }
+  if ('speechSynthesis' in window) { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(temiz); u.lang = 'tr-TR'; const v = speechSynthesis.getVoices().find((x) => /^tr/i.test(x.lang)); if (v) u.voice = v; speechSynthesis.speak(u); }
+}
+function yaverSus() { const TTS = plug('TextToSpeech'); if (TTS) TTS.stop().catch(() => {}); if ('speechSynthesis' in window) speechSynthesis.cancel(); }
+let yaverMesgul = false;
+async function yaverGonder(soru, sesli) {
+  soru = (soru || '').trim(); if (!soru || yaverMesgul) return;
+  yaverMesgul = true; $('#yaverGonder').disabled = true;
+  yaverGecmis.push({ r: 'user', t: soru }); yaverCiz();
+  const bekle = document.createElement('div'); bekle.className = 'ym o bekle'; bekle.textContent = 'Yaver düşünüyor…'; $('#yaverAkis').appendChild(bekle); $('#yaverAkis').scrollTop = 1e9;
+  let cevap, k = [];
+  try { const r = await yaverSor(soru); cevap = r.t; k = r.kaynak; }
+  catch (e) { const m = e.message; cevap = (YAVER_HATA[m] || 'Yaver şu an cevap veremedi (' + m + ').') + (m === 'sinir' ? '\n' + yaverYedekOzet() : ''); }
+  yaverGecmis.push({ r: 'model', t: cevap, k }); yaverGecmis = yaverGecmis.slice(-30); store.set('yaverGecmis', yaverGecmis);
+  yaverCiz(); yaverMesgul = false; $('#yaverGonder').disabled = false;
+  if (sesli || store.get('yaverSes', false)) yaverKonus(cevap);
+}
+const BRIFING = 'Bana arabada dinleyeceğim, konuşur gibi akan sesli bir günlük özet hazırla (madde işareti, başlık ya da emoji kullanma; 1-2 dakikalık konuşma). Sırayla: selam ve tarih; Gaziantep havası ve şemsiye/mont gerekir mi; sıradaki namaz vakti; Türkiye gündeminin en önemli 3-4 haberi; Galatasaray\'dan son durum; dolar, altın ve bitcoin kısaca; 4 ve üzeri deprem olduysa söyle; notlarımda bugün ya da bu hafta için bir şey varsa hatırlat. Kısa bir iyi dilekle bitir.';
+function yaverAc(soru) {
+  $('#yaver').hidden = false; history.pushState({ yaver: 1 }, ''); yaverCiz(); sesBtnCiz();
+  if (soru === '__brifing') { yaverGonder('Günlük özet', true).then(() => {}); return; }
+  if (soru) yaverGonder(soru);
+  else setTimeout(() => $('#yaverSoru').focus(), 50);
+}
+// "Günlük özet" mesajı gösterilirken asıl uzun talimat gönderilir
+const _yaverSor = yaverSor;
+yaverSor = async (soru, opt) => _yaverSor(soru === 'Günlük özet' ? BRIFING : soru, opt);
+function yaverKapat(gecmisi) { const y = $('#yaver'); if (y.hidden) return; y.hidden = true; yaverSus(); if (gecmisi !== false && history.state && history.state.yaver) history.back(); }
+function sesBtnCiz() { $('#yaverSesBtn').textContent = store.get('yaverSes', false) ? '🔊' : '🔈'; }
+window.addEventListener('popstate', () => yaverKapat(false));
+$('#yaverAc').onclick = () => yaverAc(); $('#yaverAc2').onclick = () => yaverAc();
+$('#yaverHizli').addEventListener('click', (e) => { const b = e.target.closest('button[data-s]'); if (b) yaverAc(b.dataset.s); });
+$('#yaverKapat').onclick = () => yaverKapat();
+$('#yaverTemizle').onclick = () => { yaverSus(); yaverGecmis = []; store.set('yaverGecmis', []); yaverCiz(); };
+$('#yaverSesBtn').onclick = () => { const v = !store.get('yaverSes', false); store.set('yaverSes', v); if (!v) yaverSus(); sesBtnCiz(); const c = $('#yaverSes'); if (c) c.checked = v; };
+$('#yaverForm').addEventListener('submit', (e) => { e.preventDefault(); const t = $('#yaverSoru'); const v = t.value; t.value = ''; t.style.height = ''; yaverGonder(v); });
+$('#yaverSoru').addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); $('#yaverForm').requestSubmit(); } });
+$('#yaverSoru').addEventListener('input', (e) => { e.target.style.height = 'auto'; e.target.style.height = Math.min(120, e.target.scrollHeight) + 'px'; });
+// Sesle sorma: tarayıcı destekliyorsa (masaüstü Chrome/Edge). Telefonda klavyedeki mikrofon kullanılabilir.
+(() => {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition; if (!SR) return;
+  const btn = $('#yaverMik'); btn.hidden = false; let rec = null;
+  btn.onclick = () => {
+    if (rec) { rec.stop(); return; }
+    rec = new SR(); rec.lang = 'tr-TR'; rec.interimResults = false; btn.classList.add('on');
+    rec.onresult = (e) => { const t = e.results[0][0].transcript; yaverGonder(t, true); };
+    rec.onend = () => { btn.classList.remove('on'); rec = null; };
+    rec.onerror = () => { btn.classList.remove('on'); rec = null; };
+    rec.start();
+  };
+})();
+// Ayarlar
+(() => {
+  const k = $('#yaverKey'), d = $('#yaverKeyDurum');
+  const durum = () => { d.textContent = store.get('yaverKey', '') ? 'Anahtar kayıtlı ✓' : 'Henüz anahtar yok.'; };
+  durum(); $('#yaverSes').checked = store.get('yaverSes', false); $('#yaverNot').value = store.get('yaverNot', '');
+  $('#yaverKeyKaydet').onclick = async () => {
+    const v = k.value.trim(); if (!v) { store.set('yaverKey', ''); durum(); return; }
+    store.set('yaverKey', v); k.value = ''; d.textContent = 'Deneniyor…';
+    try { const r = await _yaverSor('Sadece "Hazırım" yaz.', { aramasiz: true }); d.textContent = 'Anahtar kayıtlı ✓ Yaver çalışıyor (' + r.model + ').'; }
+    catch (e) { d.textContent = YAVER_HATA[e.message] || ('Kaydedildi ama deneme başarısız: ' + e.message); }
+  };
+  $('#yaverSes').onchange = (e) => { store.set('yaverSes', e.target.checked); sesBtnCiz(); };
+  $('#yaverNot').addEventListener('input', (e) => store.set('yaverNot', e.target.value));
+})();
 
 /* ================= BAŞLAT ================= */
 function greet() { const h = new Date().getHours(); $('#hello').textContent = (h < 5 ? 'İyi geceler' : h < 12 ? 'Günaydın' : h < 18 ? 'İyi günler' : 'İyi akşamlar') + ' Adem'; }
