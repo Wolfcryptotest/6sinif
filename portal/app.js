@@ -1297,11 +1297,11 @@ if (WEB) {
       const sid = b64u(crypto.getRandomValues(new Uint8Array(8))).replace(/[-_]/g, 'x');
       const q = qrcode(0, 'L'); q.addData(JSON.stringify({ t: 'wolf-web', topic, sid, pk: pub })); q.make();
       $('#wgQr').innerHTML = q.createSvgTag({ cellSize: 8, margin: 3, scalable: true });
-      const since = Math.floor(Date.now() / 1000) - 5; let kalan = 120;
+      let kalan = 120; // since sunucu saatine göre (bilgisayar saati yanlış olabilir)
       cd = setInterval(() => { kalan--; $('#wgCount').textContent = kalan > 0 ? 'Kod ' + kalan + ' sn geçerli' : 'Yenileniyor…'; if (kalan <= 0) yeniKod(); }, 1000);
       poll = setInterval(async () => {
         try {
-          const lines = (await (await fetch(RELAY + topic + '/json?poll=1&since=' + since)).text()).split('\n').filter(Boolean);
+          const lines = (await (await fetch(RELAY + topic + '/json?poll=1&since=' + (125 - kalan + 10) + 's')).text()).split('\n').filter(Boolean);
           for (const l of lines) {
             const m = JSON.parse(l); if (m.event !== 'message') continue;
             const p = (await metin(m)).split(':'); if (p[0] !== 'w' || p[1] !== sid) continue;
@@ -1328,7 +1328,7 @@ if (WEB) {
           const m = JSON.parse(l); if (m.event !== 'message') continue;
           const p = (await metin(m)).split(':'); if (p[0] !== 'k') continue;
           const paket = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromB64u(p[1]) }, key, fromB64u(p[2]))));
-          if (!paket._t || Date.now() - paket._t > (KOD_SURE + 10) * 1000) continue;
+          if (!paket._t) continue; // süre kontrolünü since=…s (sunucu saati) yapıyor; bilgisayar saati yanlış olabilir
           delete paket._t; clearInterval(poll); clearInterval(cd);
           Object.entries(paket).forEach(([k, v]) => store.set(k, v));
           store.set('webOk', Date.now()); location.reload(); return;
