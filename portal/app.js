@@ -989,7 +989,10 @@ async function pcKodVer() {
   yaz(); kodSayac = setInterval(yaz, 1000);
 }
 async function handleCode(txt) {
-  let d; try { d = JSON.parse(txt); } catch (e) { return false; }
+  let d;
+  const wu = /^WU1:([\w-]+):([0-9a-f]+):([0-9a-f]+)$/.exec(String(txt).trim()); // kısa kilit açma karekodu
+  if (wu) d = { t: 'wolf-unlock', topic: wu[1], sid: wu[2], n: wu[3] };
+  else { try { d = JSON.parse(txt); } catch (e) { return false; } }
   if (d.t === 'wolf-pair' && d.topic && d.k) {
     const l = pcs().filter((p) => p.topic !== d.topic); l.push({ topic: d.topic, k: d.k, ad: d.ad || 'Bilgisayar' }); store.set('pcs', l);
     await fetch(RELAY + d.topic, { method: 'POST', body: 'p:' + await hmacHex(d.k, 'pair:' + d.topic) });
@@ -1010,9 +1013,10 @@ async function handleCode(txt) {
   }
   if (d.t === 'wolf-unlock' && d.topic && d.sid && d.n) {
     const p = pcs().find((x) => x.topic === d.topic);
-    if (!p) { toast('Bu bilgisayar eşleşmemiş. Önce bilgisayarda "Telefonla eşleştir".'); return true; }
-    await fetch(RELAY + d.topic, { method: 'POST', body: 'u:' + d.sid + ':' + await hmacHex(p.k, d.sid + ':' + d.n) });
-    toast(p.ad + ' açılıyor…'); return true;
+    if (!p) { toast('Bu telefon o bilgisayarla eşleşmemiş. Bilgisayarda şifreyle açıp Ayarlar → Kilit → Başka cihaz ekle ile eşleştir.'); return true; }
+    toast('Karekod okundu, ' + (p.ad || 'bilgisayar') + ' açılıyor…');
+    const r = await fetch(RELAY + d.topic, { method: 'POST', body: 'u:' + d.sid + ':' + await hmacHex(p.k, d.sid + ':' + d.n) });
+    toast(r.ok ? (p.ad || 'Bilgisayar') + ' açıldı ✓' : 'Gönderilemedi (' + r.status + '). İnterneti kontrol et.'); return true;
   }
   return false;
 }
@@ -1026,19 +1030,32 @@ async function startScan() {
   const v = $('#scanVideo'); v.srcObject = scanStream; await v.play().catch(() => {});
   const c = document.createElement('canvas'), ctx = c.getContext('2d', { willReadFrequently: true });
   let busy = false, tur = 0;
+  const BD = ('BarcodeDetector' in window) ? (() => { try { return new window.BarcodeDetector({ formats: ['qr_code'] }); } catch (e) { return null; } })() : null;
+  // jsQR denemeleri: orta %55, orta %80, tüm görüntü; farklı çözünürlükler; arada ters renk
+  const DENEME = [[0.55, 700], [0.8, 900], [1, 1000], [0.65, 560], [0.8, 700, 'attemptBoth'], [1, 760, 'attemptBoth']];
+  const bul = async () => {
+    if (BD) { try { const r = await BD.detect(v); if (r && r[0] && r[0].rawValue) return r[0].rawValue; } catch (e) { /* jsQR'a geç */ } }
+    const [oran, en, ters] = DENEME[tur++ % DENEME.length], vw = v.videoWidth, vh = v.videoHeight;
+    const kenar = oran === 1 ? null : Math.min(vw, vh) * oran;
+    const sw = kenar || vw, sh = kenar || vh, sx = (vw - sw) / 2, sy = (vh - sh) / 2;
+    const w = Math.round(Math.min(en, sw)), h = Math.round(sh * w / sw); c.width = w; c.height = h;
+    ctx.drawImage(v, sx, sy, sw, sh, 0, 0, w, h);
+    const code = window.jsQR(ctx.getImageData(0, 0, w, h).data, w, h, { inversionAttempts: ters || 'dontInvert' });
+    return code && code.data;
+  };
+  let sonUyari = Date.now();
   const tick = async () => {
     if (!scanStream) return;
     if (v.readyState >= 2 && !busy) {
-      // Ortadaki kareyi yüksek çözünürlükte tara (yoğun karekodlar için), arada küçültülmüş tüm görüntüyü dene
-      tur++; const vw = v.videoWidth, vh = v.videoHeight, kenar = Math.min(vw, vh) * 0.8;
-      const tam = tur % 3 === 2, sx = tam ? 0 : (vw - kenar) / 2, sy = tam ? 0 : (vh - kenar) / 2, sw = tam ? vw : kenar, sh = tam ? vh : kenar;
-      const w = Math.round(Math.min(tam ? 800 : 900, sw)), h = Math.round(sh * w / sw); c.width = w; c.height = h;
-      ctx.drawImage(v, sx, sy, sw, sh, 0, 0, w, h);
-      const code = window.jsQR(ctx.getImageData(0, 0, w, h).data, w, h, { inversionAttempts: tur % 4 === 3 ? 'attemptBoth' : 'dontInvert' });
-      if (code && code.data) { busy = true; try { if (await handleCode(code.data)) { stopScan(); return; } } catch (e) { toast('Gönderilemedi, interneti kontrol et'); } busy = false; }
+      busy = true;
+      const data = await bul();
+      if (data) { try { if (await handleCode(data)) { stopScan(); return; } } catch (e) { toast('Gönderilemedi, interneti kontrol et'); } }
+      else if (Date.now() - sonUyari > 12000) { sonUyari = Date.now(); $('#scanTip').textContent = 'Okuyamadım: telefonu biraz uzaklaştır, ekran parlaklığını artır. Olmazsa Kapat → "Bilgisayara 6 haneli kod ver".'; }
+      busy = false;
     }
     scanRaf = requestAnimationFrame(tick);
   };
+  $('#scanTip').textContent = 'Bilgisayardaki karekodu çerçeveye getir';
   tick();
 }
 if (/[?&]test=1/.test(location.search)) window.__wolfHandleCode = handleCode;
