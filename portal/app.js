@@ -1040,6 +1040,12 @@ function ayarPaketi() {
 }
 const b64uEnc = (b) => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const KOD_SURE = 90; // saniye
+// ntfy 4 KB üstünü ek dosyaya çeviriyor; paketi sıkıştırıp küçük tut (k2/w2 = sıkıştırılmış)
+async function sikistir(str) {
+  try { if (!window.CompressionStream) return null; return new Uint8Array(await new Response(new Blob([str]).stream().pipeThrough(new CompressionStream('deflate-raw'))).arrayBuffer()); } catch (e) { return null; }
+}
+async function acSikisik(bytes) { return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text(); }
+async function paketCoz(tur, duz) { return tur.endsWith('2') ? acSikisik(new Uint8Array(duz)) : new TextDecoder().decode(duz); }
 async function kodTuret(kod) { // 6 haneli koddan kanal adı + AES anahtarı (PBKDF2)
   const temel = await crypto.subtle.importKey('raw', new TextEncoder().encode(kod), 'PBKDF2', false, ['deriveBits']);
   const bits = new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: new TextEncoder().encode('wolf-web-kod-v1'), iterations: 150000, hash: 'SHA-256' }, temel, 384));
@@ -1054,8 +1060,9 @@ async function pcKodVer() {
   try {
     const { topic, key } = await kodTuret(kod), iv = crypto.getRandomValues(new Uint8Array(12));
     const paket = ayarPaketi(); paket._t = Date.now();
-    const ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, new TextEncoder().encode(JSON.stringify(paket)));
-    await fetch(RELAY + topic, { method: 'POST', body: 'k:' + b64uEnc(iv) + ':' + b64uEnc(ct) });
+    const js = JSON.stringify(paket), z = await sikistir(js);
+    const ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, z || new TextEncoder().encode(js));
+    await fetch(RELAY + topic, { method: 'POST', body: (z ? 'k2:' : 'k:') + b64uEnc(iv) + ':' + b64uEnc(ct) });
     // eşleşmiş bilgisayarlar bu kodla kamerasız açılabilsin
     await Promise.all(pcs().map(async (p) => { try { await fetch(RELAY + p.topic, { method: 'POST', body: 'c:' + await hmacHex(p.k, 'kod:' + kod) }); } catch (e) { /* geç */ } }));
   } catch (e) { $('#pcKodSn').textContent = 'Gönderilemedi, interneti kontrol et'; return; }
@@ -1080,10 +1087,10 @@ async function handleCode(txt) {
     const pagePub = await crypto.subtle.importKey('raw', fromB64u(d.pk), { name: 'ECDH', namedCurve: 'P-256' }, false, []);
     const aes = await crypto.subtle.deriveKey({ name: 'ECDH', public: pagePub }, kp.privateKey, { name: 'AES-GCM', length: 256 }, false, ['encrypt']);
     const iv = crypto.getRandomValues(new Uint8Array(12));
-    const json = JSON.stringify(paket);
-    const ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, aes, new TextEncoder().encode(json));
+    const json = JSON.stringify(paket), z = await sikistir(json);
+    const ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, aes, z || new TextEncoder().encode(json));
     const myPub = await crypto.subtle.exportKey('raw', kp.publicKey);
-    await fetch(RELAY + d.topic, { method: 'POST', body: 'w:' + d.sid + ':' + b64u(myPub) + ':' + b64u(iv) + ':' + b64u(ct) });
+    await fetch(RELAY + d.topic, { method: 'POST', body: (z ? 'w2:' : 'w:') + d.sid + ':' + b64u(myPub) + ':' + b64u(iv) + ':' + b64u(ct) });
     toast('Web portalı açılıyor…'); return true;
   }
   if (d.t === 'wolf-unlock' && d.topic && d.sid && d.n) {
@@ -1304,10 +1311,10 @@ if (WEB) {
           const lines = (await (await fetch(RELAY + topic + '/json?poll=1&since=' + (125 - kalan + 10) + 's')).text()).split('\n').filter(Boolean);
           for (const l of lines) {
             const m = JSON.parse(l); if (m.event !== 'message') continue;
-            const p = (await metin(m)).split(':'); if (p[0] !== 'w' || p[1] !== sid) continue;
+            const p = (await metin(m)).split(':'); if ((p[0] !== 'w' && p[0] !== 'w2') || p[1] !== sid) continue;
             const phonePub = await crypto.subtle.importKey('raw', fromB64u(p[2]), { name: 'ECDH', namedCurve: 'P-256' }, false, []);
             const aes = await crypto.subtle.deriveKey({ name: 'ECDH', public: phonePub }, kp.privateKey, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
-            const json = new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromB64u(p[3]) }, aes, fromB64u(p[4])));
+            const json = await paketCoz(p[0], await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromB64u(p[3]) }, aes, fromB64u(p[4])));
             const paket = JSON.parse(json);
             clearInterval(poll); clearInterval(cd);
             Object.entries(paket).forEach(([k, v]) => store.set(k, v));
@@ -1326,8 +1333,8 @@ if (WEB) {
         const lines = (await (await fetch(RELAY + topic + '/json?poll=1&since=' + (KOD_SURE + 15) + 's')).text()).split('\n').filter(Boolean);
         for (const l of lines.reverse()) {
           const m = JSON.parse(l); if (m.event !== 'message') continue;
-          const p = (await metin(m)).split(':'); if (p[0] !== 'k') continue;
-          const paket = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromB64u(p[1]) }, key, fromB64u(p[2]))));
+          const p = (await metin(m)).split(':'); if (p[0] !== 'k' && p[0] !== 'k2') continue;
+          const paket = JSON.parse(await paketCoz(p[0], await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromB64u(p[1]) }, key, fromB64u(p[2]))));
           if (!paket._t) continue; // süre kontrolünü since=…s (sunucu saati) yapıyor; bilgisayar saati yanlış olabilir
           delete paket._t; clearInterval(poll); clearInterval(cd);
           Object.entries(paket).forEach(([k, v]) => store.set(k, v));
