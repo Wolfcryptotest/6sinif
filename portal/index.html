@@ -160,7 +160,10 @@
 <div class="sheet" id="settings" hidden>
   <div class="sheet-box">
     <div class="sheet-head"><h2>Ayarlar</h2><button class="link" id="closeSettingsX">Bitti</button></div>
-    <nav class="ayar-nav" id="ayarNav"><a href="#a-bildirim">Bildirim</a><a href="#a-youtube">YouTube</a><a href="#a-yaver">Yaver</a><a href="#a-sehir">Şehir</a><a href="#a-din">Kur'an</a><a href="#a-pc">Bilgisayar</a></nav>
+    <nav class="ayar-nav" id="ayarNav"><a href="#a-pc">Bilgisayar</a><a href="#a-bildirim">Bildirim</a><a href="#a-youtube">YouTube</a><a href="#a-yaver">Yaver</a><a href="#a-sehir">Şehir</a><a href="#a-din">Kur'an</a></nav>
+    <section class="ayar" id="a-pc"><h3>Bilgisayar ve web girişi</h3>
+    <div class="row" style="display:block"><button class="btn" id="pcScan" style="width:100%">Bilgisayarı aç (karekod okut)</button><button class="btn ghost" id="pcKod" style="width:100%;margin-top:8px">Bilgisayara 6 haneli kod ver</button><div id="pcKodBox" class="pckod" hidden><b id="pcKodNo"></b><span id="pcKodSn"></span></div><p class="note" id="pcList"></p></div>
+    </section>
     <section class="ayar" id="a-bildirim"><h3>Bildirimler</h3>
     <label class="row"><span>Ezan vakti bildirimleri</span><input type="checkbox" id="ezanNotif"></label>
     <label class="row"><span>Bildirim, vakitten kaç dakika önce</span>
@@ -191,9 +194,6 @@
       <select id="dinEvery"><option value="0">Kapalı</option><option value="1">1 dakikada bir</option><option value="5">5 dakikada bir</option><option value="15">15 dakikada bir</option><option value="60">Saatte bir</option></select></label>
     <label class="row"><span>Meal</span>
       <select id="dinMeal"><option value="tur-diyanetisleri">Diyanet İşleri</option><option value="tur-elmalilihamdiya">Elmalılı Hamdi Yazır</option><option value="tur-elmallsadelesti">Elmalılı (sadeleştirilmiş)</option><option value="tur-hasanbasricanta">Hasan Basri Çantay</option><option value="tur-suleymanates">Süleyman Ateş</option></select></label>
-    </section>
-    <section class="ayar" id="a-pc"><h3>Bilgisayar ve web girişi</h3>
-    <div class="row" style="display:block"><button class="btn" id="pcScan" style="width:100%">Bilgisayarı aç (karekod okut)</button><button class="btn ghost" id="pcKod" style="width:100%;margin-top:8px">Bilgisayara 6 haneli kod ver</button><div id="pcKodBox" class="pckod" hidden><b id="pcKodNo"></b><span id="pcKodSn"></span></div><p class="note" id="pcList"></p></div>
     </section>
     <p class="note" id="notifStatus"></p>
     <p class="note" id="surumBilgi"></p>
