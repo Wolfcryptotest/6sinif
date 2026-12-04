@@ -1286,6 +1286,9 @@ if (WEB) {
     const gate = $('#webGate'); gate.hidden = false; document.body.style.overflow = 'hidden';
     const b64u = (b) => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
     let poll = null, cd = null;
+    // ntfy 4 KB'tan büyük mesajı ek dosyaya çevirir; o zaman içeriği ekten oku
+    const metin = async (m) => (m.attachment && m.attachment.url ? (await fetch(m.attachment.url)).text() : String(m.message || ''));
+    const agHata = (e) => e instanceof TypeError; // fetch ağa ulaşamadı
     const yeniKod = async () => {
       clearInterval(poll); clearInterval(cd);
       const kp = await crypto.subtle.generateKey({ name: 'ECDH', namedCurve: 'P-256' }, false, ['deriveKey']);
@@ -1301,7 +1304,7 @@ if (WEB) {
           const lines = (await (await fetch(RELAY + topic + '/json?poll=1&since=' + since)).text()).split('\n').filter(Boolean);
           for (const l of lines) {
             const m = JSON.parse(l); if (m.event !== 'message') continue;
-            const p = String(m.message).split(':'); if (p[0] !== 'w' || p[1] !== sid) continue;
+            const p = (await metin(m)).split(':'); if (p[0] !== 'w' || p[1] !== sid) continue;
             const phonePub = await crypto.subtle.importKey('raw', fromB64u(p[2]), { name: 'ECDH', namedCurve: 'P-256' }, false, []);
             const aes = await crypto.subtle.deriveKey({ name: 'ECDH', public: phonePub }, kp.privateKey, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
             const json = new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromB64u(p[3]) }, aes, fromB64u(p[4])));
@@ -1323,7 +1326,7 @@ if (WEB) {
         const lines = (await (await fetch(RELAY + topic + '/json?poll=1&since=' + (KOD_SURE + 15) + 's')).text()).split('\n').filter(Boolean);
         for (const l of lines.reverse()) {
           const m = JSON.parse(l); if (m.event !== 'message') continue;
-          const p = String(m.message).split(':'); if (p[0] !== 'k') continue;
+          const p = (await metin(m)).split(':'); if (p[0] !== 'k') continue;
           const paket = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromB64u(p[1]) }, key, fromB64u(p[2]))));
           if (!paket._t || Date.now() - paket._t > (KOD_SURE + 10) * 1000) continue;
           delete paket._t; clearInterval(poll); clearInterval(cd);
@@ -1331,7 +1334,7 @@ if (WEB) {
           store.set('webOk', Date.now()); location.reload(); return;
         }
         msg.textContent = 'Kod yanlış ya da süresi geçti. Telefonda yeni kod al.';
-      } catch (e) { msg.textContent = 'Kod yanlış ya da süresi geçti. Telefonda yeni kod al.'; }
+      } catch (e) { msg.textContent = agHata(e) ? 'Bağlantı sunucusuna (ntfy.sh) ulaşılamadı. İnterneti ya da ağ engelini kontrol et.' : 'Kod yanlış ya da süresi geçti. Telefonda yeni kod al.'; }
       $('#wgKodAc').disabled = false;
     };
     $('#wgKodAc').onclick = kodGir;
