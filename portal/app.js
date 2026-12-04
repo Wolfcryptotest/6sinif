@@ -943,10 +943,64 @@ function gunCiz() {
 }
 $('#saatYenile').onclick = () => { for (const u of OZET_KAYNAK) { try { ST.removeItem('c:' + u); } catch (e) { /* geç */ } } saatOzet(); };
 
-/* ================= VİDEO HABER (haber kanallarının son videoları) ================= */
+/* ================= VİDEO HABER: saat saat, en yeni üstte, kısa özetli + art arda izle ================= */
 const HABER_KANAL = ['@trthaber', '@ntv', '@haberturktv', '@cnnturk', '@aHaber', '@SozcuTelevizyonu'];
+let VH = []; // son 24 saatin videoları
+// Açıklamadan düz bir özet (Yaver yokken ya da beklerken)
+function vhAciklamaOzet(d) {
+  const cumle = String(d || '').replace(/https?:\/\/\S+/g, ' ').split(/\n+|(?<=[.!?])\s+/).map((x) => x.trim())
+    .filter((x) => x.length > 20 && !/abone|subscribe|takip et|#\w|instagram|twitter|facebook|tiktok|whatsapp|canlı yayın|©|@/i.test(x));
+  return (cumle[0] || '').slice(0, 180);
+}
+async function vhOzetle() { // Yaver (Gemini) ile saatte bir, özetlenmemiş videolara tek cümlelik özet
+  if (!store.get('yaverKey', '')) return;
+  const oz = store.get('vhOzet', {}), son = store.get('vhOzetT', 0);
+  const eksik = VH.filter((v) => !oz[v.vid]).slice(0, 20);
+  if (!eksik.length || Date.now() - son < 20 * 60000) return;
+  store.set('vhOzetT', Date.now());
+  const girdi = eksik.map((v, i) => (i + 1) + '. [' + v.vid + '] ' + v.kanal + ' — ' + v.t + '\nAçıklama: ' + String(v.d || '').replace(/https?:\/\/\S+/g, '').slice(0, 500)).join('\n\n');
+  try {
+    const r = await _yaverSor(girdi, { aramasiz: true, sistem: 'Türkçe haber editörüsün. Her video için başlık ve açıklamaya bakarak haberin gerçekte ne olduğunu anlatan TEK cümlelik, tarafsız, sade bir özet yaz (en fazla 22 kelime). Başlığı tekrar etme; kim, ne, nerede bilgisini ver. Bilgi yetersizse başlığı sadeleştir. Abartı, yorum, emoji yok. Yalnız JSON dizi döndür: [{"id":"video kimliği","o":"özet"}]' });
+    const j = JSON.parse(r.t.replace(/^[^[]*/, '').replace(/[^\]]*$/, ''));
+    for (const x of j) if (x && x.id && x.o) oz[x.id] = String(x.o).slice(0, 220);
+    const k = Object.keys(oz); for (const id of k.slice(0, Math.max(0, k.length - 400))) delete oz[id];
+    store.set('vhOzet', oz); vhCiz();
+  } catch (e) { /* özet sonra tekrar denenir */ }
+}
+function vhCiz() {
+  const box = $('#vhList'); if (!box) return;
+  if (!VH.length) { box.innerHTML = '<p class="note">Video haber yüklenemedi.</p>'; return; }
+  const oz = store.get('vhOzet', {}), acik = box.dataset.tum === '1', gruplar = [];
+  for (const v of VH) { const h = v.pub.toLocaleDateString('tr-TR', { weekday: 'short' }) + ' ' + String(v.pub.getHours()).padStart(2, '0') + ':00'; let g = gruplar[gruplar.length - 1]; if (!g || g.h !== h) gruplar.push(g = { h, l: [] }); g.l.push(v); }
+  let kalan = 8; const goster = acik ? gruplar : gruplar.slice(0, 2).map((g) => { const l = g.l.slice(0, Math.max(0, kalan)); kalan -= l.length; return { h: g.h, l }; }).filter((g) => g.l.length);
+  box.innerHTML = goster.map((g) => '<h3 class="vh-saat">' + esc(g.h) + '</h3>' + g.l.map((v) => {
+    const o = oz[v.vid] || vhAciklamaOzet(v.d);
+    return '<a class="vh-it" data-open data-title="YouTube" href="https://www.youtube.com/' + (v.kisa ? 'shorts/' : 'watch?v=') + esc(v.vid) + '"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + esc(v.vid) + '/mqdefault.jpg"><div><div class="t">' + (v.kisa ? '<span class="k">Kısa</span>' : '') + esc(v.t) + '</div>' + (o ? '<div class="o">' + esc(o) + '</div>' : '') + '<div class="s">' + esc(v.kanal) + ' · ' + esc(ago(v.pub)) + '</div></div></a>';
+  }).join('')).join('') + (VH.length > 8 ? '<button class="link vh-tum">' + (acik ? 'Daha az göster' : 'Son 24 saatin tümü (' + VH.length + ' video) ›') + '</button>' : '');
+  const n = vhBultenListe().length; $('#vhBulten').hidden = n < 2; $('#vhBulten').textContent = '▶ Art arda izle (' + n + ')';
+  sabahKart();
+}
+$('#vhList').addEventListener('click', (e) => { if (e.target.closest('.vh-tum')) { const b = $('#vhList'); b.dataset.tum = b.dataset.tum === '1' ? '' : '1'; vhCiz(); } });
+// Art arda izleme listesi: önce kısa videolar, kanallar karışık sırada, en yeni başta (en fazla 30)
+function vhBultenListe() {
+  const kisa = VH.filter((v) => v.kisa), kaynak = (kisa.length >= 6 ? kisa : VH).slice(0, 60);
+  const kanallar = {}; for (const v of kaynak) (kanallar[v.kanal] = kanallar[v.kanal] || []).push(v);
+  const out = []; const ks = Object.values(kanallar);
+  for (let i = 0; out.length < 30 && ks.some((k) => k[i]); i++) for (const k of ks) if (k[i] && out.length < 30) out.push(k[i]);
+  return out;
+}
+function vhBultenAc() {
+  const l = vhBultenListe(); if (!l.length) { toast('Şu an video yok'); return; }
+  openUrl('https://www.youtube.com/watch_videos?video_ids=' + l.map((v) => v.vid).join(','), 'Video bülten', false, true);
+}
+// Sabah 05-11 arası ana sayfanın en üstünde "sabah bülteni" kartı
+function sabahKart() {
+  const k = $('#sabahKart'); if (!k) return; const s = new Date().getHours(), n = vhBultenListe().length;
+  k.hidden = !(s >= 5 && s < 11 && n >= 2);
+  $('#sabahSay').textContent = n + ' kısa haber videosu art arda oynar; biri bitince sıradaki başlar.';
+}
 async function videoHaber() {
-  const box = $('#vhList'), ids = store.get('vhIds', {}), now = Date.now(), all = [];
+  const ids = store.get('vhIds', {}), now = Date.now(), all = [];
   await Promise.all(HABER_KANAL.map(async (h) => {
     try {
       if (!ids[h]) { const c = await ytResolve(h); ids[h] = c; store.set('vhIds', ids); }
@@ -956,13 +1010,15 @@ async function videoHaber() {
         const g = (t) => (e.getElementsByTagName(t)[0] || {});
         const pub = new Date(g('published').textContent); if (now - pub > 864e5) continue;
         const href = g('link').getAttribute ? g('link').getAttribute('href') : '';
-        all.push({ vid: g('yt:videoId').textContent, t: g('title').textContent, kanal: c.ad, pub, kisa: /\/shorts\//.test(href) });
+        all.push({ vid: g('yt:videoId').textContent, t: g('title').textContent, d: g('media:description').textContent || '', kanal: c.ad, pub, kisa: /\/shorts\//.test(href) });
       }
     } catch (e) { /* kanal geç */ }
   }));
-  all.sort((a, b) => b.pub - a.pub);
-  box.innerHTML = all.length ? all.slice(0, 24).map((v) => '<a data-open data-title="YouTube" href="https://www.youtube.com/' + (v.kisa ? 'shorts/' : 'watch?v=') + esc(v.vid) + '"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + esc(v.vid) + '/mqdefault.jpg"><div class="t">' + (v.kisa ? '<span class="k">Kısa</span>' : '') + esc(v.t) + '</div><div class="s">' + esc(v.kanal) + ' · ' + esc(ago(v.pub)) + '</div></a>').join('') : '<p class="note">Video haber yüklenemedi.</p>';
+  if (!all.length && VH.length) return; // ağ yoksa eldekini koru
+  all.sort((a, b) => b.pub - a.pub); VH = all; vhCiz(); vhOzetle();
 }
+// Saat başında (xx:02) yenile; yeni videolar en üste gelir
+(function saatBasi() { const d = new Date(), bekle = ((62 - d.getMinutes()) % 60 || 60) * 60000 - d.getSeconds() * 1000; setTimeout(() => { videoHaber(); saatBasi(); }, bekle); })();
 gunCiz();
 
 
@@ -1305,8 +1361,8 @@ function yaverKonus(t) {
 }
 function yaverSus() { const TTS = plug('TextToSpeech'); if (TTS) TTS.stop().catch(() => {}); if ('speechSynthesis' in window) speechSynthesis.cancel(); }
 let yaverMesgul = false;
-async function yaverGonder(soru, sesli) {
-  soru = (soru || '').trim(); if (!soru || yaverMesgul) return;
+async function yaverGonder(soru, sesli, sessiz) {
+  soru = (soru || '').trim(); if (!soru || yaverMesgul) return '';
   if (!store.get('yaverKey', '')) { yaverCiz(); return; }
   yaverMesgul = true; $('#yaverGonder').disabled = true;
   yaverGecmis.push({ r: 'user', t: soru }); yaverCiz();
@@ -1324,23 +1380,108 @@ async function yaverGonder(soru, sesli) {
     ilk.textContent = tum;
   }
   yaverMesgul = false; $('#yaverGonder').disabled = false;
-  if (sesli || store.get('yaverSes', false)) yaverKonus(cevap);
+  if (!sessiz && (sesli || store.get('yaverSes', false))) yaverKonus(cevap);
+  return cevap;
 }
 const BRIFING = 'Arabadayım, bana günün özetini anlat. Radyoda sevdiğim bir sunucu gibi, yanımda oturan bir arkadaş gibi konuş; liste okuyormuş gibi olmasın, konular birbirine doğal geçsin. 1-2 dakikalık, sesli okunacak düz metin (başlık, madde, emoji yok). İçinde olsun: kısa bir selam; Gaziantep\'te hava nasıl, mont ya da şemsiye lazım mı; sıradaki namaz vakti; gündemden gerçekten önemli 3-4 haber; Galatasaray\'dan ne var; dolar, altın, bitcoin bir cümleyle; 4 ve üzeri deprem olduysa; notlarımda bugün veya bu hafta için bir şey varsa hatırlat. Samimi bir cümleyle bitir.';
 function yaverAc(soru) {
   $('#yaver').hidden = false; history.pushState({ yaver: 1 }, ''); yaverCiz(); sesBtnCiz();
+  if (soru === '__sohbet') { sohbetBaslat(); return; }
   if (soru === '__brifing') { yaverGonder('Günlük özet', true).then(() => {}); return; }
   if (soru) yaverGonder(soru);
   else setTimeout(() => $('#yaverSoru').focus(), 50);
 }
 // "Günlük özet" mesajı gösterilirken asıl uzun talimat gönderilir
 const _yaverSor = yaverSor;
-yaverSor = async (soru, opt) => _yaverSor(soru === 'Günlük özet' ? BRIFING : soru, opt);
-function yaverKapat(gecmisi) { const y = $('#yaver'); if (y.hidden) return; y.hidden = true; yaverSus(); if (gecmisi !== false && history.state && history.state.yaver) history.back(); }
+yaverSor = async (soru, opt) => _yaverSor(soru === 'Günlük özet' ? BRIFING : (sohbetAcik && !(opt && opt.sistem) ? soru + '\n\n(Sesli sohbetteyiz, cevabın sesli okunacak: konuşur gibi, kısa, 2-4 cümle; madde, başlık, emoji kullanma. Uzun bilgi gerekiyorsa en önemlisini söyle, "detay ister misin" diye sor.)' : soru), opt);
+function yaverKapat(gecmisi) { const y = $('#yaver'); if (y.hidden) return; if (sohbetAcik) sohbetKapat(); y.hidden = true; yaverSus(); if (gecmisi !== false && history.state && history.state.yaver) history.back(); }
 function sesBtnCiz() { $('#yaverSesBtn').textContent = store.get('yaverSes', false) ? '🔊' : '🔈'; }
 window.addEventListener('popstate', () => yaverKapat(false));
 $('#yaverAc').onclick = () => yaverAc(); $('#yaverAc2').onclick = () => yaverAc();
-$('#yaverHizli').addEventListener('click', (e) => { const b = e.target.closest('button[data-s]'); if (b) yaverAc(b.dataset.s); });
+$('#yaverHizli').addEventListener('click', (e) => { const b = e.target.closest('button[data-s]'); if (!b) return; if (b.dataset.s === '__bulten') { vhBultenAc(); return; } yaverAc(b.dataset.s); });
+$('#vhBulten').onclick = vhBultenAc; $('#sabahIzle').onclick = vhBultenAc;
+/* ---- SESLİ SOHBET: dinle → Yaver cevaplasın → sesli oku → yine dinle ---- */
+let sohbetAcik = false, sohbetDur = false, sohbetIptal = null;
+const bekleMs = (ms) => new Promise((r) => setTimeout(r, ms));
+function sohbetDurum(cls, yazi, alt) {
+  const k = $('#sohbet'); k.className = 'sohbet ' + cls;
+  $('#sohbetDurum').textContent = yazi; if (alt !== undefined) $('#sohbetYazi').textContent = alt;
+}
+function konusBekle(t) { // sesli okur, bitince döner
+  const temiz = t.replace(/[*_#>`]/g, '').replace(/https?:\/\/\S+/g, '');
+  const TTS = plug('TextToSpeech');
+  if (TTS) return TTS.speak({ text: temiz, lang: 'tr-TR', rate: 1.0, pitch: 1.0, category: 'playback' }).catch(() => {});
+  if (!('speechSynthesis' in window)) return Promise.resolve();
+  return new Promise((res) => { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(temiz); u.lang = 'tr-TR'; u.rate = 1.02; const v = speechSynthesis.getVoices().find((x) => /^tr/i.test(x.lang)); if (v) u.voice = v; u.onend = u.onerror = () => res(); speechSynthesis.speak(u); });
+}
+function dinleyici() { // telefonda yerel tanıma eklentisi (yeni kurulumla gelir), değilse tarayıcınınki
+  const N = plug('SpeechRecognition'); if (N) return { tur: 'n', N };
+  const W = window.SpeechRecognition || window.webkitSpeechRecognition; if (W) return { tur: 'w', W };
+  return null;
+}
+function dinle() { // söylenen cümleyi döndürür; 1,5 sn sessizlikte biter, 9 sn hiç ses yoksa boş döner
+  const d = dinleyici();
+  return new Promise(async (res) => {
+    let son = '', t = null, bitti = false, h = null, rec = null;
+    const ilk = setTimeout(() => bitir(), 9000);
+    const parca = (m) => { if (!m) return; son = m; $('#sohbetYazi').textContent = m; clearTimeout(ilk); clearTimeout(t); t = setTimeout(bitir, 1500); };
+    async function bitir() {
+      if (bitti) return; bitti = true; clearTimeout(t); clearTimeout(ilk); sohbetIptal = null;
+      try { if (d.tur === 'n') await d.N.stop(); else if (rec) rec.stop(); } catch (e) { /* geç */ }
+      try { if (h) h.remove(); } catch (e) { /* geç */ }
+      res(son.trim());
+    }
+    sohbetIptal = bitir;
+    try {
+      if (d.tur === 'n') {
+        h = await d.N.addListener('partialResults', (x) => parca((x.matches || [])[0]));
+        await d.N.start({ language: 'tr-TR', maxResults: 1, partialResults: true, popup: false });
+      } else {
+        rec = new d.W(); rec.lang = 'tr-TR'; rec.interimResults = true; rec.continuous = true;
+        rec.onresult = (e) => { let m = ''; for (const r of e.results) m += r[0].transcript; parca(m); };
+        rec.onerror = () => bitir(); rec.onend = () => bitir(); rec.start();
+      }
+    } catch (e) { bitir(); }
+  });
+}
+async function sohbetBaslat() {
+  if (!store.get('yaverKey', '')) { yaverAc(); return; }
+  const d = dinleyici();
+  if (!d) { toast('Sesli sohbet için telefona yeni sürümü kurman gerekiyor (KURULUM_DOSYALARI). Şimdilik klavyedeki mikrofonu kullanabilirsin.'); yaverAc(); return; }
+  if (d.tur === 'n') {
+    try { const p = await d.N.requestPermissions(); if (p.speechRecognition && p.speechRecognition !== 'granted') { toast('Mikrofon / konuşma tanıma izni verilmedi (Ayarlar → Wolf Portal).'); return; } } catch (e) { /* bazı sürümlerde gerekmez */ }
+  }
+  if ($('#yaver').hidden) yaverAc();
+  sohbetAcik = true; sohbetDur = false; yaverSus();
+  $('#sohbet').hidden = false; $('#yaverAkis').hidden = true; $('#yaverForm').hidden = true;
+  let bos = 0;
+  while (sohbetAcik) {
+    if (sohbetDur) { await bekleMs(300); continue; }
+    sohbetDurum('dinliyor', 'Dinliyorum…', '');
+    const t = await dinle();
+    if (!sohbetAcik) break; if (sohbetDur) continue;
+    if (!t) { if (++bos >= 2) { sohbetDur = true; sohbetDurum('durdu', 'Seni duyamadım', 'Devam etmek için topa dokun.'); } continue; }
+    bos = 0;
+    if (/^(tamam|tamamdır|görüşürüz|kapat|bitir|sohbeti bitir|yeter|hoşça kal)[.! ]*$/i.test(t)) { sohbetDurum('konusuyor', 'Görüşürüz', ''); await konusBekle('Görüşürüz Adem, iyi günler.'); sohbetKapat(); break; }
+    sohbetDurum('dusunuyor', 'Düşünüyorum…', '“' + t + '”');
+    const cevap = await yaverGonder(t, true, true);
+    if (!sohbetAcik) break;
+    sohbetDurum('konusuyor', 'Yaver', cevap || '');
+    if (cevap && !sohbetDur) await konusBekle(cevap);
+  }
+}
+function sohbetKapat() {
+  sohbetAcik = false; sohbetDur = false; if (sohbetIptal) sohbetIptal(); yaverSus();
+  $('#sohbet').hidden = true; $('#yaverAkis').hidden = false; $('#yaverForm').hidden = false; yaverCiz();
+}
+$('#yaverSohbetBtn').onclick = () => (sohbetAcik ? sohbetKapat() : sohbetBaslat());
+$('#sohbetBitir').onclick = sohbetKapat;
+$('#sohbetTop').onclick = () => { // konuşurken dokun: sus ve dinle · dinlerken dokun: dur · durmuşken: devam
+  const k = $('#sohbet').className;
+  if (/konusuyor/.test(k)) { yaverSus(); return; }
+  if (/dinliyor/.test(k)) { sohbetDur = true; if (sohbetIptal) sohbetIptal(); sohbetDurum('durdu', 'Durdu', 'Devam etmek için topa dokun.'); return; }
+  if (/durdu/.test(k)) sohbetDur = false;
+};
 $('#yaverKapat').onclick = () => yaverKapat();
 $('#yaverTemizle').onclick = () => { yaverSus(); yaverGecmis = []; store.set('yaverGecmis', []); yaverCiz(); };
 $('#yaverSesBtn').onclick = () => { const v = !store.get('yaverSes', false); store.set('yaverSes', v); if (!v) yaverSus(); sesBtnCiz(); const c = $('#yaverSes'); if (c) c.checked = v; };
@@ -1446,7 +1587,7 @@ sporAlt(store.get('sporAlt', 'haber'));
 setInterval(() => { renderPrayer(); }, 30000);
 setInterval(() => { loadMarket(); }, 120000);
 setInterval(() => { saatOzet(); }, 10 * 60000);
-setInterval(() => { videoHaber(); }, 30 * 60000);
+setInterval(() => { videoHaber(); }, 20 * 60000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) { renderPrayer(); loadMarket(); loadQuakes(); } });
 // Aşağı çekince yenile
 let y0 = null;

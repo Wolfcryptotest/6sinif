@@ -26,11 +26,15 @@
 <main id="main">
   <!-- ANA SAYFA -->
   <section class="view active" id="v-ana">
+    <div class="card sabah" id="sabahKart" hidden>
+      <div><h2>Günaydın! Sabah video bülteni hazır</h2><p class="note" id="sabahSay"></p></div>
+      <button class="btn" id="sabahIzle">▶ İzle</button>
+    </div>
     <div class="hero" id="heroWeather"><div class="skeleton tall"></div></div>
     <div class="card"><h2>7 günlük hava</h2><div class="days" id="days"><div class="skeleton tall"></div></div><button class="link mgm" data-u="https://www.mgm.gov.tr/tahmin/il-ve-ilceler.aspx?il=Gaziantep">MGM resmi tahmin ›</button></div>
     <div class="card yaver-kart">
       <div class="card-head"><h2>Yaver'e sor</h2><button class="link" id="yaverAc2">Sohbet ›</button></div>
-      <div class="chips" id="yaverHizli"><button data-s="__brifing">🔊 Günlük özet</button><button data-s="Bugün ve yarın Gaziantep'te hava nasıl, şemsiye lazım mı?">Hava</button><button data-s="Galatasaray'da son durum ne? Transfer ve maç haberlerini özetle.">Galatasaray</button><button data-s="Piyasalar bugün nasıl? Dolar, euro, altın ve bitcoin.">Piyasa</button></div>
+      <div class="chips" id="yaverHizli"><button data-s="__brifing">🔊 Günlük özet</button><button data-s="__sohbet">🎙 Sesli sohbet</button><button data-s="__bulten">📺 Video bülten</button><button data-s="Bugün ve yarın Gaziantep'te hava nasıl, şemsiye lazım mı?">Hava</button><button data-s="Galatasaray'da son durum ne? Transfer ve maç haberlerini özetle.">Galatasaray</button><button data-s="Piyasalar bugün nasıl? Dolar, euro, altın ve bitcoin.">Piyasa</button></div>
     </div>
     <div class="card ozet" id="saatCard">
       <div class="card-head"><h2 id="saatBaslik">Türkiye'de bu saat</h2><span><button class="link" id="saatYenile">Yenile</button> <button class="link" data-go="haber">Tüm haberler ›</button></span></div>
@@ -38,8 +42,9 @@
       <p class="note">Son bir saatte en çok haber sitesinin verdiği haberler; sayı, kaç ayrı kaynağın haberi verdiğini gösterir.</p>
     </div>
     <div class="card vh">
-      <div class="card-head"><h2>Video haber</h2><span class="note">son 24 saat</span></div>
-      <div class="vh-row" id="vhList"><div class="skeleton tall"></div></div>
+      <div class="card-head"><h2>Video haber</h2><button class="link" id="vhBulten" hidden>▶ Art arda izle</button></div>
+      <div id="vhList"><div class="skeleton tall"></div></div>
+      <p class="note">Haber kanallarının videoları saat saat, en yeni üstte. Özetler Yaver'den; Yaver kapalıysa videonun kendi açıklamasından.</p>
     </div>
     <details class="card gun" id="gunCard">
       <summary><h2 style="display:inline">Günün özeti</h2> <span class="note" id="gunSay"></span></summary>
@@ -201,8 +206,9 @@
   </div>
 </div>
 <div class="yaver" id="yaver" hidden>
-  <div class="ok-bar"><button id="yaverKapat">‹ Geri</button><span>Yaver</span><button id="yaverSesBtn" aria-label="Sesli okuma">🔈</button><button id="yaverTemizle">Yeni sohbet</button></div>
+  <div class="ok-bar"><button id="yaverKapat">‹ Geri</button><span>Yaver</span><button id="yaverSohbetBtn" aria-label="Sesli sohbet">🎙 Sohbet</button><button id="yaverSesBtn" aria-label="Sesli okuma">🔈</button><button id="yaverTemizle">Yeni sohbet</button></div>
   <div class="yaver-akis" id="yaverAkis"></div>
+  <div class="sohbet" id="sohbet" hidden><button class="sohbet-top" id="sohbetTop" aria-label="Dur / devam"><span></span></button><p class="sohbet-durum" id="sohbetDurum">Dinliyorum…</p><p class="sohbet-yazi" id="sohbetYazi"></p><button class="btn ghost" id="sohbetBitir">Sohbeti bitir</button><p class="note">Sen konuş, Yaver cevaplasın, sonra yine seni dinlesin. "Tamam", "görüşürüz" ya da "kapat" deyince biter. Topa dokununca durur/devam eder.</p></div>
   <form class="yaver-giris" id="yaverForm"><button type="button" id="yaverMik" aria-label="Sesle sor" hidden>🎤</button><textarea id="yaverSoru" rows="1" placeholder="Yaver'e bir şey sor…"></textarea><button class="btn" id="yaverGonder">Sor</button></form>
 </div>
 <div class="oynatici" id="player" hidden><button id="pToggle" aria-label="Oynat/Durdur">❚❚</button><span id="pName"></span><button id="pClose" aria-label="Kapat">✕</button></div>
