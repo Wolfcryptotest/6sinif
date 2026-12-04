@@ -383,3 +383,19 @@ input,select{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:
 .sohbet-durum{font-size:20px;font-weight:700;margin:0}
 .sohbet-yazi{min-height:3em;max-width:520px;opacity:.8;margin:0}
 .sohbet .btn{width:auto}
+
+.quakes li.empty{display:block;color:var(--mute)}
+/* şehir gündemi */
+.sehir-list{list-style:none;margin:6px 0 0;padding:0}
+.sehir-list li{display:grid;grid-template-columns:34px 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--line);align-items:start}
+.sehir-list li:first-child{border-top:0}
+.sehir-list li.empty{display:block;color:var(--mute)}
+.sehir-list .ikon{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:18px;background:var(--line)}
+.sehir-list .sk-kaza .ikon{background:rgba(230,126,34,.18)}.sehir-list .sk-yangin .ikon{background:rgba(231,76,60,.2)}
+.sehir-list .sk-asayis .ikon{background:rgba(52,152,219,.2)}.sehir-list .sk-kesinti .ikon{background:rgba(241,196,15,.2)}
+.sehir-list .sk-duyuru .ikon{background:rgba(46,204,113,.18)}
+.sehir-list a{color:inherit;text-decoration:none;font-weight:600;line-height:1.35}
+.sehir-list .s{font-size:12.5px;color:var(--mute);margin-top:3px}
+.sehir-list .mahb{color:#e67e22}
+#sehirChips .say{opacity:.65;font-weight:600}
+#sehirMini a{color:inherit;text-decoration:none;font-weight:600}
