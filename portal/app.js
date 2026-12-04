@@ -964,7 +964,7 @@ function ayarPaketi() {
   return paket; // eşleşme anahtarları ('pcs') ASLA gönderilmez
 }
 const b64uEnc = (b) => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-const KOD_SURE = 30; // saniye
+const KOD_SURE = 90; // saniye
 async function kodTuret(kod) { // 6 haneli koddan kanal adı + AES anahtarı (PBKDF2)
   const temel = await crypto.subtle.importKey('raw', new TextEncoder().encode(kod), 'PBKDF2', false, ['deriveBits']);
   const bits = new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: new TextEncoder().encode('wolf-web-kod-v1'), iterations: 150000, hash: 'SHA-256' }, temel, 384));
@@ -981,6 +981,8 @@ async function pcKodVer() {
     const paket = ayarPaketi(); paket._t = Date.now();
     const ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, new TextEncoder().encode(JSON.stringify(paket)));
     await fetch(RELAY + topic, { method: 'POST', body: 'k:' + b64uEnc(iv) + ':' + b64uEnc(ct) });
+    // eşleşmiş bilgisayarlar bu kodla kamerasız açılabilsin
+    await Promise.all(pcs().map(async (p) => { try { await fetch(RELAY + p.topic, { method: 'POST', body: 'c:' + await hmacHex(p.k, 'kod:' + kod) }); } catch (e) { /* geç */ } }));
   } catch (e) { $('#pcKodSn').textContent = 'Gönderilemedi, interneti kontrol et'; return; }
   let kalan = KOD_SURE; clearInterval(kodSayac);
   const yaz = () => { $('#pcKodSn').textContent = kalan > 0 ? 'Bilgisayarda bu kodu yaz · ' + kalan + ' sn' : 'Süresi doldu'; if (kalan-- <= 0) { clearInterval(kodSayac); setTimeout(() => { box.hidden = true; }, 1500); } };
