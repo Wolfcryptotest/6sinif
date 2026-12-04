@@ -35,7 +35,6 @@ const eczaneKaynak = (i) => ['https://www.gazetevatan.com/nobetci-eczaneler/gazi
 const ECZANE_KAYNAK = ECZANE_ILCE.flatMap((x) => eczaneKaynak(x[0]));
 const SPOR_LINK = []; // puan durumu ve fikstür artık uygulamanın içinde (Spor sekmesi)
 const SEHIR_LINK = [
-  ['Nöbetçi eczane', 'Gaziantep', 'https://www.haberturk.com/nobetci-eczaneler/gaziantep'],
   ['Su kesintisi', 'GASKİ', 'https://www.gaski.gov.tr'],
   ['Elektrik kesintisi', 'Toroslar EDAŞ', 'https://www.toroslaredas.com.tr'],
   ['Büyükşehir', 'Duyurular', 'https://www.gaziantep.bel.tr'],
@@ -395,19 +394,13 @@ async function loadWeather() {
     const rain = c.weather_code >= 51;
     const hero = $('#heroWeather');
     hero.className = 'hero' + (night ? ' night' : '') + (rain ? ' rain' : '');
-    hero.innerHTML = '<div class="hero-in"><div><div class="city">' + CITY.ad + ' · şimdi</div><div class="temp">' + Math.round(c.temperature_2m) + '°</div><div class="desc">' + WX(c.weather_code) + '</div></div>' + sky(c.weather_code, night) +
-      '<div class="meta">Hissedilen ' + Math.round(c.apparent_temperature) + '° · Nem %' + c.relative_humidity_2m + ' · Rüzgâr ' + Math.round(c.wind_speed_10m) + ' km/s</div></div>' +
-      '';
     const nowH = new Date().getHours(), todayStr = d.time[0];
     let start = w.hourly.time.findIndex((t) => t === todayStr + 'T' + pad(nowH) + ':00'); if (start < 0) start = 0;
-    hero.insertAdjacentHTML('beforeend', '<div class="hava-ozet">' + esc(havaOzet(w.hourly, start, d)) + '</div>');
-    hero.insertAdjacentHTML('beforeend', '<div class="hero-saat">' + saatlikHTML(w.hourly, start, 24, d) + '</div>');
-    const lo = Math.min(...d.temperature_2m_min), hi = Math.max(...d.temperature_2m_max), span = Math.max(1, hi - lo);
-    $('#days').innerHTML = d.time.map((t, i) => {
-      const l = (d.temperature_2m_min[i] - lo) / span * 100, r = (d.temperature_2m_max[i] - lo) / span * 100;
-      return '<div class="d"><span>' + (i ? GUN[new Date(t + 'T12:00').getDay()] : 'Bugün') + (d.precipitation_probability_max[i] >= 30 ? ' <small class="note">%' + d.precipitation_probability_max[i] + '</small>' : '') + '</span>' + sky(d.weather_code[i], false) +
-        '<div style="position:relative;height:6px"><div class="bar" style="position:absolute;left:' + l + '%;right:' + (100 - r) + '%;top:0;bottom:0"></div></div><span class="r">' + Math.round(d.temperature_2m_min[i]) + '° / ' + Math.round(d.temperature_2m_max[i]) + '°</span></div>';
-    }).join('');
+    hero.innerHTML = '<div class="hk">' + sky(c.weather_code, night) + '<div class="hk-t">' + Math.round(c.temperature_2m) + '°</div><div class="hk-b"><b>' + WX(c.weather_code) + '</b><span>' + CITY.ad + ' · En düşük ' + Math.round(d.temperature_2m_min[0]) + '° · En yüksek ' + Math.round(d.temperature_2m_max[0]) + '°</span><span>Hissedilen ' + Math.round(c.apparent_temperature) + '° · Nem %' + c.relative_humidity_2m + ' · Rüzgâr ' + Math.round(c.wind_speed_10m) + ' km/s</span></div></div>' +
+      '<div class="hava-ozet">' + esc(havaOzet(w.hourly, start, d)) + '</div>' +
+      '<div class="hs">' + w.hourly.time.slice(start, start + 24).map((t, k) => { const i = start + k, p = w.hourly.precipitation_probability[i] || 0, hh = +t.slice(11, 13), g = d.time.indexOf(t.slice(0, 10)), gece = g >= 0 ? !(t >= d.sunrise[g].slice(0, 13) && t < d.sunset[g].slice(0, 13)) : (hh < 7 || hh >= 18);
+        return '<div><span>' + (k ? t.slice(11, 13) : 'Şimdi') + '</span>' + sky(w.hourly.weather_code[i], gece) + '<b>' + Math.round(w.hourly.temperature_2m[i]) + '°</b><i class="' + (p >= 50 ? 'cok' : '') + '">' + (p >= 20 ? '%' + p : '') + '</i></div>'; }).join('') + '</div>';
+    $('#days').innerHTML = d.time.map((t, i) => '<div><span>' + (i ? GUN[new Date(t + 'T12:00').getDay()] : 'Bugün') + '</span>' + sky(d.weather_code[i], false) + '<b>' + Math.round(d.temperature_2m_max[i]) + '°</b><small>' + Math.round(d.temperature_2m_min[i]) + '°</small><i>' + (d.precipitation_probability_max[i] >= 30 ? '%' + d.precipitation_probability_max[i] : '') + '</i></div>').join('');
   } catch (e) { $('#heroWeather').innerHTML = '<div class="hero-in"><div>Hava durumu yüklenemedi.</div></div>'; }
 }
 
@@ -435,7 +428,7 @@ function renderPrayer() {
   if (!today) return;
   let cur = -1; VAKIT.forEach(([k], i) => { if (today.t[k] <= now) cur = i; });
   $('#hicri').textContent = today.hicri || '';
-  $('#vakitTable').innerHTML = VAKIT.map(([k, ad], i) => '<div class="' + (i === cur ? 'now' : '') + '">' + ad + '</div><div class="t ' + (i === cur ? 'now' : '') + '">' + pad(today.t[k].getHours()) + ':' + pad(today.t[k].getMinutes()) + '</div>').join('');
+  $('#vakitTable').innerHTML = VAKIT.map(([k, ad], i) => '<div class="' + (i === cur ? 'now' : '') + '">' + ad + '<b>' + pad(today.t[k].getHours()) + ':' + pad(today.t[k].getMinutes()) + '</b></div>').join('');
   $('#today').textContent = tarihYaz(now);
   let next = null, nextAd = '';
   for (const [k, ad] of VAKIT) if (today.t[k] > now) { next = today.t[k]; nextAd = ad; break; }
@@ -484,52 +477,98 @@ async function loadMarket() {
 }
 
 /* ================= ŞEHİR GÜNDEMİ: Gaziantep'te olan biten, kategorili ================= */
+// Kategori: kelime başında eşleşir ("uyandı" yangın, "kazanıyor" kaza sayılmaz); ilk uyan kazanır
+const KB = '(?:^|[^a-zçğıöşü])';
+const kr = (s) => new RegExp(KB + '(?:' + s + ')');
 const SKAT = [
-  ['kaza', '🚗', 'Kaza', /kaza|çarpış|devril|takla|şarampol|motosiklet|yaya.{0,25}çarp|aracın çarp|zincirleme|trafik/],
-  ['yangin', '🔥', 'Yangın', /yangın|alevler|yandı|yanarak|kundak|itfaiye|dumandan/],
-  ['asayis', '🚨', 'Asayiş', /silah|bıçak|kavga|çatışma|cinayet|öldür|cesed|ceset|yaraland|gözaltı|tutuklan|operasyon|uyuşturucu|hırsız|gasp|dolandır|polis|jandarma|firari|cezaevi|mahkeme|dava|saldır|kaçakçı|kayıp|intihar/],
-  ['kesinti', '💡', 'Kesinti', /kesinti|elektrik ver|su ver|gaski|toroslar|tedaş|arıza|enerji verilemeyecek|planlı çalışma/],
-  ['duyuru', '📢', 'Duyuru', /belediye|büyükşehir|valilik|kaymakam|duyuru|ihale|yol çalışma|trafiğe kapa|ulaşım|otobüs|tramvay|gaziray|uyarı|meteoroloji|okul|tatil|etkinlik|festival|konser|nöbetçi|açılış|hizmete/],
-  ['gundem', '📰', 'Gündem', /./]
+  ['kesinti', '💡', 'Kesintiler', kr('elektrik kesinti|su kesinti|kesinti|enerji verilemeyecek|elektrik verilemeyecek|su verilemeyecek|gaski|toroslar|tedaş|su arıza|arıza bilgisi|planlı çalışma')],
+  ['kaza', '🚗', 'Kaza', kr('kaza(?!n)|kazada|kazası|çarpış|devril|takla|şarampol|zincirleme|motosiklet(?:li)? .{0,20}(?:çarp|devril)|yayaya çarp')],
+  ['yangin', '🔥', 'Yangın', kr('yangın|alev(?:ler|lere)|yandı|yanarak|kundak|itfaiye')],
+  ['asayis', '🚨', 'Asayiş ve adli', /(?:^|[^a-zçğıöşü])(?:silah|bıçak|kavga|çatışma|cinayet|öldürü|cesed|ceset|yaraland|gözaltı|tutuklan|uyuşturucu|hırsız|gasp|dolandır|firari|cezaevi|asliye ceza|ağır ceza|mahkeme|dava(?:sı|sında)?|saldır|kaçakçı|jasat|narkotik|operasyon)/],
+  ['duyuru', '📢', 'Duyurular', kr('belediye|büyükşehir|valilik|kaymakam|duyuru|ihale|yol çalışma|trafiğe kapa|ulaşım|otobüs|tramvay|gaziray|meteoroloji|uyarı|okullar tatil|etkinlik|festival|konser|açılış|hizmete açıl|kura')],
+  ['gundem', '📰', 'Şehir gündemi', /./]
 ];
-let SEHIR = [], sehirFiltre = store.get('sehirFiltre', 'hepsi');
+const ASAYIS_DEGIL = /hastane|ameliyat|tıbbi|sağlığına kavuş|doktor|tedavi/;
+let SEHIR = [], SEHIR_ACIK = {};
 const mahalleler = () => String(store.get('mahalleler', MAHALLE_VARSAYILAN)).split(',').map((x) => x.trim()).filter(Boolean);
 const trKucuk = (t) => t.toLocaleLowerCase('tr');
-function sehirKat(t) { const k = trKucuk(t); return SKAT.find((c) => c[3].test(k)); }
+function sehirKat(t) {
+  const k = trKucuk(t);
+  for (const c of SKAT) { if (!c[3].test(k)) continue; if (c[0] === 'asayis' && ASAYIS_DEGIL.test(k)) continue; return c; }
+  return SKAT[SKAT.length - 1];
+}
+const ILCELER = ['şahinbey', 'şehitkamil', 'nizip', 'islahiye', 'oğuzeli', 'araban', 'yavuzeli', 'nurdağı', 'karkamış'];
 async function loadSehir() {
-  const box = $('#sehirList'); if (!box) return;
+  if (!$('#sehirKartlar')) return;
   const mah = mahalleler(), kaynak = mah.join(',') === MAHALLE_VARSAYILAN.split(',').map((x) => x.trim()).join(',') ? SEHIR_KAYNAK : sehirKaynak(mah.join(','));
   const all = [], now = Date.now();
   await Promise.all(kaynak.map(async (u) => { try { parseRSS(await getText(u, 10)).forEach((x) => all.push(x)); } catch (e) { /* kaynak geç */ } }));
   if (!all.length && SEHIR.length) return;
-  // Gaziantep dışını ele (başlıkta başka il geçip Gaziantep/Şahinbey/mahalle geçmeyenler aramaya yanlışlıkla düşebiliyor)
   const IL = /adana|adıyaman|afyon|ağrı|amasya|ankara|antalya|artvin|aydın|balıkesir|bilecik|bingöl|bitlis|bolu|burdur|bursa|çanakkale|çankırı|çorum|denizli|diyarbakır|edirne|elazığ|erzincan|erzurum|eskişehir|giresun|gümüşhane|hakkari|hatay|ısparta|mersin|istanbul|izmir|kars|kastamonu|kayseri|kırklareli|kırşehir|kocaeli|konya|kütahya|malatya|manisa|kahramanmaraş|mardin|muğla|muş|nevşehir|niğde|ordu|rize|sakarya|samsun|siirt|sinop|sivas|tekirdağ|tokat|trabzon|tunceli|şanlıurfa|uşak|van|yozgat|zonguldak|aksaray|bayburt|karaman|kırıkkale|batman|şırnak|bartın|ardahan|ığdır|yalova|karabük|kilis|osmaniye|düzce/;
-  const ilgili = (t) => { const k = trKucuk(t); if (/gaziantep|antep|şahinbey|şehitkamil|nizip|islahiye|oğuzeli|araban|yavuzeli|nurdağı|karkamış/.test(k)) return true; return !IL.test(k) && mah.some((m) => k.includes(trKucuk(m))); };
-  const gorulen = new Set(), liste = [];
+  const ilgili = (t) => { const k = trKucuk(t); if (/gaziantep|antep/.test(k) || ILCELER.some((i) => k.includes(i))) return true; return !IL.test(k) && mah.some((m) => k.includes(trKucuk(m))); };
+  // 1) temizle, sınıflandır
+  const tekil = new Set(), items = [];
   for (const x of all.sort((a, b) => b.date - a.date)) {
-    if (!(now - x.date < 3 * 864e5) || !ilgili(x.title)) continue;
-    const anahtar = [...kelimeler(x.title)].sort().slice(0, 6).join(' ');
-    if (gorulen.has(x.title) || gorulen.has(anahtar)) continue; gorulen.add(x.title); gorulen.add(anahtar);
-    const kat = sehirKat(x.title), m = mah.find((mm) => trKucuk(x.title).includes(trKucuk(mm))) || (/şahinbey/i.test(x.title) ? 'Şahinbey' : '');
-    liste.push({ ...x, kat: kat[0], mah: m });
+    if (!(now - x.date < 3 * 864e5) || !ilgili(x.title) || tekil.has(x.title)) continue; tekil.add(x.title);
+    const title = x.title.replace(/\s+[-|–]\s+(Gaziantep[^-|–]*|Son Dakika[^-|–]*)$/i, '').trim();
+    const k = trKucuk(title), kat = sehirKat(title)[0];
+    const yer = mah.filter((m) => k.includes(trKucuk(m))).concat(ILCELER.filter((i) => k.includes(i)));
+    items.push({ ...x, title, kat, mah: mah.find((m) => k.includes(trKucuk(m))) || '', sahinbey: k.includes('şahinbey'), w: kelimeler(title), yer,
+      tur: kat === 'kesinti' ? (/elektrik|enerji|toroslar|tedaş/.test(k) ? 'elektrik' : /su |su$|gaski|su arıza|suyu/.test(k + ' ') ? 'su' : 'diger') : '' });
   }
-  SEHIR = liste; sehirCiz();
+  // 2) aynı olayı veren haberleri birleştir (en yeni başta kalır); kesintide aynı tür + aynı yer = tek haber, en günceli
+  const kume = [];
+  for (const it of items) {
+    let hedef = null;
+    if (it.kat === 'kesinti') hedef = kume.find((c) => c.kat === 'kesinti' && c.tur === it.tur && c.yer.join() === it.yer.join());
+    if (!hedef && it.kat !== 'kesinti' && it.w.size >= 2) {
+      let bs = 0;
+      for (const c of kume) { if (c.kat === 'kesinti') continue; if (c.kat !== it.kat && !(c.kat === 'gundem' || it.kat === 'gundem')) continue; let o = 0; for (const x of it.w) if (c.w.has(x)) o++; const sk = o / Math.min(it.w.size, c.w.size); if (o >= 2 && sk >= 0.5 && sk > bs) { bs = sk; hedef = c; } }
+    }
+    if (hedef) { hedef.items.push(it); hedef.kaynaklar.add(it.src); for (const x of it.w) hedef.w.add(x); if (!hedef.mah && it.mah) hedef.mah = it.mah; if (hedef.kat === 'gundem' && it.kat !== 'gundem') hedef.kat = it.kat; }
+    else kume.push({ ...it, items: [it], kaynaklar: new Set([it.src]), w: new Set(it.w) });
+  }
+  SEHIR = kume.map((c) => ({ ...c, n: c.kaynaklar.size, id: c.link }));
+  sehirCiz(); sehirOzetle();
+}
+// Yaver ile her olaya tek cümlelik özet (birden çok gazetenin başlığından); yoksa başka gazetenin başlığı alıntı olarak
+async function sehirOzetle() {
+  if (!store.get('yaverKey', '')) return;
+  const oz = store.get('sehirOzet', {}), son = store.get('sehirOzetT', 0);
+  const eksik = SEHIR.filter((c) => !oz[c.id] && c.kat !== 'gundem').slice(0, 15);
+  if (!eksik.length || Date.now() - son < 15 * 60000) return;
+  store.set('sehirOzetT', Date.now());
+  const girdi = eksik.map((c, i) => (i + 1) + '. [' + i + '] ' + c.items.slice(0, 4).map((x) => x.title + ' (' + x.src + ')').join(' | ')).join('\n');
+  try {
+    const r = await _yaverSor(girdi, { aramasiz: true, sistem: 'Gaziantep yerel haber editörüsün. Her satırda aynı olayı veren gazete başlıkları var. Her olay için başlıklardaki bilgiyi birleştirip TEK cümlelik, tarafsız, sade bir mini özet yaz (en fazla 20 kelime): ne oldu, nerede, sonuç (yaralı, gözaltı, saat, etkilenen mahalle gibi). Başlıklarda olmayan bilgi ekleme. Yalnız JSON dizi döndür: [{"i":0,"o":"özet"}]' });
+    const j = JSON.parse(r.t.replace(/^[^[]*/, '').replace(/[^\]]*$/, ''));
+    for (const x of j) { const c = eksik[+x.i]; if (c && x.o) oz[c.id] = String(x.o).slice(0, 200); }
+    const k = Object.keys(oz); for (const id of k.slice(0, Math.max(0, k.length - 300))) delete oz[id];
+    store.set('sehirOzet', oz); sehirCiz();
+  } catch (e) { /* sonra tekrar */ }
+}
+function sehirSatir(c) {
+  const oz = store.get('sehirOzet', {})[c.id];
+  const alinti = !oz && c.items.find((x) => x.src !== c.src && trKucuk(x.title) !== trKucuk(c.title));
+  return '<li><a data-open data-title="' + esc(c.src) + '" href="' + esc(c.link) + '">' + esc(c.title) + '</a>' +
+    (oz ? '<p class="oz">' + esc(oz) + '</p>' : alinti ? '<p class="oz">“' + esc(alinti.title) + '” <span>— ' + esc(alinti.src) + '</span></p>' : '') +
+    '<div class="s">' + (c.mah ? '<b class="mahb">' + esc(c.mah) + '</b> · ' : '') + esc(ago(c.date)) + ' · ' + esc(c.src) + (c.n > 1 ? ' <span class="nk">+' + (c.n - 1) + ' kaynak</span>' : '') + '</div></li>';
 }
 function sehirCiz() {
-  const box = $('#sehirList');
-  const say = {}; for (const x of SEHIR) { say[x.kat] = (say[x.kat] || 0) + 1; if (x.mah) say.mah = (say.mah || 0) + 1; }
-  const filtreler = [['hepsi', '', 'Tümü', SEHIR.length], ['mah', '📍', 'Mahallem', say.mah || 0]].concat(SKAT.map((c) => [c[0], c[1], c[2], say[c[0]] || 0]));
-  $('#sehirChips').innerHTML = filtreler.filter((f) => f[0] === 'hepsi' || f[0] === 'mah' || f[3]).map((f) => '<button data-f="' + f[0] + '"' + (f[0] === sehirFiltre ? ' class="on"' : '') + '>' + f[1] + ' ' + f[2] + (f[3] ? ' <span class="say">' + f[3] + '</span>' : '') + '</button>').join('');
-  const l = SEHIR.filter((x) => sehirFiltre === 'hepsi' || (sehirFiltre === 'mah' ? x.mah : x.kat === sehirFiltre)).slice(0, 60);
-  box.innerHTML = l.length ? l.map((x) => { const k = SKAT.find((c) => c[0] === x.kat);
-    return '<li class="sk-' + k[0] + '"><span class="ikon" title="' + k[2] + '">' + k[1] + '</span><div><a data-open data-title="' + esc(x.src) + '" href="' + esc(x.link) + '">' + esc(x.title) + '</a><div class="s">' + (x.mah ? '<b class="mahb">📍 ' + esc(x.mah) + '</b> · ' : '') + esc(k[2]) + ' · ' + esc(ago(x.date)) + (x.src ? ' · ' + esc(x.src) : '') + '</div></div></li>'; }).join('')
-    : '<li class="empty">' + (SEHIR.length ? 'Bu başlıkta son 3 günde haber yok.' : 'Haberler yükleniyor ya da şu an alınamadı.') + '</li>';
-  const son = SEHIR.find((x) => x.kat !== 'gundem' && x.kat !== 'duyuru' && Date.now() - x.date < 6 * 36e5);
-  $('#sehirMini').innerHTML = son ? '<a data-open href="' + esc(son.link) + '">' + SKAT.find((c) => c[0] === son.kat)[1] + ' ' + esc(son.title) + '</a> <span class="note">' + esc(ago(son.date)) + '</span>' : '';
+  const box = $('#sehirKartlar'); if (!box) return;
+  if (!SEHIR.length) { box.innerHTML = '<div class="card"><p class="note">Şehir haberleri yükleniyor ya da şu an alınamadı.</p></div>'; return; }
+  const mahListe = SEHIR.filter((c) => c.mah);
+  const kartlar = [['mah', '📍', 'Mahallem', mahListe]].concat(SKAT.map((k) => [k[0], k[1], k[2], SEHIR.filter((c) => c.kat === k[0] && !c.mah)]));
+  box.innerHTML = kartlar.filter((k) => k[3].length).map(([id, ik, ad, l]) => {
+    const acik = SEHIR_ACIK[id], goster = acik ? l : l.slice(0, id === 'gundem' ? 4 : 3);
+    return '<div class="card sk sk-' + id + '"><div class="card-head"><h2>' + ik + ' ' + ad + '</h2><span class="note">' + l.length + ' haber</span></div><ul class="sehir-list">' + goster.map(sehirSatir).join('') + '</ul>' +
+      (l.length > goster.length || acik ? '<button class="link sk-tum" data-k="' + id + '">' + (acik ? 'Daha az' : 'Tümü (' + l.length + ') ›') + '</button>' : '') + '</div>';
+  }).join('');
+  const son = SEHIR.find((c) => !['gundem', 'duyuru'].includes(c.kat) && Date.now() - c.date < 6 * 36e5);
+  $('#sehirMini').innerHTML = son ? '<a data-open href="' + esc(son.link) + '">' + SKAT.find((k) => k[0] === son.kat)[1] + ' ' + esc(son.title) + '</a> <span class="note">' + esc(ago(son.date)) + '</span>' : '<span class="note">Son 6 saatte kaza, yangın ya da kesinti haberi yok.</span>';
 }
-{ const mi = $('#mahalleInput'); mi.value = mahalleler().join(', '); mi.addEventListener('change', () => { store.set('mahalleler', mi.value.trim() || MAHALLE_VARSAYILAN); loadSehir(); }); }
-$('#sehirChips').addEventListener('click', (e) => { const b = e.target.closest('button[data-f]'); if (!b) return; sehirFiltre = b.dataset.f; store.set('sehirFiltre', sehirFiltre); sehirCiz(); });
-$('#sehirYenile').onclick = () => { for (const u of sehirKaynak(mahalleler().join(','))) { try { ST.removeItem('c:' + u); } catch (e) { /* geç */ } } $('#sehirList').innerHTML = '<li><div class="skeleton"></div></li>'; loadSehir(); };
+$('#sehirKartlar').addEventListener('click', (e) => { const b = e.target.closest('.sk-tum'); if (b) { SEHIR_ACIK[b.dataset.k] = !SEHIR_ACIK[b.dataset.k]; sehirCiz(); } });
+$('#sehirYenile').onclick = () => { for (const u of sehirKaynak(mahalleler().join(','))) { try { ST.removeItem('c:' + u); } catch (e) { /* geç */ } } toast('Şehir haberleri yenileniyor…'); loadSehir(); };
 
 /* ================= NÖBETÇİ ECZANE (Şahinbey öncelikli, Şehitkamil) ================= */
 function eczaneParse(html, ilceAd) {
@@ -569,11 +608,12 @@ function eczaneCiz() {
   if (!d) { $('#eczList').innerHTML = '<li class="empty">Nöbetçi eczane listesi alınamadı. <a data-open href="' + eczaneKaynak(eczaneIlce)[0] + '">Sitede aç ›</a></li>'; $('#eczTarih').textContent = ''; return; }
   const l = d.list.map((e) => ({ ...e, yakin: mah.some((m) => e.adres.toLocaleLowerCase('tr').includes(m)) })).sort((a, b) => b.yakin - a.yakin);
   $('#eczTarih').textContent = (d.tarih || 'Bugünkü nöbet') + ' · ' + d.kaynak + (d.eski ? ' (son alınan liste)' : '');
-  $('#eczList').innerHTML = l.map((e) => { const tel = e.tel.replace(/[^\d+]/g, '');
-    return '<li><div><b>' + esc(e.ad) + '</b>' + (e.yakin ? ' <span class="mahb">📍 mahallende</span>' : '') + '<div class="s">' + esc(e.adres) + '</div></div><div class="ecz-tus">' + (tel ? '<a class="btn sm" href="tel:' + esc(tel) + '">📞 Ara</a>' : '') + '<button class="btn sm ghost" data-harita="' + esc(e.ad + ', ' + e.adres + ', Gaziantep') + '">🗺 Yol</button></div></li>'; }).join('');
+  const acik = $('#eczList').dataset.acik === '1', goster = acik ? l : l.slice(0, 4);
+  $('#eczList').innerHTML = goster.map((e) => { const tel = e.tel.replace(/[^\d+]/g, '');
+    return '<li><div><b>' + esc(e.ad) + '</b>' + (e.yakin ? ' <span class="mahb">mahallende</span>' : '') + '<div class="s">' + esc(e.adres) + '</div></div><div class="ecz-tus">' + (tel ? '<a class="btn sm" href="tel:' + esc(tel) + '">📞 Ara</a>' : '') + '<button class="btn sm ghost" data-harita="' + esc(e.ad + ', ' + e.adres + ', Gaziantep') + '">🗺 Yol</button></div></li>'; }).join('') + (l.length > 4 ? '<li class="ecz-tum"><button class="link" data-eczTum>' + (acik ? 'Daha az' : 'Tüm nöbetçiler (' + l.length + ') ›') + '</button></li>' : '');
 }
 $('#eczSeg').addEventListener('click', (e) => { const b = e.target.closest('button[data-i]'); if (!b) return; eczaneIlce = b.dataset.i; store.set('eczaneIlce', eczaneIlce); eczaneCiz(); });
-$('#eczList').addEventListener('click', (e) => { const b = e.target.closest('[data-harita]'); if (b) openUrl('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(b.dataset.harita), 'Harita', true); });
+$('#eczList').addEventListener('click', (e) => { if (e.target.closest('[data-eczTum]')) { const L = $('#eczList'); L.dataset.acik = L.dataset.acik === '1' ? '' : '1'; eczaneCiz(); return; } const b = e.target.closest('[data-harita]'); if (b) openUrl('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(b.dataset.harita), 'Harita', true); });
 
 /* ================= DEPREM ================= */
 let QUAKES = [];
@@ -588,7 +628,13 @@ async function loadQuakes() {
     try {
       const k = await getJSON('https://api.orhanaydogdu.com.tr/deprem/kandilli/live', 5);
       QUAKES = (k.result || []).map((q) => ({ id: 'k' + (q.earthquake_id || q.date_time), yer: q.title, mag: +q.mag, derin: +q.depth, lat: q.geojson ? q.geojson.coordinates[1] : 0, lon: q.geojson ? q.geojson.coordinates[0] : 0, date: new Date(String(q.date_time || q.date).replace(/\./g, '-').replace(' ', 'T')) }));
-    } catch (e2) { QUAKES = []; }
+      if (!QUAKES.some((q) => q.mag >= 4)) throw new Error('kandilli 4+ yok');
+    } catch (e2) {
+      try { // USGS (ABD Jeoloji): Türkiye ve çevresi, 4+
+        const u = await getJSON('https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=4&minlatitude=34&maxlatitude=43&minlongitude=24&maxlongitude=46&orderby=time&starttime=' + start.toISOString().slice(0, 10), 15);
+        QUAKES = (u.features || []).map((f) => ({ id: 'u' + f.id, yer: String(f.properties.place || '').replace(/^\d+ km [NSEW]+ of /, ''), mag: +f.properties.mag, derin: Math.round(f.geometry.coordinates[2]), lat: f.geometry.coordinates[1], lon: f.geometry.coordinates[0], date: new Date(f.properties.time) }));
+      } catch (e3) { QUAKES = []; }
+    }
   }
   QUAKES = QUAKES.filter((q) => q.mag >= 4 && Date.now() - q.date < 30 * 864e5);
   if (QUAKES.length) store.set('sonDeprem', QUAKES.map((q) => ({ ...q, date: +q.date })));

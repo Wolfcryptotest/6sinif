@@ -412,3 +412,54 @@ input,select{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:
 .ecz-tus{display:flex;flex-direction:column;gap:6px;flex:none}
 .ecz-tus .btn{margin:0;width:auto;text-decoration:none;text-align:center;white-space:nowrap}
 #eczTarih{margin:-4px 0 6px}
+
+/* === kompakt hava === */
+.hero{min-height:0;padding:12px 12px 10px;border-radius:16px}
+.hk{display:flex;align-items:center;gap:10px}
+.hk svg.sky{width:52px;height:52px;flex:none}
+.hk-t{font-size:42px;font-weight:300;line-height:1;flex:none}
+.hk-b{display:flex;flex-direction:column;min-width:0;font-size:12.5px;opacity:.92;line-height:1.35}
+.hk-b b{font-size:15px;opacity:1}
+.hk-b span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero .hava-ozet{margin-top:8px;padding:6px 10px;font-size:13px;border-radius:10px}
+.hs{display:flex;overflow-x:auto;gap:2px;margin-top:8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.hs::-webkit-scrollbar{display:none}
+.hs div{flex:0 0 44px;display:flex;flex-direction:column;align-items:center;font-size:11.5px;opacity:.95}
+.hs svg{width:24px;height:24px}
+.hs b{font-size:13.5px}
+.hs i{font-style:normal;font-size:10.5px;color:#9fd0ff;min-height:13px}.hs i.cok{color:#5aa9ff;font-weight:700}
+#days{display:flex;justify-content:space-between;gap:2px}
+#days div{flex:1;display:flex;flex-direction:column;align-items:center;font-size:12px;color:var(--mute);padding:4px 0;border:0}
+#days svg{width:26px;height:26px}
+#days b{color:var(--ink);font-size:14px}
+#days small{font-size:12px}
+#days i{font-style:normal;font-size:10.5px;color:#4a8fd8;min-height:13px}
+/* === kompakt namaz === */
+.vakitler div{display:flex;flex-direction:column;padding:6px 0;font-size:11.5px}
+.vakitler b{font-size:14.5px;margin-top:1px}
+.siradaki{font-size:13.5px;margin:0 0 8px}.siradaki b{font-size:15px}
+.namaz-kart .card-head{margin-bottom:4px}
+/* === şehir kartları === */
+.sehir-bas{display:flex;justify-content:space-between;align-items:center;margin:4px 4px 6px}
+.sehir-bas h2{font-size:15px;margin:0}
+.card.sk{padding:12px 14px}
+.card.sk h2{font-size:14.5px}
+.sehir-list li{display:block;padding:9px 0}
+.sehir-list a{font-size:14.5px;line-height:1.32;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sehir-list .oz{margin:3px 0 0;font-size:13px;line-height:1.38;color:var(--ink);opacity:.82;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sehir-list .oz span{color:var(--mute)}
+.sehir-list .s{font-size:12px}
+.sehir-list .nk{color:var(--red);font-weight:600}
+.sk-tum{padding-left:0}
+.ecz-list li{padding:8px 0}
+.ecz-list b{font-size:14.5px}
+.ecz-tus{flex-direction:row}
+.ecz-tus .btn.sm{min-height:34px;padding:5px 9px;font-size:13px}
+.ecz-list li.ecz-tum{display:block;padding:4px 0 0}
+.ecz-list li.ecz-tum .link{padding-left:0}
+/* genel okunabilirlik: haber başlıkları en fazla 2-3 satır */
+.news .t{font-size:14.5px;line-height:1.32}
+.ozet-list a{font-size:14.5px;line-height:1.32}
+.hero .hk svg.sky{width:52px;height:52px}
+.hero .hs svg.sky{width:24px;height:24px;margin:2px 0}
+.card-head{gap:8px}.card-head>span{white-space:nowrap;flex:none}

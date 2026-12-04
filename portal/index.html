@@ -31,7 +31,7 @@
       <button class="btn" id="sabahIzle">▶ İzle</button>
     </div>
     <div class="hero" id="heroWeather"><div class="skeleton tall"></div></div>
-    <div class="card"><h2>7 günlük hava</h2><div class="days" id="days"><div class="skeleton tall"></div></div><button class="link mgm" data-u="https://www.mgm.gov.tr/tahmin/il-ve-ilceler.aspx?il=Gaziantep">MGM resmi tahmin ›</button></div>
+    <div class="card"><div class="card-head"><h2>7 günlük</h2><button class="link mgm" data-u="https://www.mgm.gov.tr/tahmin/il-ve-ilceler.aspx?il=Gaziantep">MGM ›</button></div><div class="days" id="days"><div class="skeleton tall"></div></div></div>
     <div class="card yaver-kart">
       <div class="card-head"><h2>Yaver'e sor</h2><button class="link" id="yaverAc2">Sohbet ›</button></div>
       <div class="chips" id="yaverHizli"><button data-s="__brifing">🔊 Günlük özet</button><button data-s="__sohbet">🎙 Sesli sohbet</button><button data-s="__bulten">📺 Video bülten</button><button data-s="Bugün ve yarın Gaziantep'te hava nasıl, şemsiye lazım mı?">Hava</button><button data-s="Galatasaray'da son durum ne? Transfer ve maç haberlerini özetle.">Galatasaray</button><button data-s="Piyasalar bugün nasıl? Dolar, euro, altın ve bitcoin.">Piyasa</button></div>
@@ -117,7 +117,7 @@
 
   <!-- NAMAZ -->
   <section class="view" id="v-namaz">
-    <div class="card namaz-kart"><div class="card-head"><h2>Namaz vakitleri</h2><span class="note" id="hicri"></span></div><div class="siradaki" id="siradaki"></div><div class="vakit-table" id="vakitTable"><div class="skeleton"></div></div><p class="note">Diyanet hesaplama yöntemiyle (Aladhan). Dakikalık fark olabilir.</p></div>
+    <div class="card namaz-kart"><div class="card-head"><h2>Namaz vakitleri</h2><span class="note" id="hicri"></span></div><div class="siradaki" id="siradaki"></div><div class="vakitler" id="vakitTable"><div class="skeleton"></div></div><p class="note">Diyanet yöntemi (Aladhan); dakikalık fark olabilir.</p></div>
     <div class="card din" id="kuranCard">
       <div class="card-head"><h2>Kur'an-ı Kerim</h2><span class="note" id="kuranPos"></span></div>
       <p class="ar" id="kuranAr" dir="rtl" lang="ar"></p>
@@ -139,11 +139,8 @@
       <div class="seg mini" id="eczSeg"><button data-i="sahinbey" class="on">Şahinbey</button><button data-i="sehitkamil">Şehitkamil</button></div>
       <ul class="ecz-list" id="eczList"><li><div class="skeleton"></div></li></ul>
     </div>
-    <div class="card sehir-kart"><div class="card-head"><h2>Gaziantep'te neler oluyor</h2><button class="link" id="sehirYenile">Yenile</button></div>
-      <div class="chips" id="sehirChips"></div>
-      <ul class="sehir-list" id="sehirList"><li><div class="skeleton"></div></li></ul>
-      <p class="note">Son 3 gün: kaza, yangın, asayiş, kesinti, belediye duyuruları ve şehir gündemi. 📍 işaretliler mahallelerinde geçen haberler (Ayarlar → Şehir'den değiştirebilirsin).</p>
-    </div>
+    <div class="sehir-bas"><h2>Gaziantep'te neler oluyor</h2><button class="link" id="sehirYenile">Yenile</button></div>
+    <div id="sehirKartlar"><div class="card"><div class="skeleton"></div></div></div>
     <div class="card"><div class="card-head"><h2>Son depremler</h2><label class="switch-sm"><input type="checkbox" id="yakinOnly"> Yalnız 250 km içi</label></div><ul class="quakes" id="quakes"></ul><p class="note">Yalnız 4 ve üzeri, son 30 gün. Kaynak: AFAD (yedek: Kandilli).</p></div>
     <div class="card"><h2>Şehir hizmetleri</h2><div class="quick" id="sehirLinks"></div></div>
   </section>
@@ -185,7 +182,7 @@
     </div>
     </section>
     <section class="ayar" id="a-sehir"><h3>Şehir: mahallelerim</h3>
-      <p class="note">Bu mahallelerin geçtiği haberler Şehir sekmesinde 📍 ile işaretlenir ve "Mahallem" filtresinde toplanır. Virgülle ayır.</p>
+      <p class="note">Bu mahallelerin geçtiği haberler Şehir sekmesinde Şehir sekmesindeki "Mahallem" kartında toplanır. Virgülle ayır.</p>
       <input class="arama" id="mahalleInput" placeholder="Şahintepe, Karataş, Akkent">
     </section>
     <section class="ayar" id="a-din"><h3>Kur'an ve hadis</h3>
