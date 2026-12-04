@@ -4,8 +4,8 @@ import fs from 'node:fs';
 const out = process.argv[2] || 'veri'; fs.mkdirSync(out, { recursive: true });
 const src = fs.readFileSync('portal/app.js', 'utf8');
 const blok = (bas, son) => { const i = src.indexOf(bas), j = src.indexOf(son, i); if (i < 0 || j < 0) throw new Error('bulunamadı: ' + bas); return src.slice(i, j); };
-const kod = blok('const GN =', 'const SPOR_LINK') + blok('const OZET_KAYNAK', 'const DUR') + blok('const HABER_KANAL', 'async function videoHaber');
-const { HABER, SPOR, OZET_KAYNAK, HABER_KANAL } = new Function(kod + ';return {HABER,SPOR,OZET_KAYNAK,HABER_KANAL};')();
+const kod = blok('const GN =', 'const SPOR_LINK') + blok('const OZET_KAYNAK', 'const DUR') + blok('const HABER_KANAL', 'let VH');
+const { HABER, SPOR, OZET_KAYNAK, HABER_KANAL, SEHIR_KAYNAK } = new Function(kod + ';return {HABER,SPOR,OZET_KAYNAK,HABER_KANAL,SEHIR_KAYNAK:typeof SEHIR_KAYNAK==="undefined"?[]:SEHIR_KAYNAK};')();
 const ad = (u) => { let h = 0x811c9dc5; for (let i = 0; i < u.length; i++) { h ^= u.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(16).padStart(8, '0') + '.txt'; };
 const UA = { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36', 'accept-language': 'tr-TR,tr;q=0.9' };
 const al = async (u) => { const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(20000) }); if (!r.ok) throw new Error(r.status + ' ' + u); return r.text(); };
@@ -22,7 +22,7 @@ for (const h of HABER_KANAL) {
 }
 fs.writeFileSync(out + '/kanal.json', JSON.stringify(kanal));
 const LV = 'https://librivox.org/api/feed/audiobooks/?format=json&extended=1&limit=30';
-const urls = [...new Set([...HABER, ...SPOR].flatMap((x) => [].concat(x[1])).concat([LV + '&language=Turkish', LV], OZET_KAYNAK, Object.values(kanal).map((c) => 'https://www.youtube.com/feeds/videos.xml?channel_id=' + c.id)))];
+const urls = [...new Set([...HABER, ...SPOR].flatMap((x) => [].concat(x[1])).concat(SEHIR_KAYNAK, [LV + '&language=Turkish', LV], OZET_KAYNAK, Object.values(kanal).map((c) => 'https://www.youtube.com/feeds/videos.xml?channel_id=' + c.id)))];
 const tamam = [];
 await Promise.all(urls.map(async (u) => {
   try { const t = await al(u); if (t.length < 200) throw new Error('kısa'); fs.writeFileSync(out + '/' + ad(u), t); tamam.push(u); }
