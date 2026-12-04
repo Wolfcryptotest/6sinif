@@ -117,6 +117,19 @@
     let oa = null; try { oa = JSON.parse(localStorage.getItem("okuma-atolyesi-" + ((window.SINIF && SINIF.anahtar) || ""))) || null; } catch (x) {}
     const oaSon = oa && oa.okuma && oa.okuma.length ? oa.okuma[oa.okuma.length - 1] : null;
     const okHiz = H.okuma.length ? Math.round(H.okuma.reduce((a, x) => a + x.hiz, 0) / H.okuma.length) : null;
+    // Kitaplık ve kâğıt kitaplar (Okuma Atölyesi › Kitap Okuma): bu haftanın okuma süresi, sayfası, bitirilen eserler ve anlama
+    const KT = (() => {
+      const k = oa && oa.kitap; if (!k) return null;
+      const g = H.gunler, ic = (t) => t && t >= g[0] && t <= g[6], vk = Object.values(k.vk || {}), liste = k.liste || [];
+      const dk = Math.round(g.reduce((a, x) => a + ((k.dk || {})[x] || 0), 0)), sayfa = g.reduce((a, x) => a + ((k.gun || {})[x] || 0), 0);
+      const biten = [...vk.filter((x) => x.bitti && ic(x.bitis)), ...liste.filter((x) => x.bitti && !x.vk && ic(x.bitis)).map((x) => ({ ...x, kagit: 1 }))];
+      const devam = vk.filter((x) => !x.bitti && x.yuzde > 0).sort((a, b) => (b.son || 0) - (a.son || 0)).slice(0, 2);
+      const testli = vk.filter((x) => x.anlama != null), anlama = testli.length ? Math.round(testli.reduce((a, x) => a + x.anlama, 0) / testli.length) : null;
+      const zor = vk.filter((x) => x.kart && x.kart.oz === 1 && ic(x.kart.t)).map((x) => x.ad);
+      const toplam = vk.filter((x) => x.bitti).length + liste.filter((x) => x.bitti && !x.vk).length;
+      if (!dk && !sayfa && !biten.length && !devam.length && !toplam) return null;
+      return { dk, sayfa, biten, devam, anlama, testli: testli.length, kart: vk.filter((x) => x.kart).length, zor, toplam };
+    })();
     const hedef = (P().hedefDk || 0) * 5;
     // Otomatik yorum
     const iyi = [], dikkat = [];
@@ -126,6 +139,9 @@
     if (H.odGec) dikkat.push(`${H.odGec} ödevin teslim tarihi geçti.`); else if (H.odToplam && H.odBiten === H.odToplam) iyi.push("Bu haftanın bütün ödevlerini tamamladı.");
     if (zayif.length) dikkat.push(`Desteklenmesi gereken konular: ${zayif.slice(0, 3).map(([id]) => konuAd[id]).join(", ")}.`);
     if (guclu.length) iyi.push(`Güçlü olduğu konular: ${guclu.slice(0, 3).map(([id]) => konuAd[id]).join(", ")}.`);
+    if (KT && KT.biten.length) iyi.push(`Bu hafta ${KT.biten.length} kitap/eser bitirdi${KT.dk >= 30 ? `, uygulamada ${KT.dk} dakika okudu` : ""}.`);
+    else if (KT && KT.dk >= 30) iyi.push(`Bu hafta Kitaplık'ta ${KT.dk} dakika kitap okudu.`);
+    if (KT && KT.zor.length) dikkat.push(`"${KT.zor.slice(0, 2).join('", "')}" ${KT.zor.length > 1 ? "eserlerini" : "eserini"} pek anlamadığını belirtti. Birlikte konuşmanız ya da eseri yeniden okuması faydalı olur.`);
     // Hata türleri (A4): teşhis edilebilen sorulardaki yanlışlar dikkat hatası / kavram yanılgısı / bilmiyor diye ayrılır
     const HT = { d: 0, k: 0, b: 0 }, yan = [];
     for (const [id, h] of Object.entries(kayit.hataTuru || {})) {
@@ -167,6 +183,9 @@
       <p class="not">Bilge, yanlış şıkkın hangi hatadan geldiğini bildiği sorularda bu ayrımı yapar.</p>` : ""}
       <h3>📖 Okuma</h3>
       <p>${okHiz ? `Bu hafta ${H.okuma.length} hikâye okudu · ortalama okuma hızı <b>${okHiz}</b> kelime/dk.` : "Bu hafta hikâye okuma kaydı yok."}${oaSon ? `<br>Okuma Atölyesi son okuma: <b>${oaSon.hiz}</b> kelime/dk${oaSon.anlama != null ? `, anlama <b>%${oaSon.anlama}</b>` : ""}.` : ""}</p>
+      ${KT ? `<p><b>📚 Kitap okuma:</b> bu hafta ${KT.dk ? `uygulamada <b>${KT.dk} dk</b> okudu · ` : ""}${KT.sayfa ? KT.sayfa + " sayfa · " : ""}bitirilen: <b>${KT.biten.length}</b> (toplam ${KT.toplam})${KT.testli ? ` · anlama soruları ortalaması <b>%${KT.anlama}</b>` : ""}${KT.kart ? ` · doldurulan okuma kartı: ${KT.kart}` : ""}</p>
+      ${KT.biten.length ? `<ul>${KT.biten.slice(0, 6).map((x) => `<li>${e(x.ad)}${x.yazar ? ` <small class="not">— ${e(x.yazar)}</small>` : ""}${x.kagit ? ' <small class="not">(kâğıt kitap)</small>' : ""}${x.anlama != null ? ` · anlama %${x.anlama}` : ""}${x.kart ? ` · ${["😕 pek anlamadım", "🙂 çoğunu anladım", "😃 tamamen anladım"][(x.kart.oz || 2) - 1]}` : ""}</li>`).join("")}</ul>` : ""}
+      ${KT.devam.length ? `<p class="not">Okumaya devam ettiği: ${KT.devam.map((x) => `${e(x.ad)} (%${x.yuzde})`).join(", ")}</p>` : ""}` : ""}
       ${H.den.length || H.yaz.length ? `<h3>📝 Deneme ve yazılı provaları</h3><ul>${H.den.map((d) => `<li>${e(d.ad)} — <b>${d.net.toFixed(2)} net</b></li>`).join("")}${H.yaz.map((y) => `<li>${e(dersAd(y.ders))} yazılı provası — <b>${y.puan}</b> puan</li>`).join("")}</ul>` : ""}
       <h3>🧠 Aralıklı tekrar</h3><p>Bugün tekrar bekleyen: <b>${bekleyen}</b> · Tamamen öğrenilen: <b>${kayit.ogrenilen}</b></p>
       <p class="not">Bu karne yalnızca bu cihazdaki çalışmalardan hazırlanır.</p>

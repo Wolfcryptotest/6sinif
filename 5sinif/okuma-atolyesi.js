@@ -92,7 +92,7 @@
 .kt-row button,.kt-row a{border:1px solid var(--sinir,#ddd);background:var(--bg,#fff);color:inherit;border-radius:10px;padding:7px 11px;font-size:15px;text-decoration:none}
 .kt-bar{height:8px;border-radius:5px;background:var(--sinir,#e5e7eb);overflow:hidden}.kt-bar i{display:block;height:100%;background:#7c3aed}
 .kt-chip{border:1px solid var(--sinir,#ddd);background:var(--kart,#fff);color:inherit;border-radius:999px;padding:6px 12px;font-size:14px}.kt-chip.on{background:#7c3aed;color:#fff;border-color:#7c3aed}
-.kt-in{width:100%;padding:9px 10px;border-radius:10px;border:1px solid var(--sinir,#ddd);font-size:16px;background:var(--bg,#fff);color:inherit;box-sizing:border-box}
+.kt-in{width:100%;font-family:inherit;padding:9px 10px;border-radius:10px;border:1px solid var(--sinir,#ddd);font-size:16px;background:var(--bg,#fff);color:inherit;box-sizing:border-box}
 .vk-buyuk{display:flex;gap:12px;align-items:center;width:100%;text-align:left;border:none;border-radius:16px;padding:14px 16px;margin-bottom:10px;background:linear-gradient(135deg,#0f766e,#2563eb);color:#fff;font:inherit;cursor:pointer}.vk-buyuk .i{font-size:34px}.vk-buyuk b{display:block;font-size:18px}.vk-buyuk small{color:#e0f2fe;font-size:14px}
 .vk-devam{display:grid;gap:4px;width:100%;text-align:left;border:2px solid #7c3aed;background:var(--kart,#fff);color:inherit;border-radius:14px;padding:10px 14px;margin:0 0 10px;font:inherit;cursor:pointer}.vk-devam b{font-size:16.5px}.vk-devam small{color:var(--soluk,#6b7280)}
 .vk-rozetler{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:6px;margin:8px 0}.vk-rozetler span{display:grid;justify-items:center;font-size:24px;padding:6px 2px;border-radius:12px;background:var(--kart,#fff);border:1px solid var(--sinir,#e5e7eb);filter:grayscale(1);opacity:.45}.vk-rozetler span.on{filter:none;opacity:1;border-color:#f59e0b}.vk-rozetler small{font-size:10.5px;text-align:center;line-height:1.2}
@@ -546,12 +546,81 @@
   const ROZETLER = [
     ["🌱", "İlk eser", (s) => s.biten >= 1], ["📗", "5 eser", (s) => s.biten >= 5], ["📚", "15 eser", (s) => s.biten >= 15], ["🏛️", "40 eser", (s) => s.biten >= 40],
     ["📖", "İlk roman", (s) => s.roman >= 1], ["🔥", "3 gün seri", (s) => s.seri >= 3], ["⚡", "7 gün seri", (s) => s.seri >= 7], ["🌟", "30 gün seri", (s) => s.seri >= 30],
-    ["⏱️", "1 saat okuma", (s) => s.dk >= 60], ["🕰️", "10 saat okuma", (s) => s.dk >= 600], ["💬", "5 alıntı", (s) => s.alinti >= 5], ["🧭", "4 farklı yazar", (s) => s.yazar >= 4]
+    ["⏱️", "1 saat okuma", (s) => s.dk >= 60], ["🕰️", "10 saat okuma", (s) => s.dk >= 600], ["💬", "5 alıntı", (s) => s.alinti >= 5], ["🧭", "4 farklı yazar", (s) => s.yazar >= 4],
+    ["🧠", "5 eseri anlayarak", (s) => s.kart >= 5]
   ];
   function rozetDurum() {
     const k = vkv(), v = Object.entries(k.vk), biten = v.filter(([, x]) => x.bitti);
     return { biten: biten.length + k.liste.filter((x) => x.bitti && !x.vk).length, roman: biten.filter(([t]) => (katalog[t] || {}).tur === "Roman").length + k.liste.filter((x) => x.bitti && !x.vk && /roman|klasik/i.test(x.tur || "")).length,
-      seri: kSeri(), dk: Math.round(v.reduce((a, [, x]) => a + (x.sure || 0), 0) / 60), alinti: k.alinti.length, yazar: new Set(biten.map(([t, x]) => x.yazar)).size };
+      seri: kSeri(), dk: Math.round(v.reduce((a, [, x]) => a + (x.sure || 0), 0) / 60), alinti: k.alinti.length, yazar: new Set(biten.map(([t, x]) => x.yazar)).size,
+      kart: biten.filter(([, x]) => x.kart || x.anlama != null).length };
+  }
+
+  // ---- 🧠 Anladım mı? Eser bitince anlama adımı ----
+  // KITAP_SORU: metni doğrulanmış eserler için çoktan seçmeli anlama soruları. Anahtar Vikikaynak sayfa adıdır.
+  // Biçim: "Kaşağı": [[soru, doğru, [yanlış, yanlış, yanlış]], ...] (3–5 soru). Soru yalnızca metin okunup doğrulandıktan sonra eklenir.
+  // Sorusu olmayan her eserde öğrenci türe göre "okuma kartı"nı doldurur (kendi cümleleriyle) ve ne kadar anladığını kendisi değerlendirir.
+  const KITAP_SORU = window.KITAP_SORU || {};
+  const KART_SORU = {
+    Şiir: ["Şiir neyi anlatıyor? (konusu)", "En çok beğendiğin dize hangisi? Neden?", "Şiir sende hangi duyguyu uyandırdı?"],
+    Fıkra: ["Fıkrada kimler var, olay nerede geçiyor?", "Fıkrayı güldüren nokta ne?", "Bu fıkra bize hangi dersi veriyor?"],
+    _: ["Olay nerede geçiyor, kimler var?", "En önemli olay neydi, sonunda ne oldu?", "Yazar bize ne anlatmak istiyor? (ana fikir)", "Sen kahramanın yerinde olsaydın ne yapardın? (isteğe bağlı)"]
+  };
+  const OZ = [["😕", "Pek anlamadım"], ["🙂", "Çoğunu anladım"], ["😃", "Tamamen anladım"]];
+  const anlamaOzet = (d) => d.anlama != null ? `🧠 Anlama: %${d.anlama}` : d.kart ? `📝 Okuma kartı dolu · ${OZ[(d.kart.oz || 2) - 1][0]} ${OZ[(d.kart.oz || 2) - 1][1]}` : "";
+  function anlamaAc(t, geri) {
+    const k = vkv(), d = k.vk[t], e = katalog[t] || { ad: t, yazar: "" }; if (!d) return geri();
+    const Q = KITAP_SORU[t];
+    if (Q && Q.length && d.anlama == null) return ac((el) => anlamaTesti(el, t, geri), "Anladım mı?", geri);
+    ac((el) => okumaKarti(el, t, geri), "Okuma kartı", geri);
+  }
+  function anlamaTesti(el, t, geri) {
+    const k = vkv(), d = k.vk[t], e = katalog[t] || { ad: t }, Q = karistir(KITAP_SORU[t]).slice(0, 5).map(([s, dg, y]) => ({ s, dg, sec: karistir([dg, ...y]) }));
+    let n = 0, dog = 0; const yanlis = [];
+    el.innerHTML = `<h3>🧠 ${esc(e.ad)} — Anladım mı?</h3><p class="oa-not">Esere geri bakmadan cevapla.</p><div id="vkQ"></div>`;
+    const soru = () => {
+      const kutu = el.querySelector("#vkQ"); if (!kutu) return;
+      if (n >= Q.length) {
+        d.anlama = Math.round((dog / Q.length) * 100); d.anlamaT = bugun(); kaydet();
+        kutu.innerHTML = `<div class="oa-sonuc"><div style="font-size:46px">${d.anlama >= 80 ? "🌟" : d.anlama >= 60 ? "👍" : "📖"}</div><p style="font-size:20px">${dog} / ${Q.length} doğru · anlama <b>%${d.anlama}</b></p>
+          <p>${d.anlama >= 80 ? "Harika! Eseri dikkatle okumuşsun." : d.anlama >= 60 ? "İyi! Kaçırdığın ayrıntılar var; aşağıya bak." : "Bazı yerler kaçmış. Kısa bir eserse bir kez daha okumak anlamayı en çok artıran yoldur."}</p>
+          ${yanlis.length ? `<div class="kt-kitap" style="text-align:left"><b>Doğru cevaplar</b>${yanlis.map(([s, dg]) => `<small>• ${esc(s)} → <b>${esc(dg)}</b></small>`).join("")}</div>` : ""}
+          <div class="vk-karar-dug"><button class="oa-btn" id="vkKartA">📝 Okuma kartını da doldur</button><button class="oa-btn ik" id="vkGeri">Tamam</button></div></div>`;
+        kutu.querySelector("#vkKartA").onclick = () => ac((x) => okumaKarti(x, t, geri), "Okuma kartı", geri);
+        kutu.querySelector("#vkGeri").onclick = geri; return;
+      }
+      const q = Q[n];
+      kutu.innerHTML = `<p style="font-size:20px"><b>${n + 1}/${Q.length}.</b> ${esc(q.s)}</p><div class="oa-sec" style="grid-template-columns:1fr">${q.sec.map((x) => `<button>${esc(x)}</button>`).join("")}</div>`;
+      kutu.querySelectorAll("button").forEach((b) => (b.onclick = () => {
+        const ok = b.textContent === String(q.dg); if (ok) dog++; else yanlis.push([q.s, q.dg]);
+        kutu.querySelectorAll("button").forEach((y) => { y.disabled = true; if (y.textContent === String(q.dg)) y.classList.add("d"); }); if (!ok) b.classList.add("y");
+        n++; zam.push(setTimeout(soru, ok ? 800 : 1600));
+      }));
+    };
+    soru();
+  }
+  function okumaKarti(el, t, geri) {
+    const k = vkv(), d = k.vk[t], e = katalog[t] || { ad: t }, S = KART_SORU[e.tur] || KART_SORU._, eski = (d.kart && d.kart.c) || [];
+    let oz = (d.kart && d.kart.oz) || 0;
+    el.innerHTML = `<div class="kt-kitap"><b>📝 ${esc(e.ad)} — Okuma kartı</b><small>Esere bakmadan, kendi cümlelerinle kısaca yaz. Anlatabildiğin şeyi gerçekten anlamışsındır.</small>
+      ${S.map((s, i) => `<label>${i + 1}. ${esc(s)}<textarea class="kt-in" data-k="${i}" rows="2">${esc(eski[i] || "")}</textarea></label>`).join("")}
+      <p style="margin:10px 0 4px"><b>Ne kadar anladım?</b></p><div class="kt-row" id="vkOz">${OZ.map(([i, a], j) => `<button class="kt-chip ${oz === j + 1 ? "on" : ""}" data-oz="${j + 1}">${i} ${a}</button>`).join("")}</div>
+      <p class="oa-not" id="vkKartU"></p><div class="kt-row"><button id="vkKartK">💾 Kaydet</button></div></div>`;
+    el.querySelectorAll("[data-oz]").forEach((b) => (b.onclick = () => { oz = +b.dataset.oz; el.querySelectorAll("[data-oz]").forEach((x) => x.classList.toggle("on", x === b)); }));
+    el.querySelector("#vkKartK").onclick = () => {
+      const c = [...el.querySelectorAll("[data-k]")].map((x) => x.value.trim()), zorunlu = Math.min(3, S.length), u = el.querySelector("#vkKartU");
+      const eksik = c.slice(0, zorunlu).findIndex((x) => wc(x) < 2);
+      if (eksik >= 0) { u.textContent = `${eksik + 1}. soruya en az birkaç kelimelik bir cevap yaz.`; el.querySelectorAll("[data-k]")[eksik].focus(); return; }
+      if (!oz) { u.textContent = "Son olarak ne kadar anladığını seç."; return; }
+      d.kart = { c, oz, t: bugun() };
+      const l = k.liste.find((x) => x.vk === t); if (l) { l.defter = l.defter || {}; if (!l.defter.tema) l.defter.tema = c[S === KART_SORU._ ? 2 : 0]; }
+      isaretle(); kaydet();
+      el.innerHTML = `<div class="oa-sonuc"><div style="font-size:46px">${oz === 1 ? "📖" : "🌟"}</div><p style="font-size:20px">Okuma kartın kaydedildi.</p>
+        <p>${oz === 1 ? "Sorun değil! Anlamadığın yerleri bir kez daha okumak, bilmediğin kelimeleri seçip sözlükte bakmak çok işe yarar. İstersen bu eseri bir büyüğünle de konuşabilirsin." : oz === 2 ? "Güzel! Bir sonraki eserde zor yerlerde biraz yavaşlamayı dene." : "Harika! Okuduğunu kendi cümlelerinle anlatabiliyorsun."}</p>
+        <div class="vk-karar-dug">${oz === 1 ? `<button class="oa-btn" id="vkTekrarOku">📖 Yeniden oku</button>` : ""}<button class="oa-btn ${oz === 1 ? "ik" : ""}" id="vkGeri">Tamam</button></div></div>`;
+      const yo = el.querySelector("#vkTekrarOku"); if (yo) yo.onclick = () => { d.bitti = false; d.tekrar = (d.tekrar || 0) + 1; d.parca = 0; d.y = 0; d.yuzde = 0; kaydet(); okuyucu(t, 0, 0); };
+      el.querySelector("#vkGeri").onclick = geri;
+    };
   }
 
   // ---- Kitaplık ekranı: arama, devam edenler, raflar ----
@@ -621,9 +690,10 @@
     if (d && (d.yuzde > 0 || d.bitti)) {
       return ac((el) => {
         el.innerHTML = `<div class="vk-karar"><div style="font-size:44px">${d.bitti ? "🏆" : "📖"}</div><h2>${esc(e.ad)}</h2><p class="oa-not">${esc(e.yazar || "")}</p>
-          ${d.bitti ? `<p>Bu eseri ${esc(d.bitis || "")} tarihinde bitirdin.</p>` : `<p>Kaldığın yer: <b>%${d.yuzde}</b>${d.top > 1 ? ` · ${d.parca + 1}. bölüm / ${d.top}` : ""}</p><div class="kt-bar" style="max-width:320px;margin:0 auto 14px"><i style="width:${d.yuzde}%"></i></div>`}
+          ${d.bitti ? `<p>Bu eseri ${esc(d.bitis || "")} tarihinde bitirdin.</p><p>${anlamaOzet(d) ? esc(anlamaOzet(d)) + " · " : ""}<button class="kt-chip" id="vkAnla">${anlamaOzet(d) ? "📝 Okuma kartım" : "🧠 Anladım mı? Okuma kartını doldur"}</button></p>` : `<p>Kaldığın yer: <b>%${d.yuzde}</b>${d.top > 1 ? ` · ${d.parca + 1}. bölüm / ${d.top}` : ""}</p><div class="kt-bar" style="max-width:320px;margin:0 auto 14px"><i style="width:${d.yuzde}%"></i></div>`}
           <div class="vk-karar-dug">${d.bitti ? "" : `<button class="oa-btn" id="vkDevam">▶️ Kaldığın yerden devam et</button>`}<button class="oa-btn ik" id="vkBas">⏮️ ${d.bitti ? "Yeniden oku" : "Baştan başla"}</button></div></div>`;
         const dv = el.querySelector("#vkDevam"); if (dv) dv.onclick = () => okuyucu(t, d.parca || 0, d.y || 0);
+        const an = el.querySelector("#vkAnla"); if (an) an.onclick = () => anlamaAc(t, () => eserAc(t));
         el.querySelector("#vkBas").onclick = () => { if (d.bitti) { d.bitti = false; d.tekrar = (d.tekrar || 0) + 1; } d.parca = 0; d.y = 0; d.yuzde = 0; kaydet(); okuyucu(t, 0, 0); };
       }, e.ad, geriKitaplik);
     }
@@ -731,11 +801,14 @@
         const o = oneri(t), oe = o && (katalog[o] || { ad: o, yazar: "" });
         el.innerHTML = `<div class="vk-karar"><div style="font-size:56px">🏆</div><h2>${esc(e.ad)} bitti!</h2>
           <p>Bu, bitirdiğin <b>${bitenSay()}.</b> eser. ${d.sure ? `Toplam ${Math.max(1, Math.round(d.sure / 60))} dakika okudun.` : ""}</p>
+          <div class="vk-oneri vk-anla"><b>🧠 Anladım mı?</b><span>${anlamaOzet(d) || (KITAP_SORU[t] ? `${Math.min(5, KITAP_SORU[t].length)} kısa soruyla kendini dene.` : "Okuma kartını doldur: okuduğunu kendi cümlelerinle anlat.")}</span>
+            <div class="vk-karar-dug"><button class="oa-btn" id="vkAnla">${anlamaOzet(d) ? "📝 Kartıma bak" : KITAP_SORU[t] ? "🧠 Sorulara geç" : "📝 Okuma kartı"}</button></div></div>
           <p>Nasıl buldun?</p><div class="vk-yildiz">${[1, 2, 3, 4, 5].map((i) => `<button data-p="${i}" aria-label="${i} yıldız">${i <= (d.puan || 0) ? "⭐" : "☆"}</button>`).join("")}</div>
           ${oe ? `<div class="vk-oneri"><small>${oe.yazar === e.yazar && e.yazar ? `${esc(e.yazar)}'in çok okunan bir eseri daha var` : "Sıradaki için önerimiz"}</small><b>📖 ${esc(oe.ad)}</b><span>${esc(oe.yazar || "")}${oe.tur ? " · " + esc(oe.tur) : ""}</span><p>Bunu okumak ister misin?</p>
             <div class="vk-karar-dug"><button class="oa-btn" id="vkOneri">Evet, aç</button><button class="oa-btn ik" id="vkKit">Kitaplığa dön</button></div></div>` : `<div class="vk-karar-dug"><button class="oa-btn" id="vkKit">📚 Kitaplığa dön</button></div>`}
           <p><button class="kt-chip" id="vkPaylas">📤 Arkadaşına öner</button></p></div>`;
         el.querySelectorAll("[data-p]").forEach((b) => (b.onclick = () => { d.puan = +b.dataset.p; const l = k.liste.find((x) => x.vk === t); if (l) l.puan = d.puan; kaydet(); el.querySelectorAll("[data-p]").forEach((x) => (x.textContent = +x.dataset.p <= d.puan ? "⭐" : "☆")); }));
+        el.querySelector("#vkAnla").onclick = () => anlamaAc(t, geriKitaplik);
         const on = el.querySelector("#vkOneri"); if (on) on.onclick = () => eserAc(o);
         el.querySelector("#vkKit").onclick = geriKitaplik;
         el.querySelector("#vkPaylas").onclick = () => paylas(`${e.ad}${e.yazar ? " — " + e.yazar : ""} okudum${d.puan ? " " + "⭐".repeat(d.puan) : ""}. Sen de ücretsiz oku: ${vkAdres(t)}`);
