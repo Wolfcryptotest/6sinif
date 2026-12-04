@@ -399,3 +399,16 @@ input,select{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:
 .sehir-list .mahb{color:#e67e22}
 #sehirChips .say{opacity:.65;font-weight:600}
 #sehirMini a{color:inherit;text-decoration:none;font-weight:600}
+
+/* nöbetçi eczane */
+.seg.mini{position:static;margin:4px 0 8px}
+.ecz-list{list-style:none;margin:0;padding:0}
+.ecz-list li{display:flex;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.ecz-list li:first-child{border-top:0}
+.ecz-list li>div:first-child{flex:1;min-width:0}
+.ecz-list li.empty{display:block;color:var(--mute)}
+.ecz-list .s{font-size:12.5px;color:var(--mute);margin-top:2px}
+.ecz-list .mahb{color:#e67e22;font-size:12px;font-weight:700}
+.ecz-tus{display:flex;flex-direction:column;gap:6px;flex:none}
+.ecz-tus .btn{margin:0;width:auto;text-decoration:none;text-align:center;white-space:nowrap}
+#eczTarih{margin:-4px 0 6px}

@@ -29,6 +29,10 @@ const sehirKaynak = (mah) => [
   GN('("Gaziantep Büyükşehir" OR "Şahinbey Belediyesi" OR "Gaziantep Valiliği") when:3d')
 ];
 const SEHIR_KAYNAK = sehirKaynak(MAHALLE_VARSAYILAN);
+// Nöbetçi eczane: aynı listeyi veren birkaç site; biri açılmazsa sıradaki denenir
+const ECZANE_ILCE = [['sahinbey', 'Şahinbey'], ['sehitkamil', 'Şehitkamil']];
+const eczaneKaynak = (i) => ['https://www.gazetevatan.com/nobetci-eczaneler/gaziantep/' + i + '/', 'https://www.posta.com.tr/nobetci-eczaneler/gaziantep/' + i + '/', 'https://www.fanatik.com.tr/nobetci-eczaneler/gaziantep/' + i + '/', 'https://www.haberturk.com/nobetci-eczaneler/gaziantep'];
+const ECZANE_KAYNAK = ECZANE_ILCE.flatMap((x) => eczaneKaynak(x[0]));
 const SPOR_LINK = []; // puan durumu ve fikstür artık uygulamanın içinde (Spor sekmesi)
 const SEHIR_LINK = [
   ['Nöbetçi eczane', 'Gaziantep', 'https://www.haberturk.com/nobetci-eczaneler/gaziantep'],
@@ -526,6 +530,50 @@ function sehirCiz() {
 { const mi = $('#mahalleInput'); mi.value = mahalleler().join(', '); mi.addEventListener('change', () => { store.set('mahalleler', mi.value.trim() || MAHALLE_VARSAYILAN); loadSehir(); }); }
 $('#sehirChips').addEventListener('click', (e) => { const b = e.target.closest('button[data-f]'); if (!b) return; sehirFiltre = b.dataset.f; store.set('sehirFiltre', sehirFiltre); sehirCiz(); });
 $('#sehirYenile').onclick = () => { for (const u of sehirKaynak(mahalleler().join(','))) { try { ST.removeItem('c:' + u); } catch (e) { /* geç */ } } $('#sehirList').innerHTML = '<li><div class="skeleton"></div></li>'; loadSehir(); };
+
+/* ================= NÖBETÇİ ECZANE (Şahinbey öncelikli, Şehitkamil) ================= */
+function eczaneParse(html, ilceAd) {
+  const ent = (t) => t.replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&#(\d+);/g, (m, n) => String.fromCharCode(+n));
+  const metin = ent(html.replace(/<(script|style|noscript|svg)[\s\S]*?<\/\1>/gi, ' ').replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, '\n'));
+  const satir = metin.split('\n').map((x) => x.replace(/\s+/g, ' ').trim()).filter(Boolean);
+  const tarih = (metin.replace(/\s+/g, ' ').match(/\d{1,2} [A-Za-zÇĞİÖŞÜçğıöşü]+ [A-Za-zÇĞİÖŞÜçğıöşü]+ akşamından [^.]{5,60}? sabahına kadar/) || [])[0] || '';
+  const out = []; let cur = null;
+  for (let i = 0; i < satir.length; i++) {
+    const l = satir[i];
+    if (/^[A-Za-zÇĞİÖŞÜçğıöşü0-9 .'&-]{2,45} (Eczanesi|ECZANESİ|ECZANESI|Eczanesİ)$/.test(l) && !/nöbetçi|en yakın|bugün/i.test(l)) { const ad = l === l.toLocaleUpperCase('tr') ? l.toLocaleLowerCase('tr').replace(/(^|\s)(\S)/g, (m, a, b) => a + b.toLocaleUpperCase('tr')) : l; cur = { ad: ad.replace(/\s+/g, ' '), adres: '', tel: '' }; out.push(cur); continue; }
+    if (!cur) continue;
+    let m = l.match(/^Adres\s*:?\s*(.*)$/i); if (m && !cur.adres) { cur.adres = m[1] || satir[i + 1] || ''; continue; }
+    m = l.match(/^Telefon\s*:?\s*(.*)$/i); if (m && !cur.tel) { cur.tel = m[1] || satir[i + 1] || ''; continue; }
+    if (!cur.tel && /^0?\s*\(?\d{3}\)?[\s-]*\d{3}[\s-]*\d{2}[\s-]*\d{2}$/.test(l)) cur.tel = l;
+    if (!cur.adres && /(mahalle|cadde|sokak|bulvar|no[:.]|nolu)/i.test(l) && l.length > 12) cur.adres = l;
+  }
+  const tek = new Map();
+  for (const e of out) { if (!e.adres) continue; const k = e.ad.toLocaleLowerCase('tr'); if (!tek.has(k)) tek.set(k, e); }
+  // şehir geneli listeden (Habertürk) yalnız bu ilçeyi al
+  return { tarih, list: [...tek.values()].filter((e) => !ilceAd || !/(şahinbey|şehitkamil|nizip|islahiye|oğuzeli|araban|yavuzeli|nurdağı|karkamış)/i.test(e.adres) || e.adres.toLocaleLowerCase('tr').includes(ilceAd.toLocaleLowerCase('tr'))) };
+}
+let ECZ = {}, eczaneIlce = store.get('eczaneIlce', 'sahinbey');
+async function loadEczane() {
+  if (!$('#eczList')) return;
+  await Promise.all(ECZANE_ILCE.map(async ([kod, ad]) => {
+    for (const u of eczaneKaynak(kod)) {
+      try { const r = eczaneParse(await getText(u, 30), ad); if (r.list.length) { ECZ[kod] = { ...r, kaynak: new URL(u).hostname.replace(/^www\./, '') }; store.set('ecz_' + kod, { ...ECZ[kod], t: Date.now() }); return; } } catch (e) { /* sıradaki site */ }
+    }
+    const eski = store.get('ecz_' + kod, null); if (eski && Date.now() - eski.t < 20 * 36e5) ECZ[kod] = { ...eski, eski: true };
+  }));
+  eczaneCiz();
+}
+function eczaneCiz() {
+  $('#eczSeg').querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.i === eczaneIlce));
+  const d = ECZ[eczaneIlce], mah = mahalleler().map((m) => m.toLocaleLowerCase('tr'));
+  if (!d) { $('#eczList').innerHTML = '<li class="empty">Nöbetçi eczane listesi alınamadı. <a data-open href="' + eczaneKaynak(eczaneIlce)[0] + '">Sitede aç ›</a></li>'; $('#eczTarih').textContent = ''; return; }
+  const l = d.list.map((e) => ({ ...e, yakin: mah.some((m) => e.adres.toLocaleLowerCase('tr').includes(m)) })).sort((a, b) => b.yakin - a.yakin);
+  $('#eczTarih').textContent = (d.tarih || 'Bugünkü nöbet') + ' · ' + d.kaynak + (d.eski ? ' (son alınan liste)' : '');
+  $('#eczList').innerHTML = l.map((e) => { const tel = e.tel.replace(/[^\d+]/g, '');
+    return '<li><div><b>' + esc(e.ad) + '</b>' + (e.yakin ? ' <span class="mahb">📍 mahallende</span>' : '') + '<div class="s">' + esc(e.adres) + '</div></div><div class="ecz-tus">' + (tel ? '<a class="btn sm" href="tel:' + esc(tel) + '">📞 Ara</a>' : '') + '<button class="btn sm ghost" data-harita="' + esc(e.ad + ', ' + e.adres + ', Gaziantep') + '">🗺 Yol</button></div></li>'; }).join('');
+}
+$('#eczSeg').addEventListener('click', (e) => { const b = e.target.closest('button[data-i]'); if (!b) return; eczaneIlce = b.dataset.i; store.set('eczaneIlce', eczaneIlce); eczaneCiz(); });
+$('#eczList').addEventListener('click', (e) => { const b = e.target.closest('[data-harita]'); if (b) openUrl('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(b.dataset.harita), 'Harita', true); });
 
 /* ================= DEPREM ================= */
 let QUAKES = [];
@@ -1629,7 +1677,7 @@ function greet() { // karşılama yalnız açılışta birkaç saniye, sonra sad
 }
 async function loadHome() {
   saatOzet(); videoHaber();
-  loadWeather(); loadPrayer(); loadMarket(); loadQuakes(); loadSehir();
+  loadWeather(); loadPrayer(); loadMarket(); loadQuakes(); loadSehir(); loadEczane();
   loadFeed(SPOR[0][1], $('#gsMini'), 4); gsSiradaki();
   const mgm = document.querySelector('.mgm'); if (mgm) mgm.onclick = () => openUrl(mgm.dataset.u, 'MGM');
 }
@@ -1649,8 +1697,8 @@ setInterval(() => { renderPrayer(); }, 30000);
 setInterval(() => { loadMarket(); }, 120000);
 setInterval(() => { saatOzet(); }, 10 * 60000);
 setInterval(() => { videoHaber(); }, 20 * 60000);
-document.addEventListener('visibilitychange', () => { if (!document.hidden) { renderPrayer(); loadMarket(); loadQuakes(); loadSehir(); } });
-setInterval(loadSehir, 15 * 60000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { renderPrayer(); loadMarket(); loadQuakes(); loadSehir(); loadEczane(); } });
+setInterval(loadSehir, 15 * 60000); setInterval(loadEczane, 60 * 60000);
 // Aşağı çekince yenile
 let y0 = null;
 window.addEventListener('touchstart', (e) => { y0 = window.scrollY === 0 ? e.touches[0].clientY : null; }, { passive: true });
