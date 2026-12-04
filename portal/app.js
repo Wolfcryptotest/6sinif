@@ -453,28 +453,103 @@ async function schedulePrayerNotifs() {
 }
 
 /* ================= PİYASA ================= */
-async function loadMarket() {
-  const box = $('#piyasa'); const out = [];
-  let usd = null, eur = null;
-  try {
-    if (WEB) { const f = await getJSON('https://api.frankfurter.app/latest?from=USD&to=TRY,EUR', 60); usd = f.rates.TRY; eur = f.rates.TRY / f.rates.EUR; }
-    else {
-      const x = new DOMParser().parseFromString(await getText('https://www.tcmb.gov.tr/kurlar/today.xml', 60), 'text/xml');
-      const kur = (k) => parseFloat((x.querySelector('Currency[Kod="' + k + '"] ForexSelling') || {}).textContent);
-      usd = kur('USD'); eur = kur('EUR');
-    }
-    if (usd) out.push(['Dolar', fmt(usd, 4) + ' ₺', null]); if (eur) out.push(['Euro', fmt(eur, 4) + ' ₺', null]);
-  } catch (e) { /* TCMB yoksa geç */ }
-  try {
-    const syms = encodeURIComponent('["BTCUSDT","ETHUSDT","PAXGUSDT"]');
-    const arr = await getJSON('https://data-api.binance.vision/api/v3/ticker/24hr?symbols=' + syms, 2);
-    const by = {}; arr.forEach((a) => { by[a.symbol] = a; });
-    if (by.PAXGUSDT && usd) out.push(['Gram altın', fmt(+by.PAXGUSDT.lastPrice * usd / 31.1035, 0) + ' ₺', +by.PAXGUSDT.priceChangePercent]);
-    if (by.BTCUSDT) out.push(['Bitcoin', '$' + fmt(+by.BTCUSDT.lastPrice, 0), +by.BTCUSDT.priceChangePercent]);
-    if (by.ETHUSDT) out.push(['Ethereum', '$' + fmt(+by.ETHUSDT.lastPrice, 0), +by.ETHUSDT.priceChangePercent]);
-  } catch (e) { /* binance yoksa geç */ }
-  box.innerHTML = out.length ? out.map(([a, v, ch]) => '<div class="tk"><span>' + a + '</span><b>' + v + '</b>' + (ch == null ? '<i>&nbsp;</i>' : '<i class="' + (ch >= 0 ? 'up' : 'down') + '">' + (ch >= 0 ? '▲ %' : '▼ %') + fmt(Math.abs(ch), 2) + '</i>') + '</div>').join('') : '<div class="empty">Piyasa verisi yüklenemedi.</div>';
+
+/* ================= PİYASA: özet + grafik ekranı ================= */
+// Veri iki yoldan gelir: (1) GitHub'daki kendi veri dalımız (iş/belediye ağı borsa sitelerini engellese de açılır),
+// (2) telefonda/bilgisayarda doğrudan kaynaklar (Truncgil Kapalıçarşı, Yahoo Finance). Hangisi daha tazeyse o gösterilir.
+const PIYASA_YF = [['XU100.IS', 'BIST 100', '', ''], ['USDTRY=X', 'Dolar/TL', '', ' ₺'], ['EURTRY=X', 'Euro/TL', '', ' ₺'], ['GC=F', 'Ons altın', '$', ''], ['SI=F', 'Gümüş', '$', ''], ['BZ=F', 'Brent', '$', ''], ['CL=F', 'WTI', '$', ''], ['NG=F', 'Doğalgaz', '$', ''], ['BTC-USD', 'Bitcoin', '$', ''], ['ETH-USD', 'Ethereum', '$', ''], ['^GSPC', 'S&P 500', '', ''], ['^IXIC', 'Nasdaq', '', ''], ['DX-Y.NYB', 'Dolar endeksi', '', ''], ['^VIX', 'VIX', '', '']];
+const PIYASA_ALTIN = [['GRA', 'Gram altın'], ['HAS', 'Has altın'], ['CEYREKALTIN', 'Çeyrek'], ['YARIMALTIN', 'Yarım'], ['TAMALTIN', 'Tam'], ['CUMHURIYETALTINI', 'Cumhuriyet'], ['ATAALTIN', 'Ata'], ['RESATALTIN', 'Reşat'], ['GREMSEALTIN', 'Gremse'], ['IKIBUCUKALTIN', 'İkibuçuk'], ['BESLIALTIN', 'Beşli'], ['YIA', '22 ayar bilezik'], ['18AYARALTIN', '18 ayar'], ['14AYARALTIN', '14 ayar'], ['GUMUS', 'Gümüş (gr)'], ['GPL', 'Platin (gr)']];
+const PIYASA_DOVIZ = [['USD', 'ABD doları'], ['EUR', 'Euro'], ['GBP', 'Sterlin'], ['CHF', 'İsviçre frangı'], ['SAR', 'Suudi riyali'], ['AED', 'BAE dirhemi'], ['KWD', 'Kuveyt dinarı'], ['CAD', 'Kanada doları'], ['AUD', 'Avustralya doları'], ['JPY', 'Japon yeni (100)'], ['RUB', 'Rus rublesi'], ['AZN', 'Azerbaycan manatı'], ['CNY', 'Çin yuanı'], ['SEK', 'İsveç kronu'], ['NOK', 'Norveç kronu'], ['DKK', 'Danimarka kronu']];
+const YF_SPARK = (aralik, adim) => 'https://query1.finance.yahoo.com/v7/finance/spark?symbols=' + PIYASA_YF.map((x) => encodeURIComponent(x[0])).join(',') + '&range=' + aralik + '&interval=' + adim;
+const TRUNCGIL = 'https://finans.truncgil.com/v4/today.json';
+function piyasaNormal(tr, yf) { // ham Truncgil + Yahoo spark → ortak biçim (GitHub veri betiği de bunu kullanır)
+  const o = { t: Date.now(), ozet: [], altin: [], doviz: [], kaynak: [] };
+  const by = {}; ((yf && yf.spark && yf.spark.result) || []).forEach((r) => { by[r.symbol] = r.response && r.response[0]; });
+  for (const [k, ad, on, son] of PIYASA_YF) {
+    const r = by[k]; if (!r || !r.meta) continue;
+    const s = ((r.indicators && r.indicators.quote && r.indicators.quote[0].close) || []).filter((v) => v != null).map((v) => +(+v).toPrecision(6));
+    o.ozet.push({ k, ad, on, son, f: r.meta.regularMarketPrice, d: r.meta.regularMarketChangePercent, s });
+  }
+  if (o.ozet.length) o.kaynak.push('Yahoo Finance');
+  if (tr && tr.USD) {
+    for (const [k, ad] of PIYASA_ALTIN) { const v = tr[k]; if (v && (v.Selling || v.Buying)) o.altin.push({ ad, al: v.Buying || 0, sat: v.Selling || 0, d: v.Change || 0 }); }
+    for (const [k, ad] of PIYASA_DOVIZ) { const v = tr[k]; if (!v || !v.Selling) continue; const c = k === 'JPY' ? 100 : 1; o.doviz.push({ k, ad, al: v.Buying * c, sat: v.Selling * c, d: v.Change || 0 }); }
+    o.kaynak.push('Kapalıçarşı (Truncgil) ' + String(tr.Update_Date || '').slice(11, 16));
+  }
+  return o;
 }
+/*PN-SON*/
+const PIYASA_VERI = 'https://raw.githubusercontent.com/Wolfcryptotest/6sinif/piyasa-veri/piyasa.json';
+let PIYASA = store.get('piyasaSon', null);
+async function piyasaCek() {
+  const yollar = [(async () => { const r = await fetch(PIYASA_VERI + '?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' }); if (!r.ok) throw 0; return r.json(); })()];
+  if (!WEB) yollar.push((async () => { // doğrudan: CORS yalnız tarayıcıda engel; uygulamada yok
+    const [tr, yf] = await Promise.all([getJSON(TRUNCGIL, 1).catch(() => null), fetch(YF_SPARK('1d', '15m')).then((r) => r.json()).catch(() => null)]);
+    const o = piyasaNormal(tr, yf); if (!o.ozet.length && !o.altin.length) throw 0; return o;
+  })());
+  const sonuc = (await Promise.allSettled(yollar)).filter((x) => x.status === 'fulfilled' && x.value && x.value.t).map((x) => x.value);
+  if (!sonuc.length) return PIYASA;
+  // doğrudan veri varsa onu, yoksa veri dalını; eksik bölümleri diğerinden tamamla
+  const ana = sonuc.sort((a, b) => b.t - a.t)[0];
+  for (const x of sonuc) for (const b of ['ozet', 'altin', 'doviz']) if (!ana[b].length && x[b].length) ana[b] = x[b];
+  PIYASA = ana; store.set('piyasaSon', ana); return ana;
+}
+const pBicim = (x) => { const f = Math.abs(x.f), dp = f >= 1000 ? 0 : f >= 100 ? 2 : f >= 10 ? 2 : 3; return x.on + fmt(x.f, x.k.includes('TRY') ? 4 : dp) + x.son; };
+const degis = (d) => '<i class="' + (d >= 0 ? 'up' : 'down') + '">' + (d >= 0 ? '▲' : '▼') + ' %' + fmt(Math.abs(d), 2) + '</i>';
+function spark(s, w, h, cls) {
+  if (!s || s.length < 2) return '';
+  const lo = Math.min(...s), hi = Math.max(...s), sp = hi - lo || 1;
+  const pts = s.map((v, i) => (i * w / (s.length - 1)).toFixed(1) + ',' + (h - 2 - (v - lo) / sp * (h - 4)).toFixed(1)).join(' ');
+  return '<svg class="spark ' + (cls || '') + '" viewBox="0 0 ' + w + ' ' + h + '" preserveAspectRatio="none" width="100%" height="' + h + '"><polyline points="' + pts + '" fill="none" stroke="currentColor" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>';
+}
+async function loadMarket() {
+  const box = $('#piyasa'); const p = await piyasaCek();
+  if (!p) { box.innerHTML = '<div class="empty">Piyasa verisi yüklenemedi.</div>'; return; }
+  const sec = ['USDTRY=X', 'EURTRY=X', 'XU100.IS', 'GC=F', 'BTC-USD', 'BZ=F'];
+  const gram = p.altin.find((x) => x.ad === 'Gram altın');
+  const tiles = sec.map((k) => p.ozet.find((x) => x.k === k)).filter(Boolean).map((x) => '<div class="tk ' + (x.d >= 0 ? 'up' : 'down') + '"><span>' + esc(x.ad) + '</span><b>' + pBicim(x) + '</b>' + degis(x.d) + spark(x.s, 100, 22) + '</div>');
+  if (gram) tiles.splice(2, 0, '<div class="tk ' + (gram.d >= 0 ? 'up' : 'down') + '"><span>Gram altın</span><b>' + fmt(gram.sat, 0) + ' ₺</b>' + degis(gram.d) + '</div>');
+  box.innerHTML = tiles.slice(0, 6).join('');
+  $('#piyasaNot').textContent = 'Güncellendi ' + new Date(p.t).toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' }) + ' · ' + (p.kaynak || []).join(' · ');
+  if (!$('#piyasaEkran').hidden) piyasaCiz();
+}
+let piyasaSek = store.get('piyasaSek', 'ozet'), piyasaSecili = null;
+function piyasaCiz() {
+  const p = PIYASA, g = $('#pyIcerik'); if (!p) { g.innerHTML = '<p class="note">Veri yükleniyor…</p>'; return; }
+  $('#pySeg').querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.p === piyasaSek));
+  const zaman = '<p class="note">Güncellendi ' + new Date(p.t).toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' }) + ' · ' + esc((p.kaynak || []).join(' · ')) + '</p>';
+  if (piyasaSek === 'ozet') {
+    const sec = piyasaSecili && p.ozet.find((x) => x.k === piyasaSecili);
+    g.innerHTML = (sec ? '<div class="card py-buyuk"><div class="card-head"><h2>' + esc(sec.ad) + '</h2><button class="link" id="pyKapat">Kapat</button></div><div class="py-fiyat"><b>' + pBicim(sec) + '</b> ' + degis(sec.d) + '</div><div class="py-aralik" id="pyAralik"><button data-r="1d" class="on">1G</button><button data-r="5d">5G</button><button data-r="1mo">1A</button><button data-r="6mo">6A</button><button data-r="1y">1Y</button></div><div id="pyGrafik">' + spark(sec.s, 300, 140, 'buyuk ' + (sec.d >= 0 ? 'up' : 'down')) + '</div></div>' : '') +
+      '<div class="py-grid">' + p.ozet.map((x) => '<button class="py-k ' + (x.d >= 0 ? 'up' : 'down') + (x.k === piyasaSecili ? ' sec' : '') + '" data-k="' + esc(x.k) + '"><span>' + esc(x.ad) + '</span><b>' + pBicim(x) + '</b>' + degis(x.d) + spark(x.s, 100, 26) + '</button>').join('') + '</div>' + zaman;
+  } else {
+    const l = piyasaSek === 'altin' ? p.altin : p.doviz;
+    g.innerHTML = '<div class="card"><table class="py-tablo"><tr><th>' + (piyasaSek === 'altin' ? 'Altın' : 'Döviz') + '</th><th>Alış</th><th>Satış</th><th>%</th></tr>' + l.map((x) => { const dp = x.sat >= 1000 ? 0 : x.sat >= 10 ? 2 : 4; return '<tr><td>' + esc(x.ad) + '</td><td>' + fmt(x.al, dp) + '</td><td><b>' + fmt(x.sat, dp) + '</b></td><td class="' + (x.d >= 0 ? 'up' : 'down') + '">' + (x.d >= 0 ? '+' : '') + fmt(x.d, 2) + '</td></tr>'; }).join('') + '</table></div>' + zaman;
+  }
+}
+async function pyAralik(r) { // büyük grafikte aralık değiştir (doğrudan Yahoo; ağ engelliyse 1G'de kalır)
+  const k = piyasaSecili; if (!k) return;
+  $('#pyAralik').querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.r === r));
+  const sec = PIYASA.ozet.find((x) => x.k === k);
+  if (r === '1d') { $('#pyGrafik').innerHTML = spark(sec.s, 300, 140, 'buyuk ' + (sec.d >= 0 ? 'up' : 'down')); return; }
+  try {
+    const adim = { '5d': '1h', '1mo': '1d', '6mo': '1d', '1y': '1wk' }[r];
+    const j = await getJSON('https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(k) + '?range=' + r + '&interval=' + adim, 10);
+    const s = j.chart.result[0].indicators.quote[0].close.filter((v) => v != null), dd = (s[s.length - 1] - s[0]) / s[0] * 100;
+    $('#pyGrafik').innerHTML = spark(s, 300, 140, 'buyuk ' + (dd >= 0 ? 'up' : 'down')) + '<p class="note">Bu aralıkta ' + (dd >= 0 ? '+' : '') + fmt(dd, 2) + '%</p>';
+  } catch (e) { $('#pyGrafik').insertAdjacentHTML('beforeend', '<p class="note">Bu aralık şu an alınamadı (ağ engeli olabilir).</p>'); }
+}
+function piyasaAc() { $('#piyasaEkran').hidden = false; history.pushState({ piyasa: 1 }, ''); piyasaCiz(); loadMarket(); }
+function piyasaKapat(g) { const e = $('#piyasaEkran'); if (e.hidden) return; e.hidden = true; if (g !== false && history.state && history.state.piyasa) history.back(); }
+window.addEventListener('popstate', () => piyasaKapat(false));
+$('#piyasaAc').onclick = piyasaAc; $('#piyasaTum').onclick = piyasaAc; $('#pyGeri').onclick = () => piyasaKapat();
+$('#pySeg').addEventListener('click', (e) => { const b = e.target.closest('button[data-p]'); if (b) { piyasaSek = b.dataset.p; store.set('piyasaSek', piyasaSek); piyasaCiz(); } });
+$('#pyIcerik').addEventListener('click', (e) => {
+  if (e.target.closest('#pyKapat')) { piyasaSecili = null; piyasaCiz(); return; }
+  const r = e.target.closest('#pyAralik button'); if (r) { pyAralik(r.dataset.r); return; }
+  const k = e.target.closest('.py-k'); if (k) { piyasaSecili = k.dataset.k; piyasaCiz(); $('#pyIcerik').scrollTop = 0; $('#piyasaEkran').scrollTop = 0; }
+});
+setInterval(() => { if (!document.hidden) loadMarket(); }, 60000);
 
 /* ================= ŞEHİR GÜNDEMİ: Gaziantep'te olan biten, kategorili ================= */
 // Kategori: kelime başında eşleşir ("uyandı" yangın, "kazanıyor" kaza sayılmaz); ilk uyan kazanır
@@ -1759,7 +1834,7 @@ go(store.get('tab', 'ana'));
 if (store.get('tab', 'ana') === 'dinle') dinleAlt(store.get('dinleAlt', 'muzik'));
 sporAlt(store.get('sporAlt', 'haber'));
 setInterval(() => { renderPrayer(); }, 30000);
-setInterval(() => { loadMarket(); }, 120000);
+
 setInterval(() => { saatOzet(); }, 10 * 60000);
 setInterval(() => { videoHaber(); }, 20 * 60000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) { renderPrayer(); loadMarket(); loadQuakes(); loadSehir(); loadEczane(); } });

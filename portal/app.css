@@ -463,3 +463,30 @@ input,select{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:
 .hero .hk svg.sky{width:52px;height:52px}
 .hero .hs svg.sky{width:24px;height:24px;margin:2px 0}
 .card-head{gap:8px}.card-head>span{white-space:nowrap;flex:none}
+
+/* === piyasa === */
+.tk{position:relative;overflow:hidden}
+.tk .spark{display:block;margin-top:4px;opacity:.9}
+.up .spark,.spark.up{color:#1f9d57}.down .spark,.spark.down{color:#d64545}
+.piyasa-ekran{position:fixed;inset:0;z-index:21;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch}
+.piyasa-ekran[hidden]{display:none}
+.py-ic{padding:10px 12px calc(30px + env(safe-area-inset-bottom));max-width:760px;margin:0 auto}
+.py-ic .seg{top:0}
+.py-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(min-width:560px){.py-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.py-k{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:9px 10px 6px;text-align:left;display:flex;flex-direction:column;gap:1px}
+.py-k span{font-size:12px;color:var(--mute)}
+.py-k b{font-size:16px;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.py-k i,.py-fiyat i,.tk i{font-style:normal;font-size:12px}
+.py-k.sec{outline:2px solid var(--red)}
+i.up,.up>i,td.up{color:#1f9d57}i.down,.down>i,td.down{color:#d64545}
+.py-buyuk .py-fiyat b{font-size:24px;font-variant-numeric:tabular-nums}
+.py-aralik{display:flex;gap:6px;margin:8px 0}
+.py-aralik button{border:1px solid var(--line);background:none;border-radius:999px;padding:4px 12px;font-size:13px}
+.py-aralik button.on{background:var(--wine);color:#fff;border-color:var(--wine)}
+.spark.buyuk{height:150px}
+.py-tablo{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.py-tablo th{text-align:right;font-size:12px;color:var(--mute);font-weight:600;padding:4px 4px 6px}
+.py-tablo th:first-child,.py-tablo td:first-child{text-align:left}
+.py-tablo td{text-align:right;padding:8px 4px;border-top:1px solid var(--line);white-space:nowrap}
+#piyasaAc{font-size:20px}

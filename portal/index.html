@@ -17,6 +17,7 @@
   <button class="icon-btn" id="webExit" aria-label="Çıkış" title="Çıkış" hidden>
     <svg viewBox="0 0 24 24" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></svg>
   </button>
+  <button class="icon-btn" id="piyasaAc" aria-label="Piyasa ekranı" title="Piyasa">📈</button>
   <button class="yaver-btn" id="yaverAc" aria-label="Yaver asistan">Yaver</button>
   <button class="icon-btn" id="openSettings" aria-label="Ayarlar">
     <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm8.6 4.7.1-1.2-.1-1.2 2-1.6-2-3.4-2.4 1a8 8 0 0 0-2-1.2L15.9 3h-3.8l-.4 2.6a8 8 0 0 0-2 1.2l-2.4-1-2 3.4 2 1.6-.1 1.2.1 1.2-2 1.6 2 3.4 2.4-1a8 8 0 0 0 2 1.2l.4 2.6h3.8l.4-2.6a8 8 0 0 0 2-1.2l2.4 1 2-3.4-2-1.6Z"/></svg>
@@ -51,7 +52,7 @@
       <div id="gunList"></div>
       <p class="note">Uygulama açık kaldıkça (bilgisayarda arka planda da) her saatin öne çıkan haberleri buraya eklenir; 7 gün saklanır.</p>
     </details>
-    <div class="card"><div class="card-head"><h2>Piyasalar</h2><span><button class="link" data-app="binance">Binance ›</button> <button class="link" data-app="tradingview">TradingView ›</button></span></div><div class="ticker" id="piyasa"><div class="skeleton"></div></div><p class="note">Gram altın, PAXG ve dolar kurundan yaklaşık hesaplanır.</p></div>
+    <div class="card"><div class="card-head"><h2>Piyasalar</h2><button class="link" id="piyasaTum">📈 Tümü ›</button></div><div class="ticker" id="piyasa"><div class="skeleton"></div></div><p class="note" id="piyasaNot"></p></div>
     <div class="card gs"><div class="card-head"><h2>Galatasaray</h2><button class="link" data-go="spor">Tümü</button></div><div id="gsSiradaki"></div><ul class="news" id="gsMini"></ul></div>
     <div class="card"><div class="card-head"><h2>Şehirde son olay</h2><button class="link" data-go="sehir">Şehir ›</button></div><div id="sehirMini"><span class="note">—</span></div></div>
     <div class="card"><div class="card-head"><h2>Son deprem</h2><button class="link" data-go="sehir">Liste</button></div><div id="depremMini"></div></div>
@@ -215,6 +216,11 @@
     <p class="note"><a href="#" id="wgMisafir">Telefonsuz misafir olarak aç</a> (ayarların gelmez)</p>
     <p class="note wg-foot">Ayarların telefondan şifreli gelir ve yalnız bu sekmede tutulur. Sekmeyi kapatınca ya da 10 dakika boşta kalınca silinir.</p>
   </div>
+</div>
+<div class="piyasa-ekran" id="piyasaEkran" hidden>
+  <div class="ok-bar"><button id="pyGeri">‹ Geri</button><span>Piyasa</span></div>
+  <div class="py-ic"><div class="seg" id="pySeg"><button data-p="ozet" class="on">Özet ve grafik</button><button data-p="altin">Altın</button><button data-p="doviz">Döviz</button></div>
+  <div id="pyIcerik"></div></div>
 </div>
 <div class="yaver" id="yaver" hidden>
   <div class="ok-bar"><button id="yaverKapat">‹ Geri</button><span>Yaver</span><button id="yaverSohbetBtn" aria-label="Sesli sohbet">🎙 Sohbet</button><button id="yaverSesBtn" aria-label="Sesli okuma">🔈</button><button id="yaverTemizle">Yeni sohbet</button></div>
