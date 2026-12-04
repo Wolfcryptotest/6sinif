@@ -1,0 +1,37 @@
+name: Wolf Portal piyasa
+# Piyasa verisini 3 dakikada bir 'piyasa-veri' dalına yazar (tek commit, geçmiş büyümez).
+# Bir çalışma ~5 saat döner, bitince kendini yeniden başlatır; zamanlayıcı da yedek olarak arada bir tetikler.
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: piyasa-veri, cancel-in-progress: false }
+jobs:
+  dongu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: 3 dakikada bir çek ve yaz
+        run: |
+          mkdir -p piyasa
+          (git fetch --depth=1 origin piyasa-veri && git --work-tree=piyasa checkout FETCH_HEAD -- . && git reset -q) || true
+          URL="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          for n in $(seq 1 100); do
+            git -C . fetch -q --depth=1 origin main && git checkout -q FETCH_HEAD -- portal/app.js araclar/piyasa-veri.mjs || true
+            if node araclar/piyasa-veri.mjs piyasa; then
+              ( cd piyasa && rm -rf .git && git init -q -b piyasa-veri && git add -A \
+                && git -c user.name=piyasa-bot -c user.email=piyasa-bot@users.noreply.github.com commit -qm "piyasa $(date -u +%FT%TZ)" \
+                && git push -qf "$URL" piyasa-veri ) || echo "yazılamadı"
+            fi
+            sleep 170
+          done
+      - name: Kendini yeniden başlat
+        if: always()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run piyasa-veri.yml --ref main -R ${{ github.repository }} || true
