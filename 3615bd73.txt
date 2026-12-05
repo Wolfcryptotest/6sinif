@@ -1,0 +1,371 @@
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title type="text">ntv.com.tr</title>
+  <subtitle type="text">NTV Haber - Türkiye ve Dünya Gündemi Güncel Son Dakika Haberleri - Editörün Seçimi</subtitle>
+  <id>https://www.ntv.com.tr</id>
+  <rights type="text">Telif Hakkı 2026 https://www.ntv.com.tr</rights>
+  <updated>2026-12-05T20:04:02+03:00</updated>
+  <link rel="alternate">https://www.ntv.com.tr/rss</link>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/komsularinin-haber-alamadigi-yasli-cift-olu-bulundu-1754108</id>
+    <title type="text">Komşularının haber alamadığı yaşlı çift ölü bulundu</title>
+    <summary type="text">Büyükçekmece’de komşularının 2 gündür haber alamadığı Ekrem Demirbaş (85) ve Melek Demirbaş (87) çifti evde ölü bulundu.</summary>
+    <published>2026-12-05T17:28:17+03:00</published>
+    <updated>2026-12-05T17:28:17+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/komsularinin-haber-alamadigi-yasli-cift-olu-bulundu-1754108" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/BUYUKCEKMECE’DE-KOMSULARININ-HABER-ALAMA_1643336_488656-299390.jpg?width=930&format=webp" class="type:primaryImage" alt="Komşularının haber alamadığı yaşlı çift ölü bulundu" />
+<p>Büyükçekmece’de komşularının 2 gündür haber alamadığı Ekrem Demirbaş (85) ve Melek Demirbaş (87) çifti evde ölü bulundu.</p>
+<p>Büyükçekmece Kamiloba Mahallesi’nde bir sitede oturan Ekrem Demirbaş ile eşi Melek Demirbaş çiftinin 2 gündür ışıklarının yanmadığını fark eden komşuları durumdan şüphelendi. Önce yaşlı çiftin kapısını çalan komşular ve bina görevlisi kapı açılmayınca polise haber verdi.&nbsp;<br><br>İhbar üzerine olay yerine gelen polis ekipleri, itfaiye yardımıyla eve girdi. Ekipler içeri girince Ekrem Demirbaş’ı salonda, Melek Demirbaş’ı ise yatak odasında hareketsiz buldu. Yapılan ilk incelemede çiftin hayatını kaybettiği tespit edildi.&nbsp;<br><br>Ekrem Demirbaş’ın ve Melek Demirbaş’ın kesin ölüm nedeni yapılacak incelemenin ardından belli olacak.</p><p>&nbsp;</p><p><strong>“2 GÜNDÜR GÖRMÜYORDUK”</strong></p><p>&nbsp;</p><p>Çiftin kapısını çalan komşuları Özdemir Kantarcıoğlu, "Görevlimiz haber verdi. Kapıyı çalmış ses çıkmayınca polise, ambulansa haber verdik. Ekrem amca yerde, karısı yatak odasında yerdeydi. Biz de şaşırdık. Evin içi soğuktu ama kokuyordu. 2 gündür görmüyorduk. Işıkları da yanmıyordu." ifadelerini kullandı.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/BUYUKCEKMECE’DE-KOMSULARININ-HABER-ALAMA_1643336_488656-299390.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/sosyal-medyada-gundem-oldu-galatadaki-marti-heykeli-kaldiriliyor-1754100</id>
+    <title type="text">Sosyal medyada gündem oldu. Galata'daki martı heykeli kaldırılıyor</title>
+    <summary type="text">İstanbul Valiliği, Galata'da bir kahve zincirine ait olan binanın dış cephesine yerleştirilen martı heykelinin kaldırılmasına gerekli işlemlerin başlatıldığını bildirdi.</summary>
+    <published>2026-12-05T16:22:04+03:00</published>
+    <updated>2026-12-05T16:21:55+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/sosyal-medyada-gundem-oldu-galatadaki-marti-heykeli-kaldiriliyor-1754100" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/martı-896589.jpg?width=930&format=webp" class="type:primaryImage" alt="Sosyal medyada gündem oldu. Galata'daki martı heykeli kaldırılıyor" />
+<p>İstanbul Valiliği, Galata'da bir kahve zincirine ait olan binanın dış cephesine yerleştirilen martı heykelinin kaldırılmasına gerekli işlemlerin başlatıldığını bildirdi.</p>
+<p>İstanbul Galata'da yer alan bir kahve zincirinin olduğu binanın dış hepsine martı heykeli yerleştirildi.</p><p>&nbsp;</p><p>Heykel sosyal medya gündem olurken bazı vatandaşlar Galata Kulesi'nin siluetini kapattığını savunarak tepki gösterdi.</p><p>&nbsp;</p><p><strong>"GEREKLİ İNCELEMELER YAPILDI"</strong></p><p>&nbsp;</p><p>Konuya ilişkin İstanbul Valiliği açıklama yaptı.</p><p>&nbsp;</p><p>Valilikten yapılan açıklamada, sosyal medyada yer alan, İstanbul'un tarihi ve kültürel dokusuyla öne çıkan Galata bölgesindeki bir iş yerinin dış cephesine yerleştirilen reklam içeriğine ilişkin gerekli inceleme ve değerlendirmelerin yapıldığı belirtildi.</p><p>&nbsp;</p><p><strong>HEYKEL KALDIRILACAK</strong></p><p>&nbsp;</p><p>İstanbul'un tarihi kimliğinin, kültürel mirasının, kent estetiğinin ve silüetinin korunmasının kamu kurumlarının öncelikli sorumlulukları arasında olduğu vurgulanan açıklamada, şunlar kaydedildi:</p><p>&nbsp;</p><p>"Şehrimizin tarihi dokusuna ve ortak değerlerine sahip çıkılması konusunda gerekli hassasiyet gösterilmekte, bu doğrultuda söz konusu uygulamanın kaldırılması için gerekli işlemler başlatılmış bulunmaktadır. İstanbul'un tarihi ve kültürel değerlerinin korunması, gelecek nesillere aktarılması ve kent estetiğinin gözetilmesi amacıyla ilgili kurumlarımızca gerekli çalışmalar kararlılıkla sürdürülecektir."</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/martı-896589.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-rojin-kabaisin-ailesinden-feth-i-kabir-basvurusu-mezari-acilabilir-1754083</id>
+    <title type="text">Rojin Kabaiş'in ailesinden feth-i kabir başvurusu: Mezarı açılabilir</title>
+    <summary type="text">Van'da cansız bedeni bulunan Rojin Kabaiş'in ölümüne ilişkin soruşturmada cesedin bulunduğu köyde daraltılmış baz çalışması yapılacak. Ayrıca aile fethi kabir işlemi yapılması için başvuru yapacak.</summary>
+    <published>2026-12-05T15:47:03+03:00</published>
+    <updated>2026-12-05T15:47:02+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-rojin-kabaisin-ailesinden-feth-i-kabir-basvurusu-mezari-acilabilir-1754083" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/rojinkabai_C5_9F-485812-193815.jpg?width=930&format=webp" class="type:primaryImage" alt="Rojin Kabaiş'in ailesinden feth-i kabir başvurusu: Mezarı açılabilir" />
+<p>Van'da cansız bedeni bulunan Rojin Kabaiş'in ölümüne ilişkin soruşturmada cesedin bulunduğu köyde daraltılmış baz çalışması yapılacak. Ayrıca aile fethi kabir işlemi yapılması için başvuru yapacak.</p>
+<p>Van'da kaybolduktan 19 gün sonra cansız bedeni <a href="https://www.ntv.com.tr/turkiye/galeri-kayip-rojin-kabaisten-aci-haber,jiheE8ZQ8keWkCSz1AY5HA">bulunan</a> üniversite öğrencisi Rojin Kabaiş'in ölümüne ilişkin soruşturmada yeni adımlar atılacak.</p><p>&nbsp;</p><p>Kabaiş ailesinin iki avukatı Abdurrahman Karabulut ve Şahin Canbilek'in başvurusu üzerine, Rojin Kabaiş'in cansız bedeninin bulunduğu Molla Kasım köyünde daraltılmış baz çalışması yapılacak.</p><p>&nbsp;</p><p>Çalışmayı, Narin Güran cinayeti soruşturmasında da görev alan ekip yürütecek.</p>
+<span>ROJİN'İN BULUNDUĞU SAHİLE İNEN ŞÜPHELİ ARAÇ</span>
+<p>Soruşturmayla ilgili olarak gazetecilere açıklamalarda bulunan Kabaiş ailesinin avukatı Karabulut, genç kızın kaybolduğu zaman dilimi içerisinde bölgede altı şüpheli olduğunu söyledi.</p><p>&nbsp;</p><p>Avukat Karabulut, aynı zamanda 11 aracın tespit edildiğini belirterek, "Özellikle bir araç Rojin'in kaybolduğu dakika dilimi içerisinde, Rojin'in bulunduğu yere, sahile doğru inişi var." ifadelerini kullandı.</p>
+<span>ROJİN'İN MEZARI AÇILABİLİR</span>
+<p>Öte yandan Rojin Kabaiş'in ailesi ve avukatları, ölüm nedeninin aydınlatılması için, ölümün boğulma mı yoksa cinayet mi olduğuna ilişkin ipuçları veren diatom testi yapılmasını talep etti.</p><p>&nbsp;</p><p>Bu kapsamda mezarın açılması, yani fethi kabir işlemi gündeme gelecek.</p><p>&nbsp;</p><p>Avukatlar ayrıca dosyanın polis yerine, JASAT tarafından yürütülmesi için yeniden savcılığa başvuracak.</p>
+<span>DNA İNCELEMELERİ SÜRÜYOR</span>
+<p>Soruşturmada DNA incelemeleri de sürüyor.</p><p>&nbsp;</p><p>Şu ana kadar 508 kişinin DNA örneğinden sonuç alınamazken, 350 kişinin DNA karşılaştırmasının sonuçları bekleniyor.</p>
+<span>ROJİN KABAİŞ SORUŞTURMASI HAKKINDA NE BİLİNİYOR?</span>
+<p>Kabaiş ailesi, yıllardır kızlarının başına ne geldiğini öğrenmeye <a href="https://www.ntv.com.tr/turkiye/rojin-kabais-dosyasi-basindan-beri-cinayet-oldugu-belliydi,a8uecarHmEidRKgdqn0F2g">çalışıyor</a>.</p><p>&nbsp;</p><p>21 yaşındaki Rojin Kabaiş; Van Yüzüncü Yıl Üniversitesi (VYÜ) Çocuk Gelişimi Bölümü 1. sınıf öğrencisiydi, 27 Eylül 2024'te üniversite kampüsündeki kız öğrenci yurdunda annesiyle telefonda konuşurken markete gideceğini <a href="https://www.ntv.com.tr/turkiye/galeri-rojin-kabais-dosyasi-beyaz-araba-silinen-goruntuler-ve-bozuk-kamera-tum-iddialar-yeniden-ele-alinacak-1732110">söyledi</a>.</p><p>&nbsp;</p><p>Ertesi gün öğlen polisler aileyi arayıp kızlarının yurda dönmediğini haber verdi.</p><p>&nbsp;</p><p>28 Eylül 2024'te Van Gölü sahilinde genç kıza ait cep telefonu, kulaklık, kek ve bir şişe su bulundu.</p><p>&nbsp;</p><p>Rojin'in cansız bedeni iki hafta sonra 24 kilometre uzakta, Van Gölü kıyısındaki Molla Kasım Köyü'nün sahilinde görüldü. Cesedi bulanlar, bir temizlik görevlisi ve civardaki sitenin bekçisiydi.</p><p>&nbsp;</p><p>Kıyafetler tamamdı, ancak sarı terlikler yoktu.</p>
+<span>TELEFONUN ŞİFRESİ KIRILAMADI</span>
+<p>Rojin'in yüksek düzeyde şifreli olan telefonu incelenmek üzere İstanbul Adli Tıp Kurumu'na gönderildi. Telefonun şifresi kırılamadığı için içindeki bilgilere <a href="https://www.ntv.com.tr/turkiye/rojin-kabaisin-cep-telefonu-sifresi-cozulemedi-1715348">ulaşılamadı</a>.</p><p>&nbsp;</p><p>10 Ekim 2025'te Adli Tıp Kurumu Biyolojik İhtisas Dairesi tarafından hazırlanan rapor dosyaya girdi. Kabaiş'in göğüs ve vajina bölgesinde iki ayrı erkeğe ait DNA tespit edildiği ortaya çıktı.</p><p>&nbsp;</p><p>Soruşturma kapsamında 195 kişinin DNA profilinin incelemeye alındığı, sonraları bu sayının Adalet Bakanlığı'nın talimatıyla 413'e yükseldiği bildirildi.</p><p>&nbsp;</p><p>Dosya, mayıs ayında Faili Meçhul Suçları Araştırma Daire Başkanlığı'na devredildi. Adalet Bakanı Akın Gürlek, aynı günlerde Rojin'in babası Nizamettin Kabaiş ile bir araya geldi.</p><p>&nbsp;</p><p>"Rojin hayatının baharında gelecekleri, umutları, hayalleri yarım kalmış bir genç kızımız. Devlet olarak bu işin sonuna kadar üzerine gideceğiz." diyen Gürlek, üzerlerine düşen ne varsa yapmaya çalıştıklarını belirterek şöyle <a href="https://www.ntv.com.tr/turkiye/rojin-kabaisin-telefonu-icin-ozel-ekip-kuruldu-bakan-gurlek-olumlu-gelismeler-olabilir-1722147">devam etti</a>:</p><p>&nbsp;</p><p>"- Bu birimin kuruluş amacı da bu. Özellikle faili meçhul kalmış cinayetlerde sonuna kadar gitmek. Olay tam belli değil. Cinayet mi, intihar mı? Bunu çözmemiz lazım.</p><p>&nbsp;</p><p>- Bizim zaten konumuz bu. Savcılığın bunun tespitini yapması lazım. İntihar ya da cinayet. Siz aile olarak cinayet olduğunu düşünüyorsunuz. Tabii bu konuda bütün hususların en ince noktaya kadar araştırılması lazım."</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/rojinkabai_C5_9F-485812-193815.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/kartalda-toprak-kaymasi-bes-katli-binada-inceleme-baslatildi-1754081</id>
+    <title type="text">Kartal'da toprak kayması: Beş katlı binada inceleme başlatıldı</title>
+    <summary type="text">İstanbul Kartal'da etkili olan sağanak sonrası beş katlı binanın önündeki toprak kaydı.</summary>
+    <published>2026-12-05T15:22:36+03:00</published>
+    <updated>2026-12-05T15:22:36+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/kartalda-toprak-kaymasi-bes-katli-binada-inceleme-baslatildi-1754081" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/KARTAL’DA-SAGANAK-SONRASI-TOPRAK-KAYDI-_1643242_488625-273748.jpg?width=930&format=webp" class="type:primaryImage" alt="Kartal'da toprak kayması: Beş katlı binada inceleme başlatıldı" />
+<p>İstanbul Kartal'da etkili olan sağanak sonrası beş katlı binanın önündeki toprak kaydı.</p>
+<p>İstanbul Kartal'da bir binanın önünde toprak kayması yaşandı.</p><p>&nbsp;</p><p>Olay, saat 13:00 sıralarında Hürriyet Mahallesi Alev sokak üzerinde meydana geldi. Sağanak yağmurun etkisiyle beş katlı binanın önündeki toprak kaydı.</p><p>&nbsp;</p><p>İhbar üzerine olay yerine itfaiye, polis ve zabıta ekipleri sevk edildi.</p><p>&nbsp;</p><p>İtfaiye ekipleri toprağın kaydığı alana şerit çekerek güvenlik önlemi aldı. Binanın tahliye edilip edilmeyeceği inceleme sonucunda netleşecek.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/KARTAL’DA-SAGANAK-SONRASI-TOPRAK-KAYDI-_1643242_488625-273748.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-istanbulda-film-gibi-olay-estetik-operasyonla-gocmen-kacakciligi-1754073</id>
+    <title type="text">İstanbul'da film gibi olay: Estetik operasyonla göçmen kaçakçılığı</title>
+    <summary type="text">İstanbul'da İngiltere'ye gitmek isteyen yabancı uyruklu göçmenlere, İngiliz pasaportlarındaki kişilere benzemeleri amacıyla estetik operasyon yaptıran şebekeye operasyon yapıldı.</summary>
+    <published>2026-12-05T14:19:44+03:00</published>
+    <updated>2026-12-05T14:19:44+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-istanbulda-film-gibi-olay-estetik-operasyonla-gocmen-kacakciligi-1754073" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/pasaport-2-207849.jpg?width=930&format=webp" class="type:primaryImage" alt="İstanbul'da film gibi olay: Estetik operasyonla göçmen kaçakçılığı" />
+<p>İstanbul'da İngiltere'ye gitmek isteyen yabancı uyruklu göçmenlere, İngiliz pasaportlarındaki kişilere benzemeleri amacıyla estetik operasyon yaptıran şebekeye operasyon yapıldı.</p>
+<p>İstanbul'da estetik operasyonla göçmen kaçakçılığı yapan şebekeye operasyon yapıldı.</p><p>&nbsp;</p><p>İstanbul Emniyeti Göçmen Kaçakçılığıyla Mücadele ve Hudut Kapıları Şube Müdürlüğü ekiplerince, göçmen kaçakçılığı yaptığı belirlenen örgüte yönelik çalışma başlatıldı.</p><p>&nbsp;</p><p>Şişli’de tespit edilen üç şüpheli düzenlenen operasyonla yakalanırken, Fatih'te belirlenen adrese yapılan baskında yedi yabancı uyruklu göçmen muhafaza altına alındı.</p>
+<span>14 PASAPORT ELE GEÇİRİLDİ</span>
+<p>Adreslerde yapılan aramalarda başkalarına ait 14 yabancı ülke pasaportu ele geçirildi. Çalışmaların devamında, pasaport temini ve konaklama faaliyetlerinde görev aldığı değerlendirilen M.Ö.'nün Beyoğlu'nda otel işlettiği ve otelde yabancı uyruklu kişilerin bulunduğu belirlendi.</p><p>&nbsp;</p><p>Düzenlenen operasyonda M.Ö. gözaltına alınırken, otelde bulunan yabancı uyruklular koruma altına alındı.</p><p>&nbsp;</p><p>Dün, Fatih Aksaray'da organizasyonla bağlantılı bir iş yerinde yapılan aramada para sayma makinesi ile yabancı uyruklu kişilerin isimleri ve para miktarlarının yazılı olduğu ajanda ele geçirildi.</p>
+<span>ESTETİK İDDİASI ARAŞTIRILIYOR</span>
+<p>Organizasyonun şoförlüğünü yaptığı belirlenen bir şüpheli ise Güngören'de yakalandı. Aynı gün Kartal'da düzenlenen operasyonda organizasyonun yönetici konumunda olduğu belirlenen iki şüpheli yakalandı.</p><p>&nbsp;</p><p>Operasyonların devamında H.B. ile birlikte hareket ettiği tespit edilen iki şüpheli daha gözaltına alındı.</p><p>&nbsp;</p><p>Soruşturma kapsamında, göçmenlere İngiliz pasaportlarındaki kişilere benzemeleri için estetik ameliyat yapıldığı iddiası da araştırılıyor.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/pasaport-2-207849.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-balattaki-yangin-faciasinda-buyuk-suphe-benzin-dokup-kactilar-mi-1754067</id>
+    <title type="text">Balat'taki yangın faciasında büyük şüphe: Benzin döküp kaçtılar mı?</title>
+    <summary type="text">İstanbul Balat'ta üç katlı binada çıkan yangında 10 yaşındaki Mehmet Yusuf Demir yaşamını yitirdi. Yangının çıkış sebebi araştırılırken, mahalle sakinleri kundaklama iddiasını gündeme getirdi.</summary>
+    <published>2026-12-05T13:56:08+03:00</published>
+    <updated>2026-12-05T13:56:08+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-balattaki-yangin-faciasinda-buyuk-suphe-benzin-dokup-kactilar-mi-1754067" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/balat-yangın-5-109517.jpg?width=930&format=webp" class="type:primaryImage" alt="Balat'taki yangın faciasında büyük şüphe: Benzin döküp kaçtılar mı?" />
+<p>İstanbul Balat'ta üç katlı binada çıkan yangında 10 yaşındaki Mehmet Yusuf Demir yaşamını yitirdi. Yangının çıkış sebebi araştırılırken, mahalle sakinleri kundaklama iddiasını gündeme getirdi.</p>
+<p>İstanbul'un Fatih ilçesine bağlı Balat'ta üç katlı binada çıkan yangında bir çocuk yaşamını yitirdi.</p><p>&nbsp;</p><p>Hacı İbrahim Sokak'taki yangın saat 03.00 sıralarında başladı. Kısa sürede büyüyen alevler tüm binayı sardı. İhbar üzerine olay yerine itfaiye, polis ve sağlık ekipleri sevk edildi.</p><p>&nbsp;</p><p>Binada oturan 14 kişiden 11'i kendi imkanlarıyla dışarı çıktı. Sokakların dar olması ve hatalı parklanmalar nedeniyle itfaiye ekipleri olay yerine ulaşmakta zorlandı.</p><p>&nbsp;</p><p>Binada mahsur kalan ve dumandan etkilenen Nuri A. ve Şadiye A. itfaiye ekiplerince kurtarılarak, ambulansla hastaneye kaldırıldı. Bu sırada çatıdaki alevler metrelerce yüksekliğe ulaştı.</p>
+<span>10 YAŞINDAKİ MEHMET YAŞAMINI YİTİRDİ</span>
+<p>Yangın, itfaiye ekiplerinin yaklaşık 2,5 saatlik çalışmaları sonucu kontrol altına alınarak söndürüldü. Yangında 10 yaşındaki Mehmet Yusuf Demir'in yaşamını yitirdi belirlendi.</p><p>&nbsp;</p><p>Olay yeri inceleme ekiplerinin çalışmasının ardından çocuğun cenazesi otopsi için Adli Tıp Kurumu morguna kaldırıldı. Öte yandan, Mehmet Yusuf Demir'in yangında dumandan etkilenen Nuri A. ve Şadiye A.'nın torunları olduğu öğrenildi.</p>
+<span>"KUNDAKLAMA" İDDİASI</span>
+<p>Yangının çıkış sebebiyle ilgili araştırmalar devam ederken bir mahalle sakini yangının kundaklama sonucu başladığını ileri sürdü.</p><p>&nbsp;</p><p>Mahalle sakini Ramazan Gök, "Arkada bir gecekondu var. Orada kalan karı koca kavga ediyorlar. Eve benzin döküp kaçıyorlar. Motora binip kaçmışlar, bunları yengem görmüş." ifadelerini kullandı.</p><p>&nbsp;</p><p>Mahalle sakinlerinden Galip Yılmaz ise gece 03.00 sıralarında "ev yanıyor" diye gelen telefonla uyandıklarını belirterek, "Arka tarafta oturan bir iki kişiden bahsediyor. Onların zaten elektriği, suyu ev sahibi tarafından kesilmiş. Defalarca belediyeye uyarı yapılmış, 'bunları buradan alın, madde kullanıyorlar' diyerek. En son yangın çıkış esnasında onların burada olduğu ve kaçtığı söyleniyor." dedi.</p><p>&nbsp;</p><p>Bir başka mahalle sakini ise, "Ben 02.00 gibi kalktım bir şey yoktu. 03.00'te herhalde benzin mi döktü yaktı. Alevlendi, onlar kaçtı. Yangın, en alt katta başlıyor. İtfaiye 4 saatte söndürdü." şeklinde konuştu.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/balat-yangın-5-109517.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kuresel-ekonominin-guclu-aktoru-olmak-icin-calisiyoruz-1754056</id>
+    <title type="text">Cumhurbaşkanı Erdoğan: Küresel ekonominin güçlü aktörü olmak için çalışıyoruz</title>
+    <summary type="text">Cumhurbaşkanı Recep Tayyip Erdoğan, Türkiye Yüzyılı vizyonu doğrultusunda üretimi, yatırımı, istihdamı ve ihracatı merkeze alan bir politika yürüttüklerini söyledi.</summary>
+    <published>2026-12-05T12:51:40+03:00</published>
+    <updated>2026-12-05T12:51:40+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kuresel-ekonominin-guclu-aktoru-olmak-icin-calisiyoruz-1754056" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/cumhurbaskanıerdogan-289364.jpg?width=930&format=webp" class="type:primaryImage" alt="Cumhurbaşkanı Erdoğan: Küresel ekonominin güçlü aktörü olmak için çalışıyoruz" />
+<p>Cumhurbaşkanı Recep Tayyip Erdoğan, Türkiye Yüzyılı vizyonu doğrultusunda üretimi, yatırımı, istihdamı ve ihracatı merkeze alan bir politika yürüttüklerini söyledi.</p>
+<p>Cumhurbaşkanı Recep Tayyip Erdoğan, "Türkiye Yüzyılı vizyonumuz doğrultusunda üretimi, yatırımı, istihdamı ve ihracatı merkeze alan politikalarımızla ülkemizi küresel ekonominin güçlü aktörlerinden biri haline getirmek için çalışıyoruz." dedi.</p><p>&nbsp;</p><p>Cumhurbaşkanı Erdoğan, Cumhurbaşkanlığı himayesinde, Küresel Belirsizlik Altında Sermaye: Yatırımın Yeni Denklemi temasıyla Erzurum'da düzenlenen 2. Palandöken Ekonomi Forumu'na bir video mesaj gönderdi.</p><p>&nbsp;</p><p>Erzurumlular ile iş dünyasının temsilcilerini selamlayarak sözlerine başlayan Erdoğan, dünyanın yaklaşık 60 ülkesinden seçkin isimlerin katılımıyla düzenlenen forumun hayırlara vesile olmasını diledi.</p><p>&nbsp;</p><p><strong>“ORTAK KALKINMA ANLAYIŞI HER ZAMANKİNDEN DAHA FAZLA ÖNEM TAŞIYOR”</strong></p><p>&nbsp;</p><p>Erdoğan, tarihi, kültürü ve stratejik konumuyla Anadolu'nun kadim şehirlerinden biri olan Erzurum'un böylesine önemli bir uluslararası buluşmaya ikinci defa ev sahipliği yapmasından büyük memnuniyet duyduğunu belirterek, şunları söyledi:</p><p>&nbsp;</p><p>"- Küresel ekonominin önemli dönüşümlerden geçtiği, belirsizliklerin arttığı bir dönemde dayanışmanın, uluslararası işbirliğinin ve ortak kalkınma anlayışının her zamankinden daha fazla önem taşıdığına inanıyoruz.</p><p>&nbsp;</p><p>- Türkiye Yüzyılı vizyonumuz doğrultusunda üretimi, yatırımı, istihdamı ve ihracatı merkeze alan politikalarımızla ülkemizi küresel ekonominin güçlü aktörlerinden biri haline getirmek için çalışıyoruz.</p><p>&nbsp;</p><p>- 'Küresel Belirsizlik Altında Sermaye: Yatırımın Yeni Denklemi' temasıyla tertiplenen forum süresince gerçekleştirilecek etkinliklerin bizlere bu çalışmalarımızda destek olacağına inanıyorum."</p><p>&nbsp;</p><p><strong>ERZURUMLULARA TEŞEKKÜR</strong></p><p>&nbsp;</p><p>Organizasyonun başarıyla icrasında emeği geçen tüm kurumları tebrik eden ve koordinasyon ekibini ayrıca kutlayan Cumhurbaşkanı Erdoğan, misafirleri en güzel şekilde ağırlayan Erzurumlu kardeşlerine teşekkür etti.</p><p>&nbsp;</p><p>Cumhurbaşkanı Erdoğan, forum kapsamında yapılacak görüşmelerin ve ortaya konulacak fikirlerin hayırlara vesile olmasını diledi.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/cumhurbaskanıerdogan-289364.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/aselsanin-gelistirdigi-yerli-muhimmatlar-hedefleri-tam-isabetle-vurdu-1754051</id>
+    <title type="text">ASELSAN'ın geliştirdiği yerli mühimmatlar hedefleri tam isabetle vurdu</title>
+    <summary type="text">Milli Savunma Bakanlığı, ASELSAN tarafından geliştirilen HGK-82 ve LGK-82 mühimmatlarının Konya Karapınar atış sahasındaki hedefleri tam isabetle vurduğunu duyurdu.</summary>
+    <published>2026-12-05T12:35:35+03:00</published>
+    <updated>2026-12-05T12:17:21+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/aselsanin-gelistirdigi-yerli-muhimmatlar-hedefleri-tam-isabetle-vurdu-1754051" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/HAVA-KUVVETLERI-HGK-82-VE-LGK-82-MUHIMM_1642812_488490-929046.jpg?width=930&format=webp" class="type:primaryImage" alt="ASELSAN'ın geliştirdiği yerli mühimmatlar hedefleri tam isabetle vurdu" />
+<p>Milli Savunma Bakanlığı, ASELSAN tarafından geliştirilen HGK-82 ve LGK-82 mühimmatlarının Konya Karapınar atış sahasındaki hedefleri tam isabetle vurduğunu duyurdu.</p>
+<p>Milli Savunma Bakanlığı (MSB), Hava Kuvvetleri Komutanlığı'na bağlı 161'inci ve 162'nci Jet Filo Komutanlıklarının ASELPOD hedefleme podu rehberliğinde ASELSAN tarafından geliştirilen HGK-82 ve LGK-82 mühimmatlarının, Konya Karapınar atış sahasındaki hedefleri tam isabetle vurduğunu duyurdu.</p><p>&nbsp;</p><p>Bakanlığın sanal medya hesabından yapılan paylaşımda, "Yerli ve milli teknolojilerimizle tam isabet. Hava Kuvvetleri Komutanlığımıza bağlı 161'inci ve 162'nci Jet Filo Komutanlıklarımızın ortak icra ettiği görevde; ASELPOD hedefleme podu rehberliğinde HGK-82 ve LGK-82 mühimmatlarımız, Konya Karapınar atış sahasındaki hedefleri tam isabetle vurdu. Gökyüzünde tam isabet, sahada tam caydırıcılık" denildi.</p><p>&nbsp;</p><p>Paylaşımda, hedefi vurduğu anlara ilişkin görüntüler de yer aldı.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/HAVA-KUVVETLERI-HGK-82-VE-LGK-82-MUHIMM_1642812_488490-929046.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/tamir-icin-biraktigi-araci-almaya-gitti-hayatinin-sokunu-yasadi-1754032</id>
+    <title type="text">Tamir için bıraktığı aracı almaya gitti, hayatının şokunu yaşadı</title>
+    <summary type="text">Tamir için servise bıraktığı otomobilini yıkamacıda arayan Özge T., aracının Terörle Mücadele ekiplerince yakalandığını öğrendi. Otomobil 30 gün süreyle trafikten men edildi. Hukuki süreç başlayacak.</summary>
+    <published>2026-12-05T11:27:51+03:00</published>
+    <updated>2026-12-05T11:27:51+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/tamir-icin-biraktigi-araci-almaya-gitti-hayatinin-sokunu-yasadi-1754032" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/Başlıksız-18Nisan202612.29.23-1-982754.jpeg?width=930&format=webp" class="type:primaryImage" alt="Tamir için bıraktığı aracı almaya gitti, hayatının şokunu yaşadı" />
+<p>Tamir için servise bıraktığı otomobilini yıkamacıda arayan Özge T., aracının Terörle Mücadele ekiplerince yakalandığını öğrendi. Otomobil 30 gün süreyle trafikten men edildi. Hukuki süreç başlayacak.</p>
+<p>Olay, Bursa'nın Nilüfer ilçesinde meydana geldi.&nbsp;</p><p>&nbsp;</p><p>Özge T. otomobilini bakım ve onarım işlemlerinin yapılması için bir oto servisine bıraktı. Aracının tamir işlemlerinin tamamlanmasını bekleyen kadın, daha sonra otomobilini teslim almak üzere servise gitti. Ancak burada kendisine verilen cevap, yaşanacakların başlangıcı oldu.</p><p>&nbsp;</p><p><strong>"ARACINIZ ŞU ANDA YIKANIYOR" DEDİLER</strong></p><p>&nbsp;</p><p>Otomobilini teslim almak isteyen Özge T.'ye servis yetkilileri tarafından aracının yıkamada olduğu söylendi. Bunun üzerine aracının bulunduğu yeri öğrenmek ve otomobilini teslim almak isteyen kadın, yıkamacının yolunu tuttu.&nbsp;</p><p>&nbsp;</p><figure class="image"><img style="aspect-ratio:1786/848;" src="https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-05111647-923237.png" width="1786" height="848" data-id="6b13c89e6e2074c79e932b07"><figcaption>Ancak yıkamacıya gittiğinde otomobilini göremedi. Aracını teslim almak için geldiği yerde otomobilinin bulunmaması üzerine neye uğradığını şaşıran kadın, aracının nerede olduğunu araştırmaya başladı.</figcaption></figure><p>&nbsp;</p><p><strong>PLAKASIZ OTOMOBİLİ EHLİYETSİZ SÜRÜCÜ KULLANIYORMUŞ</strong></p><p>&nbsp;</p><p>Olayın perde arkasında ise dikkat çeken bir detay ortaya çıktı. Özge T.'nin tamir edilmesi için servise bıraktığı otomobilin, bu sırada yabancı uyruklu F.E.H. tarafından kullanıldığı öğrenildi.</p><p>&nbsp;</p><p>&nbsp;Plakası bulunmayan otomobilin, ehliyetsiz şahsın kullanımındayken Terörle Mücadele Şube Müdürlüğü (TEM) ekiplerinin devriye sırasında dikkatini çektiği ve ekipler tarafından durdurulduğu belirtildi.</p><p>&nbsp;</p><p>Yapılan kontrollerde sürücünün ehliyetinin bulunmadığı, aracın ise plakasız olduğu tespit edildi. Bunun üzerine şahıs gözaltına alınarak otomobil hakkında gerekli işlemler başlatıldı. Trafik kuralları kapsamında araç 30 gün süreyle trafikten men edildi.</p><p>&nbsp;</p><p><strong>ARACINI ALMAYA GİTTİ, YAŞANANLARI ÖĞRENİNCE ŞAŞKINA DÖNDÜ</strong></p><p>&nbsp;</p><p>Aracını tamir için bıraktığı servisten teslim almayı beklerken otomobilinin yıkamacıda olmadığını öğrenen Özge T., aracının TEM ekiplerince durdurulduğunu ve trafikten men edildiğini öğrendi. Özge T., durumu şöyle anlattı:</p><p>&nbsp;</p><p>"Kaza yaptığım için aracımı yetkili servise verdim. Aracımı teslim almaya gittiğimde yıkamaya verildiğini söylediler. Sonrasında yıkamacıya gittim. Yıkamanın otoparkına geldiğimizde oradaki yetkililer, 'Şimdi buradaydı, nereye gitti araba' dedi. Biz orada bir şok yaşadık. Sonrasında trafik ekiplerini aradım ve aracımın Yediemin otoparkına çekildiğini öğrendim.&nbsp;</p><p>&nbsp;</p><p>Nedenini sorduğumda bana, 'Sahte plakadan dolayı' dendi. Yabancı uyruklu ehliyetsiz çalışan kullandığı için devriye sırasında Terörle Mücadele ekipleri denk gelmesiyle aracım trafikten men edilmiş. Ben avukatlık bürosunda çalışan bir insanım. Terörle ne işim olur. Çok mağdur durumdayım. Adli sürecin hızlı bir şekilde ilerlemesini ve aracıma kavuşmayı istiyorum."</p><p>&nbsp;</p><p>Mağdur Özge T.'nin avukatı Semih Ak, "Müvekkilimin yaşamış olduğu mağduriyete ilişkin idari yargı sürecini başlattık. Yürütmeyi durdurmaya yönelik davamızı açtık. Firma yetkilileri ile yaptığımız görüşmelerde gerekli yardımı maalesef göremedik. Ayrıca, müvekkilimin yapmış olduğu yoruma da müvekkilime karşı cinsiyet ayrımı gözetmek suretiyle çirkin yakıştırmalar ve sataşmalar da oldu. Bunlarla ilgili de şikayet ve tazminat sürecini başlatacağız. Müvekkilimin sicilinde hiçbir şekilde bir şey yokken, alakası olmayan bir durumla ilgili cezayla yüz yüze kalmış ve sicili lekelenmiştir. Diğer şahıslarla ilgili de hukuki süreci başlatacağız. Konunun sonuna kadar takipçisi olacağız."&nbsp;</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/Başlıksız-18Nisan202612.29.23-1-982754.jpeg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-istanbulda-okullar-tatil-olacak-mi-vali-gulden-kar-tatili-aciklamasi-1754033</id>
+    <title type="text">Pazartesi İstanbul'da okullar tatil olacak mı? Vali Gül'den kar tatili açıklaması</title>
+    <summary type="text">İstanbul Valisi Davut Gül, kentte pazar gecesi başlaması ve pazartesi sabahı etkisini artırması beklenen kar yağışıyla birlikte okulların tatil olup olmayacağına ilişkin açıklama yaptı. </summary>
+    <published>2026-12-05T11:12:40+03:00</published>
+    <updated>2026-12-05T11:12:39+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-istanbulda-okullar-tatil-olacak-mi-vali-gulden-kar-tatili-aciklamasi-1754033" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/4431402-413756.jpg?width=930&format=webp" class="type:primaryImage" alt="İstanbul'da okullar tatil olacak mı? Vali Gül'den kar tatili açıklaması" />
+<p>İstanbul Valisi Davut Gül, kentte pazar gecesi başlaması ve pazartesi sabahı etkisini artırması beklenen kar yağışıyla birlikte okulların tatil olup olmayacağına ilişkin açıklama yaptı. </p>
+<p>Günlerdir etkili olan yağışlı havaya ek olarak yarından itibaren daha soğuk bir sistem geliyor.</p><p>&nbsp;</p><p>Meteoroloji Genel Müdürlüğü (MGM) ve İstanbul Büyükşehir Belediyesi (İBB) Afet Koordinasyon Merkezi'nin (AKOM) uyarılarının ardından megakentte kar yağışı tarihi kesinleşti. AKOM'dan yapılan son açıklamaya göre, megakentte hava sıcaklığı pazar akşam saatlerinde 0 dereceye kadar gerileyecek ve kar yağışı etkisini göstermeye başlayacak.</p><p>&nbsp;</p><p>Art arda gelen uyarıların ardından öğrenciler ve velilerde pazartesi günü okulların tatil olup olmayacağını merak etmeye başladı.</p>
+<span>İSTANBUL VALİSİ AÇIKLADI</span>
+<p>İstanbul Valisi, katıldığı bir televizyon programında kentte beklenen kar yağışına ilişkin açıklama yaptı.</p><p>&nbsp;</p><p>Kar yağışı ihtimaline göre okullarda tatil kararını değerlendirebileceklerini ifade eden Vali Gül, hava durumunu takip ettiklerini söyledi.</p><p>&nbsp;</p><p>"Kar yağma ihtimali olduğunda tatili düşüneceğiz." diye konuşan Vali Gül, "İstanbul'da yağan 5-10 santimetre kar, Anadolu'nun herhangi bir yerinde yağsa hiçbir şey ifade etmez ama İstanbul'da 5 santimetre kar bile trafiğin aksamasına sebep olabiliyor." dedi.</p><p>&nbsp;</p><p>Öğrencilerin bu anlamda herhangi bir sıkıntı çekmesini istemediklerini de sözlerine ekleyn Gül, "Eğer kar yağarsa ve bunun da trafiği etkileyeceğine kanaat getirirsek tatil gündemimize gelebilir ama şu an öyle bir şey yok." açıklamasında bulundu.</p>
+<span>PAZARTESİ SABAHI 06.00'DAN İTİBAREN ETKİSİ ARTACAK</span>
+<p>Pazar günü boyunca yer yer kuvvetli şekilde etkili olması beklenen yağmur geçişlerinin akşam saatlerinden (16.00) itibaren şehrin yüksek kesimlerinde karla karışık yağmur ve kar, pazartesi gününün ilk saatlerinden (03.00) itibaren ise kent genelinde kar şeklinde görüleceği öngörülüyor.</p><p>&nbsp;</p><p>Sarı kodlu uyarıya göre kar yağışının pazartesi ve salı günleri özellikle trafiğin en yoğun olduğu sabah saatlerinde (06.00-11.00) şehir merkezi dahil olmak üzere etkili olabileceği ve yağış anında yollarda beyaz örtü oluşabileceği öngörülüyor.</p><p>&nbsp;</p><p>Kar yağışıyla birlikte saatte 40 ila 60 kilometre hızla rüzgar esmesi bekleniyor.</p><p>&nbsp;</p><p>AKOM, özellikle salı günü akşam saatlerine (17.00) kadar bölgede etkili olması beklenen soğuk hava ve kar yağışı nedeniyle kara, hava ve deniz ulaşımında aksamalar, don, yollarda buzlanma gibi risklerin oluşacağını bildirerek, vatandaşların tedbirli olması uyarısında bulundu.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/4431402-413756.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-tek-dali-bile-hayattan-koparabilir-aile-olumden-donunce-uyarilar-artti-dikkat-edilmesi-gerekenler-1754020</id>
+    <title type="text">Tek dalı bile hayattan koparabilir. Aile ölümden dönünce uyarılar arttı, dikkat edilmesi gerekenler</title>
+    <summary type="text">Baldıran otu nedeniyle bir aile ölümden döndü. Uzmanlar, maydanoz ile çok benzeyen bu bitkiye karşı uyarıyor. </summary>
+    <published>2026-12-05T10:24:11+03:00</published>
+    <updated>2026-12-05T10:19:26+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-tek-dali-bile-hayattan-koparabilir-aile-olumden-donunce-uyarilar-artti-dikkat-edilmesi-gerekenler-1754020" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/AYŞENUR-774968.jpg?width=930&format=webp" class="type:primaryImage" alt="Tek dalı bile hayattan koparabilir. Aile ölümden dönünce uyarılar arttı, dikkat edilmesi gerekenler" />
+<p>Baldıran otu nedeniyle bir aile ölümden döndü. Uzmanlar, maydanoz ile çok benzeyen bu bitkiye karşı uyarıyor. </p>
+<p>Marketten ya da pazardan alınan bir demet yeşillik zehir saçabiliyor.</p><p>&nbsp;</p><p>Son olarak Kardiyoloji hemşiresi Ayşenur Koral, sosyal medya hesabından marketten aldığı maydanozu yedikten baldıran otu nedeniyle ölümden döndüğü <a href="https://www.ntv.com.tr/turkiye/galeri-marketten-aldigi-maydanoz-hayatini-karartti-once-konusamadi-sonra-yogun-bakima-kaldirildi-1753736">anlatmıştı.</a></p><p>&nbsp;</p><p>Kamuoyunda farkındalık yaratmaya çalışan uzmanlar ise yeşilliklere karşı uyarılarını sürdürüyor.</p>
+<span>YIKAMAK ÇÖZÜM DEĞİL</span>
+<p>Star Haber'e konuşan Gıda Mühendisi Nurten Sırma; yıkamanın, sirkeli suda bekletmenin ya da pişirmenin ölümcül otlardan biri olan baldıran otunun zehrini arındırmadığını dile getirdi.</p><p>&nbsp;</p><p>Zehirlenmemek için yeşilliği tek tek ayıklamak gerektiğinin altını çizen Sırma, maydanozun yapraklarının dişlerinin baldıran otuna göre daha belirgin olduğunu dile getirdi. "Baldıran otunun yaprakları adeta çam ağacının yaprakları gibi ince uzun." diyerek baldıran otunun şeklini anlattı.</p><p>&nbsp;</p><p>Dışarıdan alınan yeşilliğin mutlaka kontrol edilmesi gerektiğini söyleyen Sırma, "Bitkilerde görüntü bütünlüğü arayın." dedi.</p>
+<span>İŞTE FARKLAR</span>
+<p>Tarım ve Orman Bakanlığı da iki bitkinin ayırt edici özelliklere dikkat çekerek vatandaşları uyardı.</p><p>&nbsp;</p><p>Bakanlığın sosyal medyadan paylaşımında bitkilerin gövde, yaprak ve koku özelliklerinin birbirinden ayrıldığı belirtildi.</p><p>&nbsp;</p><p>Maydanozla zehirli olan baldıran otu arasındaki farklar şöyle sıralandı:</p><p>&nbsp;</p><p>Gövde: Maydanozun gövdesi tamamen düz yeşil ve lekesizdir. Baldıran otunun gövdesindeyse mor veya kırmızımsı lekeler yer alır ve bu durum en belirgin fark olarak öne çıkar.</p><p>&nbsp;</p><p>Yaprak: Maydanoz klasik, genişçe parçalı yaprak formundadır. Baldıran otunun yapraklarıysa ince, dantel görünümlü ve parçalı bir yapıdadır.</p><p>&nbsp;</p><p>Koku: Maydanoz ezildiğinde kendine has ferah ve taze bir koku verirken; baldıran otu ezildiğinde keskin, kötü ve rahatsız edici bir koku yayar.</p>
+<span>NE OLMUŞTU?</span>
+<p>Koral ailesi marketten aldığı maydanozla patates salatası yaptıktan sonra fenalaşıp hastaneye kaldırılmıştı.</p><p>&nbsp;</p><p>"Bir demet maydanoz hayatımıza mal oluyordu" diyerek paylaşımında süreci anlatan Koral, maydanoz demetinin içine baldıran otunun karıştığını söylemişti.</p><p>&nbsp;</p><p>"Bu otun görüntüsü maydanoza oldukça benziyor ve çok zehirli, ölümcül bir otmuş. İçindeki toksinler sinir sistemini etkileyerek felce, kas güçsüzlüğüne, kalp durmasına neden olabiliyormuş." diye konuşan Koral, doktorların bütün etkileri ailesinde ve kendisinde beklediğini ve bir panzehirinin de olmadığını sözlerine eklemişti.</p><p>&nbsp;</p><p>Hastane sürecini hatırlamadığını belirten Koral, "Herkes birbirini görüyor ama asla konuşamıyordu. Daha sonra ayrı ayrı hastanelerde yoğun bakıma kaldırıldık." yaşadığı korku dolu anları anlatmıştı.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/AYŞENUR-774968.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-istanbulda-kar-yagisi-alarmi-akom-uyardi-kar-en-yogun-saatte-sehir-merkezine-inecek-1754025</id>
+    <title type="text">İstanbul'da kar yağışı alarmı. AKOM uyardı, kar en yoğun saatte şehir merkezine inecek</title>
+    <summary type="text">İstanbul'da kar yağışı pazar gecesi başlayacak. Pazartesi sabahı şehir merkezinde beyaz örtü oluşma ihtimali var.</summary>
+    <published>2026-12-05T10:11:07+03:00</published>
+    <updated>2026-12-05T10:11:07+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-istanbulda-kar-yagisi-alarmi-akom-uyardi-kar-en-yogun-saatte-sehir-merkezine-inecek-1754025" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/istanbul-kar-uyarısı-476933.jpg?width=930&format=webp" class="type:primaryImage" alt="İstanbul'da kar yağışı alarmı. AKOM uyardı, kar en yoğun saatte şehir merkezine inecek" />
+<p>İstanbul'da kar yağışı pazar gecesi başlayacak. Pazartesi sabahı şehir merkezinde beyaz örtü oluşma ihtimali var.</p>
+<p>İstanbul'da beklenen kar yağışı pazar gecesi başlayacak.</p><p>&nbsp;</p><p>İstanbul Büyükşehir Belediyesi (İBB) Afet Koordinasyon Merkezi (AKOM) cumartesi günü 5-8 derece aralığında seyredecek hava sıcaklığının pazar günü itibarıyla düşmeye başlayacağını bildirdi.</p><p>&nbsp;</p><p>AKOM'dan yapılan açıklamada, İstanbul'daki hava sıcaklığının pazar akşam saatlerinde 0 dereceye kadar gerileyeceği belirtildi.</p><p>&nbsp;</p><p>Açıklamada megakente ilişkin son kar tahminine yer verildi. İşte İstanbul'da beklenen hava durumuna ilişkin son tahminler...</p>
+<span>BUGÜN HAVA NASIL OLACAK?</span>
+<p>Meteoroloji Genel Müdürlüğü tarafından yapılan son değerlendirmelere göre; bugün Marmara'nın doğusu, Karadeniz, Doğu Anadolu'nu kuzey ve doğusu, Güneydoğu Anadolu, Kırklareli, Balıkesir, Hatay, Çankırı çevreleri ile Muğla'nın güney kıyı, Antalya'nın batı kıyı, Eskişehir ve Ankara'nın kuzey kesimleri ile Mersin'in batı kıyılarının yağışlı geçeceği tahmin ediliyor.</p><p>&nbsp;</p><p>Marmara'nın doğusunun yüksek kesimleri, Kırklareli çevreleri, Karadeniz'in iç kesimleri ile Doğu Anadolu'nun kuzey ve doğusunda karla karışık yağmur ve kar, diğer yerlerde yağmur ve sağanak, yer yer gök gürültülü sağanak şeklinde olması beklenen yağışların, Zonguldak, Bartın, Sinop, Trabzon ve Rize çevreleri ile Kastamonu ve Artvin kıyılarında yer yer kuvvetli olacağı tahmin ediliyor.</p><p>&nbsp;</p><p>İç kesimlerde pus ve yer yer sis, iç ve doğu kesimlerde buzlanma ver don olayı bekleniyor.</p><p>&nbsp;</p><p>Rüzgarın genellikle kuzey yönlerden hafif, ara sıra orta kuvvette, Marmara ile Kuzey Ege'de kuvvetli (40-60 km/saat) olarak esmesi bekleniyor.</p>
+<span>İSTANBUL BUGÜN 5 YARIN 0 DERECE OLACAK</span>
+<p>İstanbul için günlerdir uyarıları yapılan kar yağışı hafta sonu kente giriş yapacak.</p><p>&nbsp;</p><p>Şehirde halihazırda aralıklarla devam eden yağışlarla birlikte 5 ila 8 derece arasında kış değerlerinde seyreden sıcaklıkların, pazar gecesi itibarıyla daha da düşerek 0 ila 4 derece civarına gerileyeceği öngörülüyor.</p><p>&nbsp;</p><p>Beraberinde görülecek yağışların ise karla karışık yağmur ve yer yer kuvvetli rüzgarla birlikte kar şeklinde etkili olabileceği tahmin ediliyor.</p>
+<span>PAZARTESİ SABAHI 06.00'DAN İTİBAREN ETKİSİ ARTACAK</span>
+<p>Pazar günü boyunca yer yer kuvvetli şekilde etkili olması beklenen yağmur geçişlerinin akşam saatlerinden (16.00) itibaren şehrin yüksek kesimlerinde karla karışık yağmur ve kar, pazartesi gününün ilk saatlerinden (03.00) itibaren ise kent genelinde kar şeklinde görüleceği öngörülüyor.</p><p>&nbsp;</p><p>Sarı kodlu uyarıya göre kar yağışının pazartesi ve salı günleri özellikle trafiğin en yoğun olduğu sabah saatlerinde (06.00-11.00) şehir merkezi dahil olmak üzere etkili olabileceği ve yağış anında yollarda beyaz örtü oluşabileceği öngörülüyor.</p><p>&nbsp;</p><p>Kar yağışıyla birlikte saatte 40 ila 60 kilometre hızla rüzgar esmesi bekleniyor.</p>
+<span>SALI GÜNÜ İÇİN DE UYARI YAPILDI</span>
+<p>AKOM'un uyarısı salı gününü de kapsıyor.</p><p>&nbsp;</p><p>AKOM, özellikle salı günü akşam saatlerine (17.00) kadar bölgede etkili olması beklenen soğuk hava ve kar yağışı nedeniyle kara, hava ve deniz ulaşımında aksamalar, don, yollarda buzlanma gibi risklerin oluşacağını bildirerek, vatandaşların tedbirli olması uyarısında bulundu.</p>
+<span>45 İLDE KAR YAĞACAK</span>
+<p>NTV Meteoroloji Editörü Dilek Çalışkan da İstanbul başta olmak üzere yurt genelinde beklenen kar yağışına dikkat çekti.</p><p>&nbsp;</p><p>Pazar günü İstanbul'a kar ve daha kuvvetli soğuk havanın geldiğine işaret eden Çalışkan, "Ülkenin çok büyük bir alanında kar yağışı etkili olacak." dedi.</p><p>&nbsp;</p><p>Cumartesiye kıyasla pazar günü, kar yağışının görüleceği il sayısının artacağını ifade eden Çalışkan, "Öncelikli olarak Kırklareli, Edirne ve Tekirdağ'da rüzgarın etkisiyle kar yağışı başlar. Balıkesir'in iç kesimleri, Çanakkale'nin yüksekleri ve İstanbul'da da özellikle denizden uzak yerlerden biri olan Çatalca ve Başakşehir'de yağmurun kara döndüğünü görmeye başlarız." uyarısı yaptı.</p><p>&nbsp;</p><p>Özellikle pazar gecesi havanın birden soğuyacağını belirten Çalışkan, "Pazar gecesi ve pazartesi sabahı Boğaz hattında ve Anadolu Yakası'nda kar yağışı var. İstanbul'un iç kesimlerinden bazı noktalarında yoğun kar yağışı göreceğiz. Pazartesi sabahı özellikle Sancaktepe ve Ümraniye'de daha iri taneli kar görme ihtimalimiz yüksek." dedi.</p><p>&nbsp;</p><p>Yurt genelinde 45 ilde kar yağışının etkili olacağının altını çizen Dilek Çalışkan, "Bursa, Bolu, Kastamonu, Sivas, Erzincan ve Ordu'da da yoğun kar yağışı görülecek. Adana ve Hatay tarafında da kuvvetli yağış etkili olacak. Pazartesi günü de kar yağışı Karadeniz hattında ve Doğu Anadolu bölgesinde etkili olacak." değerlendirmesini yaptı.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/istanbul-kar-uyarısı-476933.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-saatlerce-surecek-istanbulun-14-ilcesinde-elektrik-kesintisi-1754004</id>
+    <title type="text">Saatlerce sürecek. İstanbul'un 14 ilçesinde elektrik kesintisi</title>
+    <summary type="text">Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ) tarafından yayımlanan 5 Aralık tarihli kesinti programına göre İstanbul'un 14 ilçesinde elektrik kesintisi yaşanacak. Bu gece saatlerinden itibaren başlayacak planlı bakım ve onarım çalışmaları nedeniyle kentin tam 14 ilçesinde saatlerce elektrik kesintisi uygulanacak. Peki, hangi ilçelerde elektrik kesintisi olacak? İşte 5 Aralık tarihli BEDAŞ kesinti listesi.</summary>
+    <published>2026-12-05T09:25:52+03:00</published>
+    <updated>2026-12-05T09:25:52+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-saatlerce-surecek-istanbulun-14-ilcesinde-elektrik-kesintisi-1754004" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/iStock-1380269691-651760.jpg?width=930&format=webp" class="type:primaryImage" alt="Saatlerce sürecek. İstanbul'un 14 ilçesinde elektrik kesintisi" />
+<p>Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ) tarafından yayımlanan 5 Aralık tarihli kesinti programına göre İstanbul'un 14 ilçesinde elektrik kesintisi yaşanıyor.</p>
+<p>İstanbul'un bugün 15 ilçesinde planlı elektrik kesintisi yaşanıyor.</p><p>&nbsp;</p><p>Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ) tarafından yayımlanan planlı elektrik kesintisi programına göre Avrupa Yakası'ndaki 14 ilçe ve onlarca mahalleye belirli süre elektrik verilmeyecek.</p><p>&nbsp;</p><p>İşte 5 Aralık BEDAŞ ilçe ilçe<a href="https://www.bedas.com.tr/elektrik-kesintisi-sorgulama"> elektrik kesintisi listesi:</a></p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/iStock-1380269691-651760.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-balatta-yangin-faciasi-bir-cocuk-oldu-1754002</id>
+    <title type="text">Balat'ta yangın faciası: Bir çocuk öldü</title>
+    <summary type="text">İstanbul Balat'ta üç katlı binada çıkan yangında bir çocuk öldü, dumandan etkilenen iki kişi hastaneye kaldırıldı.</summary>
+    <published>2026-12-05T08:37:20+03:00</published>
+    <updated>2026-12-05T08:37:20+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-balatta-yangin-faciasi-bir-cocuk-oldu-1754002" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/balat-yangın-372292.jpg?width=930&format=webp" class="type:primaryImage" alt="Balat'ta yangın faciası: Bir çocuk öldü" />
+<p>İstanbul Balat'ta üç katlı binada çıkan yangında bir çocuk öldü, dumandan etkilenen iki kişi hastaneye kaldırıldı.</p>
+<p>İstanbul'un Fatih ilçesinde çıkan yangında bir çocuk yaşamını yitirdi.</p><p>&nbsp;</p><p>Balat Mahallesi'ndeki Hacı İbrahim Sokak'taki üç katlı binanın ikinci katında saat 03.00 sıralarında yangın çıktı.</p><p>&nbsp;</p><p>Kısa sürede büyüyen alevler tüm binayı sardı. İhbar üzerine olay yerine itfaiye, polis ve sağlık ekipleri sevk edildi. Binada oturan 14 kişiden 11'i kendi imkanlarıyla dışarı çıktı.</p>
+<span>İTFAİYE EKİPLERİ BİNAYA ULAŞAMADI</span>
+<p>Sokakların dar olması ve hatalı parklanmalar nedeniyle itfaiye ekipleri olay yerine ulaşmakta zorlandı. Bunun üzerine polis ekipleri, itfaiyenin geçişini engelleyen araçları yoldan kaldırttı.</p><p>&nbsp;</p><p>Polis çevrede güvenlik önlemi alırken, itfaiye ekipleri ayrı noktalardan alevlere müdahale etti. Binada mahsur kalan ve dumandan etkilenen Nuri A. ve Şadiye A. isimli iki kişi itfaiye ekiplerince kurtarılarak, ambulansla hastaneye kaldırıldı.</p><p>&nbsp;</p><p>Bu sırada çatıdaki alevler metrelerce yüksekliğe ulaştı. Çalışmalar sırasında binanın çatısı tamamen çökerken, içeride bir çocuğun mahsur kaldığı öğrenildi.</p>
+<span>BİR ÇOCUĞUN CANSIZ BEDENİ BULUNDU</span>
+<p>Yangın, itfaiye ekiplerinin yaklaşık 2,5 saatlik çalışmaları sonucu kontrol altına alınarak söndürüldü.</p><p>&nbsp;</p><p>Yangında 10 yaşındaki Mehmet Yusuf Demir'in hayatını kaybettiği belirlendi.</p><p>&nbsp;</p><p>Olay yeri inceleme ekiplerinin çalışmasının ardından çocuğun cenazesi otopsi için Adli Tıp Kurumu morguna kaldırıldı.</p><p>&nbsp;</p><p>Öte yandan, Mehmet Yusuf Demir'in yangında dumandan etkilenen iki kişinin torunu olduğu öğrenildi.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/balat-yangın-372292.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/saglik-calisanlarini-darp-eden-belediye-baskani-gozaltinda-1753990</id>
+    <title type="text">Sağlık çalışanlarını darp eden belediye başkanı gözaltında</title>
+    <summary type="text">Hastanede sıra alma tartışmasında sağlık çalışanını darp eden Kırıkkale Karakeçili Belediye Başkanı Hüseyin Özçelik, kardeşi H.A.Ö. ve yeğeni A.Ö. gözaltına alındı.</summary>
+    <published>2026-12-05T05:06:24+03:00</published>
+    <updated>2026-12-05T05:06:24+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/saglik-calisanlarini-darp-eden-belediye-baskani-gozaltinda-1753990" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/AW847126_03-826598.jpg?width=930&format=webp" class="type:primaryImage" alt="Sağlık çalışanlarını darp eden belediye başkanı gözaltında" />
+<p>Hastanede sıra alma tartışmasında sağlık çalışanını darp eden Kırıkkale Karakeçili Belediye Başkanı Hüseyin Özçelik, kardeşi H.A.Ö. ve yeğeni A.Ö. gözaltına alındı.</p>
+<p>Belediye başkanı, kardeşi ve yeğeniyle sağlık çalışanlarını dövdü.</p><p>&nbsp;</p><p>Olay, akşam saatlerinde Kırıkkale Karakeçili Devlet Hastanesi'nde meydana geldi. Sıra alma nedeniyle çıktığı belirtilen tartışmada Karakeçili Belediye Başkanı Hüseyin Özçelik, kardeşi H.A.Ö. ve yeğeni A.Ö., sağlık çalışanları S.K. ve M.S.'yi darp etti.</p><p>&nbsp;</p><p>M.S.'nin burnunun kırıldığı, S.K.'nin ise boynundan yaralandığı öğrenilirken sağlık çalışanları darp raporu aldı. Belediye Başkanı Özçelik, kardeşi ve yeğeni polis ekiplerince gözaltına alındı. Olayla ilgili soruşturma devam ediyor.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/AW847126_03-826598.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/bir-adam-esini-ve-iki-oglunu-benzin-dokerek-atese-verdi-gozaltina-alindi-1753987</id>
+    <title type="text">Bir adam eşini ve iki oğlunu benzin dökerek ateşe verdi. Gözaltına alındı</title>
+    <summary type="text">Kahramanmaraş’ta bir kişi, eşini ve iki oğlunu üzerine benzin dökerek ateşe verdi. Anne ve iki oğlu hastaneye kaldırılırken, baba gözaltına alındı.</summary>
+    <published>2026-12-05T00:45:21+03:00</published>
+    <updated>2026-12-05T00:45:21+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/bir-adam-esini-ve-iki-oglunu-benzin-dokerek-atese-verdi-gozaltina-alindi-1753987" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/AW847116_02-222750.jpg?width=930&format=webp" class="type:primaryImage" alt="Bir adam eşini ve iki oğlunu benzin dökerek ateşe verdi. Gözaltına alındı" />
+<p>Kahramanmaraş’ta bir kişi, eşini ve iki oğlunu üzerine benzin dökerek ateşe verdi. Anne ve iki oğlu hastaneye kaldırılırken, baba gözaltına alındı.</p>
+<p>Edinilen bilgiye göre olay, Dulkadiroğlu ilçesi Karaziyaret Mahallesi’nde meydana geldi. İddiaya göre, 57 yaşındaki D.D., henüz bilinmeyen bir nedenle eşi ve çocuklarıyla tartıştı.&nbsp;<br><br>D.D., eşi ile 29 ve 18 yaşlarındaki iki oğlunun üzerine benzin döküp ateşe verdi.&nbsp;<br><br>Vücutlarında yanıklar oluşan anne ve iki oğlu, olay yerine sevk edilen sağlık ekiplerince hastaneye kaldırıldı.&nbsp;<br><br>Olayla ilgili D.D. gözaltına alındı.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/AW847116_02-222750.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/tiktoktan-119-kisiyi-10-milyon-tl-dolandirdilar-8-kisi-tutuklandi-1753985</id>
+    <title type="text">TikTok’tan 119 kişiyi 10 milyon TL dolandırdılar. 8 kişi tutuklandı</title>
+    <summary type="text">Mersin'de siber polisin yaptığı çalışmada TikTok’tan 42 ilde 119 kişiyi yarısı peşin yarısı taksitle motosiklet satışı vaadiyle 10 milyon 457 bin TL dolandıran şebeke çökertildi, 8 şüpheli tutuklandı.</summary>
+    <published>2026-12-05T00:36:41+03:00</published>
+    <updated>2026-12-05T00:36:41+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/tiktoktan-119-kisiyi-10-milyon-tl-dolandirdilar-8-kisi-tutuklandi-1753985" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/AW847078_03-578250.jpg?width=930&format=webp" class="type:primaryImage" alt="TikTok’tan 119 kişiyi 10 milyon TL dolandırdılar. 8 kişi tutuklandı" />
+<p>Mersin'de siber polisin yaptığı çalışmada TikTok’tan 42 ilde 119 kişiyi yarısı peşin yarısı taksitle motosiklet satışı vaadiyle 10 milyon 457 bin TL dolandıran şebeke çökertildi, 8 şüpheli tutuklandı.</p>
+<p>Mersin Cumhuriyet Başsavcılığı koordinesinde İl Emniyet Müdürlüğü Siber Suçlarla Mücadele Şubesince merkez Yenişehir ve Mezitli ilçelerinde sosyal medya platformu TikTok'ta dolandırıcılık yapanlara yönelik çalışma başlatıldı.</p><p>&nbsp;</p><p>Çalışma kapsamında, bazı şüphelilerin TikTok'ta farklı isimlerle motosiklet bayisi sayfası açtıkları ve motosiklet satışı vaadiyle dolandırıcılık yaptıkları tespit edildi.</p><p>&nbsp;</p><p>Şüphelilerin ayrıca farklı numaralardan bu müşterileri arayarak sigorta, kasko ve nakliye ücretleri konusunda da dolandırıcılık faaliyetlerini sürdürdükleri belirlendi.</p>
+<p>Motosiklet dışında şüphelilerin güneş paneli satışı adı altında da dolandırıcılık yaptıkları ortaya çıkarıldı. Bunun üzerine Mersin'in merkez Yenişehir ve Mezitli ilçelerinde belirlenen 8 şüphelinin yakalanmasına yönelik eş zamanlı operasyon yapıldı.&nbsp;<br><br>Operasyonda 8 şüpheli de yakalanarak gözaltına alındı. Şüphelilerin araç ve adreslerinde yapılan aramada 19 adet cep telefonu, 18 Sım kart, 2 havalı tabanca, 1 hard disk, 1 laptopa el konuldu. Araçlardan birinin sürücü koltuğunun altından ise deste ile para çıktı.<br>&nbsp;</p><p>Emniyette ifade işlemleri tamamlanan 8 şüpheli adliyeye sevk edildi. Nöbetçi mahkemeye çıkartılan 8 şüpheli de 'Nitelikli Dolandırıcılık' suçundan tutuklanarak cezaevine gönderildi.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/AW847078_03-578250.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/manisada-bodrumunda-yangin-3-kisi-hayatini-kaybetti-1753984</id>
+    <title type="text">Manisa'da apartman bodrumunda yangın: 3 kişi hayatını kaybetti</title>
+    <summary type="text">Manisa'nın Akhisar ilçesinde 4 katlı bir apartmanın bodrum katında çıkan yangında 3 kişi yaşamını yitirdi.</summary>
+    <published>2026-12-05T00:54:18+03:00</published>
+    <updated>2026-12-05T00:54:18+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/manisada-bodrumunda-yangin-3-kisi-hayatini-kaybetti-1753984" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/AKHISAR’DA-BINANIN-BODRUM-KATINDA-YANGIN_1642391_488375-176454.jpg?width=930&format=webp" class="type:primaryImage" alt="Manisa'da apartman bodrumunda yangın: 3 kişi hayatını kaybetti" />
+<p>Manisa'nın Akhisar ilçesinde 4 katlı bir apartmanın bodrum katında çıkan yangında 3 kişi yaşamını yitirdi.</p>
+<p>Olay, saat 20.30 sıralarında Ragıp Bey Mahallesi'nde meydana geldi. Çok katlı bir apartmanın bodrum katında henüz belirlenemeyen nedenle yangın çıktı.&nbsp;<br><br>Yükselen dumanları ve alevleri gören mahalle sakinlerinin ihbarı üzerine bölgeye çok sayıda itfaiye, polis ve sağlık ekibi sevk edildi.</p><p>&nbsp;</p><p><strong>3 KİŞİNİN CESEDİ BULUNDU</strong></p><p>&nbsp;</p><p>Olay yerine ulaşan Manisa Büyükşehir Belediyesi itfaiye ekipleri, alevlere hızla müdahale ederek yangını kontrol altına aldı ve söndürdü. Söndürme çalışmalarının ardından bodrum kata giren ekipler, içeride İbrahim Kuru, Zeki Erkmen ve Ferdi Budak’ın cansız bedeniyle karşılaştı.</p><p>&nbsp;</p><p>Cenazeler, savcı ve olay yeri inceleme ekiplerinin yaptığı ilk incelemelerin ardından, kesin ölüm nedenlerinin belirlenmesi amacıyla İzmir Adli Tıp Kurumu morguna kaldırıldı.</p><p>&nbsp;</p><p>Polis ekipleri, olay yerinin çevresine şerit çekerek güvenlik önlemleri alırken, yangının çıkış nedeninin belirlenmesi için başlatılan geniş çaplı soruşturma ve olay yerindeki incelemeler sürüyor.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/AKHISAR’DA-BINANIN-BODRUM-KATINDA-YANGIN_1642391_488375-176454.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-05-aralik-2026-1753983</id>
+    <title type="text">Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 05 Aralık 2026</title>
+    <summary type="text">Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 05 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar? Yakınımdaki depremler nelerdir? Anlık deprem mi oldu? Son dakika canlı deprem Türkiye haritası..Kandilli rasathanesi ve deprem araştırma enstitüsü ve AFAD deprem haberleri..İstanbul'da deprem mi oldu? Ankara'da deprem mi oldu? İzmir'de deprem mi oldu? Hangi illerde deprem oldu ve hissedildi? Bugün deprem mi oldu? Deprem ne zaman ve kaç şiddetinde oldu? En son hangi bölgede deprem oldu? Deprem haberleriyle ilgili en çok merak edilenlerin cevabı haberde..</summary>
+    <published>2026-12-05T20:00:00+03:00</published>
+    <updated>2026-12-05T20:00:00+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-05-aralik-2026-1753983" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg?width=930&format=webp" class="type:primaryImage" alt="Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 05 Aralık 2026" />
+<p>Son depremler... Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 05 Aralık 2026 deprem son dakika haberleri haberin detayında... Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar? Yakınımdaki depremler nelerdir? Anlık deprem mi oldu? Son dakika canlı deprem Türkiye haritası.. Kandilli Rasathanesi ve Deprem Araştırma Enstitüsü ve AFAD deprem haberleri.. İstanbul'da deprem mi oldu? Ankara'da deprem mi oldu? İzmir'de deprem mi oldu? Hangi illerde deprem oldu ve hissedildi? Bugün deprem mi oldu? Deprem ne zaman ve kaç şiddetinde oldu? En son hangi bölgede deprem oldu? Deprem haberleriyle ilgili en çok merak edilenlerin cevabı haberde..</p>
+<h3>05 Aralık 2026 son dakika AFAD son depremler ve Kandilli son dakika deprem listesi..</h3>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/muhittin-bocek-hakkinda-4-suctan-hapis-ve-siyasi-yasak-talebi-1753978</id>
+    <title type="text">Muhittin Böcek hakkında 4 suçtan hapis ve siyasi yasak talebi</title>
+    <summary type="text">Antalya Büyükşehir Belediyesi'ne yönelik rüşvet ve yolsuzluk soruşturmasında Muhittin Böcek ve oğlunun da aralarında bulunduğu 50 sanık için, savcılık esas hakkındaki mütalaasını hazırladı. </summary>
+    <published>2026-12-04T22:52:31+03:00</published>
+    <updated>2026-12-04T22:52:30+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/muhittin-bocek-hakkinda-4-suctan-hapis-ve-siyasi-yasak-talebi-1753978" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/Muhittin-Böcek-604364.jpg?width=930&format=webp" class="type:primaryImage" alt="Muhittin Böcek hakkında 4 suçtan hapis ve siyasi yasak talebi" />
+<p>Antalya Büyükşehir Belediyesi'ne yönelik rüşvet ve yolsuzluk soruşturmasında Muhittin Böcek ve oğlunun da aralarında bulunduğu 50 sanık için, savcılık esas hakkındaki mütalaasını hazırladı. </p>
+<p>Antalya Cumhuriyet Başsavcılığı tarafından yürütülen “rüşvet” ve “yolsuzluk” soruşturması kapsamında 5 Temmuz 2025'te tutuklanan Antalya Büyükşehir Belediye Başkanı Muhittin Böcek ve oğlu Mustafa Gökhan Böcek'le 41 sanık hakkında hazırlanan 702 sayfalık iddianame hazırlandı. İddianamede, tespit edilen 26 eylem hakkında hukuki değerlendirme yapıldı. İddianame, Antalya 6'ncı Ağır Ceza Mahkemesi tarafından kabul edildi. 5'inci duruşmada; “mağdur” sıfatıyla yer alan 9 iş insanı ile davanın tutuksuz sanıklarından belediyenin eski genel sekreter yardımcısı Serkan T. hakkında yapılan suç duyurusu üzerine ek iddianame hazırlandı. Mahkemece iddianamenin kabul edilmesi ile davadaki sanık sayısı 50'ye ulaştı.</p><p>&nbsp;</p><p>Antalya Cumhuriyet Başsavcılığı tarafından Antalya 6’ncı Ağır Ceza Mahkemesi’ne sunulan esas hakkındaki 94 sayfadan oluşan mütalaada, sanıklara yönelik suçlamalar, tanık ifadeleri, Mali Suçları Araştırma Kurulu (MASAK) verileri, bilirkişi raporları, banka hareketleri, telefon görüşmeleri ve dijital materyallerden elde edilen deliller değerlendirildi. Mütalaada, belediyeden ihale alan şirketlerin hak ediş ödemeleri, imar ve ruhsat işlemleri, seçim harcamaları ile sanıkların mal varlığı edinimlerine ilişkin ayrıntılara yer verildi.</p><p>&nbsp;</p><p><strong>İŞ İNSANLARINDAN MİLYONLARCA LİRA ALINDIĞI İDDİASI</strong></p><p>&nbsp;</p><p>Mütalaada, Muhittin Böcek ve oğlu Mustafa Gökhan Böcek’in, iş insanı Yusuf Y.’den reklam firması aracılığıyla 8,5 milyon lira temin ettiği belirtildi. Ali Y.’den 1 milyon 800 lira, Sezgin K.'dan ise sanık Serkan T. aracılığıyla 475 bin lira alındığı öne sürüldü. Mütalaada, iş insanları Mete Y. ve Bülent Ç.’nin, Antalya Büyükşehir Belediyesi’nden hak ediş ödemelerini eksiksiz alabilmek için Mustafa Gökhan Böcek’in baskı ve tehditleri sonucu toplam 135 milyon lira ödeme yaptıkları yönündeki ifadelerine yer verildi.</p><p>&nbsp;</p><p><strong>BOŞANMA TAZMİNATI VE TAŞINMAZ ALIMLARI</strong></p><p>&nbsp;</p><p>Mustafa Gökhan Böcek’in eski eşi Zeynep Kerimoğlu’na boşanma tazminatı olarak verilen 2 milyon 230 bin doların, iş insanları Mete Y. ve Bülent Ç.’den temin edildiği belirtildi. Mütalaada, aynı kişilerden alınan 1,5 milyon euronun 600 bin euroluk bölümünün hesaplar arasında dolaştırıldığı, paranın bir kısmıyla taşınmaz satın alındığı kaydedildi.</p><p>&nbsp;</p><p><strong>EV TADİLATI VE LÜKS ARAÇ</strong></p><p>&nbsp;</p><p>Muhittin Böcek’in evinin tadilatı için iş insanlarından 1 milyon 200 bin lira alındığı, oğlu Mustafa Gökhan Böcek’in kullanımına verilen lüks aracın 4 milyon 271 bin 148 liralık kiralama bedelinin ise kendisi tarafından ödenmediği belirtildi. Savcılık, Muhittin Böcek adına kayıtlı Aksu ilçesindeki 2 dairenin de haksız mal edinme kapsamında elde edildiği yönünde görüş bildirdi.</p><p>&nbsp;</p><p><strong>52 MİLYON LİRALIK MÜSADERE TALEBİ</strong></p><p>&nbsp;</p><p>Savcılık, Muhittin Böcek ve oğluna ilişkin eylemler kapsamında suç geliri olarak değerlendirdiği 52 milyon 30 bin 707 liranın müsaderesini istedi. Mütalaada ayrıca Zeynep Kerimoğlu ve Gökhan Böcek'in eşi Zuhal Böcek’e ilişkin banka hesapları, taşınmazlar, araçlar ve ziynet eşyaları hakkında da müsadere taleplerine yer verildi.</p><p>&nbsp;</p><p><strong>MUHİTTİN BÖCEK’E 4 AYRI SUÇTAN CEZA TALEBİ</strong></p><p>&nbsp;</p><p>Savcılık, Muhittin Böcek’in “zincirleme rüşvet alma”, “zincirleme icbar suretiyle irtikap”, “zincirleme suçtan kaynaklanan mal varlığı değerlerini aklama” ve “zincirleme haksız mal edinme” suçlarından ayrı ayrı cezalandırılmasını istedi. Mütalaada, suçların işleniş biçimi, kullanılan araçlar, suç konusunun önem ve değeri dikkate alınarak cezaların alt sınırdan uzaklaşılarak verilmesi talep edildi. Savcılık, ayrıca Böcek’in seçimle üstlenilen görevleri de kapsayacak şekilde kamu görevi üstlenmekten yasaklanmasını istedi.</p><p>&nbsp;</p><p><strong>BÖCEK’İN OĞLU İÇİN 5 AYRI SUÇTAN CEZA TALEBİ</strong></p><p>&nbsp;</p><p>Savcılık, Mustafa Gökhan Böcek’in “zincirleme rüşvet alma”, “zincirleme icbar suretiyle irtikaba yardım”, “zincirleme suçtan kaynaklanan mal varlığı değerlerini aklama”, “zincirleme haksız mal edinmeye yardım” ve “zincirleme nüfuz ticareti” suçlarından ayrı ayrı cezalandırılmasını istedi. Mustafa Gökhan Böcek’in eski eşi Zeynep Kerimoğlu ile eşi Zuhal Böcek’in ise “zincirleme suçtan kaynaklanan mal varlığı değerlerini aklama” suçundan cezalandırılması talep edildi.</p><p>&nbsp;</p><p><strong>DİĞER SANIKLAR HAKKINDAKİ CEZA TALEPLERİ</strong></p><p>&nbsp;</p><p>Mütalaada, tutuksuz saıklar Serkan T.’nin ‘haksız mal edinmeye yardım’, ‘icbar suretiyle irtikaba yardım’, ‘zincirleme rüşvet alma’ ve ‘suçtan kaynaklanan mal varlığı değerlerini aklama’, Tuncay S.’nin ‘zincirleme rüşvet alma’, ‘zincirleme suçtan kaynaklanan mal varlığı değerlerini aklama’ ve ‘haksız mal edinme’, Tuncay K.’nın ise ‘zincirleme rüşvet alma’ ve ‘zincirleme haksız mal edinme’ suçlarından ayrı ayrı cezalandırılması istendi.</p><p>&nbsp;</p><p>Savcılık, İsmail E. ve Mehmet Okan K.’nın ‘zincirleme rüşvet alma’ ve ‘zincirleme suçtan kaynaklanan mal varlığı değerlerini aklama’, Çağrı G.’nin ‘rüşvet alma’ ve ‘zincirleme suçtan kaynaklanan mal varlığı değerlerini aklama’, Melek K.’nın ise ‘suçtan kaynaklanan mal varlığı değerlerini aklama’, ‘suçtan kaynaklanan mal varlığı değerini bilerek kabul etme, bulundurma ve kullanma’ ile ‘haksız mal edinme’ suçlarından cezalandırılmasını talep etti.</p><p>&nbsp;</p><p>Fazlı A.’nın ‘nitelikli dolandırıcılık’, ‘zincirleme nitelikli dolandırıcılık’, ‘zincirleme nüfuz ticareti’ ve ‘zincirleme suçtan kaynaklanan mal varlığı değerlerini aklama’, eski Antalya İl Emniyet Müdürü İlker A.’nın ise ‘zincirleme suçtan kaynaklanan mal varlığı değerlerini aklama’ ve ‘zincirleme haksız mal edinme’ suçlarından ayrı ayrı cezalandırılması istendi.</p><p>&nbsp;</p><p><strong>6 SANIK HAKKINDA KAMU GÖREVİ YASAĞI</strong></p><p>&nbsp;</p><p>Savcılık, Muhittin Böcek’in yanı sıra Serkan T., Tuncay S., Tuncay K., İsmail E. ve Melek K.’nın da kamu görevi üstlenmekten yasaklanmasını talep etti.</p><p>&nbsp;</p><p><strong>3 SANIĞIN BERAATİ İSTENDİ</strong></p><p>&nbsp;</p><p>Mütalaada, Gürkan B., Oktay A. ve Birsen K.’nın üzerlerine atılı suçları işlediklerinin sabit olmadığı gerekçesiyle beraatlerine karar verilmesi istendi. Yusuf Y., Hakan I., Mehmet Akif K. ve Muvaffak E. hakkında ise etkin pişmanlık kapsamında ceza verilmesine yer olmadığına karar verilmesi talep edildi. Hakkında yakalama emri bulunan Demir Demir’in dosyasının ayrılması istendi.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/Muhittin-Böcek-604364.jpg" />
+  </entry>
+</feed>

@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel xmlns:atom="http://www.w3.org/2005/Atom">
+    <title>Anadolu Ajansı Güncel Haberler</title>
+    <link>https://www.aa.com.tr/</link>
+    <description>Türkiye'den ve Dünya'dan Güncel Haberler</description>
+    <language>tr</language>
+    <image>
+      <url>https://www.aa.com.tr/images/meta-photo.png</url>
+      <title>Anadolu Ajansı Güncel Haberler</title>
+      <link>https://www.aa.com.tr/</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">4149081</guid>
+      <link>https://www.aa.com.tr/tr/gundem/yedihilal-derneginin-8-genel-kurulu-yapildi/4149081</link>
+      <title>YediHilal Derneğinin 8. Genel Kurulu yapıldı</title>
+      <description>YediHilal Derneğinin 8. Genel Kurulu'nda Samet Paçacı yeniden genel başkanlığa seçildi.</description>
+      <pubDate>Sat, 05 Dec 2026 19:51:26 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_fd4e45677f7ffe8ac1bfe452e1fa41b2.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149069</guid>
+      <link>https://www.aa.com.tr/tr/gundem/d-100-kara-yolunun-bolu-dagi-gecisinde-kar-etkili-oluyor/4149069</link>
+      <title>D-100 kara yolunun Bolu Dağı geçişinde kar etkili oluyor</title>
+      <description> D-100 kara yolunun Bolu Dağı kesiminde kar yağışı başladı.</description>
+      <pubDate>Sat, 05 Dec 2026 19:17:27 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_706cda3590eb90b2ee4c87d218a217f6.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148989</guid>
+      <link>https://www.aa.com.tr/tr/gundem/tdt-aksakallar-konseyi-baskani-yildirim-turk-devletleri-arasindaki-ticaret-1-3-trilyon-dolarlik-hacmin-yuzde-7-si/4148989</link>
+      <title>TDT Aksakallar Konseyi Başkanı Yıldırım: Türk devletleri arasındaki ticaret 1,3 trilyon dolarlık hacmin yüzde 7’si</title>
+      <description>TDT Aksakallar Konseyi Başkanı Yıldırım, "Bugün Türk devletlerine yapılan ticaretimiz kendi aramızda toplam ticaretimizin yüzde 7'si, yani 1,3 trilyon dolar ticaret yapıyoruz. Sadece 60-70 milyar doları kendi aramızda yapıyoruz." dedi.</description>
+      <pubDate>Sat, 05 Dec 2026 17:41:32 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_350f68f9db953c005b541b97d1d44c26.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149030</guid>
+      <link>https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-yatirimcisi-tallinn-yapay-zeka-kontrol-altina-alinmazsa-insanligin-yok-olacagi-uyarisinda-bulundu/4149030</link>
+      <title>Anthropic yatırımcısı Tallinn, "yapay zeka kontrol altına alınmazsa insanlığın yok olacağı" uyarısında bulundu</title>
+      <description> ABD merkezli yapay zeka şirketi Anthropic'in başlıca yatırımcılarından Jaan Tallinn, yapay zekanın insan kontrolünü aşmasını engelleyecek herhangi bir önlem alınmazsa gelecek birkaç yıl içinde "insanlığın yok olacağını" öngördüğünü belirtti.</description>
+      <pubDate>Sat, 05 Dec 2026 18:39:32 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_11d770cfbbf6fccd8661957c087cf8c5.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149026</guid>
+      <link>https://www.aa.com.tr/tr/spor/erzincanspordan-ziraat-turkiye-kupasindaki-fenerbahce-macini-erzincanda-oynama-talebi/4149026</link>
+      <title>Erzincanspor'dan Ziraat Türkiye Kupası'ndaki Fenerbahçe maçını Erzincan'da oynama talebi</title>
+      <description>Erzincanspor Kulübü Başkanı Alaattin Yavuz Güneş, Ziraat Türkiye Kupası 5. eleme turunda Fenerbahçe ile karşılaşacakları maçın Erzincan'da oynanmasını istediklerini söyledi.</description>
+      <pubDate>Sat, 05 Dec 2026 18:31:22 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_c5ab981530f720c45f558f342d943f8a.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149019</guid>
+      <link>https://www.aa.com.tr/tr/spor/formula-1-abu-dabi-grand-prixsinde-pole-pozisyonu-hadjarin/4149019</link>
+      <title>Formula 1 Abu Dabi Grand Prix'sinde pole pozisyonu Hadjar'ın</title>
+      <description>Formula 1 Dünya Şampiyonası'nda sezonun 23. ve son etabı Abu Dabi Grand Prix'sine Red Bull'un Cezayir asıllı Fransız pilotu Isack Hadjar ilk sıradan başlayacak.</description>
+      <pubDate>Sat, 05 Dec 2026 18:24:21 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_551b3cec9df6ea12cc6983922cc689ec.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149014</guid>
+      <link>https://www.aa.com.tr/tr/dunya/iran-disisleri-bakani-erakci-abd-ile-diplomasi-ve-anlasma-yolu-hala-acik/4149014</link>
+      <title>İran Dışişleri Bakanı Erakçi: ABD ile diplomasi ve anlaşma yolu hala açık</title>
+      <description>İran Dışişleri Bakanı Abbas Erakçi, ABD ile müzakere ve anlaşma yolunun hala açık olduğunu belirterek, bunun için Washington yönetiminin müzakerelerde ciddi olduğunu göstermesi gerektiğini söyledi.</description>
+      <pubDate>Sat, 05 Dec 2026 18:18:03 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_094fed8d2f61de6a71f45f6848cb293a.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148960</guid>
+      <link>https://www.aa.com.tr/tr/spor/amed-sportif-faaliyetler-ile-corendon-alanyaspor-1-1-berabere-kaldi/4148960</link>
+      <title>Amed Sportif Faaliyetler ile Corendon Alanyaspor 1-1 berabere kaldı</title>
+      <description> Trendyol Süper Lig'in 14. haftasında Amed Sportif Faaliyetler ile Corendon Alanyaspor 1-1 berabere kaldı.</description>
+      <pubDate>Sat, 05 Dec 2026 16:59:35 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_6520932dc77a6131e2e20268ef211e34.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148996</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/avrupali-sanayiciler-abnin-zorunlu-tedarik-sartlarina-karsi-cikti/4148996</link>
+      <title>Avrupalı sanayiciler AB'nin zorunlu tedarik şartlarına karşı çıktı</title>
+      <description>Avrupalı otomobil, beyaz eşya ve teknoloji sanayisi temsilcileri, AB'nin  kritik alanlarda dışa bağımlılığı azaltmayı amaçlayan "DiversifyEU" girişimi kapsamında şirketlere tedarik kaynaklarını çeşitlendirme zorunluluğu getirilmesine karşı çıktı.</description>
+      <pubDate>Sat, 05 Dec 2026 17:54:32 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_9bafb9fced1c10e8a4e7c1e3b056346a.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148991</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027nin-basinda-parti-grubumuz-bircok-alanda-reformu-meclise-sunacak/4148991</link>
+      <title>Bakan Şimşek: 2027'nin başında parti grubumuz birçok alanda reformu Meclise sunacak</title>
+      <description>Bakan Şimşek, "Cumhurbaşkanımız 'Reform yapın.' diyor. 2027'nin başında parti grubumuz, başta sermaye piyasaları alanında olmak üzere birçok alanda reformu Meclise sunacak." dedi.</description>
+      <pubDate>Sat, 05 Dec 2026 17:47:24 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_15ad5fe3f25e94b6f33620ecab544d43.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148951</guid>
+      <link>https://www.aa.com.tr/tr/kultur/4-milli-sinema-gunleri-rami-kutuphanesinde-basladi/4148951</link>
+      <title>"4. Milli Sinema Günleri", Rami Kütüphanesi'nde başladı</title>
+      <description>Uluslararası Sinema Derneği tarafından Kültür ve Turizm Bakanlığı Sinema Genel Müdürlüğünün desteğiyle düzenlenen "4. Milli Sinema Günleri", Rami Kütüphanesi'nde başladı.</description>
+      <pubDate>Sat, 05 Dec 2026 16:46:40 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_ceecd7fa1d16fe544c42c1cedc6f3fd3.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148982</guid>
+      <link>https://www.aa.com.tr/tr/gundem/bakan-fidan-dohada-r4-disisleri-bakanlari-toplantisina-katildi/4148982</link>
+      <title>Bakan Fidan, Doha'da R4 Dışişleri Bakanları Toplantısı'na katıldı</title>
+      <description>Dışişleri Bakanı Hakan Fidan, Katar'ın başkenti Doha'da düzenlenen 24. Doha Forumu kapsamında R4 Dışişleri Bakanları Toplantısı'na (Türkiye, Mısır, Pakistan, Suudi Arabistan) katıldı.</description>
+      <pubDate>Sat, 05 Dec 2026 17:28:16 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_3f53ab9cb706058b49069472d34912a7.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148983</guid>
+      <link>https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-parlamenterler-arasi-kudus-ve-filistin-platformu-uyelerini-kabul-etti/4148983</link>
+      <title>TBMM Başkanı Kurtulmuş, Parlamenterler Arası Kudüs ve Filistin Platformu üyelerini kabul etti</title>
+      <description>TBMM Başkanı Kurtulmuş, Parlamenterler Arası Kudüs ve Filistin Platformu Başkanı Hamid Bin Abdullah Al-Ahmar ve platform üyeleriyle İstanbul’da bir araya geldi.</description>
+      <pubDate>Sat, 05 Dec 2026 17:30:08 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_2aa3f678c16e8bfe7e4bf28d55bd68ed.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148968</guid>
+      <link>https://www.aa.com.tr/tr/kultur/millet-kutuphanesinde-8-9-aralikta-asker-ve-kultur-sanat-sempozyumu-duzenlenecek/4148968</link>
+      <title>Millet Kütüphanesi'nde 8-9 Aralık'ta "Asker ve Kültür Sanat Sempozyumu" düzenlenecek</title>
+      <description>Cumhurbaşkanlığı Kültür ve Sanat Politikaları Kurulu ile Milli Savunma Bakanlığı, 8-9 Aralık'ta "Asker ve Kültür Sanat Sempozyumu" düzenleyecek.</description>
+      <pubDate>Sat, 05 Dec 2026 17:05:29 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_74a51a1a3907036836f7c21ca728616b.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148977</guid>
+      <link>https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilere-karsi-kararli-bir-askeri-operasyon-baslattik/4148977</link>
+      <title>Arap Koalisyonu: Husilere karşı kararlı bir askeri operasyon başlattık</title>
+      <description>Yemen'deki meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, İran destekli Husilere karşı "kararlı bir askeri operasyon" başlattığını duyurdu.</description>
+      <pubDate>Sat, 05 Dec 2026 17:23:16 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_57ea6d0e7efddf10524c81383e62f9b5.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148965</guid>
+      <link>https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-turkiye-yuzyilinin-huzurun-yuzyili-yili-olmasi-icin-gayret-ediyoruz/4148965</link>
+      <title>İçişleri Bakanı Çiftçi: Türkiye Yüzyılı'nın, huzurun yüzyılı yılı olması için gayret ediyoruz</title>
+      <description>Bakan Çiftçi "Türkiye Yüzyılı'nın, huzurun yüzyılı yılı olması için gayret ediyoruz. 50 yıldır ülkemizin ayağına pranga olan terör belası üzerimizden ne zaman kalkarsa ülkemizin daha huzurlu, daha güvenli bir liman olacağını değerlendiriyoruz." dedi.</description>
+      <pubDate>Sat, 05 Dec 2026 17:04:24 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_01e29bafc05a659cf09ad424bba563d6.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148961</guid>
+      <link>https://www.aa.com.tr/tr/gundem/ilgaz-daginda-beyaz-ortuyle-kaplanan-ormanlar-dronla-goruntulendi/4148961</link>
+      <title>Ilgaz Dağı'nda beyaz örtüyle kaplanan ormanlar dronla görüntülendi</title>
+      <description> Ilgaz Dağı'nda kar yağışının ardından beyaz örtüyle kaplanan ormanlık alanlar dronla kaydedildi.</description>
+      <pubDate>Sat, 05 Dec 2026 16:59:57 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_3bbf234c55c073dd10fea2620bf30010.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148964</guid>
+      <link>https://www.aa.com.tr/tr/spor/manchester-united-taraftarlari-takim-otobusunun-tesisten-cikisini-engelledi/4148964</link>
+      <title>Manchester United taraftarları takım otobüsünün tesisten çıkışını engelledi</title>
+      <description>İngiltere Premier Lig'de taraftar protestosu nedeniyle antrenman tesisinden TSİ 18.09'da ayrılabilen Manchester United'ın takım otobüsü, Old Trafford'a gecikmeli ulaştı. TSİ 18.00'de başlaması planlanan Coventry City maçı TSİ 19.35'te başlayacak.</description>
+      <pubDate>Sat, 05 Dec 2026 17:03:54 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_655e37b0abb9ed908fb9d119b9447820.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148932</guid>
+      <link>https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-05-aralik-2026/4148932</link>
+      <title>60 saniyede bugün (05 Aralık 2026)</title>
+      <description>Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...</description>
+      <pubDate>Sat, 05 Dec 2026 16:38:17 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_27162af11a857a3f1cfdbbc14c78d672.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148949</guid>
+      <link>https://www.aa.com.tr/tr/gundem/yuzagin-genis-aile-projesinin-ikinci-etabi-istanbulda-tanitildi/4148949</link>
+      <title>YÜZAG'ın "Geniş Aile Projesi"nin ikinci etabı İstanbul'da tanıtıldı</title>
+      <description> Yüzyılın Aile ve Gençlik Hareketi (YÜZAG) tarafından aile bağlarının güçlendirilmesi, kuşaklar arası iletişimin artırılması ve gençlerin desteklenmesi amacıyla hayata geçirilen "Geniş Aile Projesi"nin ikinci etabı İstanbul'da tanıtıldı.</description>
+      <pubDate>Sat, 05 Dec 2026 16:45:48 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_0a2663a13234e84d64261cb5ef9500cd.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148921</guid>
+      <link>https://www.aa.com.tr/tr/spor/milli-sporcu-emre-sakci-cindeki-dunya-kisa-kulvar-yuzme-sampiyonasinda-finale-kaldi/4148921</link>
+      <title>Milli sporcu Emre Sakçı, Çin'deki Dünya Kısa Kulvar Yüzme Şampiyonası'nda finale kaldı</title>
+      <description> Milli sporcu Emre Sakçı, Çin'de düzenlenen Dünya Kısa Kulvar Yüzme Şampiyonası'nda 50 metre kurbağalamada finale kaldı.</description>
+      <pubDate>Sat, 05 Dec 2026 16:26:37 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_4a7c76df21ce1f348bd26a97ed2e5db5.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148920</guid>
+      <link>https://www.aa.com.tr/tr/spor/turkiye-2026-dunya-okul-sporlari-oyunlarinda-48-sporcuyla-madalya-arayacak-/4148920</link>
+      <title>Türkiye, 2026 Dünya Okul Sporları Oyunları'nda 48 sporcuyla madalya arayacak </title>
+      <description> Türkiye, 2026 Dünya Okul Sporları Oyunları'nda (Gymnasiade) 7 branşta 48 sporcuyla madalya mücadelesi verecek.</description>
+      <pubDate>Sat, 05 Dec 2026 16:26:05 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_376a49149768cb5f1323a2b0fec32760.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148927</guid>
+      <link>https://www.aa.com.tr/tr/gundem/anadolu-otoyolunun-bolu-dagi-gecisi-kisa-hazir/4148927</link>
+      <title>Anadolu Otoyolu'nun Bolu Dağı geçişi kışa hazır</title>
+      <description>Anadolu Otoyolu'nun Bolu Dağı geçişinde kış mevsimine yönelik tedbirler alındı.</description>
+      <pubDate>Sat, 05 Dec 2026 16:33:39 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_1e914318a2c68ce08867df5fe05967c1.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148913</guid>
+      <link>https://www.aa.com.tr/tr/bilim-teknoloji/k2-kamikaze-iha-kamikaze-kullanimina-yeni-bir-boyut-katti/4148913</link>
+      <title>K2 Kamikaze İHA, kamikaze kullanımına yeni bir boyut kattı</title>
+      <description>Baykar tarafından geliştirilen K2 Kamikaze İHA, AZAK E6 mühimmatıyla gerçekleştirdiği testle yeniden kullanım konseptini ilk kez sahada başarıyla sergiledi.</description>
+      <pubDate>Sat, 05 Dec 2026 16:18:35 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_24436c4cfbbd568b21a21085ed1b6575.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148923</guid>
+      <link>https://www.aa.com.tr/tr/dunya/suriye-cumhurbaskani-bmde-golan-tepelerinin-suriye-topragi-olduguna-destek-veren-ulke-sayisi-138e-cikti/4148923</link>
+      <title>Suriye Cumhurbaşkanı: BM'de, Golan Tepeleri'nin Suriye toprağı olduğuna destek veren ülke sayısı 138'e çıktı</title>
+      <description>Suriye Cumhurbaşkanı Ahmed Şara, Birleşmiş Milletler (BM) Genel Kurulu'ndaki oylamada, İsrail'in işgal altında tuttuğu Golan Tepeleri’nin Suriye toprağı olduğuna destek veren ülke sayısının 138’e yükseldiğini açıkladı.</description>
+      <pubDate>Sat, 05 Dec 2026 16:29:35 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_160161ac2e6432330289184fc8b6c0bd.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148915</guid>
+      <link>https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari/4148915</link>
+      <title>İçişleri Bakanlığından bazı iller için "sarı" kodlu meteorolojik uyarı</title>
+      <description>İçişleri Bakanlığı, yarın bazı iller için "sarı" kodlu meteorolojik uyarıda bulundu.</description>
+      <pubDate>Sat, 05 Dec 2026 16:21:30 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_933ac38087d4a403000647870045d332.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148910</guid>
+      <link>https://www.aa.com.tr/tr/dunya/kktcde-halk-milletvekilligi-ve-yerel-secimler-icin-yarin-sandik-basina-gidiyor/4148910</link>
+      <title>KKTC'de halk, milletvekilliği ve yerel seçimler için yarın sandık başına gidiyor</title>
+      <description>Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC) halk, Cumhuriyet Meclisinde görev yapacak milletvekilleri ile yerel yöneticileri belirlemek için yarın sandık başına gidecek.</description>
+      <pubDate>Sat, 05 Dec 2026 16:13:36 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_28183bdb2d316983c9e32ebb2a1ddcb6.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148902</guid>
+      <link>https://www.aa.com.tr/tr/kultur/trt-cocuk-sinema-kusagi-hafta-sonlari-cocuklari-ve-aileleri-ekran-basina-davet-ediyor/4148902</link>
+      <title>TRT Çocuk Sinema Kuşağı, hafta sonları çocukları ve aileleri ekran başına davet ediyor</title>
+      <description> TRT'nin gişede izlenme rekorları kıran sinema filmleri ve sevilen çocuk filmlerinden oluşan "TRT Çocuk Sinema Kuşağı", her cumartesi saat 20.05'te ve her pazar saat 10.30'da izleyicilerle buluşacak.</description>
+      <pubDate>Sat, 05 Dec 2026 16:04:00 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_8c7b74a97449180281c64ffb235bb85f.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148891</guid>
+      <link>https://www.aa.com.tr/tr/bilim-teknoloji/gokturk-1-uydusu-10-yilda-dunyanin-etrafinda-53-bin-400-tur-atti/4148891</link>
+      <title>GÖKTÜRK-1 uydusu, 10 yılda Dünya'nın etrafında 53 bin 400 tur attı</title>
+      <description>Milli Savunma Bakanlığı (MSB), GÖKTÜRK-1 uydusunun uzaydaki görevi esnasında 10 yılda Dünya'nın etrafında 53 bin 400 tur atarak 127 bin 536 adet görüntü çektiğini bildirdi.</description>
+      <pubDate>Sat, 05 Dec 2026 15:51:53 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_50901dd810b517cca70234d82bfdac64.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4148894</guid>
+      <link>https://www.aa.com.tr/tr/dunya/fransanin-vannes-kentinde-polis-gostericilere-tazyikli-su-ve-biber-gaziyla-mudahale-etti/4148894</link>
+      <title>Fransa'nın Vannes kentinde polis göstericilere tazyikli su ve biber gazıyla müdahale etti</title>
+      <description>Fransa'nın batısındaki Vannes kentinde polis, göstericilere tazyikli su ve biber gazıyla müdahalede bulundu.</description>
+      <pubDate>Sat, 05 Dec 2026 15:55:45 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/05/thumbs_b_c_06e06ae04ca5640c81be5d7f40bb5434.jpg</image>
+    </item>
+  </channel>
+</rss>

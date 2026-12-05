@@ -1,0 +1,510 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCRFPZHb9xE176G77Z54zCXA"/>
+ <id>yt:channel:RFPZHb9xE176G77Z54zCXA</id>
+ <yt:channelId>RFPZHb9xE176G77Z54zCXA</yt:channelId>
+ <title>NTV PROGRAM</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA"/>
+ <author>
+  <name>NTV PROGRAM</name>
+  <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+ </author>
+ <published>2022-01-03T15:18:34+00:00</published>
+ <entry>
+  <id>yt:video:YEJx9ZIjTIM</id>
+  <yt:videoId>YEJx9ZIjTIM</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Burak Berkay Akgül'den Aşk ve Evlilik İtirafı! @BambaskaSohbetler</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=YEJx9ZIjTIM"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-05T08:00:39+00:00</published>
+  <updated>2026-12-05T08:00:39+00:00</updated>
+  <media:group>
+   <media:title>Burak Berkay Akgül'den Aşk ve Evlilik İtirafı! @BambaskaSohbetler</media:title>
+   <media:content url="https://www.youtube.com/v/YEJx9ZIjTIM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/YEJx9ZIjTIM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Başkalarının Hayatı'nın Yıldızı Burak Berkay Akgül Aile Kurmak İstiyor!
+
+Burak Berkay Akgül, Ceyda Düvenci ile Bambaşka Sohbetler'de aşk hayatından aile kurma isteğine, oyunculuk kariyerinin dönüm noktalarından geleceğe dair hayallerine kadar birçok konuda samimi açıklamalarda bulundu. Özel hayatının gündeme gelmesine ilişkin düşüncelerini paylaşan Burak Berkay Akgül, kariyeriyle ilişkilerini aynı anda yürütmenin zorluklarını ve mesleğinde ilerledikçe karşılaştığı yeni sınavları anlattı. Üniversite eğitimini neden son sınıfta bırakmak zorunda kaldığına, ailesini İstanbul'a taşınmaya nasıl ikna ettiğine ve Meryem Uzerli ile aynı projede yer alma hayalinin gerçekleşmesine değinen oyuncu, futbolu bırakmasına neden olan sakatlığın ardından tiyatroyla tanışma hikâyesini de paylaştı. Safir ve Ru dizilerinin kariyerindeki yerini anlatan Burak Berkay Akgül, Başkalarının Hayatı dizisinde canlandırdığı Doktor Sarp karakterini neden kabul ettiğini ve dizinin kendisini heyecanlandıran dinamiklerini aktardı.
+
+Bambaşka Sohbetler'e Abone Olmak İçin → youtube.com/@BambaskaSohbetler
+
+İnsanın her hali bu programda... Mutlu, heyecanlı, melankolik, uçuk kaçık, aşık... Sıra dışı sorular, çok konuşulacak konular, bambaşka haller... Çok farklı sorular ve sohbetlerin olacağı bu programda ünlülerin hiç görmediğiniz sıra dışı halleri, sırları ve ilk kez duyacağınız cevapları yer alıyor.
+
+#BambaşkaSohbetler #CeydaDüvenci #NTV</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="470"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:kVRQDarggms</id>
+  <yt:videoId>kVRQDarggms</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Cilt Yaşınızı Küçültmek Mümkün mü? İşte Yeni Teknolojiler! - @OsmanMuftuogluileYasasinHayat</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=kVRQDarggms"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-04T15:00:14+00:00</published>
+  <updated>2026-12-04T15:00:15+00:00</updated>
+  <media:group>
+   <media:title>Cilt Yaşınızı Küçültmek Mümkün mü? İşte Yeni Teknolojiler! - @OsmanMuftuogluileYasasinHayat</media:title>
+   <media:content url="https://www.youtube.com/v/kVRQDarggms?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/kVRQDarggms/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Osman Müftüoğlu ve Burcu Kaya ile Yaşasın Hayat'a Abone Olmak İçin → https://youtube.com/OsmanMuftuogluileYasasinHayat
+
+Uzun yaşamın sırlarını en iyi o biliyor...
+
+Kaliteli bir yaşam için sağlık önerileri, hastalıkların belirtileri, teşhis süreçleri, tedavi yöntemleri…
+
+Merak ettiklerinizi internette aratmanıza, eşe dosta danışmanıza gerek kalmayacak. Tüm sorular detaylı anlatımlarla bu programda yanıt buluyor.
+
+Burcu Kaya soruyor, iç hastalıkların uzmanı Prof. Dr. Osman Müftüoğlu cevaplıyor. Bilinmeyenler aydınlatılıyor, yanlışlar doğruya kavuşuyor.
+
+#OsmanMüftüoğlu #BurcuKaya #NTVProgram</media:description>
+   <media:community>
+    <media:starRating count="48" average="5.00" min="1" max="5"/>
+    <media:statistics views="4587"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:XO1l5wwma9w</id>
+  <yt:videoId>XO1l5wwma9w</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Serkan Altunorak'ın Aşk Tesadüfleri Sever 3'te Yaşadığı İnanılmaz Tesadüf! @BambaskaSohbetler</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=XO1l5wwma9w"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-03T08:00:33+00:00</published>
+  <updated>2026-12-03T08:00:34+00:00</updated>
+  <media:group>
+   <media:title>Serkan Altunorak'ın Aşk Tesadüfleri Sever 3'te Yaşadığı İnanılmaz Tesadüf! @BambaskaSohbetler</media:title>
+   <media:content url="https://www.youtube.com/v/XO1l5wwma9w?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/XO1l5wwma9w/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Serkan Altunorak'tan Aşk Tesadüfleri Sever 3'ün Kamera Arkasına Dair Samimi Açıklamalar!
+
+Serkan Altunorak, Ceyda Düvenci ile Bambaşka Sohbetler'de Aşk Tesadüfleri Sever 3 filminin kamera arkasından oyunculuk kariyerindeki unutulmaz set anılarına kadar birçok konuda samimi açıklamalarda bulundu. Filmin yönetmeni İpek Sorak ile tanışma hikâyesini anlatan Serkan Altunorak, İpek Sorak ve Ömer Faruk Sorak ile bebeklik doktorlarının aynı olduğunu öğrenmesiyle yaşadığı şaşkınlığı paylaştı. Mehmet Günsür ile yeniden aynı sette buluşmanın mutluluğundan bahseden oyuncu, Muhteşem Yüzyıl döneminde birlikte yaşadıkları eğlenceli set anılarını da anlattı. Aşk Tesadüfleri Sever 3'ün geçmişle bugünü birbirine bağlayan hikâyesine değinen Serkan Altunorak, Ankara'da geçen kar sahnelerinin kendisini çocukluk yıllarına götürdüğünü ve filmi izlerken neden gözlerinin dolduğunu samimi bir dille aktardı.
+
+Bambaşka Sohbetler'e Abone Olmak İçin → youtube.com/@BambaskaSohbetler
+
+İnsanın her hali bu programda... Mutlu, heyecanlı, melankolik, uçuk kaçık, aşık... Sıra dışı sorular, çok konuşulacak konular, bambaşka haller... Çok farklı sorular ve sohbetlerin olacağı bu programda ünlülerin hiç görmediğiniz sıra dışı halleri, sırları ve ilk kez duyacağınız cevapları yer alıyor.
+
+#BambaşkaSohbetler #CeydaDüvenci #NTV</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="792"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:D1c1Q3N7Ig4</id>
+  <yt:videoId>D1c1Q3N7Ig4</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Bengi İdil Uras'ın Günlük Diziden Ayrılma Hikâyesi Kahkahalara Boğdu! @BambaskaSohbetler</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=D1c1Q3N7Ig4"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-02T13:00:42+00:00</published>
+  <updated>2026-12-03T07:17:41+00:00</updated>
+  <media:group>
+   <media:title>Bengi İdil Uras'ın Günlük Diziden Ayrılma Hikâyesi Kahkahalara Boğdu! @BambaskaSohbetler</media:title>
+   <media:content url="https://www.youtube.com/v/D1c1Q3N7Ig4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/D1c1Q3N7Ig4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bengi İdil Uras Bin Bölüm Oynamayı Hayal Etti, Üç Dakikada Diziden Ayrıldı!
+
+Bengi İdil Uras, Ceyda Düvenci ile Bambaşka Sohbetler'de günlük dizi deneyiminden oyunculuk kariyerinde yaşadığı talihsizliklere kadar birçok konuda samimi açıklamalarda bulundu. Bin bölümdür devam eden bir diziye büyük umutlarla katıldığını anlatan Bengi İdil Uras, senaryodaki absürt olayları ve zamanla sahnelerinin azalmasını eğlenceli bir dille aktardı. Arkadaşlarının uyarılarına rağmen yapımcıyla görüşmeye gittiğini söyleyen oyuncu, kendisini dizinin vazgeçilmezi olarak düşünürken üç dakikalık konuşmanın ardından diziden nasıl ayrıldığını anlattı. Karakterinin Paris'e okumaya gönderilerek hikâyeden çıkarılmasına da değinen Bengi İdil Uras, yaşadığı bu deneyimi Ceyda Düvenci ile mizahi bir dille paylaştı.
+
+Bambaşka Sohbetler'e Abone Olmak İçin → youtube.com/@BambaskaSohbetler
+
+İnsanın her hali bu programda... Mutlu, heyecanlı, melankolik, uçuk kaçık, aşık... Sıra dışı sorular, çok konuşulacak konular, bambaşka haller... Çok farklı sorular ve sohbetlerin olacağı bu programda ünlülerin hiç görmediğiniz sıra dışı halleri, sırları ve ilk kez duyacağınız cevapları yer alıyor.
+
+#BambaşkaSohbetler #CeydaDüvenci #NTV</media:description>
+   <media:community>
+    <media:starRating count="12" average="5.00" min="1" max="5"/>
+    <media:statistics views="6891"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:gUCQhYFlh1M</id>
+  <yt:videoId>gUCQhYFlh1M</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Her Geçen Gün Daha da Güzelleşiyor! İşte Sırrı! #shorts #bambaşkasohbetler</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/gUCQhYFlh1M"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-01T11:00:20+00:00</published>
+  <updated>2026-12-02T07:09:32+00:00</updated>
+  <media:group>
+   <media:title>Her Geçen Gün Daha da Güzelleşiyor! İşte Sırrı! #shorts #bambaşkasohbetler</media:title>
+   <media:content url="https://www.youtube.com/v/gUCQhYFlh1M?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/gUCQhYFlh1M/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bambaşka Sohbetler'e Abone Olmak İçin → youtube.com/@BambaskaSohbetler
+
+İnsanın her hali bu programda... Mutlu, heyecanlı, melankolik, uçuk kaçık, aşık... Sıra dışı sorular, çok konuşulacak konular, bambaşka haller... Çok farklı sorular ve sohbetlerin olacağı bu programda ünlülerin hiç görmediğiniz sıra dışı halleri, sırları ve ilk kez duyacağınız cevapları yer alıyor.
+
+#BambaşkaSohbetler #CeydaDüvenci #NTV</media:description>
+   <media:community>
+    <media:starRating count="53" average="5.00" min="1" max="5"/>
+    <media:statistics views="8815"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:YLWPPxR-0r8</id>
+  <yt:videoId>YLWPPxR-0r8</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Burak Berkay Akgül'ün Ailesine Kurduğu Plan Ceyda Düvenci'yi Şaşırttı! @BambaskaSohbetler</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=YLWPPxR-0r8"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-01T08:25:38+00:00</published>
+  <updated>2026-12-02T08:02:48+00:00</updated>
+  <media:group>
+   <media:title>Burak Berkay Akgül'ün Ailesine Kurduğu Plan Ceyda Düvenci'yi Şaşırttı! @BambaskaSohbetler</media:title>
+   <media:content url="https://www.youtube.com/v/YLWPPxR-0r8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/YLWPPxR-0r8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Burak Berkay Akgül'ün Meryem Uzerli Hayali Nasıl Gerçek Oldu?
+
+Burak Berkay Akgül, Ceyda Düvenci ile Bambaşka Sohbetler'de ailesine olan bağlılığından oyunculuk kariyerinin dönüm noktalarına, aşk hayatından geleceğe dair hayallerine kadar birçok konuda samimi açıklamalarda bulundu. Ailesini İstanbul'a taşınmaya nasıl ikna ettiğini anlatan Burak Berkay Akgül, yaşadığı sakatlık nedeniyle futbolu bırakmak zorunda kalmasını ve tiyatroyla tanışma hikâyesini paylaştı. Meryem Uzerli ile aynı projede yer alma isteğinin nasıl gerçeğe dönüştüğünü anlatan başarılı oyuncu, Safir ve Ru dizilerinin kariyerindeki yerinden, Başkalarının Hayatı dizisinde canlandırdığı Doktor Sarp karakterinden ve set heyecanından bahsetti. Özel hayatının gündeme gelmesine ilişkin düşüncelerini de paylaşan Burak Berkay Akgül, aile kurma isteğine, aşk ve kariyer arasındaki dengeyi sağlamanın zorluklarına, yurt dışındaki yaşam hayallerine ve kendisine iyi gelen sabah yazma alışkanlığına değindi.
+
+Bambaşka Sohbetler'e Abone Olmak İçin → youtube.com/@BambaskaSohbetler
+
+İnsanın her hali bu programda... Mutlu, heyecanlı, melankolik, uçuk kaçık, aşık... Sıra dışı sorular, çok konuşulacak konular, bambaşka haller... Çok farklı sorular ve sohbetlerin olacağı bu programda ünlülerin hiç görmediğiniz sıra dışı halleri, sırları ve ilk kez duyacağınız cevapları yer alıyor.
+
+#BambaşkaSohbetler #CeydaDüvenci #NTV</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="1865"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:p9csHdpJAt8</id>
+  <yt:videoId>p9csHdpJAt8</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Kafası Dağınık Olanlar Dikkat! Bu Sizin En Büyük Gücünüz Olabilir @ProfDrSinanCananileAcikBeyin</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=p9csHdpJAt8"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-11-30T14:00:35+00:00</published>
+  <updated>2026-12-03T22:43:05+00:00</updated>
+  <media:group>
+   <media:title>Kafası Dağınık Olanlar Dikkat! Bu Sizin En Büyük Gücünüz Olabilir @ProfDrSinanCananileAcikBeyin</media:title>
+   <media:content url="https://www.youtube.com/v/p9csHdpJAt8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/p9csHdpJAt8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kafası Dağınık Olanlar Müjde: Yapay Zeka Çağını Siz Kurtaracaksınız!
+
+Sinan Canan ile Açık Beyin'in 101. bölümünde, kronik olarak kafası dağınık olanları, yarım kalmış projelerin yarattığı suçluluk hissini ve beynimizin gizli yaratıcılık mekanizmalarını masaya yatırıyoruz. Prof. Dr. Sinan Canan; sadece tek bir alanda derinleşmenin yarattığı &quot;uzmanlık körlüğünden&quot; çıkıp, birbirinden alakasız gibi görünen noktaları birleştiren &quot;örüntü dokuyucuların&quot; dünyayı nasıl değiştirdiğini anlatıyor. Steve Jobs'tan Leonardo da Vinci'ye, Descartes'tan Arşimet'e uzanan bu keyifli yolculukta; zihninizi terbiye etmenin, dijital gürültüden kurtulmanın ve yarım kalan meraklarınızı bir &quot;portfolyoya&quot; dönüştürmenin somut yollarını keşfedeceksiniz.
+
+Prof. Dr. Sinan Canan ile Açık Beyin'e Abone Olmak İçin → https://youtube.com/@ProfDrSinanCananileAcikBeyin
+
+Sinan Canan ile Açık Beyin Tüm Bölümleri İzlemek İçin → 👉 https://www.youtube.com/watch?v=uETCTHEiUgM&amp;list=PLykspxf2Pl8IxPNKifkzEvFWS72wx351d
+
+Özel Videoları İzlemek İçin 👉 https://www.youtube.com/watch?v=Y2oND9yQtjI&amp;list=PLykspxf2Pl8KlU7QKwSYjh4969jJ4bAae
+
+#ntv #sinancananileaçıkbeyin #sinancanan #dağınıkzihin #yaratıcılık #yapayzeka</media:description>
+   <media:community>
+    <media:starRating count="207" average="5.00" min="1" max="5"/>
+    <media:statistics views="15449"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:NP90k7V6Y3o</id>
+  <yt:videoId>NP90k7V6Y3o</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>20 Kilo Verdi, Bambaşka Biri Oldu! Doğukan Güngör'den Samimi İtiraflar | @AhmetMumtazTaylanİleEmpati</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=NP90k7V6Y3o"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-11-29T11:53:12+00:00</published>
+  <updated>2026-12-02T21:31:51+00:00</updated>
+  <media:group>
+   <media:title>20 Kilo Verdi, Bambaşka Biri Oldu! Doğukan Güngör'den Samimi İtiraflar | @AhmetMumtazTaylanİleEmpati</media:title>
+   <media:content url="https://www.youtube.com/v/NP90k7V6Y3o?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/NP90k7V6Y3o/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Doğukan Güngör'den Şoke Eden İtiraf: &quot;Beni Metrobüsten İtip Attılar!&quot;
+
+Ahmet Mümtaz Taylan ile Empati'ye konuk olan başarılı oyuncu Doğukan Güngör, eski set arkadaşı ve rol icabı babası Ahmet Mümtaz Taylan ile hasret giderirken hayatına dair çarpıcı itiraflarda bulundu. Askerlik ve diyetle tam 20 kilo vererek bambaşka bir görünüme kavuşan ünlü oyuncu; İstanbul'a ilk geldiği günlerde metrobüsten itilip atıldığı o unutulmaz anıyı, Kızılcık Şerbeti'ndeki Fatih karakteri için kurulan ve 321 bin kişinin tıkladığı &quot;tokatlama sitesini&quot; ve annesinin Fatih'i kendi babasına neden benzettiğini tüm samimiyetiyle anlattı.
+
+Sen olsan ne yapardın? Soru basit ama yanıtı zor! Ahmet Mümtaz Taylan “Empati” ile ekrana geliyor.
+
+Karşımızdaki kişiyi anlamak, denge içinde yaşam sürdürebilmek için geliştirmemiz gereken en önemli yeteneklerden biri empati. Peki empati kurabiliyor muyuz?
+
+Ahmet Mümtaz Taylan, ünlü konuklarına her hafta haberlere konu olmuş insan hikayelerini görüp onların yaşadıklarıyla “Sen olsan ne yapardın?” diyecek. Konuklar yaşanmış hikayelerle empati kurarken, belki de bambaşka hayatları, bambaşka gerçekleri ortaya çıkacak.
+
+Ahmet Mümtaz Taylan ile Empati'ye Abone Olmak için → youtube.com/@AhmetMumtazTaylanİleEmpati
+
+Empati | 5. Sezon Tüm Bölümler → https://youtube.com/playlist?list=PLV01TOl29TmY&amp;si=U4cB3Q09UOpQP6XE
+
+Empati | 4. Sezon Özel Videolar → https://www.youtube.com/playlist?list=PLRcDkie9b6VTpoT5AyQPGj9wJzoeMAFQZ
+
+Empati | 4. Sezon Tüm Bölümler → https://www.youtube.com/playlist?list=PLRcDkie9b6VT8SEHu3FfKLjwXHZ9LDj7f
+
+Empati | 3. Sezon Tüm Bölümler → https://www.youtube.com/playlist?list=PLRcDkie9b6VRhHQOoOb_FmmRpvTJ5Qebd
+
+Empati | 2. Sezon Tüm Bölümler → https://www.youtube.com/playlist?list=PLRcDkie9b6VSSeJCq4qr2NecFELECHlY3
+
+Empati | 1. Sezon Tüm Bölümler → https://www.youtube.com/playlist?list=PLRcDkie9b6VSmC1zaa3ycnoU6e94ynYM0
+
+#AhmetMümtazTaylanİleEmpati #AhmetMümtazTaylan #Empati #DoğukanGüngör</media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="1210"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:yDqrSTzjGwo</id>
+  <yt:videoId>yDqrSTzjGwo</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Bir Zamanlar Sevdiğin İnsana Nasıl Düşman Olabiliyorsun? #shorts #bambaşkasohbetler</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/yDqrSTzjGwo"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-11-29T11:00:25+00:00</published>
+  <updated>2026-12-02T21:34:45+00:00</updated>
+  <media:group>
+   <media:title>Bir Zamanlar Sevdiğin İnsana Nasıl Düşman Olabiliyorsun? #shorts #bambaşkasohbetler</media:title>
+   <media:content url="https://www.youtube.com/v/yDqrSTzjGwo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/yDqrSTzjGwo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bambaşka Sohbetler'e Abone Olmak İçin → youtube.com/@BambaskaSohbetler
+
+İnsanın her hali bu programda... Mutlu, heyecanlı, melankolik, uçuk kaçık, aşık... Sıra dışı sorular, çok konuşulacak konular, bambaşka haller... Çok farklı sorular ve sohbetlerin olacağı bu programda ünlülerin hiç görmediğiniz sıra dışı halleri, sırları ve ilk kez duyacağınız cevapları yer alıyor.
+
+#BambaşkaSohbetler #CeydaDüvenci #NTV</media:description>
+   <media:community>
+    <media:starRating count="440" average="5.00" min="1" max="5"/>
+    <media:statistics views="28257"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:R7iY3CKVFys</id>
+  <yt:videoId>R7iY3CKVFys</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Birol Güven ile Beyaz Perde 45. Bölüm - Ali Gündoğdu</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=R7iY3CKVFys"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-11-29T08:55:14+00:00</published>
+  <updated>2026-12-02T00:29:51+00:00</updated>
+  <media:group>
+   <media:title>Birol Güven ile Beyaz Perde 45. Bölüm - Ali Gündoğdu</media:title>
+   <media:content url="https://www.youtube.com/v/R7iY3CKVFys?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/R7iY3CKVFys/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Büyülü ve bembeyaz bir perde… O perdeye yansıyan sayısız hikâye... Birol Güven, konuklarıyla A’dan Z’ye sinemayı konuşuyor.
+
+Bu hafta Birol Güven, Yeşilçam’ın unutulmaz oyuncularından Kadir İnanır’ı ve usta sanatçının bilinmeyen yönlerini ele alıyor.
+
+Kadir İnanır’ın sert mizacının ardında sakladıkları, ulaşılmaz olmak üzerine söyledikleri ve sanat yaşamına dair merak edilenler, yapımcı Ali Gündoğdu’nun anlatımıyla ekrana geliyor.
+
+Ali Gündoğdu, 26 Haziran’da hayatını kaybeden Kadir İnanır’a dair anılarını Birol Güven’le paylaşıyor.
+
+NTV Program Kanalına Abone Olmak İçin → https://www.youtube.com/@UCRFPZHb9xE176G77Z54zCXA
+
+#BirolGüvenileBeyazPerde #BirolGüven</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="512"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:uOtPLJET6is</id>
+  <yt:videoId>uOtPLJET6is</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Ceyda Düvenci Anlattı: Boyun Fıtığım, Bel ve Diz Ağrılarım Nasıl Geçti? @BambaskaSohbetler</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=uOtPLJET6is"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-11-28T08:00:25+00:00</published>
+  <updated>2026-12-01T22:56:34+00:00</updated>
+  <media:group>
+   <media:title>Ceyda Düvenci Anlattı: Boyun Fıtığım, Bel ve Diz Ağrılarım Nasıl Geçti? @BambaskaSohbetler</media:title>
+   <media:content url="https://www.youtube.com/v/uOtPLJET6is?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/uOtPLJET6is/hqdefault.jpg" width="480" height="360"/>
+   <media:description>78 Yıl Yaşıyoruz Ama Sadece 58 Yılı Sağlıklı! Peki Neden?
+
+Ertuğrul Akşahin, Ceyda Düvenci ile Bambaşka Sohbetler'de sağlıklı yaşlanmanın sırlarından eklem ve omurga sağlığına, düzenli egzersizin öneminden ortopedik tedavilerdeki yeni gelişmelere kadar birçok konuda önemli açıklamalarda bulundu. Türkiye'de ortalama yaşam süresi ile sağlıklı yaşam süresi arasındaki dikkat çekici farka değinen Ertuğrul Akşahin, fazla kiloların diz sağlığı üzerindeki etkisini, kireçlenme ve kemik erimesine karşı alınabilecek önlemleri anlattı. Düzenli spor yapmaya başladıktan sonra yaşadığı fiziksel ve psikolojik değişimi paylaşan Ceyda Düvenci, boyun fıtığına bağlı şikâyetlerinin, bel ve diz ağrılarının nasıl azaldığını samimi bir dille aktardı. Robotik cerrahiden kök hücre, PRP ve eksozom uygulamalarına kadar merak edilen tedavi yöntemlerine de değinen Ertuğrul Akşahin, erken teşhisin ve yaşam boyu hareketli kalmanın önemine dikkat çekti.
+
+Bambaşka Sohbetler'e Abone Olmak İçin → youtube.com/@BambaskaSohbetler
+
+İnsanın her hali bu programda... Mutlu, heyecanlı, melankolik, uçuk kaçık, aşık... Sıra dışı sorular, çok konuşulacak konular, bambaşka haller... Çok farklı sorular ve sohbetlerin olacağı bu programda ünlülerin hiç görmediğiniz sıra dışı halleri, sırları ve ilk kez duyacağınız cevapları yer alıyor.
+
+#BambaşkaSohbetler #CeydaDüvenci #NTV</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="879"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:vv24W2kr6e0</id>
+  <yt:videoId>vv24W2kr6e0</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Basit Bir Grip Nelere Yol Açabilir? - @OsmanMuftuogluileYasasinHayat</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=vv24W2kr6e0"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-11-27T15:00:09+00:00</published>
+  <updated>2026-11-30T23:35:36+00:00</updated>
+  <media:group>
+   <media:title>Basit Bir Grip Nelere Yol Açabilir? - @OsmanMuftuogluileYasasinHayat</media:title>
+   <media:content url="https://www.youtube.com/v/vv24W2kr6e0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/vv24W2kr6e0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Osman Müftüoğlu ve Burcu Kaya ile Yaşasın Hayat'a Abone Olmak İçin → https://youtube.com/OsmanMuftuogluileYasasinHayat
+
+Uzun yaşamın sırlarını en iyi o biliyor...
+
+Kaliteli bir yaşam için sağlık önerileri, hastalıkların belirtileri, teşhis süreçleri, tedavi yöntemleri…
+
+Merak ettiklerinizi internette aratmanıza, eşe dosta danışmanıza gerek kalmayacak. Tüm sorular detaylı anlatımlarla bu programda yanıt buluyor.
+
+Burcu Kaya soruyor, iç hastalıkların uzmanı Prof. Dr. Osman Müftüoğlu cevaplıyor. Bilinmeyenler aydınlatılıyor, yanlışlar doğruya kavuşuyor.
+
+#OsmanMüftüoğlu #BurcuKaya #NTVProgram</media:description>
+   <media:community>
+    <media:starRating count="12" average="5.00" min="1" max="5"/>
+    <media:statistics views="1239"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:kZmxgUsCN9Q</id>
+  <yt:videoId>kZmxgUsCN9Q</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Şebnem Sönmez Oyunculuk Yapmadığı Dönemlerde Nasıl Geçiniyor? @BambaskaSohbetler</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=kZmxgUsCN9Q"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-11-26T08:00:19+00:00</published>
+  <updated>2026-11-29T11:14:26+00:00</updated>
+  <media:group>
+   <media:title>Şebnem Sönmez Oyunculuk Yapmadığı Dönemlerde Nasıl Geçiniyor? @BambaskaSohbetler</media:title>
+   <media:content url="https://www.youtube.com/v/kZmxgUsCN9Q?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/kZmxgUsCN9Q/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Şebnem Sönmez Neden Artık Dizilerde Oynamıyor?
+
+Şebnem Sönmez, Ceyda Düvenci ile Bambaşka Sohbetler'de neden uzun süredir televizyon dizilerinde yer almadığını ve ekranlardan uzakta nasıl bir hayat sürdürdüğünü ilk ağızdan anlattı. Senaryo seçimlerinde titiz davrandığını belirten başarılı oyuncu, çalışmadığı dönemlerde yaşadığı maddi zorlukları, verdiği eğitimleri ve marangozluğa uzanan öğrenme serüvenini paylaştı. Pandemi döneminde tamamladığı yüksek lisans eğitiminden de bahseden Şebnem Sönmez, oyunculuk kariyerine ve kişisel gelişim yolculuğuna ilişkin dikkat çeken açıklamalarda bulundu.
+
+Bambaşka Sohbetler'e Abone Olmak İçin → youtube.com/@BambaskaSohbetler
+
+İnsanın her hali bu programda... Mutlu, heyecanlı, melankolik, uçuk kaçık, aşık... Sıra dışı sorular, çok konuşulacak konular, bambaşka haller... Çok farklı sorular ve sohbetlerin olacağı bu programda ünlülerin hiç görmediğiniz sıra dışı halleri, sırları ve ilk kez duyacağınız cevapları yer alıyor.
+
+#BambaşkaSohbetler #CeydaDüvenci #NTV</media:description>
+   <media:community>
+    <media:starRating count="91" average="5.00" min="1" max="5"/>
+    <media:statistics views="23338"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:G500Rh8nuyI</id>
+  <yt:videoId>G500Rh8nuyI</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Kendi Yazdığı Şarkıları Neden Beğenmiyor? Elif Buse Doğan'dan Samimi İtiraf! @BambaskaSohbetler</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=G500Rh8nuyI"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-11-25T08:00:35+00:00</published>
+  <updated>2026-11-28T21:50:37+00:00</updated>
+  <media:group>
+   <media:title>Kendi Yazdığı Şarkıları Neden Beğenmiyor? Elif Buse Doğan'dan Samimi İtiraf! @BambaskaSohbetler</media:title>
+   <media:content url="https://www.youtube.com/v/G500Rh8nuyI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/G500Rh8nuyI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Milyonların Dinlediği Şarkıcı Kendi Bestelerini Beğenmiyor!
+
+Elif Buse Doğan, Ceyda Düvenci ile Bambaşka Sohbetler'de yeni pop albümünden müzik kariyerine, güzellik sırlarından aile hayatına kadar birçok konuda samimi açıklamalarda bulundu. Yedi şarkıdan oluşan yeni albümünün hazırlıklarını anlatan başarılı şarkıcı, kendi yazdığı şarkılara yönelik eleştirilerini ve bestelerini yayınlama konusundaki çekincelerini paylaştı. Çok merak edilen dudak makyajının sırrını da açıklayan Elif Buse Doğan, ailesindeki mücadeleci kadınların hayatına etkisini, müzikle iç içe geçen çocukluğunu ve eğitim hayatını anlattı. “Yangın Yeri” ve “Çok Kez” şarkılarının hikâyelerine de değinen sanatçı, annesinin müzikal tercihlerine yönelik eleştirilerini ve Tarkan'la düet yapma hayalini Ceyda Düvenci ile paylaştı.
+
+Bambaşka Sohbetler'e Abone Olmak İçin → youtube.com/@BambaskaSohbetler
+
+İnsanın her hali bu programda... Mutlu, heyecanlı, melankolik, uçuk kaçık, aşık... Sıra dışı sorular, çok konuşulacak konular, bambaşka haller... Çok farklı sorular ve sohbetlerin olacağı bu programda ünlülerin hiç görmediğiniz sıra dışı halleri, sırları ve ilk kez duyacağınız cevapları yer alıyor.
+
+#BambaşkaSohbetler #CeydaDüvenci #NTV</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="743"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:iI0iHToafis</id>
+  <yt:videoId>iI0iHToafis</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>&quot;Zihnini Değiştir, Kaderin Değişsin&quot; | Duygular, Düşünceleri Nasıl Yönlendirir?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=iI0iHToafis"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-11-24T14:00:29+00:00</published>
+  <updated>2026-11-27T22:22:20+00:00</updated>
+  <media:group>
+   <media:title>&quot;Zihnini Değiştir, Kaderin Değişsin&quot; | Duygular, Düşünceleri Nasıl Yönlendirir?</media:title>
+   <media:content url="https://www.youtube.com/v/iI0iHToafis?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/iI0iHToafis/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Zihninizin İçindeki Ses Gerçekten Sizin Sesiniz Mi?
+
+&quot;Eğer zihnimi değiştirirsem etrafımdaki dünyayı ve onun sorunlarını algılayışımı da değiştirebilirim.&quot; — Steve Chandler
+
+Prof. Dr. Sinan Canan ile Açık Beyin’in 68. bölümünde, zihnimizde sürekli kaynayan düşünce kazanını, bebeklikten itibaren içselleştirdiğimiz dış sesleri ve bizi sabote eden otomatik zihinsel mekanizmaları masaya yatırıyoruz. Günlük hayatta sürekli tekrarladığımız davranışların arkasındaki kök düşünceleri keşfettiğimiz bu yayında; nöroçeşitlilik kavramından disleksik zihinlerin yaratıcı gücüne, konfor alanından çıkış tekniklerinden otomatik düşünce günlüğü tutmaya kadar zihnimizi yeniden programlamanın pratik yollarını konuşuyoruz.
+
+Bu bölümde cevap bulacağınız bazı sorular:
+
+Zihnimizdeki olumsuz iç sesler çocukluğumuzdan bize nasıl miras kalıyor?
+
+&quot;Normal&quot; insan diye bir şey var mı, yoksa hepimiz nöroçeşitli varlıklar mıyız?
+
+Beyin bir şeyi tekrar ettikçe devreleri nasıl güçlendiriyor?
+
+Otomatik düşünce günlüğü ve zıt düşünce egzersizleri zihni nasıl dönüştürür?
+
+Olumsuz anıları ve travmaları &quot;yeniden çerçeveleme&quot; (reframing) tekniğiyle nasıl nötrleştirebiliriz?
+
+Prof. Dr. Sinan Canan ile  Açık Beyin'e Abone Olmak İçin → https://youtube.com/@ProfDrSinanCananileAcikBeyin
+
+Sinan Canan ile Açık Beyin Tüm Bölümleri İzlemek İçin → 👉 https://www.youtube.com/watch?v=uETCTHEiUgM&amp;list=PLykspxf2Pl8IxPNKifkzEvFWS72wx351d
+
+Özel Videoları İzlemek İçin 👉 https://www.youtube.com/watch?v=Y2oND9yQtjI&amp;list=PLykspxf2Pl8KlU7QKwSYjh4969jJ4bAae
+
+#ntv #sinancananileaçıkbeyin #sinancanan #nöroçeşitlilik #zihinyönetimi #kişiselgelişim</media:description>
+   <media:community>
+    <media:starRating count="707" average="5.00" min="1" max="5"/>
+    <media:statistics views="71969"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

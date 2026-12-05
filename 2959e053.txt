@@ -1,0 +1,705 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCBgTP2LOFVPmq15W-RH-WXA"/>
+ <id>yt:channel:BgTP2LOFVPmq15W-RH-WXA</id>
+ <yt:channelId>BgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+ <title>TRT Haber</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA"/>
+ <author>
+  <name>TRT Haber</name>
+  <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+ </author>
+ <published>2011-08-13T10:58:25+00:00</published>
+ <entry>
+  <id>yt:video:1DIu1cNpXws</id>
+  <yt:videoId>1DIu1cNpXws</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Baykar'ın geliştirdiği K2 Kamikaze İHA, AZAK E6 mühimmatıyla atış testinde hedefi tam isabetle vurdu</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=1DIu1cNpXws"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-05T16:09:03+00:00</published>
+  <updated>2026-12-05T16:09:05+00:00</updated>
+  <media:group>
+   <media:title>Baykar'ın geliştirdiği K2 Kamikaze İHA, AZAK E6 mühimmatıyla atış testinde hedefi tam isabetle vurdu</media:title>
+   <media:content url="https://www.youtube.com/v/1DIu1cNpXws?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/1DIu1cNpXws/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚀🎯K2 Kamikaze İHA'dan kamikaze konseptine yeni yaklaşım.
+
+Baykar tarafından geliştirilen K2 Kamikaze İHA, AZAK E6 mühimmatıyla ilk canlı atış testinde hedefi tam isabetle vurdu.
+
+Testin ardından üsse dönen platform, yeniden kullanılabilirlik kabiliyetini sahada gösterdi.
+
+Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="157"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:OgCpM9E-OWc</id>
+  <yt:videoId>OgCpM9E-OWc</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Cumhurbaşkanı Erdoğan'ı söylediği türküyle duygulandıran Meryem, o anları anlattı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/OgCpM9E-OWc"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-05T15:45:06+00:00</published>
+  <updated>2026-12-05T16:35:05+00:00</updated>
+  <media:group>
+   <media:title>Cumhurbaşkanı Erdoğan'ı söylediği türküyle duygulandıran Meryem, o anları anlattı</media:title>
+   <media:content url="https://www.youtube.com/v/OgCpM9E-OWc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/OgCpM9E-OWc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Söylediği türküyle Cumhurbaşkanı Erdoğan'ı duygulandıran 11 yaşındaki görme engelli Meryem Aladağ o anları anlattı:
+
+📌&quot;Başkanımızla görüşmek beni çok mutlu etti, kendimi çok heyecanlı hissettim.&quot;
+
+📌&quot;Hayalim müzik öğretmeni olmak ve Cumhurbaşkanımızla tekrar görüşmek.&quot;
+
+Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="3609"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:XFN4cQpbhUU</id>
+  <yt:videoId>XFN4cQpbhUU</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Cumhurbaşkanı Erdoğan'ı söylediği türküyle duygulandıran Meryem, o anları anlattı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=XFN4cQpbhUU"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-05T15:43:03+00:00</published>
+  <updated>2026-12-05T16:00:02+00:00</updated>
+  <media:group>
+   <media:title>Cumhurbaşkanı Erdoğan'ı söylediği türküyle duygulandıran Meryem, o anları anlattı</media:title>
+   <media:content url="https://www.youtube.com/v/XFN4cQpbhUU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/XFN4cQpbhUU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Söylediği türküyle Cumhurbaşkanı Erdoğan'ı duygulandıran 11 yaşındaki görme engelli Meryem Aladağ o anları anlattı:
+
+📌&quot;Başkanımızla görüşmek beni çok mutlu etti, kendimi çok heyecanlı hissettim.&quot;
+
+📌&quot;Hayalim müzik öğretmeni olmak ve Cumhurbaşkanımızla tekrar görüşmek.&quot;
+
+Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="490"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:QQU5ztuTLWs</id>
+  <yt:videoId>QQU5ztuTLWs</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Eskişehir'de tren kazası tatbikatında yaralı rolündeki öğrencilerin performansı gerçeğini aratmadı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/QQU5ztuTLWs"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-05T14:31:25+00:00</published>
+  <updated>2026-12-05T14:56:00+00:00</updated>
+  <media:group>
+   <media:title>Eskişehir'de tren kazası tatbikatında yaralı rolündeki öğrencilerin performansı gerçeğini aratmadı</media:title>
+   <media:content url="https://www.youtube.com/v/QQU5ztuTLWs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/QQU5ztuTLWs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="4157"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ygMMuLNY81k</id>
+  <yt:videoId>ygMMuLNY81k</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>İstanbul'da seyir halindeki hafriyat kamyonundan yola düşen künk, araçların arasına böyle daldı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/ygMMuLNY81k"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-05T14:25:47+00:00</published>
+  <updated>2026-12-05T14:32:26+00:00</updated>
+  <media:group>
+   <media:title>İstanbul'da seyir halindeki hafriyat kamyonundan yola düşen künk, araçların arasına böyle daldı</media:title>
+   <media:content url="https://www.youtube.com/v/ygMMuLNY81k?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/ygMMuLNY81k/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="2332"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:zGbfZW4r0Hs</id>
+  <yt:videoId>zGbfZW4r0Hs</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Bitlis'teki Arin Gölü'nde ötücü kuğular, Süphan Dağı'nın görkemli manzarasına böyle eşlik etti...</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/zGbfZW4r0Hs"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-05T12:28:48+00:00</published>
+  <updated>2026-12-05T12:31:45+00:00</updated>
+  <media:group>
+   <media:title>Bitlis'teki Arin Gölü'nde ötücü kuğular, Süphan Dağı'nın görkemli manzarasına böyle eşlik etti...</media:title>
+   <media:content url="https://www.youtube.com/v/zGbfZW4r0Hs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/zGbfZW4r0Hs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="1260"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ys7kftpcYf4</id>
+  <yt:videoId>ys7kftpcYf4</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Kültür Sanat Saati 73. Bölüm</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=ys7kftpcYf4"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-05T12:27:06+00:00</published>
+  <updated>2026-12-05T14:17:40+00:00</updated>
+  <media:group>
+   <media:title>Kültür Sanat Saati 73. Bölüm</media:title>
+   <media:content url="https://www.youtube.com/v/ys7kftpcYf4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/ys7kftpcYf4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="352"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:FvlX-BWukAw</id>
+  <yt:videoId>FvlX-BWukAw</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Emine Erdoğan: Hedefimiz ülkemizi bilimsel referans merkezi haline getirmektir.</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=FvlX-BWukAw"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-05T11:16:52+00:00</published>
+  <updated>2026-12-05T14:23:10+00:00</updated>
+  <media:group>
+   <media:title>Emine Erdoğan: Hedefimiz ülkemizi bilimsel referans merkezi haline getirmektir.</media:title>
+   <media:content url="https://www.youtube.com/v/FvlX-BWukAw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/FvlX-BWukAw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, &quot;Hedefimiz, medeniyet birikimimizi çağımızın bilimsel imkanlarıyla buluşturarak ülkemizi geleneksel, tamamlayıcı ve integratif tıp alanında, dünya çapında bir bilimsel referans merkezi haline getirmektir&quot; dedi.
+                
+Daha Fazla Bilgi için;
+https://www.trthaber.com
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="787"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:fj2vSwM56zo</id>
+  <yt:videoId>fj2vSwM56zo</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Savunmada yeni yarış: Kuantum Teknolojileri</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=fj2vSwM56zo"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-05T11:06:53+00:00</published>
+  <updated>2026-12-05T12:05:39+00:00</updated>
+  <media:group>
+   <media:title>Savunmada yeni yarış: Kuantum Teknolojileri</media:title>
+   <media:content url="https://www.youtube.com/v/fj2vSwM56zo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/fj2vSwM56zo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="1717"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:qWuKl-VQ6SM</id>
+  <yt:videoId>qWuKl-VQ6SM</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Hava Kuvvetleri'nden HGK-82 ve LGK-82 ile hedefe tam isabet</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=qWuKl-VQ6SM"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-05T09:57:51+00:00</published>
+  <updated>2026-12-05T12:05:59+00:00</updated>
+  <media:group>
+   <media:title>Hava Kuvvetleri'nden HGK-82 ve LGK-82 ile hedefe tam isabet</media:title>
+   <media:content url="https://www.youtube.com/v/qWuKl-VQ6SM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/qWuKl-VQ6SM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Milli Savunma Bakanlığı (MSB), Hava Kuvvetleri Komutanlığına bağlı 161'inci ve 162'nci Jet Filo Komutanlıklarının ASELPOD hedefleme podu rehberliğinde HGK-82 ve LGK-82 mühimmatları kullanarak hedefleri vurduğu göreve ilişkin görüntü paylaştı.
+                
+Daha Fazla Bilgi için;
+https://www.trthaber.com
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="69" average="5.00" min="1" max="5"/>
+    <media:statistics views="2658"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:neBMviTCho4</id>
+  <yt:videoId>neBMviTCho4</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>İstanbul Fatih'te bir binada çıkan yangında 1 çocuk hayatını kaybetti, 2 kişi dumandan etkilendi</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=neBMviTCho4"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-05T09:22:40+00:00</published>
+  <updated>2026-12-05T12:06:27+00:00</updated>
+  <media:group>
+   <media:title>İstanbul Fatih'te bir binada çıkan yangında 1 çocuk hayatını kaybetti, 2 kişi dumandan etkilendi</media:title>
+   <media:content url="https://www.youtube.com/v/neBMviTCho4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/neBMviTCho4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="1262"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:6iSyOIUb3_A</id>
+  <yt:videoId>6iSyOIUb3_A</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Cumhurbaşkanı Erdoğan, 2. Palandöken Ekonomi Forumu'na videomesaj gönderdi</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=6iSyOIUb3_A"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-05T09:00:30+00:00</published>
+  <updated>2026-12-05T12:17:59+00:00</updated>
+  <media:group>
+   <media:title>Cumhurbaşkanı Erdoğan, 2. Palandöken Ekonomi Forumu'na videomesaj gönderdi</media:title>
+   <media:content url="https://www.youtube.com/v/6iSyOIUb3_A?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/6iSyOIUb3_A/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="1997"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:TP2QzU2YBNw</id>
+  <yt:videoId>TP2QzU2YBNw</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Bir fincanda asırlık miras: Türk kahvesi</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=TP2QzU2YBNw"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-05T07:22:14+00:00</published>
+  <updated>2026-12-05T12:17:43+00:00</updated>
+  <media:group>
+   <media:title>Bir fincanda asırlık miras: Türk kahvesi</media:title>
+   <media:content url="https://www.youtube.com/v/TP2QzU2YBNw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/TP2QzU2YBNw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="1839"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:UI-CTp9-hlE</id>
+  <yt:videoId>UI-CTp9-hlE</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>🌋Rusya'da Şiveluç Yanardağı patladı, volkanik kül 10 kilometreye ulaştı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/UI-CTp9-hlE"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-05T04:00:20+00:00</published>
+  <updated>2026-12-05T08:57:59+00:00</updated>
+  <media:group>
+   <media:title>🌋Rusya'da Şiveluç Yanardağı patladı, volkanik kül 10 kilometreye ulaştı</media:title>
+   <media:content url="https://www.youtube.com/v/UI-CTp9-hlE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/UI-CTp9-hlE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🌋Şiveluç Yanardağı patladı, volkanik kül 10 kilometreye ulaştı.
+
+📍Rusya
+
+Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="8197"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:2aiULiJ82o4</id>
+  <yt:videoId>2aiULiJ82o4</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Kocaeli Kartepe'de kaza sonrası bagajından av tüfeği çıkaran sürücüye çevredekiler müdahale etti</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/2aiULiJ82o4"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-05T02:00:10+00:00</published>
+  <updated>2026-12-05T09:40:14+00:00</updated>
+  <media:group>
+   <media:title>Kocaeli Kartepe'de kaza sonrası bagajından av tüfeği çıkaran sürücüye çevredekiler müdahale etti</media:title>
+   <media:content url="https://www.youtube.com/v/2aiULiJ82o4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/2aiULiJ82o4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kocaeli Kartepe'de kaza sonrası bagajından av tüfeği çıkaran sürücüye çevredekiler müdahale etti.
+
+▪️Sürücünün ehliyetine 6 ay süreyle el konuldu, otomobili 6 ay trafikten men edildi.
+
+▪️180 bin TL ceza kesilen sürücü hakkında adli işlem başlatıldı.
+
+Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="4710"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<channel>
+<title>CNN TÜRK</title>
+<link>https://www.cnnturk.com</link>
+<description><![CDATA[Son Haberler]]></description>
+<language>tr</language>
+<managingEditor>internet@cnnturk.com (Internet CNN Türk)</managingEditor>
+<category>Haber</category>
+<image>
+<title>CNN TÜRK</title>
+<link>https://www.cnnturk.com</link>
+<url>https://static.cnnturk.com/images/favicon/cnnturk-logo.png</url>
+</image>
+<item>
+<guid isPermaLink="true">6b143da9fb52983302555f71</guid>
+<link>https://www.cnnturk.com/video/turkiye/yerli-muhimmatlardan-tam-isabet-atis-hgk-82-ve-lgk-82-muhimmatlari-hedefleri-vurdu-3502187</link>
+<title><![CDATA[Yerli mühimmatlardan tam isabet atış! HGK-82 ve LGK-82 mühimmatları hedefleri vurdu]]></title>
+<description><![CDATA[Türk savaş uçakları havalandı, hedefler belirlendi, yerli mühimmatlar hedefleri tam isabetle vurdu.]]></description>
+<pubDate>Sat, 05 Dec 2026 19:40:10 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/yerli-muhimmatlardan-tam-isabet-atis-hgk-82-ve-lgk-82-muhimmatlari-hedefleri-vurdu-3502187"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b143e37fb52983302555f76.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b143c7cfb52983302555f6c</guid>
+<link>https://www.cnnturk.com/video/turkiye/gida-dolandiricilari-yine-sahnede-sosiste-poset-cayda-tehlikeli-yasak-boya-bulundu-3502186</link>
+<title><![CDATA[Gıda dolandırıcıları yine sahnede! Sosiste, poşet çayda tehlikeli yasak boya bulundu]]></title>
+<description><![CDATA[Tarım ve Orman Bakanlığı'nın 4 Aralık 2026 tarihli gıda denetim listesinde dikkat çeken tespitler yer aldı. Dana kavurmada tek tırnaklı hayvan eti, sucuk ve sosis baharatlarında yasaklı boya, bitkisel ürünlerde ise ilaç etken maddesi tespit edildi.]]></description>
+<pubDate>Sat, 05 Dec 2026 19:35:53 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/gida-dolandiricilari-yine-sahnede-sosiste-poset-cayda-tehlikeli-yasak-boya-bulundu-3502186"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b143cecfb52983302555f6e.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b143c4b4f03f81c0c4380b4</guid>
+<link>https://www.cnnturk.com/turkiye/saglik-calisanlarina-darp-iddiasi-karakecili-belediye-baskani-huseyin-ozcelik-tutuklandi-3502184</link>
+<title><![CDATA[Sağlık çalışanlarına darp iddiası! Karakeçili Belediye Başkanı Hüseyin Özçelik tutuklandı]]></title>
+<description><![CDATA[Kırıkkale'de sağlık çalışanlarını darbettikleri iddiasıyla gözaltına alınan Karakeçili Belediye Başkanı Hüseyin Özçelik, kardeşi ve yeğeni tutuklandı.
+]]></description>
+<pubDate>Sat, 05 Dec 2026 19:33:04 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/saglik-calisanlarina-darp-iddiasi-karakecili-belediye-baskani-huseyin-ozcelik-tutuklandi-3502184"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b143cae4f03f81c0c4380b6.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b143a87fb52983302555f60</guid>
+<link>https://www.cnnturk.com/video/turkiye/chpli-kusoglu-parayla-bile-bu-diplomayi-alamazsiniz-3502182</link>
+<title><![CDATA[CHP'li Kuşoğlu: "Parayla bile bu diplomayı alamazsınız"]]></title>
+<description><![CDATA[Brüksel'den alınan diploma CHP'nin de gündeminde. Ekrem İmamoğlu’nun Belçika'daki bir üniversiteden aldığı diplomaya ilişkin konuşan CHP Genel Başkan Yardımcısı Bülent Kuşoğlu, "Para verseniz bu diplomayı alamazsınız. Belli ki siyasi hesaplar var." ifadelerini kullandı.]]></description>
+<pubDate>Sat, 05 Dec 2026 19:28:39 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/chpli-kusoglu-parayla-bile-bu-diplomayi-alamazsiniz-3502182"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b143b71fb52983302555f62.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b143b164f03f81c0c4380af</guid>
+<link>https://www.cnnturk.com/magazin/masterchef-eleme-adayi-5-aralik-2026-masterchefte-eleme-adayi-kim-oldu-dokunulmazlik-oyununu-hangi-takim-kazandi-3502183</link>
+<title><![CDATA[MASTERCHEF ELEME ADAYI 5 ARALIK 2026 | MasterChef'te eleme adayı kim oldu, dokunulmazlık oyununu hangi takım kazandı?]]></title>
+<description><![CDATA[MasterChef'te eleme adayı olan isim merak konusu oldu. Mehmet Yalçınkaya, Danilo Zanna ile Somer Somer Sivrioğlu’nun jüri üyeliğini yaptığı MasterChef’te eleme potasına giren ilk 3 isim Ayşe, Tolğa ve Nilay olmuştu. Peki, MasterChef’te dokunulmazlık oyununu hangi takım kazandı? 5 Aralık 2026 MasterChef'te eleme adayı kim oldu? İşte detaylar…]]></description>
+<pubDate>Sat, 05 Dec 2026 19:28:12 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/masterchef-eleme-adayi-5-aralik-2026-masterchefte-eleme-adayi-kim-oldu-dokunulmazlik-oyununu-hangi-takim-kazandi-3502183"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b143b9a4f03f81c0c4380b1.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1439814f03f81c0c4380a9</guid>
+<link>https://www.cnnturk.com/ekonomi/cilgin-sayisal-loto-sonuclari-5-aralik-2026-cilgin-sayisal-loto-sonuclari-aciklandi-mi-saat-kacta-aciklanir-296-milyon-tl-buyuk-ikramiye-3502181</link>
+<title><![CDATA[ÇILGIN SAYISAL LOTO SONUÇLARI 5 ARALIK 2026 | Çılgın Sayısal Loto sonuçları açıklandı mı, saat kaçta açıklanır? 296 milyon TL büyük ikramiye]]></title>
+<description><![CDATA[Çılgın Sayısal Loto sonuçları ile ilgili son dakika açıklaması bugün (5 Aralık 2026 Cumartesi) Milli Piyango Online’da canlı olarak yayınlanacak çekilişte yapılacak. 296 milyon TL büyük ikramiyeli çekiliş öncesi pek çok kişi internette “Çılgın Sayısal Loto sonuçları açıklandı mı, saat kaçta açıklanır?" gibi sorulara yanıt arıyor. Peki, 5 Aralık 2026 Çılgın Sayısal Loto sonuçları nasıl öğrenilir?]]></description>
+<pubDate>Sat, 05 Dec 2026 19:21:46 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/ekonomi/cilgin-sayisal-loto-sonuclari-5-aralik-2026-cilgin-sayisal-loto-sonuclari-aciklandi-mi-saat-kacta-aciklanir-296-milyon-tl-buyuk-ikramiye-3502181"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b143a194f03f81c0c4380ab.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b14380f4f03f81c0c4380a2</guid>
+<link>https://www.cnnturk.com/dunya/tahrandan-washingtona-yeni-mesaj-muzakere-icin-sartini-acikladi-3502180</link>
+<title><![CDATA[Tahran'dan Washington'a yeni mesaj! Müzakere için şartını açıkladı]]></title>
+<description><![CDATA[İran Dışişleri Bakanı Abbas Arakçi, Washington ile diplomatik çözüm ve anlaşma kapısının kapanmadığını belirtti. ABD'nin müzakerelerde ciddi olduğunu göstermesi gerektiğini vurgulayan Arakçi, İran'ın olası bir savaşa hazır olduğunu ancak önceliğinin diplomasi olduğunu söyledi.
+
+]]></description>
+<pubDate>Sat, 05 Dec 2026 19:18:07 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/dunya/tahrandan-washingtona-yeni-mesaj-muzakere-icin-sartini-acikladi-3502180"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1439374f03f81c0c4380a5.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b14362d4f03f81c0c438096</guid>
+<link>https://www.cnnturk.com/ekonomi/bakan-simsek-gercek-alim-gucunu-artiracagiz-3502179</link>
+<title><![CDATA[Bakan Şimşek: Gerçek alım gücünü artıracağız]]></title>
+<description><![CDATA[Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılında ekonomide atılacak yeni adımlara ilişkin önemli açıklamalarda bulundu. Yeni reformların yılın başında Meclise sunulacağını belirten Şimşek, emeklilerin alım gücünün artırılması, gençlerin istihdama kazandırılması ve KOBİ'lerin finansmana erişiminin kolaylaştırılması konusunda mesajlar verdi.
+
+]]></description>
+<pubDate>Sat, 05 Dec 2026 19:07:46 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/ekonomi/bakan-simsek-gercek-alim-gucunu-artiracagiz-3502179"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1436c24f03f81c0c43809a.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1433c5fb52983302555f54</guid>
+<link>https://www.cnnturk.com/video/turkiye/fahis-fiyatin-perde-arkasi-iddianamede-ciftciden-8-liraya-alinan-portakal-belgede-32-lira-3502177</link>
+<title><![CDATA[Fahiş fiyatın perde arkası iddianamede! Çiftçiden 8 liraya alınan portakal belgede 32 lira]]></title>
+<description><![CDATA[Yaş sebze ve meyve sektöründeki fahiş fiyatlara ilişkin soruşturma tamamlandı. 41 firma ve yöneticisi iddianamede ter aldı. Firmaların ürünlerin fiyatlarını yapay yollarla nasıl yükselttikleri, ölüler adına kesilen müstahsil makbuzları, belge oyunları ile çiftçiden 8 liraya alınan portakalın belgelerde 32 lira gösterildiği tüm bunlar ve daha fazlası iddianameye yansıdı. Detayları cnn türk Muhabiri Merve Tokaz anlattı.]]></description>
+<pubDate>Sat, 05 Dec 2026 19:05:53 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/fahis-fiyatin-perde-arkasi-iddianamede-ciftciden-8-liraya-alinan-portakal-belgede-32-lira-3502177"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b14363ffb52983302555f5c.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1431cc4f03f81c0c438077</guid>
+<link>https://www.cnnturk.com/dunya/yapay-zeka-devinin-yatirimcisindan-urkuten-senaryo-insanligin-gelecegi-tehlikede-mi-3502175</link>
+<title><![CDATA[Yapay zeka devinin yatırımcısından ürküten senaryo! İnsanlığın geleceği tehlikede mi?]]></title>
+<description><![CDATA[ABD merkezli yapay zeka şirketi Anthropic'in önemli yatırımcılarından ve Skype'ın kurucularından Jaan Tallinn, yapay zekanın insan kontrolünü aşabileceği uyarısında bulundu. Tallinn, gerekli önlemlerin alınmaması halinde insanlığın birkaç yıl içinde yok olabileceğini öne sürdü.
+
+]]></description>
+<pubDate>Sat, 05 Dec 2026 18:53:18 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/dunya/yapay-zeka-devinin-yatirimcisindan-urkuten-senaryo-insanligin-gelecegi-tehlikede-mi-3502175"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b14336b4f03f81c0c43807b.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b143245fb52983302555f4d</guid>
+<link>https://www.cnnturk.com/video/turkiye/mhpden-yeni-partiye-imamoglu-diplomasi-tepkisi-3502176</link>
+<title><![CDATA[MHP'den Yeni Parti'ye İmamoğlu diploması tepkisi]]></title>
+<description><![CDATA[MHP Genel Sekreteri İsmet Büyükataman, "Terörsüz Türkiye sürecinin tavizsiz ilerlediğini ve önemli kazanımlar elde edildiğini" vurguladı. "Sorunlarımız, yabancı başkentlerden değil, Gazi Meclisimizde aziz milletimizin iradesiyle çözülecektir. Umudunu Brüksel'e bağlayanların ülkeye faydası olmayacaktır." dedi.]]></description>
+<pubDate>Sat, 05 Dec 2026 18:51:40 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/mhpden-yeni-partiye-imamoglu-diplomasi-tepkisi-3502176"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b143307fb52983302555f4f.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b13e314fb52983302555e62</guid>
+<link>https://www.cnnturk.com/spor/futbol/live-basaksehir-fenerbahce-maci-canli-anlatim-super-ligde-haftanin-maci-3502074</link>
+<title><![CDATA[Başakşehir - Fenerbahçe Maçı Canlı Anlatım | Süper Lig'de haftanın maçı]]></title>
+<description><![CDATA[Fenerbahçe, Trendyol Süper Lig'in 14. haftasında Başakşehir ile deplasmanda karşılaşıyor. beIN Sports 1, beIN Connect ve TOD ekranlarından naklen yayınlanan bu mücadelenin canlı anlatımı burada. ]]></description>
+<pubDate>Sat, 05 Dec 2026 19:50:06 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/live-basaksehir-fenerbahce-maci-canli-anlatim-super-ligde-haftanin-maci-3502074"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b13e317fb52983302555e64.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b142e38fb52983302555f40</guid>
+<link>https://www.cnnturk.com/video/turkiye/istanbul-valisi-gul-bu-bir-aslan-degil-kediydi-3502172</link>
+<title><![CDATA[İstanbul Valisi Gül: ''Bu bir aslan değil kediydi'']]></title>
+<description><![CDATA[İstanbul Valisi Davut Gül, CNN TÜRK ekranlarında Hakan Çelik'in sorularını yanıtladı. Vali Gül, İstanbul'da yaşanan "aslan" muammasına ilişkin konuştu. Ayrıca sahipsiz hayvanlarla ilgili yapılan çalışmaları anlattı.
+]]></description>
+<pubDate>Sat, 05 Dec 2026 18:32:49 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/istanbul-valisi-gul-bu-bir-aslan-degil-kediydi-3502172"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b142e7ffb52983302555f44.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b142d3f6e5b668b4d94dfcf</guid>
+<link>https://www.cnnturk.com/spor/futbol/amedspor-alanyaspor-ile-yenisemedi-3502171</link>
+<title><![CDATA[Amedspor, Alanyaspor ile yenişemedi]]></title>
+<description><![CDATA[Amed Sportif Faaliyetler ile Corendon Alanyaspor arasındaki mücadeleden kazanan çıkmadı.]]></description>
+<pubDate>Sat, 05 Dec 2026 18:29:52 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/amedspor-alanyaspor-ile-yenisemedi-3502171"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b142d5f6e5b668b4d94dfd1.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b142b45fb52983302555f35</guid>
+<link>https://www.cnnturk.com/video/dunya/yunan-generalden-turkiyeye-f-35-analizi-yunanistan-icin-uzun-vadeli-sorun-3502169</link>
+<title><![CDATA[Yunan generalden Türkiye’ye F-35 analizi! "Yunanistan için uzun vadeli sorun"]]></title>
+<description><![CDATA[ABD Başkanı Trump'ın, "Türkiye'ye F-35 vereceğiz" sözlerinin Yunanistan'da yarattığı panik sürüyor. Bir emekli Yunan korgeneral, Atina'nın bu süreci engelleme kapasitesinin sınırlı olduğunu savundu. Yunan generalin asıl endişesi ise Türk savunma sanayisinin giderek büyümesi.]]></description>
+<pubDate>Sat, 05 Dec 2026 18:24:18 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/dunya/yunan-generalden-turkiyeye-f-35-analizi-yunanistan-icin-uzun-vadeli-sorun-3502169"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b142c87fb52983302555f39.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b14285ffb52983302555f2a</guid>
+<link>https://www.cnnturk.com/video/ekonomi/mecliste-butce-maratonu-basliyor-3502166</link>
+<title><![CDATA[Meclis'te bütçe maratonu başlıyor]]></title>
+<description><![CDATA[Bütçe görüşmelerinde sıra Genel Kurul'da. Türkiye Büyük Millet Meclisi'nde 2027 yılı bütçe görüşmelerinin komisyon aşaması tamamlandı. Bütçe maratonu, 7 Aralık'ta Genel Kurul'da devam edecek.]]></description>
+<pubDate>Sat, 05 Dec 2026 18:07:41 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/ekonomi/mecliste-butce-maratonu-basliyor-3502166"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1428a1fb52983302555f2c.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1427584f03f81c0c438025</guid>
+<link>https://www.cnnturk.com/turkiye/valilikten-marti-karari-galatadaki-tartismali-dev-figur-kaldirilacak-3502165</link>
+<title><![CDATA[Valilikten 'martı' kararı: Galata'daki tartışmalı dev figür kaldırılacak]]></title>
+<description><![CDATA[İstanbul'un tarihi ve kültürel dokusuyla öne çıkan Galata'da bir iş yerinin dış cephesine yerleştirilen reklamla ilgili İstanbul Valiliği harekete geçti. Valilik, söz konusu reklamın kaldırılması için gerekli işlemlerin başlatıldığını duyurdu.
+
+]]></description>
+<pubDate>Sat, 05 Dec 2026 18:05:06 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/valilikten-marti-karari-galatadaki-tartismali-dev-figur-kaldirilacak-3502165"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1427b24f03f81c0c43802c.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1403ddfb52983302555ec5</guid>
+<link>https://www.cnnturk.com/spor/futbol/basaksehir-fenerbahce-maci-canli-izle-basaksehir-fenerbahce-maci-hangi-kanalda-saat-kacta-basaksehir-fenerbahce-maci-3502121</link>
+<title><![CDATA[BAŞAKŞEHİR-FENERBAHÇE MAÇI CANLI İZLE| Başakşehir - Fenerbahçe maçı hangi kanalda, saat kaçta?]]></title>
+<description><![CDATA[Trendyol Süper Lig'in 14. haftasında Fenerbahçe, deplasmanda Başakşehir'e konuk olacak. Geride kalan 13 karşılaşmada 7 galibiyet, 2 beraberlik ve 4 mağlubiyet yaşayan sarı-lacivertliler, Emre Belözoğlu yönetiminde yakaladığı çıkışı sürdürmek istiyor. Yeni teknik direktörüyle ligde ve UEFA Şampiyonlar Ligi'nde toplam 4 maça çıkan Fenerbahçe, 3 galibiyet alırken Kocaelispor deplasmanından 2-2'lik beraberlikle ayrıldı. Başakşehir ise 7 galibiyet, 2 beraberlik ve 4 mağlubiyet sonucunda topladığı 23 puanla averajla 6. sırada yer alıyor. Turuncu-lacivertliler, sahasında Fenerbahçe'yi mağlup ederek yükselişini devam ettirmeyi hedefliyor. Futbolseverler ise karşılaşmanın yayın bilgilerini araştırıyor. Peki, Başakşehir – Fenerbahçe maçı ne zaman, saat kaçta ve hangi kanalda yayınlanacak? İşte mücadeleye ilişkin merak edilen detaylar…]]></description>
+<pubDate>Sat, 05 Dec 2026 18:05:33 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/basaksehir-fenerbahce-maci-canli-izle-basaksehir-fenerbahce-maci-hangi-kanalda-saat-kacta-basaksehir-fenerbahce-maci-3502121"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1403f4fb52983302555ec7.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b142745fb52983302555f25</guid>
+<link>https://www.cnnturk.com/video/turkiye/izleme-komisyonunda-ne-konusuldu-3502164</link>
+<title><![CDATA[İzleme komisyonunda ne konuşuldu?]]></title>
+<description><![CDATA[Terörsüz Türkiye sürecinde önemli bir aşama geride kaldı. İzleme Komisyonu, Meclis Başkanı Numan Kurtulmuş başkanlığında ilk toplantısını gerçekleştirdi.]]></description>
+<pubDate>Sat, 05 Dec 2026 18:03:24 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/izleme-komisyonunda-ne-konusuldu-3502164"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1427a9fb52983302555f27.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b141f754f03f81c0c43800f</guid>
+<link>https://www.cnnturk.com/turkiye/hakkaride-kar-nedeniyle-kapanan-koy-yollari-yeniden-ulasima-acildi-3502162</link>
+<title><![CDATA[Hakkari'de kar nedeniyle kapanan köy yolları yeniden ulaşıma açıldı]]></title>
+<description><![CDATA[Hakkari'nin kırsal kesimlerinde etkili olan yoğun kar yağışının ardından kapanan köy yollarında karla mücadele çalışmaları sürüyor. Ekiplerin çalışmaları sonucunda Doğanyurt, Işıklar, Çavuşlu ve Çaltıkoru grup köy yollarında ulaşım yeniden sağlandı.]]></description>
+<pubDate>Sat, 05 Dec 2026 17:29:30 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/hakkaride-kar-nedeniyle-kapanan-koy-yollari-yeniden-ulasima-acildi-3502162"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b141fa44f03f81c0c438011.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b141f24fb52983302555f18</guid>
+<link>https://www.cnnturk.com/video/ekonomi/hedef-2028de-4-bin-km-otoyol-uraloglu-yeni-projelerle-otoyol-agi-buyuyecek-3502161</link>
+<title><![CDATA[Hedef 2028'de 4 bin km otoyol! Uraloğlu: ‘’Yeni projelerle otoyol ağı büyüyecek’’]]></title>
+<description><![CDATA[Bugün 30 şehre otoyolla ulaşım sağlanıyor. Ulaştırma Bakanı, Türkiye’de otoyol ağının 2028’de 4 bin 297 kilometreye çıkarılmasının hedeflendiğini söyledi.]]></description>
+<pubDate>Sat, 05 Dec 2026 17:29:29 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/ekonomi/hedef-2028de-4-bin-km-otoyol-uraloglu-yeni-projelerle-otoyol-agi-buyuyecek-3502161"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b141facfb52983302555f1c.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b141bfdfb52983302555f03</guid>
+<link>https://www.cnnturk.com/spor/futbol/manchester-unitedda-kaos-taraftarlar-tesisleri-basti-3502160</link>
+<title><![CDATA[Manchester United'da kaos! Taraftarlar tesisleri bastı]]></title>
+<description><![CDATA[İngiltere Premier Lig'de Manchester United'ın kötü gidişine tepki gösteren taraftarlar, Coventry City maçı öncesinde kulübün Carrington'daki antrenman tesisinde protesto düzenleyerek takım otobüsünün çıkışını engelledi.]]></description>
+<pubDate>Sat, 05 Dec 2026 17:18:10 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/manchester-unitedda-kaos-taraftarlar-tesisleri-basti-3502160"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b141cd3fb52983302555f0b.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b141a5bfb52983302555f01</guid>
+<link>https://www.cnnturk.com/video/hava-durumu/kar-geliyor-istanbullular-dikkat-prof-dr-orhan-sen-uyardi-3502158</link>
+<title><![CDATA[KAR GELİYOR! İstanbullular dikkat: Prof. Dr. Orhan Şen uyardı]]></title>
+<description><![CDATA[İstanbul son günlerde dondurucu soğuk havanın etkisi altında. Yağışlı geçen günlerin ardından bu kez meteorolojiden kar yağışı uyarısı geldi. Kar yağışı ne zaman başlayacak, İstanbul'un tamamında etkili olacak mı? CNN TÜRK Muhabiri Emel Telli ve Kameraman Yasin Kamaloğlu, CNN TÜRK Meteoroloji Danışmanı Prof. Dr. Orhan Şen'e sordu.]]></description>
+<pubDate>Sat, 05 Dec 2026 17:26:33 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/hava-durumu/kar-geliyor-istanbullular-dikkat-prof-dr-orhan-sen-uyardi-3502158"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b141c71fb52983302555f07.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b141af14f03f81c0c438003</guid>
+<link>https://www.cnnturk.com/turkiye/hatayda-asi-nehrine-giren-51-yasindaki-adam-hayatini-kaybetti-3502159</link>
+<title><![CDATA[Hatay'da Asi Nehri'ne giren 51 yaşındaki adam hayatını kaybetti]]></title>
+<description><![CDATA[Hatay'ın Antakya ilçesinde balık tutmak için Asi Nehri'ne giren 51 yaşındaki Üzeyir Özkaya, akıntıya kapılarak yaşamını yitirdi. İhbar üzerine bölgeye sevk edilen ekiplerin başlattığı arama çalışmaları sonucunda Özkaya'nın cansız bedenine ulaşıldı.]]></description>
+<pubDate>Sat, 05 Dec 2026 17:09:47 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/hatayda-asi-nehrine-giren-51-yasindaki-adam-hayatini-kaybetti-3502159"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b141b1c4f03f81c0c438005.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1411c64f03f81c0c437fce</guid>
+<link>https://www.cnnturk.com/video/turkiye/omer-bolat-ihracat-rakamlarini-acikladi-282-milyar-dolarlik-hedef-asildi-3502149</link>
+<title><![CDATA[Ömer Bolat ihracat rakamlarını açıkladı: 282 milyar dolarlık hedef aşıldı]]></title>
+<description><![CDATA[Ticaret Bakanı Ömer Bolat, Erzurum'da düzenlenen 2. Palandöken Ekonomi Forumu'nda Türkiye'nin dış ticaret verilerini açıkladı. İlk 11 ayın 7'sinde ihracat rekoru kırıldığını belirten Bolat, yıllıklandırılmış mal ihracatının 287,7 milyar dolara ulaştığını ve 282 milyar dolarlık hedefin aşıldığını söyledi. Bolat, Hal Yasası'na yönelik kanun değişikliği çalışmalarının ise ocak ayında Meclis'ten geçirilmesinin hedeflendiğini açıkladı.]]></description>
+<pubDate>Sat, 05 Dec 2026 16:49:09 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/omer-bolat-ihracat-rakamlarini-acikladi-282-milyar-dolarlik-hedef-asildi-3502149"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b14124a4f03f81c0c437fd2.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1412b24f03f81c0c437fd9</guid>
+<link>https://www.cnnturk.com/video/egitim/bakan-yusuf-tekin-acikladi-turkiyede-derslik-sayisi-750-bine-ulasti-3502151</link>
+<title><![CDATA[Bakan Yusuf Tekin açıkladı: Türkiye'de derslik sayısı 750 bine ulaştı]]></title>
+<description><![CDATA[Milli Eğitim Bakanı Yusuf Tekin, Muğla'da yaptığı açıklamada Türkiye'deki derslik sayısının 2002'den bu yana önemli ölçüde arttığını belirterek 750 bine ulaştığını açıkladı. Eğitim alanında bir devrim yaşandığını vurgulayan Tekin, öğretmen sayısı ve okullardaki teknolojik altyapı konusunda da önemli gelişmeler kaydedildiğini söyledi.]]></description>
+<pubDate>Sat, 05 Dec 2026 16:39:28 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/egitim/bakan-yusuf-tekin-acikladi-turkiyede-derslik-sayisi-750-bine-ulasti-3502151"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1412fb4f03f81c0c437fdc.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1413924f03f81c0c437fe1</guid>
+<link>https://www.cnnturk.com/video/turkiye/bakan-ciftci-turkiyenin-konumu-bolgesel-sorumluluk-da-yukluyor-3502152</link>
+<title><![CDATA[Bakan Çiftçi: Türkiye'nin konumu bölgesel sorumluluk da yüklüyor]]></title>
+<description><![CDATA[İçişleri Bakanı Mustafa Çiftçi, Türkiye'nin Asya ile Avrupa arasındaki stratejik konumunun bölgesel sorumlulukları da beraberinde getirdiğini belirterek ticaret güzergâhlarının güvenliğinin uluslararası önem taşıdığını söyledi. Çiftçi, 2026'nın ilk 11 ayında kırmızı bültenle aranan 853 kişinin yurt dışından Türkiye'ye iadesinin sağlandığını, kırmızı bülten veya difüzyonla aranan 538 kişinin ise Türkiye'de yakalandığını açıkladı.]]></description>
+<pubDate>Sat, 05 Dec 2026 16:44:32 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/bakan-ciftci-turkiyenin-konumu-bolgesel-sorumluluk-da-yukluyor-3502152"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1414144f03f81c0c437fe7.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1410499c55bf9d872a0314</guid>
+<link>https://www.cnnturk.com/spor/futbol/konyaspor-gaziantep-fk-karsisinda-ikinci-yarida-guldu-3502148</link>
+<title><![CDATA[Konyaspor, Gaziantep FK karşısında ikinci yarıda güldü]]></title>
+<description><![CDATA[TÜMOSAN Konyaspor, sahasında ağırladığı Gaziantep FK’yi mağlup etmeyi başardı.]]></description>
+<pubDate>Sat, 05 Dec 2026 16:26:23 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/konyaspor-gaziantep-fk-karsisinda-ikinci-yarida-guldu-3502148"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b14106a9c55bf9d872a0316.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1410264f03f81c0c437fc1</guid>
+<link>https://www.cnnturk.com/video/ekonomi/bakan-simsekten-2027-mesaji-sanayi-enerji-ve-dijital-donusum-oncelikli-olacak-3502146</link>
+<title><![CDATA[Bakan Şimşek'ten 2027 mesajı: Sanayi, enerji ve dijital dönüşüm öncelikli olacak]]></title>
+<description><![CDATA[Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılında sanayide dönüşüm, enerji yatırımları, dijitalleşme ve üretken altyapının öncelikli alanlar olacağını açıkladı. KOBİ'lerin finansmana erişiminin kolaylaştırılacağını belirten Şimşek, ne eğitimde ne de istihdamda olan gençlere yönelik yeni programların da devreye alınacağını söyledi.]]></description>
+<pubDate>Sat, 05 Dec 2026 17:25:36 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/ekonomi/bakan-simsekten-2027-mesaji-sanayi-enerji-ve-dijital-donusum-oncelikli-olacak-3502146"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b141eda4f03f81c0c43800d.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b140d214f03f81c0c437fba</guid>
+<link>https://www.cnnturk.com/turkiye/gokceada-ve-bozcaada-feribot-seferlerine-firtina-engeli-3502145</link>
+<title><![CDATA[Gökçeada ve Bozcaada feribot seferlerine fırtına engeli]]></title>
+<description><![CDATA[Ege Denizi'nin kuzeyinde etkili olması beklenen olumsuz hava koşulları nedeniyle Gökçeada ve Bozcaada hatlarında yarın yapılması planlanan bazı feribot seferleri iptal edildi.]]></description>
+<pubDate>Sat, 05 Dec 2026 16:18:17 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/gokceada-ve-bozcaada-feribot-seferlerine-firtina-engeli-3502145"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b140f164f03f81c0c437fbc.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b140cd1fb52983302555ef5</guid>
+<link>https://www.cnnturk.com/spor/basketbol/metecan-birsenden-iyi-haber-3502144</link>
+<title><![CDATA[Metecan Birsen'den iyi haber]]></title>
+<description><![CDATA[Beşiktaş Fuzul forması giyen milli basketbolcu Metecan Birsen, dün oynanan Panathinaikos AKTOR maçında yaşadığı geçici bilinç kaybının ardından hastaneden taburcu edildi.]]></description>
+<pubDate>Sat, 05 Dec 2026 16:09:46 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/basketbol/metecan-birsenden-iyi-haber-3502144"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b140cfcfb52983302555ef7.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b140ad5fb52983302555eec</guid>
+<link>https://www.cnnturk.com/magazin/dizi/cumartesi-hangi-diziler-var-5-aralik-2026-tv-yayin-akisi-kanal-d-atv-show-tv-trt-1-star-tv-now-tv8-guncel-yayin-akisi-listesi-3502142</link>
+<title><![CDATA[CUMARTESİ HANGİ DİZİLER VAR? 5 ARALIK 2026 TV YAYIN AKIŞI: Kanal D, ATV, Show TV, TRT 1, Star TV, NOW, TV8 güncel yayın akışı listesi…]]></title>
+<description><![CDATA[Hafta sonunun ilk gününde televizyon ekranlarında yayınlanacak yapımlar merak konusu oldu. 5 Aralık 2026 Cumartesi günü ulusal kanalların yayın akışında sevilen diziler, yarışma programları, sinema filmleri ve eğlence programları yer alıyor. Televizyon karşısında keyifli vakit geçirmek isteyen izleyiciler, takip ettikleri yapımların başlangıç saatlerini araştırmaya başladı. Özellikle akşam kuşağında hangi dizilerin yeni bölümleriyle ekranlara geleceği merak ediliyor. Peki, bugün televizyonda ne var? Hangi diziler, saat kaçta yayınlanacak? İşte 5 Aralık 2026 Cumartesi günü Kanal D, ATV, Show TV, TRT 1, Star TV, NOW ve TV8 güncel yayın akışı listesi…]]></description>
+<pubDate>Sat, 05 Dec 2026 16:02:43 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/dizi/cumartesi-hangi-diziler-var-5-aralik-2026-tv-yayin-akisi-kanal-d-atv-show-tv-trt-1-star-tv-now-tv8-guncel-yayin-akisi-listesi-3502142"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b140af1fb52983302555eee.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b13e6164f03f81c0c437f70</guid>
+<link>https://www.cnnturk.com/spor/futbol/amed-alanyaspor-maci-canli-izle-amedspor-alanyaspor-maci-sifresiz-nereden-izlenir-amedspor-alanyaspor-mac-kadrosu-3502079</link>
+<title><![CDATA[AMED - ALANYASPOR MAÇI CANLI İZLE! Amedspor-Alanyaspor maçı şifresiz nereden izlenir? Amedspor-Alanyaspor maç kadrosu!]]></title>
+<description><![CDATA[Trendyol Süper Lig'in 14. haftasında Amedspor ile Alanyaspor karşı karşıya gelecek. Taraftarı önünde başarılı bir performans sergileyen Diyarbakır temsilcisi, mücadeleden galibiyetle ayrılarak hanesine 3 puan daha yazdırmayı hedefliyor. Sezona istediği başlangıcı yapamayan Alanyaspor ise zorlu deplasmandan puanla dönmek istiyor. Futbolseverler, karşılaşmanın başlangıç saatini ve yayıncı kanalını merak ediyor. Peki, Amedspor – Alanyaspor maçı ne zaman, saat kaçta ve hangi kanalda yayınlanacak? İşte karşılaşmaya ilişkin merak edilen detaylar ve maçın canlı izleme bilgileri... ]]></description>
+<pubDate>Sat, 05 Dec 2026 15:58:53 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/amed-alanyaspor-maci-canli-izle-amedspor-alanyaspor-maci-sifresiz-nereden-izlenir-amedspor-alanyaspor-mac-kadrosu-3502079"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1403cefb52983302555ec1.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1407c8fb52983302555ed9</guid>
+<link>https://www.cnnturk.com/turkiye/kartalda-saganak-sonrasi-toprak-kaydi-5-katli-binada-inceleme-basladi-3502140</link>
+<title><![CDATA[Kartal’da sağanak sonrası toprak kaydı, 5 katlı binada inceleme başladı]]></title>
+<description><![CDATA[Kartal’da etkili olan sağanak yağış sonrası 5 katlı binanın önündeki toprak kaydı. Binanın tahliye edilip, edilmeyeceği belediye ekiplerinin incelemesinin ardından belirlenecek.]]></description>
+<pubDate>Sat, 05 Dec 2026 15:47:44 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/kartalda-saganak-sonrasi-toprak-kaydi-5-katli-binada-inceleme-basladi-3502140"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1407cefb52983302555edb.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1405c14f03f81c0c437fa5</guid>
+<link>https://www.cnnturk.com/video/turkiye/emine-erdogan-birikimimiz-cagin-imkaniyla-bulusmali-3502137</link>
+<title><![CDATA[Emine Erdoğan: "Birikimimiz çağın imkanıyla buluşmalı"]]></title>
+<description><![CDATA[Emine Erdoğan, Antalya'da düzenlenen 4. Uluslararası Tıp Kongresi ve 18. Avrupa İntegratif Tıp Kongresi'nin açılışına katıldı. Anadolu'nun şifa geleneğinin bilimsel araştırmalarla geleceğe taşınması gerektiğini vurgulayan Erdoğan, Türkiye'yi geleneksel, tamamlayıcı ve integratif tıp alanında dünya çapında bir bilimsel referans merkezi haline getirmeyi hedeflediklerini söyledi. Erdoğan, 15 GETAT uygulaması için standartların belirlendiğini ve kılavuzların hazırlandığını da açıkladı.]]></description>
+<pubDate>Sat, 05 Dec 2026 15:47:33 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/emine-erdogan-birikimimiz-cagin-imkaniyla-bulusmali-3502137"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1405c84f03f81c0c437fa8.jpg</image>
+</item>
+</channel>
+</rss>

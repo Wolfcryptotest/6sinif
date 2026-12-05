@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCn6dNfiRE_Xunu7iMyvD7AA"/>
+ <id>yt:channel:n6dNfiRE_Xunu7iMyvD7AA</id>
+ <yt:channelId>n6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+ <title>Habertürk TV</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA"/>
+ <author>
+  <name>Habertürk TV</name>
+  <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+ </author>
+ <published>2012-04-05T07:48:26+00:00</published>
+ <entry>
+  <id>yt:video:YEINvIwZvBs</id>
+  <yt:videoId>YEINvIwZvBs</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Manchester United Taraftarı Yol Kesip Takım Otobüsünü Durdurdu: Coventry Maçı Ertelendi!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=YEINvIwZvBs"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-05T16:55:36+00:00</published>
+  <updated>2026-12-05T16:55:36+00:00</updated>
+  <media:group>
+   <media:title>Manchester United Taraftarı Yol Kesip Takım Otobüsünü Durdurdu: Coventry Maçı Ertelendi!</media:title>
+   <media:content url="https://www.youtube.com/v/YEINvIwZvBs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/YEINvIwZvBs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İngiltere Premier Lig'de küme düşme hattında yer alan ve 13 maçta yalnızca 8 puan toplayabilen Manchester United'da peş peşe gelen yenilgiler taraftarları harekete geçirdi. Kulüp tesisleri önünde toplanan bazıları maskeli yaklaşık 100 taraftar, yolu kapatarak futbolcuları taşıyan takım otobüsünün çıkışına izin vermedi.
+
+Polis ekiplerinin güvenlik önlemi aldığı protesto nedeniyle takım otobüsü tesislere geri dönmek zorunda kalırken, Coventry ile oynanacak karşılaşma ertelendi. Manchester United kulübünden yapılan açıklamada maçın başlangıcının &quot;öngörülemeyen koşullar&quot; nedeniyle ertelendiği duyurulurken, yeni maç tarihine ilişkin henüz resmi bir bilgi paylaşılmadı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="28"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ktfbpPeuFi0</id>
+  <yt:videoId>ktfbpPeuFi0</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Erzurum Palandöken'de LED Işıklı Ve Meşaleli Kayak Gösterisi Nefes Kesti</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=ktfbpPeuFi0"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-05T16:25:23+00:00</published>
+  <updated>2026-12-05T16:25:23+00:00</updated>
+  <media:group>
+   <media:title>Erzurum Palandöken'de LED Işıklı Ve Meşaleli Kayak Gösterisi Nefes Kesti</media:title>
+   <media:content url="https://www.youtube.com/v/ktfbpPeuFi0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/ktfbpPeuFi0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Erzurum Palandöken Kayak Merkezi'nde yeni kayak sezonunun resmi açılışı, 60 ülkenin katılımıyla düzenlenen 2. Palandöken Ekonomi Forumu ile eş zamanlı olarak gerçekleştirildi. Habertürk Muhabiri Buse Gençtürk ve kameraman Adem Gümüş, hava sıcaklığının -4 dereceye düştüğü Palandöken zirvesinden meşaleli açılış seremonisini canlı yayında aktardı.
+
+Dev Türk bayrağı ve katılımcı ülke bayraklarının zirveden indirilmesiyle başlayan törende; LED ışıklı kostümler giyen profesyonel kayakçılar, snowboardcular ve çocuk sporcular ellerinde meşalelerle pistlerden inerek görsel bir şölen sundu. &quot;Palandöken&quot; yazılı sezon ateşinin yakıldığı gecede; 55 kilometrelik pist uzunluğu, gece kayağı imkanı ve şehir merkezine 15-20 dakikalık ulaşım avantajıyla öne çıkan merkezin ara tatil ve yılbaşı döneminde Erzurum esnafına, turizmine ve uluslararası yatırım potansiyeline sağlayacağı katkılar değerlendirildi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="50"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:mxgM-dK7auo</id>
+  <yt:videoId>mxgM-dK7auo</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>&quot;Garantili Vize&quot; Tuzağına Dikkat! Vize Randevusunda 1.000 Euro'yu Bulan Bot Vurgunu Nasıl İşliyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=mxgM-dK7auo"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-05T15:50:35+00:00</published>
+  <updated>2026-12-05T15:50:36+00:00</updated>
+  <media:group>
+   <media:title>&quot;Garantili Vize&quot; Tuzağına Dikkat! Vize Randevusunda 1.000 Euro'yu Bulan Bot Vurgunu Nasıl İşliyor?</media:title>
+   <media:content url="https://www.youtube.com/v/mxgM-dK7auo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/mxgM-dK7auo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Rekabet Kurumu'nun vize başvuru şirketlerine yönelik başlattığı soruşturma, Schengen vizesi randevularında yaşanan tıkanıklık ve bot yazılımlarla oluşturulan karaborsa pazarı Habertürk TV'de mercek altına alındı. Esra Toptaş'ın sunduğu Haftalık programına konuk olan Habertürk İstihbarat Şefi Uzay Kesmen, vize başvuru süreçlerindeki tekelleşme iddialarını, &quot;garantili vize&quot; dolandırıcılığını ve çözüm için devreye alınan yeni teknolojileri değerlendirdi.
+
+Yayında; başvuru merkezlerindeki kısıtlayıcı sözleşme iddiaları ve ek hizmet ücretleri, 1 yıla kadar uzayan randevu bekleme süreleri, kotalar açıldığı saniyede randevuları kapatan bot şebekelerine yönelik siber operasyonlar ve 400 ila 1.000 Euro arasında değişen kayıtsız aracı ücretleri ayrıntılarıyla ele alındı. Ayrıca Polonya Schengen başvurularında pilot olarak uygulanmaya başlanan biyometrik doğrulama (yüz tanıma) sisteminin başkası adına toplu randevu alımını nasıl engelleyeceği ve vatandaşların &quot;garantili vize&quot; tuzaklarına karşı nelere dikkat etmesi gerektiği aktarıldı.
+
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="70"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:iICxLVgoN_I</id>
+  <yt:videoId>iICxLVgoN_I</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Türk Kahvesi Soğuk Suyla Mı, Sıcak Suyla Mı Yapılır?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=iICxLVgoN_I"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-05T15:18:10+00:00</published>
+  <updated>2026-12-05T16:09:23+00:00</updated>
+  <media:group>
+   <media:title>Türk Kahvesi Soğuk Suyla Mı, Sıcak Suyla Mı Yapılır?</media:title>
+   <media:content url="https://www.youtube.com/v/iICxLVgoN_I?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/iICxLVgoN_I/hqdefault.jpg" width="480" height="360"/>
+   <media:description>5 Aralık Dünya Türk Kahvesi Günü dolayısıyla geleneksel Türk kahvesi kültürünün incelikleri ve doğru pişirme teknikleri mercek altına alındı. Habertürk Muhabiri Aslı Nömer Aktaş ve kameraman Özcan Öztürk, geleneksel yöntemlerle tek tek cezvede kahve pişiren işletmeci Can Özmen ile Türk kahvesi yapımının püf noktalarını konuştu.
+
+Yaygın bilinen &quot;soğuk su ve kısık ateş&quot; yönteminin aksine önceden kaynatılıp dinlendirilmiş sıcak su kullanarak kahve hazırlayan Can Özmen, bol köpüklü bir kahve için çekirdeğin taze ve un gibi ince öğütülmüş olması gerektiğini vurguladı. Cezvenin önceden sıcak suyla ısıtılması, 8 gram kahve ölçüsü, yaklaşık 25 saniyelik karıştırma süresi ve kahvenin kesinlikle kaynatılmadan ocaktan alınması gibi kritik aşamaların anlatıldığı haberde; makine kahvesi ile geleneksel cezve kahvesi arasındaki farklar ve Osmanlı'dan günümüze uzanan kahvenin yanında su ikram etme geleneğinin iki ayrı hikayesi de paylaşıldı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="10" average="5.00" min="1" max="5"/>
+    <media:statistics views="329"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:pa15rxXEqd8</id>
+  <yt:videoId>pa15rxXEqd8</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Bağcılar'da Yanan Yolcu Otobüsünü Beton Mikseri Söndürdü! O Anlar Kamerada #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/pa15rxXEqd8"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-05T15:15:15+00:00</published>
+  <updated>2026-12-05T15:15:16+00:00</updated>
+  <media:group>
+   <media:title>Bağcılar'da Yanan Yolcu Otobüsünü Beton Mikseri Söndürdü! O Anlar Kamerada #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/pa15rxXEqd8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/pa15rxXEqd8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Seyir halindeyken motor kısmından alev alan yolcu otobüsündeki yangına, yoldan geçen bir beton mikseri müdahale etti. Arka bölümünden yoğun dumanların yükseldiği otobüsün etrafında ilk olarak yangın tüpleriyle müdahale edilmeye çalışıldı.
+
+Kısa sürede olay yerine yanaşan bir beton mikseri sürücüsü, çevredekilerin yönlendirmesiyle aracını otobüsün yanına konumlandırdı. Motor kapağının açılmasıyla ortaya çıkan alevlere mikserin su deposundan tazyikli su sıkılarak müdahale edildi. Alevlerin büyümesini önleyen o anlar ve yoldan geçen bir başka sürücünün &quot;Herkesin kötülediği, canavar dediği mikser şu an onu söndürüyor&quot; sözleri cep telefonu kameralarına yansıdı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="45" average="5.00" min="1" max="5"/>
+    <media:statistics views="2513"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:-iaUFQ-w7Lc</id>
+  <yt:videoId>-iaUFQ-w7Lc</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>İsrail Netanyahu'suz Hükümete Hazırlanıyor! Netanyahu İçin Yolun Sonu mu?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=-iaUFQ-w7Lc"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-05T14:30:27+00:00</published>
+  <updated>2026-12-05T15:00:22+00:00</updated>
+  <media:group>
+   <media:title>İsrail Netanyahu'suz Hükümete Hazırlanıyor! Netanyahu İçin Yolun Sonu mu?</media:title>
+   <media:content url="https://www.youtube.com/v/-iaUFQ-w7Lc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/-iaUFQ-w7Lc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İsrail'de muhalefet lideri Gadi Eisenkot, Başbakan Binyamin Netanyahu'nun son anda yaptığı birlik hükümeti teklifini reddederek ülkenin yeni hükümetini gelecek hafta duyuracağını açıkladı. Peki İsrail siyasetinde taşları yerinden oynatan bu gelişmenin perde arkasında neler var? Habertürk Güvenlik Politikaları Koordinatörü Çetiner Çetin, canlı yayında İsrail'deki yeni hükümet denklemini analiz etti.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="433"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:i7Nbf-Fi3XY</id>
+  <yt:videoId>i7Nbf-Fi3XY</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Bursa'da Makas Atan Sürücü Spin Attı! O Anlar Araç İçi Kamerasında #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/i7Nbf-Fi3XY"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-05T14:15:05+00:00</published>
+  <updated>2026-12-05T15:32:33+00:00</updated>
+  <media:group>
+   <media:title>Bursa'da Makas Atan Sürücü Spin Attı! O Anlar Araç İçi Kamerasında #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/i7Nbf-Fi3XY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/i7Nbf-Fi3XY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Gece saatlerinde trafikte seyir halindeyken yüksek hızla şerit değiştiren bir sürücü, direksiyon hakimiyetini kaybederek kazaya neden oldu. Bir başka aracın kamerasına yansıyan görüntülerde, sağ şeritten hızla gelen otomobilin önündeki araçların arasından geçmeye çalışırken savrulduğu ve sol şeritteki bariyerlere çarptığı görüldü.
+
+Kazanın ardından arkadan gelen sürücüler ani fren yaparak çarpışmaktan son anda kurtuldu. Görüntüyü kaydeden araçtaki sürücü ve yolcular ise tehlikeli sürüşe tepki gösterdi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="36" average="5.00" min="1" max="5"/>
+    <media:statistics views="2295"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Fq9ciMRTNv0</id>
+  <yt:videoId>Fq9ciMRTNv0</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Doğalgaz ve Elektrik Faturasını Düşürmenin Yolları! Uzman İsim Tek Tek Hesapladı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Fq9ciMRTNv0"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-05T14:00:09+00:00</published>
+  <updated>2026-12-05T14:05:19+00:00</updated>
+  <media:group>
+   <media:title>Doğalgaz ve Elektrik Faturasını Düşürmenin Yolları! Uzman İsim Tek Tek Hesapladı</media:title>
+   <media:content url="https://www.youtube.com/v/Fq9ciMRTNv0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/Fq9ciMRTNv0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Havaların soğumasıyla birlikte artan doğalgaz, elektrik ve su faturalarını düşürmek için evde uygulanabilecek pratik enerji tasarrufu yöntemleri neler? Habertürk muhabiri Aslı Nümer Aktaş sordu, Enerji ve Tasarruf Uzmanı Altuğ Karataş stüdyoda canlı ölçümlerle anlattı.
+
+Doğalgaz tüketiminde bina yalıtımının faturayı neredeyse yarı yarıya düşürdüğünü belirten Karataş; yalıtımsız evlerde kapı-pencere fitili, petek arkası yalıtım levhası, termostatik vana ve evi nemlendirme yöntemleriyle ciddi tasarruf sağlanabileceğini vurguladı. Yaşam alanlarında ideal sıcaklığın 22 derece, yatak odalarında ise 19-20 derece olduğunu hatırlatan uzman, sıcaklığı 1 derece düşürmenin faturada yüzde 7 tasarruf sağladığına dikkat çekti.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="319"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:4w1zaKt4weA</id>
+  <yt:videoId>4w1zaKt4weA</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>2027 Asgari Ücret Maratonu Başlıyor: TÜRK-İŞ ve HAK-İŞ'ten Komisyon Yapısına Tepki!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=4w1zaKt4weA"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-05T13:30:34+00:00</published>
+  <updated>2026-12-05T13:30:35+00:00</updated>
+  <media:group>
+   <media:title>2027 Asgari Ücret Maratonu Başlıyor: TÜRK-İŞ ve HAK-İŞ'ten Komisyon Yapısına Tepki!</media:title>
+   <media:content url="https://www.youtube.com/v/4w1zaKt4weA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/4w1zaKt4weA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Milyonlarca çalışanın merakla beklediği 2027 yılı asgari ücret belirleme maratonu başlıyor. Asgari Ücret Tespit Komisyonu ilk toplantısını 9 Aralık Çarşamba günü Çalışma ve Sosyal Güvenlik Bakanlığı ev sahipliğinde gerçekleştirecek.
+
+İşçi, işveren ve hükümeti temsil eden 15 kişilik komisyonun yapısına yönelik tartışmalar ise görüşmeler öncesinde gündemdeki yerini koruyor. Geçen yıl toplantılara katılmayan TÜRK-İŞ'te genel eğilimin bu yıl da masada yer almama yönünde olduğu belirtilirken, nihai kararın 9 Aralık'taki Yönetim Kurulu ve Başkanlar Kurulu toplantılarının ardından verileceği bildirildi.
+
+Komisyonun mevcut yapısına bir eleştiri de HAK-İŞ Genel Başkanı Mahmut Arslan'dan geldi. Yapının ivedilikle değiştirilerek demokratik ve çoğulcu bir hale getirilmesi gerektiğini vurgulayan Arslan, asgari ücretin yalnızca işçi ve işveren temsilcileri tarafından belirlenmesi, kamunun ise masada yer almaması gerektiğini ifade etti. İlk toplantıda çalışma takviminin netleşmesi, 2027 yılı asgari ücretinin ise önceki yıllara paralel olarak aralık ayının son haftasında açıklanması bekleniyor.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="11" average="5.00" min="1" max="5"/>
+    <media:statistics views="926"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:STCegRa-KNc</id>
+  <yt:videoId>STCegRa-KNc</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Sinop'ta Fırtına ve Sağanak Devirdi! Akliman-Hamsilos Yolunu Kapatan Çam Ağacı Böyle Kaldırıldı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/STCegRa-KNc"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-05T13:15:18+00:00</published>
+  <updated>2026-12-05T13:15:19+00:00</updated>
+  <media:group>
+   <media:title>Sinop'ta Fırtına ve Sağanak Devirdi! Akliman-Hamsilos Yolunu Kapatan Çam Ağacı Böyle Kaldırıldı</media:title>
+   <media:content url="https://www.youtube.com/v/STCegRa-KNc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/STCegRa-KNc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Sinop'ta etkisini gösteren şiddetli fırtına ve sağanak yağış, kentte günlük yaşamı olumsuz etkiledi. Olumsuz hava şartları nedeniyle Akliman-Hamsilos yolu güzergâhında bulunan büyük bir çam ağacı yola devrilerek güzergâhı ulaşıma kapattı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="10" average="5.00" min="1" max="5"/>
+    <media:statistics views="1925"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:4q4K9vcYXQM</id>
+  <yt:videoId>4q4K9vcYXQM</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>#CANLI - İçişleri Bakanı Mustafa Çiftçi konuşuyor</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=4q4K9vcYXQM"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-05T13:07:13+00:00</published>
+  <updated>2026-12-05T16:03:57+00:00</updated>
+  <media:group>
+   <media:title>#CANLI - İçişleri Bakanı Mustafa Çiftçi konuşuyor</media:title>
+   <media:content url="https://www.youtube.com/v/4q4K9vcYXQM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/4q4K9vcYXQM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İçişleri Bakanı Mustafa Çiftçi, 2. Palandöken Ekonomi Forumu'nda yaptığı konuşmada &quot;Ekonomik kalkınmanın birinci şartı güvenliktir. Uzun vadeli yatırımlar; kurumlara güven, hukukta öngörülebilirlik ve toplumsal istikrar gerektirir.&quot; ifadelerini kullandı.
+
+Habertürk TV YouTube Kanalına Abone Ol ➤ https://hbr.tk/2mdILN</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="933"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Mkd-sj1wCBo</id>
+  <yt:videoId>Mkd-sj1wCBo</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>TBMM İzleme Komisyonu Mesaiye Başladı: 9 Maddelik Usul ve Esaslar Belli Oldu!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Mkd-sj1wCBo"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-05T13:00:17+00:00</published>
+  <updated>2026-12-05T13:00:17+00:00</updated>
+  <media:group>
+   <media:title>TBMM İzleme Komisyonu Mesaiye Başladı: 9 Maddelik Usul ve Esaslar Belli Oldu!</media:title>
+   <media:content url="https://www.youtube.com/v/Mkd-sj1wCBo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/Mkd-sj1wCBo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye Büyük Millet Meclisi'nde (TBMM) kurulan İzleme Komisyonu mesaiye başladı. TBMM Başkanı Numan Kurtulmuş'un başkanlığında gerçekleştirilen ilk toplantıda, komisyonun 9 maddelik çalışma usul ve esasları kabul edildi.
+
+Kabul edilen kurallara göre komisyonun başkanlığını TBMM Başkanı yürütecek ve üyelerin görevleri komisyonun çalışma süresince devam edecek. Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun kapsamındaki faaliyetleri izleyecek ve tavsiyelerde bulunacak olan komisyon, TBMM Başkanı'nın çağrısıyla toplanacak; toplantının yeri, zamanı ve gündemi bu çağrıda belirlenecek.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="910"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:XGD3RqYxYRw</id>
+  <yt:videoId>XGD3RqYxYRw</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>ABD'de Ara Seçim Sonrası İsrail Tartışması: Demokratlar İttifakı Kökten Değiştirmek İstiyor</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=XGD3RqYxYRw"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-05T12:30:03+00:00</published>
+  <updated>2026-12-05T12:30:04+00:00</updated>
+  <media:group>
+   <media:title>ABD'de Ara Seçim Sonrası İsrail Tartışması: Demokratlar İttifakı Kökten Değiştirmek İstiyor</media:title>
+   <media:content url="https://www.youtube.com/v/XGD3RqYxYRw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/XGD3RqYxYRw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD kamuoyunda İsrail'e yönelik destek düşüşe geçerken, Washington-Tel Aviv hattındaki siyasi ittifak da yeniden sorgulanıyor. Ronald Reagan Başkanlık Vakfı ve Enstitüsü tarafından 2 bin 508 kişiyle gerçekleştirilen son anket, Amerikan toplumunun dış politika ve savunma konularındaki güncel eğilimlerini ortaya koydu.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="685"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:3eFaVl32ie8</id>
+  <yt:videoId>3eFaVl32ie8</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>#CANLI - ABD'ye ait bir F-16 uçağı düştü!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=3eFaVl32ie8"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-05T12:20:25+00:00</published>
+  <updated>2026-12-05T16:04:20+00:00</updated>
+  <media:group>
+   <media:title>#CANLI - ABD'ye ait bir F-16 uçağı düştü!</media:title>
+   <media:content url="https://www.youtube.com/v/3eFaVl32ie8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/3eFaVl32ie8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD'ye ait F-16 savaş uçağının Hürmüz Boğazı yakınlarında düştüğü ve pilotun insansız deniz aracıyla kurtarıldığı iddia edildi. Trump, pilotun durumunun iyi olduğunu açıkladı.
+
+Habertürk TV YouTube Kanalına Abone Ol ➤ https://hbr.tk/2mdILN</media:description>
+   <media:community>
+    <media:starRating count="69" average="5.00" min="1" max="5"/>
+    <media:statistics views="14827"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:M02ox115Mdo</id>
+  <yt:videoId>M02ox115Mdo</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Büyükçekmece'deki &quot;Şair Kiracı&quot; Vakası: &quot;Mala Zarar Verme&quot; Cezası Çıkacak mı? #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/M02ox115Mdo"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-05T12:15:02+00:00</published>
+  <updated>2026-12-05T12:15:03+00:00</updated>
+  <media:group>
+   <media:title>Büyükçekmece'deki &quot;Şair Kiracı&quot; Vakası: &quot;Mala Zarar Verme&quot; Cezası Çıkacak mı? #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/M02ox115Mdo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/M02ox115Mdo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İstanbul Büyükçekmece'de tahliye edilen bir kiracının evin tüm duvarlarını aşk şiirleriyle doldurması, hukuk dünyasında ve vatandaşlar arasında yeni bir tartışmayı gündeme getirdi. Ev sahibinin hukuki süreç başlattığı olayda kiracı, duvarlara yazı yazmanın kendisi için bir terapiye dönüştüğünü belirterek özür diledi. Peki, kiracının evin duvarlarına yazı yazması &quot;mala zarar verme&quot; suçu oluşturur mu?
+
+Habertürk TV'nin derlediği haberde, tapunun ev sahibinde, fiili hakimiyetin (zilyetlik) ise kiracıda olmasının ceza sorumluluğunu ortadan kaldırıp kaldırmadığı ele alındı. Konuyu değerlendiren hukukçu, Yargıtay'ın bu alanda farklı kararları bulunduğuna dikkat çekerek belirleyici olanın &quot;kast unsuru&quot; olduğunu vurguladı. Yılların kullanımına bağlı olağan eskime ve yıpranmaların suç oluşturmadığını ancak duvarların tamamına yazı yazmanın kasıtlı zarar kapsamına girebileceğini belirten uzman, kira sözleşmesinde &quot;boyalı ve badanalı teslim&quot; şartı varsa taşınmazın alındığı şekilde iade edilmesi gerektiğini ifade etti.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="423"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>
