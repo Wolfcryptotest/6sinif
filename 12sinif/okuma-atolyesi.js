@@ -561,7 +561,7 @@
 
   // ---- 🧠 Anladım mı? Eser bitince anlama adımı ----
   // KITAP_SORU: metni doğrulanmış eserler için çoktan seçmeli anlama soruları. Anahtar Vikikaynak sayfa adıdır.
-  // Biçim: "Kaşağı": [[soru, doğru, [yanlış, yanlış, yanlış]], ...] (3–5 soru). Soru yalnızca metin okunup doğrulandıktan sonra eklenir.
+  // Biçim: "Kaşağı": [[soru, doğru, [yanlış, yanlış, yanlış]], ...] (her esere 5 soru — Adem'in isteği). Soru yalnızca metin okunup doğrulandıktan sonra eklenir.
   // Sorusu olmayan her eserde öğrenci türe göre "okuma kartı"nı doldurur (kendi cümleleriyle) ve ne kadar anladığını kendisi değerlendirir.
   const KITAP_SORU = window.KITAP_SORU || {};
   const KART_SORU = {
