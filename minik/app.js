@@ -163,7 +163,7 @@
       <button><span>👨‍👩‍👧</span>Veli Köşesi</button>
       ${DERS.ingilizce && SIRA.includes("ingilizce") ? `<button><span>🧠</span>Kelime Tekrarı (${kelimeVakti().length})</button>` : ""}</div>`);
     const b = kc.querySelectorAll("button");
-    b[0].onclick = () => git(kitaplik, "📚 Hikâye Kitaplığı");
+    b[0].onclick = () => git(kitaplik, (MASAL ? "📚 Masal Kitaplığı" : "📚 Hikâye Kitaplığı"));
     b[1].onclick = () => git(album, "🏆 Çıkartma Albümüm");
     b[2].onclick = () => git(hatalarim, "🔁 Hatalarım");
     b[3].onclick = () => git(() => mebKitaplari(), "📕 MEB Kitaplarım");
@@ -505,7 +505,7 @@
         ${yeniCikartma.map((c) => `<div class="gorev"><div style="font-size:64px">${c[0]}</div><b>Yeni çıkartma: ${esc(c[1])}!</b></div>`).join("")}
         ${h.ders ? `<div class="gorev" style="margin-top:12px;background:#fff1e3"><b>💡 Hikâyeden öğrendiğimiz:</b><br>${esc(h.ders)}</div>` : ""}</div>`));
       const a = $(`<button class="buyukbtn">🏠 Ana Sayfa</button>`); a.onclick = anaya; ekran.appendChild(a);
-      const kt = $(`<button class="buyukbtn ikincil">📚 Kitaplığa Git</button>`); kt.onclick = () => { yigin.length = 1; git(kitaplik, "📚 Hikâye Kitaplığı"); }; ekran.appendChild(kt);
+      const kt = $(`<button class="buyukbtn ikincil">📚 Kitaplığa Git</button>`); kt.onclick = () => { yigin.length = 1; git(kitaplik, (MASAL ? "📚 Masal Kitaplığı" : "📚 Hikâye Kitaplığı")); }; ekran.appendChild(kt);
     } });
     bas();
   }
@@ -516,7 +516,7 @@
     const sirali = [bugunH, ...HIKAYELER.filter((h) => h !== bugunH)];
     sirali.forEach((h) => {
       const s = K.hikaye[h.id];
-      const b = $(`<button class="kitap ${h === bugunH ? "bugun" : ""}"><div class="r">${h.resim.split(" ")[0]}</div><b>${esc(h.baslik)}</b><small>${h === bugunH ? "🌟 Günün hikâyesi" : s ? "Okundu ✅" : "Yeni"} ${s ? yildizYaz(s.en) : ""}</small></button>`);
+      const b = $(`<button class="kitap ${h === bugunH ? "bugun" : ""}"><div class="r">${h.resim.split(" ")[0]}</div><b>${esc(h.baslik)}</b><small>${h === bugunH ? "🌟 Günün hikâyesi" : s ? "Okundu ✅" : "Yeni"} ${s ? yildizYaz(s.en) : ""}${h.kaynak ? "<br>🧚 Klasik masal" : ""}</small></button>`);
       b.onclick = () => git(() => hikayeSayfa(HIKAYELER.indexOf(h)), "📚 " + h.baslik);
       k.appendChild(b);
     });
