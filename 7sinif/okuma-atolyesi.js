@@ -99,7 +99,7 @@
 .vk-ara{position:sticky;top:58px;z-index:1;background:var(--bg,#fffaf0);padding:4px 0 8px}
 .vk-raflar{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:none}.vk-raflar .kt-chip{white-space:nowrap;flex:none}
 .vk-liste h3{margin:14px 0 6px}
-.vk-sat{display:grid;grid-template-columns:1fr auto;gap:0 8px;width:100%;text-align:left;border:none;border-bottom:1px solid var(--sinir,#e5e7eb);background:none;color:inherit;padding:10px 4px;font:inherit;cursor:pointer}.vk-sat .vk-ad{font-weight:700;font-size:16.5px}.vk-sat small{grid-column:1;color:var(--soluk,#6b7280);font-size:13.5px}.vk-sat em{grid-column:2;grid-row:1/3;align-self:center;font-style:normal;font-size:13px;color:#7c3aed;font-weight:700}.vk-sat em.ok{color:#16a34a}
+.vk-sat{display:grid;grid-template-columns:1fr auto;gap:0 8px;width:100%;text-align:left;border:none;border-bottom:1px solid var(--sinir,#e5e7eb);background:none;color:inherit;padding:10px 4px;font:inherit;cursor:pointer}.vk-sat .vk-ad{font-weight:700;font-size:16.5px}.vk-sat small{grid-column:1;color:var(--soluk,#6b7280);font-size:13.5px}.vk-sat em{grid-column:2;grid-row:1/3;align-self:center;font-style:normal;font-size:13px;color:#7c3aed;font-weight:700}.vk-sat em.ok{color:#16a34a}.vk-sat .vk-ileri{color:#b45309;white-space:nowrap}
 .vk-karar{text-align:center;padding:24px 8px;display:grid;gap:8px;justify-items:center}.vk-karar h2{margin:0}.vk-karar-dug{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .vk-yuk{text-align:center;padding:60px 10px}.vk-donen{width:42px;height:42px;margin:0 auto 12px;border-radius:50%;border:4px solid var(--sinir,#ddd);border-top-color:#2563eb;animation:vkd 1s linear infinite}@keyframes vkd{to{transform:rotate(360deg)}}
 .oa-kat.vk-acik{--bg:#ffffff;--kart:#f7f7f8;--yazi:#1f2328;--sinir:#e4e4e7;--soluk:#6b7280;background:#fff;color:#1f2328}
@@ -423,23 +423,24 @@
   const VK = "https://tr.wikisource.org";
   function SECKI_YAZAR(y) { return SECKI.some((x) => x[1] === y); }
   const LISE = NO >= 9;
-  // Öne çıkanlar: [Vikikaynak sayfa adı, yazar, tür, seviye ("o": ortaokul ve lise, "l": yalnız lise)]. Yazar içindeki sıra, okullarda en çok okunanlardan başlar (öneri sırası).
+  // Öne çıkanlar: [Vikikaynak sayfa adı, yazar, tür, önerilen en küçük sınıf]. 9 = yalnız lise (ortaokulda görünmez); 5–8 öneridir, kapalı değildir.
+  // Önerilen sınıf: çocuk kahramanlı, sade dilli eserler 5; savaş, şiddet ya da ağır konulu eserler 7–8; içeriği ayrıca gözden geçirilmemiş olanlar ihtiyatla 8. Yazar içindeki sıra, okullarda en çok okunanlardan başlar (öneri sırası).
   const SECKI = [
-    ["Kürk Mantolu Madonna", "Sabahattin Ali", "Roman", "l"], ["Kuyucaklı Yusuf", "Sabahattin Ali", "Roman", "l"], ["Birdenbire Sönen Kandilin Hikâyesi", "Sabahattin Ali", "Hikâye", "l"],
-    ["Kaşağı", "Ömer Seyfettin", "Hikâye", "o"], ["Pembe İncili Kaftan", "Ömer Seyfettin", "Hikâye", "o"], ["Falaka", "Ömer Seyfettin", "Hikâye", "o"], ["Forsa", "Ömer Seyfettin", "Hikâye", "o"],
-    ["Diyet", "Ömer Seyfettin", "Hikâye", "o"], ["Başını Vermeyen Şehit", "Ömer Seyfettin", "Hikâye", "o"], ["Kurbağa Duası", "Ömer Seyfettin", "Hikâye", "o"], ["Bomba", "Ömer Seyfettin", "Hikâye", "o"],
-    ["And", "Ömer Seyfettin", "Hikâye", "o"], ["Ferman", "Ömer Seyfettin", "Hikâye", "o"], ["Kütük", "Ömer Seyfettin", "Hikâye", "o"], ["Külah", "Ömer Seyfettin", "Hikâye", "o"],
-    ["Elma", "Ömer Seyfettin", "Hikâye", "o"], ["Kerâmet", "Ömer Seyfettin", "Hikâye", "o"], ["Bir Temiz Havlu Uğruna", "Ömer Seyfettin", "Hikâye", "o"], ["Yalnız Efe", "Ömer Seyfettin", "Hikâye", "o"],
-    ["Primo Türk Çocuğu", "Ömer Seyfettin", "Hikâye", "o"], ["Kızıl Elma Neresi?", "Ömer Seyfettin", "Hikâye", "o"], ["Yüksek Ökçeler", "Ömer Seyfettin", "Hikâye", "o"], ["Perili Köşk", "Ömer Seyfettin", "Hikâye", "o"],
-    ["Pireler", "Ömer Seyfettin", "Hikâye", "o"], ["Üç Nasihat", "Ömer Seyfettin", "Hikâye", "o"], ["Zeytin Ekmek", "Ömer Seyfettin", "Hikâye", "o"], ["Bahar ve Kelebekler", "Ömer Seyfettin", "Hikâye", "o"],
-    ["Çakmak", "Ömer Seyfettin", "Hikâye", "o"], ["Büyücü", "Ömer Seyfettin", "Hikâye", "o"], ["İlk Namaz", "Ömer Seyfettin", "Hikâye", "o"], ["Bir Hatıra", "Ömer Seyfettin", "Hikâye", "o"],
-    ["Aleko", "Ömer Seyfettin", "Hikâye", "o"], ["Kurumuş Ağaçlar", "Ömer Seyfettin", "Hikâye", "o"], ["Dünyanın Düzeni", "Ömer Seyfettin", "Hikâye", "o"], ["Velinimet", "Ömer Seyfettin", "Hikâye", "o"],
-    ["Korkunç Bir Ceza", "Ömer Seyfettin", "Hikâye", "o"], ["Yuf Borusu Seni Bekliyor", "Ömer Seyfettin", "Hikâye", "o"], ["Kır Sineği", "Ömer Seyfettin", "Hikâye", "o"], ["Vire", "Ömer Seyfettin", "Hikâye", "o"],
-    ["Parayı Veren Düdüğü Çalar", "Nasreddin Hoca", "Fıkra", "o"], ["O Konuşursa Bu da Düşünür", "Nasreddin Hoca", "Fıkra", "o"], ["Beni Baş Aşağı Gömün", "Nasreddin Hoca", "Fıkra", "o"],
-    ["Çok Gezseydi Bizim Eve de Uğrardı", "Nasreddin Hoca", "Fıkra", "o"], ["Allah Versin", "Nasreddin Hoca", "Fıkra", "o"],
-    ["Küfe", "Mehmet Âkif Ersoy", "Şiir", "o"], ["Seyfi Baba", "Mehmet Âkif Ersoy", "Şiir", "o"], ["Küçük Asker", "Tevfik Fikret", "Şiir", "o"], ["Ağustos Böceği ile Karınca", "Tevfik Fikret", "Şiir", "o"],
-    ["Han-ı Yağma", "Tevfik Fikret", "Şiir", "l"], ["Anlatamıyorum", "Orhan Veli Kanık", "Şiir", "o"], ["Bedava", "Orhan Veli Kanık", "Şiir", "o"], ["Gemilerim", "Orhan Veli Kanık", "Şiir", "o"], ["Deniz", "Orhan Veli Kanık", "Şiir", "o"]
-  ].filter((x) => LISE || x[3] === "o");
+    ["Kürk Mantolu Madonna", "Sabahattin Ali", "Roman", 9], ["Kuyucaklı Yusuf", "Sabahattin Ali", "Roman", 9], ["Birdenbire Sönen Kandilin Hikâyesi", "Sabahattin Ali", "Hikâye", 9],
+    ["Kaşağı", "Ömer Seyfettin", "Hikâye", 5], ["Pembe İncili Kaftan", "Ömer Seyfettin", "Hikâye", 6], ["Falaka", "Ömer Seyfettin", "Hikâye", 5], ["Forsa", "Ömer Seyfettin", "Hikâye", 7],
+    ["Diyet", "Ömer Seyfettin", "Hikâye", 7], ["Başını Vermeyen Şehit", "Ömer Seyfettin", "Hikâye", 7], ["Kurbağa Duası", "Ömer Seyfettin", "Hikâye", 6], ["Bomba", "Ömer Seyfettin", "Hikâye", 8],
+    ["And", "Ömer Seyfettin", "Hikâye", 8], ["Ferman", "Ömer Seyfettin", "Hikâye", 8], ["Kütük", "Ömer Seyfettin", "Hikâye", 8], ["Külah", "Ömer Seyfettin", "Hikâye", 7],
+    ["Elma", "Ömer Seyfettin", "Hikâye", 8], ["Kerâmet", "Ömer Seyfettin", "Hikâye", 7], ["Bir Temiz Havlu Uğruna", "Ömer Seyfettin", "Hikâye", 8], ["Yalnız Efe", "Ömer Seyfettin", "Hikâye", 8],
+    ["Primo Türk Çocuğu", "Ömer Seyfettin", "Hikâye", 8], ["Kızıl Elma Neresi?", "Ömer Seyfettin", "Hikâye", 7], ["Yüksek Ökçeler", "Ömer Seyfettin", "Hikâye", 7], ["Perili Köşk", "Ömer Seyfettin", "Hikâye", 5],
+    ["Pireler", "Ömer Seyfettin", "Hikâye", 8], ["Üç Nasihat", "Ömer Seyfettin", "Hikâye", 5], ["Zeytin Ekmek", "Ömer Seyfettin", "Hikâye", 8], ["Bahar ve Kelebekler", "Ömer Seyfettin", "Hikâye", 5],
+    ["Çakmak", "Ömer Seyfettin", "Hikâye", 8], ["Büyücü", "Ömer Seyfettin", "Hikâye", 8], ["İlk Namaz", "Ömer Seyfettin", "Hikâye", 5], ["Bir Hatıra", "Ömer Seyfettin", "Hikâye", 8],
+    ["Aleko", "Ömer Seyfettin", "Hikâye", 8], ["Kurumuş Ağaçlar", "Ömer Seyfettin", "Hikâye", 8], ["Dünyanın Düzeni", "Ömer Seyfettin", "Hikâye", 8], ["Velinimet", "Ömer Seyfettin", "Hikâye", 8],
+    ["Korkunç Bir Ceza", "Ömer Seyfettin", "Hikâye", 8], ["Yuf Borusu Seni Bekliyor", "Ömer Seyfettin", "Hikâye", 8], ["Kır Sineği", "Ömer Seyfettin", "Hikâye", 8], ["Vire", "Ömer Seyfettin", "Hikâye", 7],
+    ["Parayı Veren Düdüğü Çalar", "Nasreddin Hoca", "Fıkra", 5], ["O Konuşursa Bu da Düşünür", "Nasreddin Hoca", "Fıkra", 5], ["Beni Baş Aşağı Gömün", "Nasreddin Hoca", "Fıkra", 5],
+    ["Çok Gezseydi Bizim Eve de Uğrardı", "Nasreddin Hoca", "Fıkra", 5], ["Allah Versin", "Nasreddin Hoca", "Fıkra", 5],
+    ["Küfe", "Mehmet Âkif Ersoy", "Şiir", 6], ["Seyfi Baba", "Mehmet Âkif Ersoy", "Şiir", 8], ["Küçük Asker", "Tevfik Fikret", "Şiir", 5], ["Ağustos Böceği ile Karınca", "Tevfik Fikret", "Şiir", 5],
+    ["Han-ı Yağma", "Tevfik Fikret", "Şiir", 9], ["Anlatamıyorum", "Orhan Veli Kanık", "Şiir", 7], ["Bedava", "Orhan Veli Kanık", "Şiir", 6], ["Gemilerim", "Orhan Veli Kanık", "Şiir", 6], ["Deniz", "Orhan Veli Kanık", "Şiir", 6]
+  ].filter((x) => LISE || x[3] <= 8);
   const RAFLAR = [
     { id: "oyku", ad: "Ömer Seyfettin Hikâyeleri", ikon: "📕", kat: "Ömer Seyfettin hikayeleri", yazar: "Ömer Seyfettin", tur: "Hikâye", hepsi: LISE },
     { id: "fikra", ad: "Nasreddin Hoca Fıkraları", ikon: "😄", kat: "Nasreddin Hoca fıkraları", yazar: "Nasreddin Hoca", tur: "Fıkra", hepsi: true },
@@ -468,7 +469,8 @@
   const yerel = { al: (a) => { try { return JSON.parse(localStorage.getItem(a)); } catch (e) { return null; } }, koy: (a, v) => { try { localStorage.setItem(a, JSON.stringify(v)); return true; } catch (e) { return false; } }, sil: (a) => { try { localStorage.removeItem(a); } catch (e) {} } };
   const vkv = () => { const k = kv(); k.vk = k.vk || {}; k.alinti = k.alinti || []; k.ayar = k.ayar || { boy: NO <= 8 ? 21 : 19, aralik: 1.75, font: "serif", tema: "acik" }; k.dk = k.dk || {}; return k; };
   const katalog = {}; // sayfa adı → {ad, yazar, tur, raf}
-  SECKI.forEach((x, i) => (katalog[x[0]] = { ad: x[0], yazar: x[1], tur: x[2], sira: i }));
+  SECKI.forEach((x, i) => (katalog[x[0]] = { ad: x[0], yazar: x[1], tur: x[2], sira: i, sinif: x[3] }));
+  const sinifUygun = (t) => !(katalog[t] && katalog[t].sinif > NO); // önerilen sınıfı gelmemiş eser değil (bilinmeyenler uygun sayılır)
   const rafYukle = async (raf) => {
     const an = "vk-raf-" + raf.id, c = yerel.al(an);
     if (c && Date.now() - c.t < 7 * 864e5 && c.l && c.l.length) return c.l;
@@ -539,6 +541,7 @@
   function oneri(t) { // aynı yazarın sıradaki (çok okunan) eseri; yoksa aynı raftan okunmamış bir eser
     const k = vkv(), e = katalog[t] || {}, okunmamis = (x) => x !== t && !(k.vk[x] && k.vk[x].bitti) && !(k.bos && k.bos[x]);
     const ayni = SECKI.filter((x) => x[1] === e.yazar).map((x) => x[0]).filter(okunmamis);
+    const ayniU = ayni.filter(sinifUygun); if (ayniU.length) return ayniU[0];
     if (ayni.length) return ayni[0];
     const raf = RAFLAR.find((r) => r.yazar === e.yazar || r.id === e.raf), c = raf && yerel.al("vk-raf-" + raf.id);
     const l = c && c.l ? c.l.filter(okunmamis) : []; return l.length ? pick(l) : null;
@@ -629,7 +632,7 @@
     const satir = (t) => {
       const e = katalog[t] || { ad: t, yazar: "" }, d = k.vk[t];
       const dur = d ? (d.bitti ? "✔ Okundu" : d.yuzde ? `%${d.yuzde}` : "") : "";
-      return `<button class="vk-sat" data-ac="${esc(t)}"><span class="vk-ad">${esc(e.ad)}</span><small>${esc(e.yazar || "")}${e.tur ? " · " + esc(e.tur) : ""}${d && d.kel ? " · " + dkMetin(d.kel) : ""}</small>${dur ? `<em class="${d.bitti ? "ok" : ""}">${dur}</em>` : ""}</button>`;
+      return `<button class="vk-sat" data-ac="${esc(t)}"><span class="vk-ad">${esc(e.ad)}</span><small>${esc(e.yazar || "")}${e.tur ? " · " + esc(e.tur) : ""}${d && d.kel ? " · " + dkMetin(d.kel) : ""}${e.sinif > NO ? ` · <span class="vk-ileri">📌 ${e.sinif}. sınıftan itibaren önerilir</span>` : ""}</small>${dur ? `<em class="${d.bitti ? "ok" : ""}">${dur}</em>` : ""}</button>`;
     };
     const ciz = async () => {
       const devam = devamEdenler().slice(0, 3);
@@ -642,7 +645,7 @@
       const liste = el.querySelector("#vkListe"), inp = el.querySelector("#vkAra");
       inp.oninput = () => { ara = inp.value; clearTimeout(inp._z); inp._z = setTimeout(() => { listele(); el.querySelectorAll("[data-raf]").forEach((b) => b.classList.toggle("on", !ara && b.dataset.raf === raf)); }, 200); };
       el.querySelectorAll("[data-raf]").forEach((b) => (b.onclick = () => { raf = b.dataset.raf; ara = ""; ciz(); }));
-      el.querySelector("#vkZar").onclick = async () => { const tum = await tumEserler(); const l = tum.filter((t) => !(k.vk[t] && k.vk[t].bitti)); if (l.length) eserAc(pick(l)); };
+      el.querySelector("#vkZar").onclick = async () => { const tum = await tumEserler(); const l = tum.filter((t) => !(k.vk[t] && k.vk[t].bitti)), lu = l.filter(sinifUygun); if (lu.length || l.length) eserAc(pick(lu.length ? lu : l)); };
       el.querySelectorAll("[data-ac]").forEach((b) => (b.onclick = () => eserAc(b.dataset.ac)));
       const listele = async () => {
         if (ara.trim()) {
@@ -652,7 +655,12 @@
           liste.querySelector("#vkUzak").onclick = () => uzakAra(ara.trim(), liste.querySelector("#vkUzakL"));
         } else if (raf === "secki") {
           const gr = {}; SECKI.forEach((x) => (gr[x[2]] = gr[x[2]] || []).push(x[0]));
-          liste.innerHTML = Object.entries(gr).map(([tur, l]) => `<h3>${{ Roman: "📗 Romanlar ve uzun hikâyeler", Hikâye: "📕 Hikâyeler", Fıkra: "😄 Fıkralar", Şiir: "✒️ Şiirler" }[tur] || tur}</h3>${l.filter((t) => !(k.bos && k.bos[t])).map(satir).join("")}`).join("");
+          // 🎯 Sınıfına önerilenler: okunmamış, önerilen sınıfı gelmiş eserler; sınıfına en yakın olanlar önce, türler karışık
+          const oner = SECKI.map((x, i) => ({ t: x[0], s: x[3], tur: x[2], i })).filter((x) => x.s <= NO && !(k.vk[x.t] && k.vk[x.t].bitti) && !(k.bos && k.bos[x.t]))
+            .sort((a, b) => (b.s - a.s) || (a.i - b.i));
+          const secilen = []; const turSay = {};
+          oner.forEach((x) => { if (secilen.length < 6 && (turSay[x.tur] || 0) < 3) { secilen.push(x.t); turSay[x.tur] = (turSay[x.tur] || 0) + 1; } });
+          liste.innerHTML = (secilen.length ? `<h3>🎯 ${NO}. sınıfa önerilenler</h3><p class="oa-not">Sınıfına ve yaşına uygun, henüz okumadığın eserler. Diğer eserleri de açabilirsin; 📌 işaretliler biraz daha büyük okurlar için önerilir.</p>${secilen.map(satir).join("")}` : "") + Object.entries(gr).map(([tur, l]) => `<h3>${{ Roman: "📗 Romanlar ve uzun hikâyeler", Hikâye: "📕 Hikâyeler", Fıkra: "😄 Fıkralar", Şiir: "✒️ Şiirler" }[tur] || tur}</h3>${l.filter((t) => !(k.bos && k.bos[t])).map(satir).join("")}`).join("");
         } else {
           const r = RAFLAR.find((x) => x.id === raf);
           try {
