@@ -448,7 +448,7 @@
     const sirali = [bugunH, ...HIKAYELER.filter((h) => h !== bugunH)];
     sirali.forEach((h) => {
       const s = K.hikaye[h.id];
-      const b = $(`<button class="kitap ${h === bugunH ? "bugun" : ""}"><div class="r">${h.resim.split(" ")[0]}</div><b>${esc(h.baslik)}</b><small>${h === bugunH ? "🌟 Günün hikâyesi" : s ? "Okundu ✅" : "Yeni"} ${s ? yildizYaz(s.en) : ""}</small></button>`);
+      const b = $(`<button class="kitap ${h === bugunH ? "bugun" : ""}"><div class="r">${h.resim.split(" ")[0]}</div><b>${esc(h.baslik)}</b><small>${h === bugunH ? "🌟 Günün hikâyesi" : s ? "Okundu ✅" : "Yeni"} ${s ? yildizYaz(s.en) : ""}${h.kaynak ? "<br>🧚 Klasik masal" : ""}</small></button>`);
       b.onclick = () => git(() => hikayeSayfa(HIKAYELER.indexOf(h)), "📚 " + h.baslik);
       k.appendChild(b);
     });
