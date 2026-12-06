@@ -1,0 +1,746 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCn6dNfiRE_Xunu7iMyvD7AA"/>
+ <id>yt:channel:n6dNfiRE_Xunu7iMyvD7AA</id>
+ <yt:channelId>n6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+ <title>Habertürk TV</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA"/>
+ <author>
+  <name>Habertürk TV</name>
+  <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+ </author>
+ <published>2012-04-05T07:48:26+00:00</published>
+ <entry>
+  <id>yt:video:ROCRPJn-Gr0</id>
+  <yt:videoId>ROCRPJn-Gr0</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Terörsüz Türkiye'nin Irak Yansımaları Ne?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=ROCRPJn-Gr0"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-06T16:45:04+00:00</published>
+  <updated>2026-12-06T16:50:41+00:00</updated>
+  <media:group>
+   <media:title>Terörsüz Türkiye'nin Irak Yansımaları Ne?</media:title>
+   <media:content url="https://www.youtube.com/v/ROCRPJn-Gr0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/ROCRPJn-Gr0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Terörsüz Türkiye hedefi doğrultusunda Irak ile yürütülen kalkınma ve güvenlik süreçlerinin bölgeye yansımalarını inceleyin.
+
+TİKA Başkanı Abdullah Eren, Habertürk ekranlarında Irak'taki kalkınma çabalarını ve bölgesel iş birliğinin kritik detaylarını değerlendirdi. Bağdat, Kerkük ve Erbil hattında yürütülen çalışmaların, terörsüz Türkiye vizyonu için ne anlama geldiği uzman görüşüyle analiz ediliyor.
+
+Programda, Irak ziyareti sırasında elde edilen gözlemler ve bölge ülkeleriyle geliştirilen diplomatik ilişkilerin kapsamı ele alınıyor. Terörsüz Türkiye süreci için atılan adımların bölge istikrarına nasıl katkı sağladığı, yürütülen kalkınma projeleri üzerinden detaylandırılıyor.
+
+Irak siyaseti ve bölgesel gelişmeler hakkında bilgi sahibi olmak için kanalımıza abone olabilir, merak ettiklerinizi yorumlarda paylaşabilirsiniz.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="24"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:pxH5dcXMcTI</id>
+  <yt:videoId>pxH5dcXMcTI</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Bir Fincan Keyif, Fazlası Risk Olabilir: Doğru Bitki Doğru Miktar Nasıl Belirlenir?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=pxH5dcXMcTI"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-06T16:30:31+00:00</published>
+  <updated>2026-12-06T16:30:31+00:00</updated>
+  <media:group>
+   <media:title>Bir Fincan Keyif, Fazlası Risk Olabilir: Doğru Bitki Doğru Miktar Nasıl Belirlenir?</media:title>
+   <media:content url="https://www.youtube.com/v/pxH5dcXMcTI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/pxH5dcXMcTI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bitki çayları tüketiminde doğru miktar ve bitki seçimi sağlığınızı korumak için kritik önem taşıyor. Uzman görüşüyle riskleri öğrenin.
+
+Bir gıda mühendisi eşliğinde gerçekleştirilen bu yayında, kış aylarında sıkça tercih edilen bitki çaylarının faydaları ve olası zararları ele alınıyor. Yanlış bitki kullanımı veya aşırı tüketim gibi durumların vücut üzerindeki etkileri, bilimsel veriler ışığında değerlendiriliyor.
+
+İçeriği belirsiz karışımların yaratabileceği sağlık risklerine karşı dikkatli olunması gerektiği vurgulanıyor. Bitki çayları konusunda bilinçli tüketim alışkanlıkları kazanmak isteyenler için hazırlanan bu programda, doğru bitki seçimi ve güvenli tüketim miktarları detaylandırılıyor.
+
+Sağlık gündemine dair doğru ve güvenilir bilgileri takip etmek için kanalımıza abone olun.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="17"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:5PgsRuZSKNs</id>
+  <yt:videoId>5PgsRuZSKNs</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>BITCOIN 40 BİN DOLARA GERİLEDİ! Büyük Kayıp! 200 Milyar Dolar Yok Mu Oldu?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=5PgsRuZSKNs"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-06T16:00:15+00:00</published>
+  <updated>2026-12-06T16:17:26+00:00</updated>
+  <media:group>
+   <media:title>BITCOIN 40 BİN DOLARA GERİLEDİ! Büyük Kayıp! 200 Milyar Dolar Yok Mu Oldu?</media:title>
+   <media:content url="https://www.youtube.com/v/5PgsRuZSKNs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/5PgsRuZSKNs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bitcoin 40 bin dolara geriledi. Kripto para piyasasındaki bu sert düşüşün perde arkasını ve yatırımcıları nelerin beklediğini analiz ediyoruz.
+
+Yapay zeka ve kuantum bilgisayarların mevcut şifreleme sistemlerini kırabileceği yönündeki endişeler, piyasada büyük bir sarsıntıya yol açtı. Bitcoin fiyatı, Ocak 2024'ten bu yana görülen en düşük seviyelere yaklaşırken yatırımcılar panik havası içerisinde fiyat hareketlerini yakından takip ediyor.
+
+Yaşanan bu büyük kayıp sonrası kripto para piyasası genelinde %17'nin üzerinde değer kaybı kaydedildi. Gelişmeler, dijital varlıkların güvenliği ve geleceği konusundaki tartışmaları yeniden alevlendirirken, Bitcoin 40 bin dolar seviyesindeki kritik desteğini korumaya çalışıyor.
+
+Güncel piyasa analizleri ve finans dünyasından son dakika gelişmeleri için kanalımıza abone olun.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="226"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:xNm94iWCb00</id>
+  <yt:videoId>xNm94iWCb00</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>HÜSEYİN ÖZTEL ANLATIYOR! İstanbul'da Lapa Lapa Kar Yağacak Mı?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=xNm94iWCb00"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-06T15:45:22+00:00</published>
+  <updated>2026-12-06T15:45:23+00:00</updated>
+  <media:group>
+   <media:title>HÜSEYİN ÖZTEL ANLATIYOR! İstanbul'da Lapa Lapa Kar Yağacak Mı?</media:title>
+   <media:content url="https://www.youtube.com/v/xNm94iWCb00?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/xNm94iWCb00/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İstanbul kar yağışı beklentisi ve yurt genelindeki hava durumu gelişmeleri Habertürk ekranlarında değerlendiriliyor. Hüseyin Öztel, kışın etkisini artırdığı bu günlerde beklenen sıcaklık değişimlerini anlatıyor.
+
+Ankara kar yağışı ile güne beyaza bürünerek başladı ve şehrin yüksek kesimlerinde kış şartları etkisini sürdürüyor. Şehir merkezinde aralıklarla görülen kar yağışının salı gününe kadar devam etmesi beklenirken, Marmara bölgesi ve iç kesimler için de kritik uyarılar yapılıyor. Uzmanlar, vatandaşların olumsuz hava koşullarına karşı hazırlıklı olmasını vurguluyor.
+
+Yayınlanan güncel meteoroloji tahminleri ışığında, İstanbul'da lapa lapa kar yağışı olup olmayacağı ve soğuk hava dalgasının seyri detaylıca analiz ediliyor. Türkiye genelinde etkili olan kış şartlarına dair en doğru bilgilere ulaşmak için gelişmeleri takip edebilirsiniz.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="85" average="5.00" min="1" max="5"/>
+    <media:statistics views="4064"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:e_1OJF7qXZ8</id>
+  <yt:videoId>e_1OJF7qXZ8</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>İZMİR'DE FACİADAN DÖNÜLDÜ! Belediye Otobüsü Araçlara Çarpıp Kaza Yaptı!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=e_1OJF7qXZ8"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-06T15:30:31+00:00</published>
+  <updated>2026-12-06T15:34:52+00:00</updated>
+  <media:group>
+   <media:title>İZMİR'DE FACİADAN DÖNÜLDÜ! Belediye Otobüsü Araçlara Çarpıp Kaza Yaptı!</media:title>
+   <media:content url="https://www.youtube.com/v/e_1OJF7qXZ8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/e_1OJF7qXZ8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İzmir’in Çiğli ilçesinde yokuş yukarı seyir halindeyken kontrolden çıkan belediye otobüsü, alt kotta park halindeki araçların bulunduğu alana savruldu. Güvenlik kamerasına yansıyan kazada otobüs sürücüsü ile 1 yolcu hafif yaralanırken, her iki kişinin de sağlık durumunun iyi olduğu öğrenildi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="269"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:lSLL3_gQksc</id>
+  <yt:videoId>lSLL3_gQksc</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>İsrail'de Yeni Hükümet Arayışı: Siyasi Krizin Detayları Neler?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=lSLL3_gQksc"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-06T15:15:28+00:00</published>
+  <updated>2026-12-06T16:19:27+00:00</updated>
+  <media:group>
+   <media:title>İsrail'de Yeni Hükümet Arayışı: Siyasi Krizin Detayları Neler?</media:title>
+   <media:content url="https://www.youtube.com/v/lSLL3_gQksc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/lSLL3_gQksc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İsrail siyasetinde Naftali Bennett'in milletvekillerinin ayrılmasıyla derinleşen hükümet krizi ve siyasi ittifakın geleceği.
+
+Eski Başbakan Naftali Bennett'e bağlı 6 milletvekilinin Giora Eizenkot'un partisine geçişi, ülkede dengeleri değiştirdi. Bu hamleyle birlikte Bennett ve Lapid'in kurduğu siyasi ittifak resmen dağılırken, İsrail siyaseti yeni bir belirsizlik dönemine girdi. Yaşanan bu kırılma, hükümet kurma süreçlerini her zamankinden daha karmaşık hale getiriyor.
+
+İsrail siyasetindeki bu son dakika gelişmeleri ve parlamento içindeki yeni güç dengeleri, ülkede erken seçim tartışmalarını da beraberinde getirdi. Siyasi ittifak dağılması sonrası İsrail hükümet krizinin bölge politikalarına yansımaları ve tarafların atacağı bir sonraki adımlar, analiz ediliyor.
+
+Kanalımıza abone olarak dünya siyasetindeki kritik gelişmeleri ve İsrail gündemine dair analizleri takip edebilirsiniz.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="679"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:CuXar_p_jlk</id>
+  <yt:videoId>CuXar_p_jlk</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>ANKARA'DA EMEKLİLER İÇİN MESAİ SÜRÜYOR! Emekliler İçin Hangi Seçenekler Masada?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=CuXar_p_jlk"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-06T15:00:31+00:00</published>
+  <updated>2026-12-06T15:55:19+00:00</updated>
+  <media:group>
+   <media:title>ANKARA'DA EMEKLİLER İÇİN MESAİ SÜRÜYOR! Emekliler İçin Hangi Seçenekler Masada?</media:title>
+   <media:content url="https://www.youtube.com/v/CuXar_p_jlk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/CuXar_p_jlk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cumhurbaşkanlığı Kabinesi'nde emekliler için gündeme gelen yeni seçenekler neler? Ekonomik düzenlemelerin detaylarını öğrenin.
+
+Cumhurbaşkanlığı Kabinesi, ekonomi gündemiyle toplanarak emeklilerin beklentilerine yönelik çözüm yollarını masaya yatırıyor. Emekliler için masada olan farklı seçeneklerin yanı sıra, milyonların merakla beklediği düzenlemelerin detayları bu yayında ele alınıyor.
+
+İşçi ve işveren tarafındaki mevcut durumun da değerlendirildiği programda, taraflar arasındaki ilk görüşmenin çarşamba günü yapılacağı belirtiliyor. Ekonomi gündemi ve emekli maaşları konusundaki son gelişmelerle birlikte, atılacak adımların çalışma hayatına etkileri tüm yönleriyle inceleniyor.
+
+Güncel ekonomi haberleri ve emekli maaşı düzenlemeleri hakkında detaylı bilgi almak için kanalımıza abone olun.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="36" average="5.00" min="1" max="5"/>
+    <media:statistics views="1121"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:QxtIyRfRnYk</id>
+  <yt:videoId>QxtIyRfRnYk</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>İstanbul ve Ankara'da Kar Alarmı: Meteorolojiden Kritik Açıklama Geldi!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=QxtIyRfRnYk"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-06T14:45:26+00:00</published>
+  <updated>2026-12-06T14:45:27+00:00</updated>
+  <media:group>
+   <media:title>İstanbul ve Ankara'da Kar Alarmı: Meteorolojiden Kritik Açıklama Geldi!</media:title>
+   <media:content url="https://www.youtube.com/v/QxtIyRfRnYk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/QxtIyRfRnYk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye'yi etkisi altına alan soğuk hava dalgası ile İstanbul ve Ankara'da kar yağışı etkili oluyor. Hava durumundaki son gelişmeleri ve meteorolojik uyarıları izleyin.
+
+Meteoroloji ve AKOM tarafından yapılan peş peşe uyarılar ile İstanbul'da hava sıcaklığının 0 dereceye kadar düşmesi bekleniyor. Ankara'nın cadde ve sokakları beyaza bürünürken, soğuk hava dalgası yaşamı olumsuz etkiliyor. Vatandaşlar ise kışın tadını çıkarmak için Uludağ'a yöneliyor.
+
+Bölgedeki son kar yağışı raporları ve güncel hava durumu verileri ışığında, soğuk hava etkisini ne kadar süre devam ettirecek? Uzmanların değerlendirmeleriyle Türkiye genelindeki kış koşullarına dair detaylar bu videoda yer alıyor.
+
+Habertürk kanalına abone olarak en güncel hava durumu haberlerini ve son dakika gelişmelerini takip edebilirsiniz.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="98" average="5.00" min="1" max="5"/>
+    <media:statistics views="6209"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:u-xkNbmUmbw</id>
+  <yt:videoId>u-xkNbmUmbw</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Hakkari'de Depoda Mahsur Kalan Kedi İçin İtfaiye Seferber Oldu! Demir Kapı Böyle Kesildi! #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/u-xkNbmUmbw"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-06T14:45:11+00:00</published>
+  <updated>2026-12-06T14:45:11+00:00</updated>
+  <media:group>
+   <media:title>Hakkari'de Depoda Mahsur Kalan Kedi İçin İtfaiye Seferber Oldu! Demir Kapı Böyle Kesildi! #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/u-xkNbmUmbw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/u-xkNbmUmbw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Hakkari'nin Yüksekova ilçesinde bir apartmanın alt katındaki depoda mahsur kalan kedi, itfaiye ekiplerinin müdahalesiyle kurtarıldı.
+
+Olay, ilçenin Esentepe Mahallesi'nde bulunan Pizok konutlarındaki bir apartmanda meydana geldi. Mahalle sakinlerinden Mehmet Öztekin, apartmanın alt katından sürekli kedi sesi geldiğini fark etti. Sesin geldiği depoya inen Öztekin, kedinin içeride mahsur kaldığını ve depo kapısının açılmadığını görünce durumu Yüksekova Belediyesi İtfaiye Müdürlüğü ekiplerine bildirdi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="11" average="5.00" min="1" max="5"/>
+    <media:statistics views="1214"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:MsnZPwwHUKI</id>
+  <yt:videoId>MsnZPwwHUKI</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Ev Kameraları, Akıllı Saatler Ve Robot Süpürgeler Hackleniyor Mu? İşte Korunmanın Pratik Yolları</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=MsnZPwwHUKI"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-06T14:30:08+00:00</published>
+  <updated>2026-12-06T14:49:13+00:00</updated>
+  <media:group>
+   <media:title>Ev Kameraları, Akıllı Saatler Ve Robot Süpürgeler Hackleniyor Mu? İşte Korunmanın Pratik Yolları</media:title>
+   <media:content url="https://www.youtube.com/v/MsnZPwwHUKI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/MsnZPwwHUKI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Evinizi korumak için taktığınız güvenlik kameraları, bebek monitörleri, robot süpürgeler ve akıllı çocuk saatleri sizi gizlice izliyor olabilir mi? Güney Kore Tüketici Ajansı’nın araştırmasına göre incelenen 10 güvenlik kamerasından 8’inde veri sızıntısı riski, tamamında ise yazılım güvenliği eksiği tespit edildi.
+
+Habertürk ekranlarında yayınlanan Haber Bülteni programına konuk olan Marmara Üniversitesi Öğretim Üyesi Prof. Dr. Ali Murat Kırık, ev içi akıllı cihazlardaki siber güvenlik açıklarını, Dark Web’de satılan mahrem görüntüleri ve vatandaşların alabileceği pratik korunma önlemlerini anlattı.
+
+Yayında; en çok satılan 10 IP kameradan 3'ünün uzaktan ele geçirilebilmesi ve 6'sında güncelleme belirsizliği bulunması, oyun konsolu (joystick) entegrasyonuyla 7 bin evin robot süpürgeler üzerinden görüntülenmesi, akıllı çocuk saatlerinde gizli dinleme ve konum takibi riski, akıllı televizyonlardaki casus yazılımlar ile sosyal medya IP bilgilerinin paneller aracılığıyla satılması ele alındı. Ayrıca ABD'de FCC'nin akıllı cihaz kısıtlamaları, Türkiye'de ASELSAN ve ROKETSAN gibi kritik tesislere ile Avrupa ve ABD'de hassas kampüslere Çin menşeli akıllı araçların girişinin yasaklanması, veri ticareti ve yerli yazılımın stratejik önemi tüm yönleriyle değerlendirildi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="833"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:6U4mRWmhZX0</id>
+  <yt:videoId>6U4mRWmhZX0</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>İstanbul'un Altında İkinci Bir İstanbul Mu Var? | Dünyada Nasıl - 6 Aralık 2026</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=6U4mRWmhZX0"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-06T14:00:04+00:00</published>
+  <updated>2026-12-06T14:00:04+00:00</updated>
+  <media:group>
+   <media:title>İstanbul'un Altında İkinci Bir İstanbul Mu Var? | Dünyada Nasıl - 6 Aralık 2026</media:title>
+   <media:content url="https://www.youtube.com/v/6U4mRWmhZX0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/6U4mRWmhZX0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Tarihin gizemli kapıları açılıyor yerin altında bizi nasıl bir dünya bekliyor? Ayasofya'nın altında 9 tünel 1500 yıllık tarihin gizli koridorları! İstanbul'un altında ikinci bir İstanbul mu var? Dünyanın en büyük yeraltı şehri Kapadokya'daki Derinkuyu nasıl inşa edildi? Kapadokya'dan dünyaya uzanan gizem neden yeraltı şehirlerinde yaşadılar? Yeraltı şehirleri nasıl inşa edildi? Roma mimarisi nasıl böyle güçlüydü? 
+
+Dünyada Nasıl'da Gizem Ösün'ün sordu; Ayhan Çakmur – Sanat Tarihçisi yanıtladı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="25" average="5.00" min="1" max="5"/>
+    <media:statistics views="1152"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:yPh8H3pdmDs</id>
+  <yt:videoId>yPh8H3pdmDs</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>#CANLI - Kerem Kırçuval ile Karşıt Görüş - #HabertürkTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=yPh8H3pdmDs"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-06T13:52:26+00:00</published>
+  <updated>2026-12-06T13:52:30+00:00</updated>
+  <media:group>
+   <media:title>#CANLI - Kerem Kırçuval ile Karşıt Görüş - #HabertürkTV</media:title>
+   <media:content url="https://www.youtube.com/v/yPh8H3pdmDs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/yPh8H3pdmDs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye ve dünya siyasetinde haftanın öne çıkan gelişmeleri, gündem yaratan tartışmalar, siyasi hesaplar ve Ankara kulislerinde konuşulan çarpıcı iddialar Kerem Kırçuval ile Karşıt Görüş canlı yayınında masaya yatırılıyor.
+
+Türkiye siyasetinde neler yaşanıyor? İktidar ve muhalefet cephesinde hangi gelişmeler öne çıkıyor? Ankara kulislerinde hangi siyasi hesaplar konuşuluyor? Gündem yaratan açıklamaların ve tartışmaların perde arkasında ne var?
+
+Siyaset gündemindeki son dakika gelişmeleri, siyasi dengeler, muhalefetin gündemi, iktidarın politikaları ve Türkiye'nin iç siyasetindeki gelişmeler canlı yayında değerlendiriliyor. Kamuoyu araştırmaları, seçmen eğilimleri, siyasi aktörlerin açıklamaları ve siyasetin geleceğine ilişkin değerlendirmeler farklı görüşlerle ele alınıyor.
+
+Haftanın en sıcak siyasi başlıkları, gündem yaratan tartışmalar, kulislerde konuşulan iddialar ve Türkiye'nin siyasi gündemini belirleyen gelişmeler Karşıt Görüş'te mercek altına alınıyor.
+
+Karşıt Görüş'te Kerem Kırçuval soruyor; Saadet Partisi İstanbul Milletvekili ve Hukukçu Bülent Kaya, Siyaset Bilimciler Dr. Sezin Öney, Dr. Nurettin Kalkan ve Elif Şahin ile Kamuoyu Araştırmacısı İhsan Aktaş yanıtlıyor.
+
+Habertürk TV YouTube Kanalına Abone Ol ➤ https://hbr.tk/2mdILN</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="0"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:tC2O-mFw9E8</id>
+  <yt:videoId>tC2O-mFw9E8</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Beyaz Saray'ın Yeni Basın Sözcüsü Belli Oldu: Donald Trump'tan Mike Waltz Kararı #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/tC2O-mFw9E8"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-06T13:45:21+00:00</published>
+  <updated>2026-12-06T13:45:21+00:00</updated>
+  <media:group>
+   <media:title>Beyaz Saray'ın Yeni Basın Sözcüsü Belli Oldu: Donald Trump'tan Mike Waltz Kararı #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/tC2O-mFw9E8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/tC2O-mFw9E8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Beyaz Saray'da aylardır süren basın sözcüsü arayışı sona erdi. ABD Başkanı Donald Trump, ABD'nin Birleşmiş Milletler Daimi Temsilcisi Mike Waltz'u yeni Beyaz Saray Basın Sözcüsü olarak atadı.
+
+Atama kararını sosyal medya hesabından duyuran Donald Trump, Mike Waltz'un herkes tarafından saygı gördüğünü ve üstlendiği tüm görevlerde başarılı bir performans sergilediğini belirtti. 1 Ocak 2027 tarihinde yeni görevine başlayacak olan Waltz, Amerikan ordusunun özel kuvvetlerinde görev yapmış emekli bir subay ve ABD Temsilciler Meclisine seçilen ilk yeşil bereli olarak üç dönem kongre üyeliği yaptı.
+
+Trump'ın ikinci başkanlık döneminin başında Ulusal Güvenlik Danışmanlığına getirilen Mike Waltz, Yemen'deki Husilere yönelik saldırı planlarının görüşüldüğü Signal mesajlaşma grubuna The Atlantic dergisinin genel yayın yönetmenini yanlışlıkla eklemesiyle patlak veren güvenlik skandalının ardından görevinden ayrılmıştı. Sonrasında Birleşmiş Milletler Daimi Temsilciliğine atanan Waltz, bu süreçte ABD'nin Venezuela ve İran'a yönelik askeri operasyonlarını savunmuştu.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="882"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:fG50QMztQ9I</id>
+  <yt:videoId>fG50QMztQ9I</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Çin'in Robot Askerleri Cepheye Mi İniyor? Tayvan Hesabı Ve 2035 Otonom Ordu Uyarısı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=fG50QMztQ9I"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-06T13:30:05+00:00</published>
+  <updated>2026-12-06T13:30:05+00:00</updated>
+  <media:group>
+   <media:title>Çin'in Robot Askerleri Cepheye Mi İniyor? Tayvan Hesabı Ve 2035 Otonom Ordu Uyarısı</media:title>
+   <media:content url="https://www.youtube.com/v/fG50QMztQ9I?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/fG50QMztQ9I/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kiralık Sosyal Konut Projesi'nin yönetmeliği Resmi Gazete'de yayımlandı. İstanbul'da ilk etapta 1.071 konut için Aralık ayı içinde kura çekilecek. Peki TOKİ kiralık sosyal konut başvuru şartları neler? 10 bin TL'den başlayan kiralar İstanbul'daki kira fiyatlarını düşürür mü? 3 yıl sonunda evi boşaltmayanlara ve boşanan çiftlere hangi yaptırımlar uygulanacak?
+
+Habertürk'te Kübranur Uslu'nun sunduğu Haber Analiz programına konuk olan Gayrimenkul Uzmanı Olcay Selvi, Cumhuriyet tarihinde ilk kez uygulanan kiralık sosyal konut modelinin tüm ayrıntılarını değerlendirdi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="13" average="5.00" min="1" max="5"/>
+    <media:statistics views="2329"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:wjNP9Y1IHAk</id>
+  <yt:videoId>wjNP9Y1IHAk</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>15 Bin Kiralık Sosyal Konut İstanbul'da Kiraları Düşürür Mü? 10 Bin TL'lik Modelin Piyasa Etkisi</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=wjNP9Y1IHAk"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-06T13:00:28+00:00</published>
+  <updated>2026-12-06T13:00:29+00:00</updated>
+  <media:group>
+   <media:title>15 Bin Kiralık Sosyal Konut İstanbul'da Kiraları Düşürür Mü? 10 Bin TL'lik Modelin Piyasa Etkisi</media:title>
+   <media:content url="https://www.youtube.com/v/wjNP9Y1IHAk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/wjNP9Y1IHAk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kiralık Sosyal Konut Projesi'nin yönetmeliği Resmi Gazete'de yayımlandı. İstanbul'da ilk etapta 1.071 konut için Aralık ayı içinde kura çekilecek. Peki TOKİ kiralık sosyal konut başvuru şartları neler? 10 bin TL'den başlayan kiralar İstanbul'daki kira fiyatlarını düşürür mü? 3 yıl sonunda evi boşaltmayanlara ve boşanan çiftlere hangi yaptırımlar uygulanacak?
+
+Habertürk'te Kübranur Uslu'nun sunduğu Haber Analiz programına konuk olan Gayrimenkul Uzmanı Olcay Selvi, Cumhuriyet tarihinde ilk kez uygulanan kiralık sosyal konut modelinin tüm ayrıntılarını değerlendirdi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="1813"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

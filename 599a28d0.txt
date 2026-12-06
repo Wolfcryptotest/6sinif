@@ -1,0 +1,569 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCf7XbPkRRkznUgNpv8o8XuQ"/>
+ <id>yt:channel:f7XbPkRRkznUgNpv8o8XuQ</id>
+ <yt:channelId>f7XbPkRRkznUgNpv8o8XuQ</yt:channelId>
+ <title>Aklıma Takıldı</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCf7XbPkRRkznUgNpv8o8XuQ"/>
+ <author>
+  <name>Aklıma Takıldı</name>
+  <uri>https://www.youtube.com/channel/UCf7XbPkRRkznUgNpv8o8XuQ</uri>
+ </author>
+ <published>2026-10-09T12:06:19+00:00</published>
+ <entry>
+  <id>yt:video:lcstCqGAwF0</id>
+  <yt:videoId>lcstCqGAwF0</yt:videoId>
+  <yt:channelId>UCf7XbPkRRkznUgNpv8o8XuQ</yt:channelId>
+  <title>Evrimsel Gen Uyumumuz Sentetiklere Yetişemiyor #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/lcstCqGAwF0"/>
+  <author>
+   <name>Aklıma Takıldı</name>
+   <uri>https://www.youtube.com/channel/UCf7XbPkRRkznUgNpv8o8XuQ</uri>
+  </author>
+  <published>2026-11-16T19:00:36+00:00</published>
+  <updated>2026-11-30T04:57:14+00:00</updated>
+  <media:group>
+   <media:title>Evrimsel Gen Uyumumuz Sentetiklere Yetişemiyor #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/lcstCqGAwF0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/lcstCqGAwF0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Evrimsel Gen Uyumumuz Sentetiklere Yetişemiyor #shorts
+
+&quot;Aklına takılan her şey&quot; sloganıyla yola çıkan Aklıma Takıldı'ya hoş geldin!
+
+Bu kanalda, merak ettiğin şeye kısa, sade ve abartısız bir cevap bulacaksın. Astroloji, sağlık, tarih, ünlü kişi röportajları, kültür sanat ve bilim teknoloji konularında aklındaki tüm soruları yapışkan notlarımıza yazıyor ve senin için cevaplıyoruz.
+Sağlık içeriklerimizde tanı koymuyor, sadece doğru yönlendirmeler yapıyoruz. Zaman geçse de eskimemesi beklenen, her izlediğinde sana yeni bir şeyler katacak bilgileri şok ve abartıdan uzak, samimi bir dille paylaşıyoruz.</media:description>
+   <media:community>
+    <media:starRating count="5" average="5.00" min="1" max="5"/>
+    <media:statistics views="685"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:_dOTXaane5A</id>
+  <yt:videoId>_dOTXaane5A</yt:videoId>
+  <yt:channelId>UCf7XbPkRRkznUgNpv8o8XuQ</yt:channelId>
+  <title>2500 Yılında Bizi Ne Bekliyor? Uzay İnsanları ve Genetik Devrim | Prof. Dr. İsmail Hakkı Aydın</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=_dOTXaane5A"/>
+  <author>
+   <name>Aklıma Takıldı</name>
+   <uri>https://www.youtube.com/channel/UCf7XbPkRRkznUgNpv8o8XuQ</uri>
+  </author>
+  <published>2026-11-16T17:00:26+00:00</published>
+  <updated>2026-11-21T07:08:41+00:00</updated>
+  <media:group>
+   <media:title>2500 Yılında Bizi Ne Bekliyor? Uzay İnsanları ve Genetik Devrim | Prof. Dr. İsmail Hakkı Aydın</media:title>
+   <media:content url="https://www.youtube.com/v/_dOTXaane5A?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/_dOTXaane5A/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bu bölümde, 45 yıllık tecrübesiyle 30 binden fazla beyin ameliyatı gerçekleştiren, sadece bir tıp otoritesi değil aynı zamanda hattat, şair ve düşünür olan Prof. Dr. İsmail Hakkı Aydın'ı ağırlıyoruz. İnsanlık tarihinde bilimin geçirdiği evrelerden kuantum fiziğine, beynin namütenahi (sonsuz) kapasitesinden 2500 yılında bizi bekleyen &quot;Uzay İnsanı&quot; ve &quot;Yaşam 5.0&quot; projelerine kadar ufuk açıcı bir beyin fırtınası gerçekleştirdik. Beynimizi nasıl daha verimli kullanmalıyız? Zeki çocuklar hangi mesleklere yönlendirilmeli? Tarih boyunca bilim ve din ilişkisinde yapılan ölümcül hatalar nelerdi? Alzheimer'dan korunmak için beyni nasıl yormalıyız? Tüm bu soruların ve çok daha fazlasının cevabı bu derinlemesine sohbette. Yeni videoları kaçırmamak için abone olmayı ve bildirimleri açmayı unutmayın!
+
+00:00 - Giriş ve Prof. Dr. İsmail Hakkı Aydın'ın Etkileyici Özgeçmişi
+
+03:02 - Bilim Tarihinde İnsanlığın En Uzun Sıçrayışı Hangi Dönemde Oldu?
+
+10:45 - Batı'da Kilise Baskısı ve Bilimdeki Fetret Devri
+
+18:20 - Beynin Gerçek Kapasitesi ve Bilginin 72 Saatte Çöp Olması
+
+23:25 - Metaverse, Neuralink ve Gözlüklerden Gözetlenen Gelecek
+
+27:30 - 2026-2027 Yıllarında Beyinler Arası İnternet ve Çip Devrimi
+
+29:15 - Prof. Dr. İsmail Hakkı Aydın'ın Çocukluğu ve Yetişme Tarzı
+
+39:37 - Ailelere Altın Uyarı: &quot;Zeki Çocuklarınızı Doktor, Mühendis Yapmayın!&quot;
+
+44:02 - Matematik Neden Bilimin Tanrısal Lisanıdır?
+
+46:25 - Kuantum Fiziği, Nörobilim ve Geleceğin Nobel Ödülleri
+
+55:25 - Kanser Hücrelerinin Zekası ve Beyin Tümörleriyle Savaş
+
+01:05:00 - Yaşam 5.0 ve 2500 Yılı Öngörüleri: Uzay İnsanı (Extremofil)
+
+01:16:00 - Kutsal Kitaplarda Bilim, Dinlerin Kesişimi ve Yobazlık
+
+01:18:00 - Türk ve İslam Tarihinde Bilim İnsanlarına Yapılan Büyük Hatalar
+
+01:26:40 - Beyni Verimli Kullanma Rehberi: Alzheimer’dan Nasıl Korunuruz?
+
+01:29:00 - Bilgiyi Paylaşmanın ve Sürekli Okumanın Gücü
+
+01:33:05 - &quot;Aydın&quot; Soyadı Atatürk Tarafından Nasıl Verildi?
+
+01:36:30 - Kapanış ve İzleyicilere Akıl Sağlığı Temennisi
+
+&quot;Aklına takılan her şey&quot; sloganıyla yola çıkan Aklıma Takıldı'ya hoş geldin!
+
+Bu kanalda, merak ettiğin şeye kısa, sade ve abartısız bir cevap bulacaksın. Astroloji, sağlık, tarih, ünlü kişi röportajları, kültür sanat ve bilim teknoloji konularında aklındaki tüm soruları yapışkan notlarımıza yazıyor ve senin için cevaplıyoruz.
+
+Sağlık içeriklerimizde tanı koymuyor, sadece doğru yönlendirmeler yapıyoruz. Zaman geçse de eskimemesi beklenen, her izlediğinde sana yeni bir şeyler katacak bilgileri şok ve abartıdan uzak, samimi bir dille paylaşıyoruz.
+
+#beyin #ismailhakkıaydın #insan</media:description>
+   <media:community>
+    <media:starRating count="4338" average="5.00" min="1" max="5"/>
+    <media:statistics views="297250"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:SJLqGx1UkhE</id>
+  <yt:videoId>SJLqGx1UkhE</yt:videoId>
+  <yt:channelId>UCf7XbPkRRkznUgNpv8o8XuQ</yt:channelId>
+  <title>Matematiğin Hayatımızdaki Gizli Gücü! #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/SJLqGx1UkhE"/>
+  <author>
+   <name>Aklıma Takıldı</name>
+   <uri>https://www.youtube.com/channel/UCf7XbPkRRkznUgNpv8o8XuQ</uri>
+  </author>
+  <published>2026-11-16T14:00:02+00:00</published>
+  <updated>2026-11-30T17:18:21+00:00</updated>
+  <media:group>
+   <media:title>Matematiğin Hayatımızdaki Gizli Gücü! #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/SJLqGx1UkhE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/SJLqGx1UkhE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Matematiğin Hayatımızdaki Gizli Gücü! #shorts
+
+&quot;Aklına takılan her şey&quot; sloganıyla yola çıkan Aklıma Takıldı'ya hoş geldin!
+
+Bu kanalda, merak ettiğin şeye kısa, sade ve abartısız bir cevap bulacaksın. Astroloji, sağlık, tarih, ünlü kişi röportajları, kültür sanat ve bilim teknoloji konularında aklındaki tüm soruları yapışkan notlarımıza yazıyor ve senin için cevaplıyoruz.
+Sağlık içeriklerimizde tanı koymuyor, sadece doğru yönlendirmeler yapıyoruz. Zaman geçse de eskimemesi beklenen, her izlediğinde sana yeni bir şeyler katacak bilgileri şok ve abartıdan uzak, samimi bir dille paylaşıyoruz.</media:description>
+   <media:community>
+    <media:starRating count="236" average="5.00" min="1" max="5"/>
+    <media:statistics views="7056"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:wXnyToX3oYA</id>
+  <yt:videoId>wXnyToX3oYA</yt:videoId>
+  <yt:channelId>UCf7XbPkRRkznUgNpv8o8XuQ</yt:channelId>
+  <title>İlkokulda Öğretmeninden Neden Tokat Yedi? #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/wXnyToX3oYA"/>
+  <author>
+   <name>Aklıma Takıldı</name>
+   <uri>https://www.youtube.com/channel/UCf7XbPkRRkznUgNpv8o8XuQ</uri>
+  </author>
+  <published>2026-11-16T11:00:20+00:00</published>
+  <updated>2026-11-29T22:18:55+00:00</updated>
+  <media:group>
+   <media:title>İlkokulda Öğretmeninden Neden Tokat Yedi? #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/wXnyToX3oYA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/wXnyToX3oYA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İlkokulda Öğretmeninden Neden Tokat Yedi? #shorts 
+
+&quot;Aklına takılan her şey&quot; sloganıyla yola çıkan Aklıma Takıldı'ya hoş geldin!
+
+Bu kanalda, merak ettiğin şeye kısa, sade ve abartısız bir cevap bulacaksın. Astroloji, sağlık, tarih, ünlü kişi röportajları, kültür sanat ve bilim teknoloji konularında aklındaki tüm soruları yapışkan notlarımıza yazıyor ve senin için cevaplıyoruz.
+Sağlık içeriklerimizde tanı koymuyor, sadece doğru yönlendirmeler yapıyoruz. Zaman geçse de eskimemesi beklenen, her izlediğinde sana yeni bir şeyler katacak bilgileri şok ve abartıdan uzak, samimi bir dille paylaşıyoruz.</media:description>
+   <media:community>
+    <media:starRating count="51" average="5.00" min="1" max="5"/>
+    <media:statistics views="3266"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:aWjvQ7aWUtg</id>
+  <yt:videoId>aWjvQ7aWUtg</yt:videoId>
+  <yt:channelId>UCf7XbPkRRkznUgNpv8o8XuQ</yt:channelId>
+  <title>Sucuk ve Salam Erken Yaşta Kanser Yapabilir #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/aWjvQ7aWUtg"/>
+  <author>
+   <name>Aklıma Takıldı</name>
+   <uri>https://www.youtube.com/channel/UCf7XbPkRRkznUgNpv8o8XuQ</uri>
+  </author>
+  <published>2026-11-16T09:00:04+00:00</published>
+  <updated>2026-12-01T06:16:58+00:00</updated>
+  <media:group>
+   <media:title>Sucuk ve Salam Erken Yaşta Kanser Yapabilir #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/aWjvQ7aWUtg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/aWjvQ7aWUtg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Sucuk ve Salam Erken Yaşta Kanser Yapabilir #shorts
+
+&quot;Aklına takılan her şey&quot; sloganıyla yola çıkan Aklıma Takıldı'ya hoş geldin!
+
+Bu kanalda, merak ettiğin şeye kısa, sade ve abartısız bir cevap bulacaksın. Astroloji, sağlık, tarih, ünlü kişi röportajları, kültür sanat ve bilim teknoloji konularında aklındaki tüm soruları yapışkan notlarımıza yazıyor ve senin için cevaplıyoruz.
+Sağlık içeriklerimizde tanı koymuyor, sadece doğru yönlendirmeler yapıyoruz. Zaman geçse de eskimemesi beklenen, her izlediğinde sana yeni bir şeyler katacak bilgileri şok ve abartıdan uzak, samimi bir dille paylaşıyoruz.</media:description>
+   <media:community>
+    <media:starRating count="13" average="5.00" min="1" max="5"/>
+    <media:statistics views="1159"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:i5tWxCTT-uw</id>
+  <yt:videoId>i5tWxCTT-uw</yt:videoId>
+  <yt:channelId>UCf7XbPkRRkznUgNpv8o8XuQ</yt:channelId>
+  <title>Öner Döşer Uyarıyor: Aslan Burcundaki Üçlü Kavuşum Bizi Nasıl Etkileyecek?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=i5tWxCTT-uw"/>
+  <author>
+   <name>Aklıma Takıldı</name>
+   <uri>https://www.youtube.com/channel/UCf7XbPkRRkznUgNpv8o8XuQ</uri>
+  </author>
+  <published>2026-11-15T14:30:07+00:00</published>
+  <updated>2026-11-18T23:44:39+00:00</updated>
+  <media:group>
+   <media:title>Öner Döşer Uyarıyor: Aslan Burcundaki Üçlü Kavuşum Bizi Nasıl Etkileyecek?</media:title>
+   <media:content url="https://www.youtube.com/v/i5tWxCTT-uw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/i5tWxCTT-uw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Aklıma Takıldı'nın bu bölümünde Simge Fıstıkoğlu'nun konuğu ünlü astrolog Öner Döşer. Aslan burcunda gerçekleşecek olan Jüpiter, Mars ve Güney Ay Düğümü üçlü kavuşumunun dünya, Türkiye, ekonomi ve kişisel yatırımlarımız üzerindeki çarpıcı etkilerini konuşuyoruz. Piyasaları neler bekliyor? Kasım ayında özellikle 16-19 Kasım tarihlerine neden dikkat etmeliyiz? Altın, borsa ve döviz yatırımcıları manipülasyon tuzaklarından nasıl korunmalı? Liderler arası güç savaşları, Donald Trump'ın haritası ve dünya genelindeki protestolar kapıda mı? Hepsi ve daha fazlası bu videoda! Videomuzu beğenmeyi ve Aklıma Takıldı kanalına abone olmayı unutmayın.   
+
+00:00 Simge Fıstıkoğlu ile Gökyüzü Sohbetleri Başlıyor
+
+00:45 Aslan Burcundaki Üçlü Kavuşum Ne Anlama Geliyor?
+
+02:30 Güç Kaybı, Ekonomik Krizler ve Güç Savaşları
+
+04:15 14-19 Kasım Tarihlerine Neden Çok Dikkat Etmeliyiz?
+
+06:00 Borsa, Altın ve Piyasalar: Küçük Yatırımcı Tuzağa Düşmesin!
+
+09:30 Kibir ve Gösteriş: Jüpiter ve Mars Kavuşumunda Yapılmaması Gerekenler
+
+11:45 Sabian Sembolleri ile Geleceğin Şifreleri (Çölü Geçen Büyük Deve)
+
+14:00 Donald Trump, Binyamin Netanyahu ve Dünya Siyasetinde Neler Olacak?
+
+17:30 Türkiye'nin Astroloji Haritası: Ekonomik Olarak Neler Yaşayacağız?
+
+20:15 Sağlık Uyarıları: Kalp ve Dolaşım Sistemine Dikkat Edilmeli
+
+22:30 Küresel Protestolar: Dünya Genelinde Sokak Hareketleri Artacak mı?
+
+24:00 Zam ve Terfi İstemek İçin Doğru Zaman Ne Zaman?
+
+26:15 Kimler Kazanacak? Krizden Güçlenerek Çıkmanın Yolları
+
+&quot;Aklına takılan her şey&quot; sloganıyla yola çıkan Aklıma Takıldı'ya hoş geldin!
+
+Bu kanalda, merak ettiğin şeye kısa, sade ve abartısız bir cevap bulacaksın. Astroloji, sağlık, tarih, ünlü kişi röportajları, kültür sanat ve bilim teknoloji konularında aklındaki tüm soruları yapışkan notlarımıza yazıyor ve senin için cevaplıyoruz.
+Sağlık içeriklerimizde tanı koymuyor, sadece doğru yönlendirmeler yapıyoruz. Zaman geçse de eskimemesi beklenen, her izlediğinde sana yeni bir şeyler katacak bilgileri şok ve abartıdan uzak, samimi bir dille paylaşıyoruz.
+
+#astroloji #aslanburcu #astrolojiyorumu</media:description>
+   <media:community>
+    <media:starRating count="819" average="5.00" min="1" max="5"/>
+    <media:statistics views="46753"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:pIUhapx_VQc</id>
+  <yt:videoId>pIUhapx_VQc</yt:videoId>
+  <yt:channelId>UCf7XbPkRRkznUgNpv8o8XuQ</yt:channelId>
+  <title>İshalin Bilinmeyen Nedeni: Stres Bağırsakları Nasıl Etkiler? | Dr. Ayşegül Çoruhlu</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=pIUhapx_VQc"/>
+  <author>
+   <name>Aklıma Takıldı</name>
+   <uri>https://www.youtube.com/channel/UCf7XbPkRRkznUgNpv8o8XuQ</uri>
+  </author>
+  <published>2026-11-15T11:00:08+00:00</published>
+  <updated>2026-11-18T23:44:55+00:00</updated>
+  <media:group>
+   <media:title>İshalin Bilinmeyen Nedeni: Stres Bağırsakları Nasıl Etkiler? | Dr. Ayşegül Çoruhlu</media:title>
+   <media:content url="https://www.youtube.com/v/pIUhapx_VQc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/pIUhapx_VQc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İpek Özbey'in sunduğu &quot;aklıma takıldı&quot; programının bu bölümünde, Longevity ve Biyokimya Uzmanı Dr. Ayşegül Çoruhlu ile bağırsak sağlığını, ishalin gizli nedenlerini ve İrritabl Bağırsak Sendromunu (İBS) konuşuyoruz. Bağırsaklarımız neden &quot;ikinci beyin&quot; olarak adlandırılıyor? Stres ve anksiyete sindirim sistemimizi nasıl kilitler? İshal sırasında kaybedilen su ve mineralleri yerine koymak için evde uygulayabileceğiniz basit tuz-şeker karışımı formülü nedir? Süt ve glütenin bağırsak florası üzerindeki olumsuz etkilerinden, vagus sinirinin işleyişine kadar merak edilen tüm soruların yanıtları bu videoda. Sağlıklı ve uzun bir yaşamın ipuçları için kanalımıza abone olmayı unutmayın!   
+
+00:00 İntro
+
+00:14 İpek Özbey ile Açılış: Sağlıklı ve uzun yaşamın ipuçları
+
+01:16 İshal neden olur, ne zaman tehlikeli hale gelir?
+
+03:07 İshal sırasında bağırsaklarda neler olur? (Peristaltik hareketler)
+
+04:26 Bağırsaklar neden &quot;ikinci beyin&quot; olarak adlandırılıyor?
+
+06:01 Sempatik ve Parasempatik Sistem: Savaş/Kaç vs. Dinlen/Sindir
+
+08:50 Stres, sindirim sisteminin işleyişini nasıl değiştiriyor?
+
+10:25 İshalle birlikte vücutta neler eksiliyor? (Yağ emilimi ve safra)
+
+12:15 İshal sürecinde vücudumuzu nasıl desteklemeliyiz? (Tuz-şeker karışımı)
+
+15:52 İshalken içtiğimiz suyun özelliği ne olmalı? Hangi suları tercih etmeliyiz?
+
+17:34 Vücudumuz fazla asidi nasıl dengeliyor? (Pankreas ve Bikarbonat)
+
+19:54 İshalden korunmak için hangi besinlerden uzak durmalıyız? (Süt ve Glüten)
+
+&quot;Aklına takılan her şey&quot; sloganıyla yola çıkan Aklıma Takıldı'ya hoş geldin!
+
+Bu kanalda, merak ettiğin şeye kısa, sade ve abartısız bir cevap bulacaksın. Astroloji, sağlık, tarih, ünlü kişi röportajları, kültür sanat ve bilim teknoloji konularında aklındaki tüm soruları yapışkan notlarımıza yazıyor ve senin için cevaplıyoruz.
+Sağlık içeriklerimizde tanı koymuyor, sadece doğru yönlendirmeler yapıyoruz. Zaman geçse de eskimemesi beklenen, her izlediğinde sana yeni bir şeyler katacak bilgileri şok ve abartıdan uzak, samimi bir dille paylaşıyoruz.
+
+#bağırsak #sağlık #sağlıklıyaşam</media:description>
+   <media:community>
+    <media:starRating count="29" average="5.00" min="1" max="5"/>
+    <media:statistics views="2265"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:y1pkkb0HT84</id>
+  <yt:videoId>y1pkkb0HT84</yt:videoId>
+  <yt:channelId>UCf7XbPkRRkznUgNpv8o8XuQ</yt:channelId>
+  <title>'Anneleri olanlara analık taslamak ayıptır' #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/y1pkkb0HT84"/>
+  <author>
+   <name>Aklıma Takıldı</name>
+   <uri>https://www.youtube.com/channel/UCf7XbPkRRkznUgNpv8o8XuQ</uri>
+  </author>
+  <published>2026-11-14T09:00:31+00:00</published>
+  <updated>2026-11-29T22:13:44+00:00</updated>
+  <media:group>
+   <media:title>'Anneleri olanlara analık taslamak ayıptır' #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/y1pkkb0HT84?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/y1pkkb0HT84/hqdefault.jpg" width="480" height="360"/>
+   <media:description>'Anneleri olanlara analık taslamak ayıptır' #shorts
+
+&quot;Aklına takılan her şey&quot; sloganıyla yola çıkan Aklıma Takıldı'ya hoş geldin!
+
+Bu kanalda, merak ettiğin şeye kısa, sade ve abartısız bir cevap bulacaksın. Astroloji, sağlık, tarih, ünlü kişi röportajları, kültür sanat ve bilim teknoloji konularında aklındaki tüm soruları yapışkan notlarımıza yazıyor ve senin için cevaplıyoruz.
+Sağlık içeriklerimizde tanı koymuyor, sadece doğru yönlendirmeler yapıyoruz. Zaman geçse de eskimemesi beklenen, her izlediğinde sana yeni bir şeyler katacak bilgileri şok ve abartıdan uzak, samimi bir dille paylaşıyoruz.</media:description>
+   <media:community>
+    <media:starRating count="18" average="5.00" min="1" max="5"/>
+    <media:statistics views="1672"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:a9Elpel4rSU</id>
+  <yt:videoId>a9Elpel4rSU</yt:videoId>
+  <yt:channelId>UCf7XbPkRRkznUgNpv8o8XuQ</yt:channelId>
+  <title>&quot;Çocuğunuzun Arkadaşı Değilsiniz&quot; | Selçuk Şirin | İpek Özbey ile Nasıl Olacak?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=a9Elpel4rSU"/>
+  <author>
+   <name>Aklıma Takıldı</name>
+   <uri>https://www.youtube.com/channel/UCf7XbPkRRkznUgNpv8o8XuQ</uri>
+  </author>
+  <published>2026-11-13T17:00:10+00:00</published>
+  <updated>2026-11-18T08:12:03+00:00</updated>
+  <media:group>
+   <media:title>&quot;Çocuğunuzun Arkadaşı Değilsiniz&quot; | Selçuk Şirin | İpek Özbey ile Nasıl Olacak?</media:title>
+   <media:content url="https://www.youtube.com/v/a9Elpel4rSU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/a9Elpel4rSU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Prof. Dr. Selçuk Şirin, İpek Özbey'in sunduğu &quot;Nasıl Olacak?&quot; programında modern çağda ebeveynlik krizini, yapay zeka döneminde çocuk yetiştirmenin zorluklarını ve yeni kitabı &quot;Yetişin Çocuklar&quot;ı anlatıyor. Eskinin geniş aile yapısından günümüzün yalnızlaşan çekirdek ailelerine uzanan bu sohbette; çocuklarda ekran süresi yönetimi, ergenlikte risk alma ihtiyacı, hayal kurmanın önemi ve Michael Jordan örneğiyle 10 bin saat kuralı masaya yatırılıyor. Çocuklarınızı geleceğe mutlu ve başarılı hazırlamak için mutlaka izleyin! Kanalımıza abone olmayı ve bildirimleri açmayı unutmayın.   
+
+00:00 - Öne Çıkanlar &amp; Giriş
+
+01:36 - Modern çağda ebeveynlik krizi neden yaşanıyor?
+
+06:30 - &quot;Bir çocuğu yetiştirmek için bir köy lazım&quot;
+
+09:04 - Ebeveynlerin iki ucu: Helikopter aileler ve ilgisiz aileler
+
+13:26 - Yapay zeka çağında çocuklarımızı geleceğe nasıl hazırlayacağız?
+
+17:54 - Geleceğin becerileri: Merak duygusu ve eleştirel düşünme
+
+18:50 - Hayal kurmanın önemi: Neden imkansızı düşlemeliyiz?
+
+21:20 - Mutluluğun reçetesi: Geçmişle ve dostlarla kurulan bağ
+
+26:00 - Michael Jordan ve 10.000 saat kuralı: Başarı zekadan mı emekten mi gelir?
+
+33:27 - Türkiye'de ve dünyada başarı tanımı
+
+36:56 - Arkadaş anne-baba olmak doğru mu? Demokratik ebeveynlik nedir?
+
+40:46 - Çocuğun mizacını tanımak (0-6 yaşın önemi)
+
+42:52 - Ekran yönetimi: Çocuklarımızı dijital tehlikelerden nasıl koruruz?
+
+47:34 - Ergenlik dönemi: Risk alma ihtiyacı ve beynin anatomik gelişimi
+
+55:46 - Kapanış ve son mesajlar
+
+&quot;Çocuklarımız 14-15 yaşında risk almıyorsa dert etmelisiniz.&quot;
+
+&quot;Bir çocuğu yetiştirmek için bir köy lazım. Eskiden mahallemiz vardı, şimdi herkes kendi odasında yapayalnız.&quot;
+
+&quot;Siz çocuğunuzun arkadaşı değilsiniz. Çocuğunuzun başka arkadaşları olması lazım. Siz çocuğunuzun ebeveynisiniz.&quot;
+
+&quot;Çocuğum çok zeki demekle, çocuğum çok çalıştı demek çok ayrı şeylerdir. Zekayı değil emeği övün.&quot;
+
+&quot;Türkiye'de çocuklarımıza uçacak zemin yaratmak zorundayız. Bırakın hayal kursunlar, olmazı düşünsünler.&quot;
+
+&quot;Ebeveynlik artık bir sektör oldu; çocuklarımızı bize benzemeyen kişilerle ve ortamlarla da buluşturmamız lazım.&quot;
+
+&quot;Zirveye giden yolun sonu 10 bin saat kuralıdır ama ilk adımı hayalperest olmaktır.&quot;
+
+&quot;Aklına takılan her şey&quot; sloganıyla yola çıkan Aklıma Takıldı'ya hoş geldin!
+
+#çocuk #selçukşirin #aile</media:description>
+   <media:community>
+    <media:starRating count="720" average="5.00" min="1" max="5"/>
+    <media:statistics views="132746"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:TQldhz5QsBg</id>
+  <yt:videoId>TQldhz5QsBg</yt:videoId>
+  <yt:channelId>UCf7XbPkRRkznUgNpv8o8XuQ</yt:channelId>
+  <title>Akciğerdeki Gizli Savunma: Duman Reseptörü #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/TQldhz5QsBg"/>
+  <author>
+   <name>Aklıma Takıldı</name>
+   <uri>https://www.youtube.com/channel/UCf7XbPkRRkznUgNpv8o8XuQ</uri>
+  </author>
+  <published>2026-11-13T13:00:18+00:00</published>
+  <updated>2026-11-30T06:05:03+00:00</updated>
+  <media:group>
+   <media:title>Akciğerdeki Gizli Savunma: Duman Reseptörü #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/TQldhz5QsBg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/TQldhz5QsBg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Akciğerdeki Gizli Savunma: Duman Reseptörü #shorts
+
+&quot;Aklına takılan her şey&quot; sloganıyla yola çıkan Aklıma Takıldı'ya hoş geldin!
+
+Bu kanalda, merak ettiğin şeye kısa, sade ve abartısız bir cevap bulacaksın. Astroloji, sağlık, tarih, ünlü kişi röportajları, kültür sanat ve bilim teknoloji konularında aklındaki tüm soruları yapışkan notlarımıza yazıyor ve senin için cevaplıyoruz.
+Sağlık içeriklerimizde tanı koymuyor, sadece doğru yönlendirmeler yapıyoruz. Zaman geçse de eskimemesi beklenen, her izlediğinde sana yeni bir şeyler katacak bilgileri şok ve abartıdan uzak, samimi bir dille paylaşıyoruz.</media:description>
+   <media:community>
+    <media:starRating count="16" average="5.00" min="1" max="5"/>
+    <media:statistics views="1278"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:EVQvrGj_21c</id>
+  <yt:videoId>EVQvrGj_21c</yt:videoId>
+  <yt:channelId>UCf7XbPkRRkznUgNpv8o8XuQ</yt:channelId>
+  <title>Selçuk Şirin Bu Akşam Saat 20'de Burada! &quot;Siz çocuğunuzun arkadaşı değilsiniz!&quot; #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/EVQvrGj_21c"/>
+  <author>
+   <name>Aklıma Takıldı</name>
+   <uri>https://www.youtube.com/channel/UCf7XbPkRRkznUgNpv8o8XuQ</uri>
+  </author>
+  <published>2026-11-13T12:01:18+00:00</published>
+  <updated>2026-11-30T02:20:27+00:00</updated>
+  <media:group>
+   <media:title>Selçuk Şirin Bu Akşam Saat 20'de Burada! &quot;Siz çocuğunuzun arkadaşı değilsiniz!&quot; #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/EVQvrGj_21c?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/EVQvrGj_21c/hqdefault.jpg" width="480" height="360"/>
+   <media:description>📌 Bu akşam saat 20.00'de Aklıma Takıldı YouTube kanalında buluşalım.
+
+&quot;Aklına takılan her şey&quot; sloganıyla yola çıkan Aklıma Takıldı'ya hoş geldin!
+
+Bu kanalda, merak ettiğin şeye kısa, sade ve abartısız bir cevap bulacaksın. Astroloji, sağlık, tarih, ünlü kişi röportajları, kültür sanat ve bilim teknoloji konularında aklındaki tüm soruları yapışkan notlarımıza yazıyor ve senin için cevaplıyoruz.
+Sağlık içeriklerimizde tanı koymuyor, sadece doğru yönlendirmeler yapıyoruz. Zaman geçse de eskimemesi beklenen, her izlediğinde sana yeni bir şeyler katacak bilgileri şok ve abartıdan uzak, samimi bir dille paylaşıyoruz.</media:description>
+   <media:community>
+    <media:starRating count="34" average="5.00" min="1" max="5"/>
+    <media:statistics views="3061"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Tbs6RR5Cg9A</id>
+  <yt:videoId>Tbs6RR5Cg9A</yt:videoId>
+  <yt:channelId>UCf7XbPkRRkznUgNpv8o8XuQ</yt:channelId>
+  <title>'Yanlış Evlilik Yaptığımı Anladığımda Hamileydim' #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Tbs6RR5Cg9A"/>
+  <author>
+   <name>Aklıma Takıldı</name>
+   <uri>https://www.youtube.com/channel/UCf7XbPkRRkznUgNpv8o8XuQ</uri>
+  </author>
+  <published>2026-11-13T11:00:10+00:00</published>
+  <updated>2026-12-03T23:51:35+00:00</updated>
+  <media:group>
+   <media:title>'Yanlış Evlilik Yaptığımı Anladığımda Hamileydim' #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/Tbs6RR5Cg9A?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/Tbs6RR5Cg9A/hqdefault.jpg" width="480" height="360"/>
+   <media:description>'Yanlış Evlilik Yaptığımı Anladığımda Hamileydim' #shorts
+
+&quot;Aklına takılan her şey&quot; sloganıyla yola çıkan Aklıma Takıldı'ya hoş geldin!
+
+Bu kanalda, merak ettiğin şeye kısa, sade ve abartısız bir cevap bulacaksın. Astroloji, sağlık, tarih, ünlü kişi röportajları, kültür sanat ve bilim teknoloji konularında aklındaki tüm soruları yapışkan notlarımıza yazıyor ve senin için cevaplıyoruz.
+Sağlık içeriklerimizde tanı koymuyor, sadece doğru yönlendirmeler yapıyoruz. Zaman geçse de eskimemesi beklenen, her izlediğinde sana yeni bir şeyler katacak bilgileri şok ve abartıdan uzak, samimi bir dille paylaşıyoruz.</media:description>
+   <media:community>
+    <media:starRating count="881" average="5.00" min="1" max="5"/>
+    <media:statistics views="79910"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:O3w-P5nhddo</id>
+  <yt:videoId>O3w-P5nhddo</yt:videoId>
+  <yt:channelId>UCf7XbPkRRkznUgNpv8o8XuQ</yt:channelId>
+  <title>Kavrulmuş ve Kızarmış Yiyecekler Kanserojen #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/O3w-P5nhddo"/>
+  <author>
+   <name>Aklıma Takıldı</name>
+   <uri>https://www.youtube.com/channel/UCf7XbPkRRkznUgNpv8o8XuQ</uri>
+  </author>
+  <published>2026-11-13T09:00:11+00:00</published>
+  <updated>2026-11-29T02:34:15+00:00</updated>
+  <media:group>
+   <media:title>Kavrulmuş ve Kızarmış Yiyecekler Kanserojen #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/O3w-P5nhddo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/O3w-P5nhddo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kavrulmuş ve Kızarmış Yiyecekler Kanserojen #shorts
+
+&quot;Aklına takılan her şey&quot; sloganıyla yola çıkan Aklıma Takıldı'ya hoş geldin!
+
+Bu kanalda, merak ettiğin şeye kısa, sade ve abartısız bir cevap bulacaksın. Astroloji, sağlık, tarih, ünlü kişi röportajları, kültür sanat ve bilim teknoloji konularında aklındaki tüm soruları yapışkan notlarımıza yazıyor ve senin için cevaplıyoruz.
+Sağlık içeriklerimizde tanı koymuyor, sadece doğru yönlendirmeler yapıyoruz. Zaman geçse de eskimemesi beklenen, her izlediğinde sana yeni bir şeyler katacak bilgileri şok ve abartıdan uzak, samimi bir dille paylaşıyoruz.</media:description>
+   <media:community>
+    <media:starRating count="12" average="5.00" min="1" max="5"/>
+    <media:statistics views="1284"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:M31ZgdwMFIM</id>
+  <yt:videoId>M31ZgdwMFIM</yt:videoId>
+  <yt:channelId>UCf7XbPkRRkznUgNpv8o8XuQ</yt:channelId>
+  <title>3 Edebiyat Fakültesi Bitirseniz de Yazar Olamazsınız #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/M31ZgdwMFIM"/>
+  <author>
+   <name>Aklıma Takıldı</name>
+   <uri>https://www.youtube.com/channel/UCf7XbPkRRkznUgNpv8o8XuQ</uri>
+  </author>
+  <published>2026-11-12T20:00:34+00:00</published>
+  <updated>2026-11-28T22:43:26+00:00</updated>
+  <media:group>
+   <media:title>3 Edebiyat Fakültesi Bitirseniz de Yazar Olamazsınız #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/M31ZgdwMFIM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/M31ZgdwMFIM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>3 Edebiyat Fakültesi Bitirseniz de Yazar Olamazsınız #shorts
+
+&quot;Aklına takılan her şey&quot; sloganıyla yola çıkan Aklıma Takıldı'ya hoş geldin!
+
+Bu kanalda, merak ettiğin şeye kısa, sade ve abartısız bir cevap bulacaksın. Astroloji, sağlık, tarih, ünlü kişi röportajları, kültür sanat ve bilim teknoloji konularında aklındaki tüm soruları yapışkan notlarımıza yazıyor ve senin için cevaplıyoruz.
+Sağlık içeriklerimizde tanı koymuyor, sadece doğru yönlendirmeler yapıyoruz. Zaman geçse de eskimemesi beklenen, her izlediğinde sana yeni bir şeyler katacak bilgileri şok ve abartıdan uzak, samimi bir dille paylaşıyoruz.</media:description>
+   <media:community>
+    <media:starRating count="12" average="5.00" min="1" max="5"/>
+    <media:statistics views="1305"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:KhfGED0eQi4</id>
+  <yt:videoId>KhfGED0eQi4</yt:videoId>
+  <yt:channelId>UCf7XbPkRRkznUgNpv8o8XuQ</yt:channelId>
+  <title>Dr. Ayşegül Çoruhlu: Lif Bağırsaklarda Süpürge İşlevi Görüyor #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/KhfGED0eQi4"/>
+  <author>
+   <name>Aklıma Takıldı</name>
+   <uri>https://www.youtube.com/channel/UCf7XbPkRRkznUgNpv8o8XuQ</uri>
+  </author>
+  <published>2026-11-12T18:00:24+00:00</published>
+  <updated>2026-11-30T18:23:08+00:00</updated>
+  <media:group>
+   <media:title>Dr. Ayşegül Çoruhlu: Lif Bağırsaklarda Süpürge İşlevi Görüyor #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/KhfGED0eQi4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/KhfGED0eQi4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Dr. Ayşegül Çoruhlu: Lif Bağırsaklarda Süpürge İşlevi Görüyor #shorts
+
+&quot;Aklına takılan her şey&quot; sloganıyla yola çıkan Aklıma Takıldı'ya hoş geldin!
+
+Bu kanalda, merak ettiğin şeye kısa, sade ve abartısız bir cevap bulacaksın. Astroloji, sağlık, tarih, ünlü kişi röportajları, kültür sanat ve bilim teknoloji konularında aklındaki tüm soruları yapışkan notlarımıza yazıyor ve senin için cevaplıyoruz.
+Sağlık içeriklerimizde tanı koymuyor, sadece doğru yönlendirmeler yapıyoruz. Zaman geçse de eskimemesi beklenen, her izlediğinde sana yeni bir şeyler katacak bilgileri şok ve abartıdan uzak, samimi bir dille paylaşıyoruz.</media:description>
+   <media:community>
+    <media:starRating count="105" average="5.00" min="1" max="5"/>
+    <media:statistics views="6690"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

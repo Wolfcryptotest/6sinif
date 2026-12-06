@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel xmlns:atom="http://www.w3.org/2005/Atom">
+    <title>Anadolu Ajansı Güncel Haberler</title>
+    <link>https://www.aa.com.tr/</link>
+    <description>Türkiye'den ve Dünya'dan Güncel Haberler</description>
+    <language>tr</language>
+    <image>
+      <url>https://www.aa.com.tr/images/meta-photo.png</url>
+      <title>Anadolu Ajansı Güncel Haberler</title>
+      <link>https://www.aa.com.tr/</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">4149717</guid>
+      <link>https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israillierin-bati-seriada-yaktigi-kilisede-pazar-ayini-yapildi/4149717</link>
+      <title>Filistin topraklarını gasbeden İsraillierin Batı Şeria'da yaktığı kilisede pazar ayini yapıldı</title>
+      <description>İşgal altındaki Batı Şeria'da Ramallah'ın doğusundaki Tayyibe beldesinde bulunan ve Filistin topraklarını gasbeden İsraillilerin 5 gün önce ateşe verdiği Melkite Rum Katolik Kilisesi'nde pazar ayini düzenlendi.</description>
+      <pubDate>Sun, 06 Dec 2026 19:38:42 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_5f683b76674bad8c7ceffe2f4d31a9fa.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149715</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/abd-baskani-trumptan-fed-toplantisi-oncesi-faiz-indirimi-cagrisi/4149715</link>
+      <title>ABD Başkanı Trump'tan Fed toplantısı öncesi faiz indirimi çağrısı</title>
+      <description>ABD Başkanı Donald Trump, ülkede enflasyon olmadığını, aksine deflasyon yaşandığını savunarak, "büyük" bir faiz indirimine ihtiyaç olduğunu belirtti.</description>
+      <pubDate>Sun, 06 Dec 2026 19:32:01 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_e6d47d512504a345ee7ec2d2ae14db95.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149676</guid>
+      <link>https://www.aa.com.tr/tr/spor/formula-1-abu-dabi-grand-prixsini-max-verstappen-kazandi/4149676</link>
+      <title>Formula 1 Abu Dabi Grand Prix'sini Max Verstappen kazandı</title>
+      <description>Formula 1'de 2026 sezonunun yirmi üçüncü ve son ayağı Abu Dabi Grand Prix'sini Red Bull takımından Hollandalı pilot Max Verstappen kazandı.</description>
+      <pubDate>Sun, 06 Dec 2026 18:48:31 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_be20db1dec5230376f3e64960fe98022.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149707</guid>
+      <link>https://www.aa.com.tr/tr/dunya/gazze-seridi-kis-acil-durum-komitesi-yerinden-edilmis-filistinlilerin-sigindigi-kamplar-afet-bolgesine-donustu/4149707</link>
+      <title>Gazze Şeridi Kış Acil Durum Komitesi: Yerinden edilmiş Filistinlilerin sığındığı kamplar afet bölgesine dönüştü</title>
+      <description>Gazze Şeridi Kış Acil Durum Komitesi, bölgede etkili olan alçak basınç sistemlerinin yol açtığı yağışlar nedeniyle yerinden edilmiş Filistinlilerin kaldığı kampların afet bölgesine dönüştüğünü belirterek, acil önlem alınması çağrısı yaptı.</description>
+      <pubDate>Sun, 06 Dec 2026 19:26:44 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_7983aea9d892b8b5d3f9dc8af1e0575a.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149697</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-enerji-guvenligi-ve-iklim-hedefleri-konusuldu/4149697</link>
+      <title>2. Palandöken Ekonomi Forumu'nda enerji güvenliği ve iklim hedefleri konuşuldu</title>
+      <description>Erzurum'da düzenlenen 2. Palandöken Ekonomi Forumu kapsamında enerji güvenliği, iklim hedefleri, yeşil dönüşümün finansmanı ve ekonomik maliyetlerin adil paylaşımı ele alındı.</description>
+      <pubDate>Sun, 06 Dec 2026 19:12:21 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_8d35b8a98c4f9e30acdf98cddbf37939.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149698</guid>
+      <link>https://www.aa.com.tr/tr/gundem/bakan-fidan-iran-ve-ukrayna-savasinin-sona-ermesini-istiyoruz/4149698</link>
+      <title>Bakan Fidan: İran ve Ukrayna savaşının sona ermesini istiyoruz</title>
+      <description>Dışişleri Bakanı Hakan Fidan, en önemli sorunun ABD-İran arasındaki savaşın tekrar başlaması ve yaygınlaşması olduğunu belirterek, "İki tane savaşın da biz sona ermesini istiyoruz. Biri İran, diğeri Ukrayna." dedi.</description>
+      <pubDate>Sun, 06 Dec 2026 19:14:11 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_9b7282265e69a5dc28d437fe134bad8d.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149675</guid>
+      <link>https://www.aa.com.tr/tr/dunya/yemen-ordusu-husilere-ait-17-hedef-fuze-ve-ihalarla-vuruldu/4149675</link>
+      <title>Yemen ordusu: Husilere ait 17 hedef füze ve İHA'larla vuruldu</title>
+      <description>Yemen ordusu, İran destekli Husilere ait aralarında mühimmat depoları ve askeri ikmal noktalarının da bulunduğu 17 hedefi füze ve insansız hava araçlarıyla (İHA) vurduğunu duyurdu.</description>
+      <pubDate>Sun, 06 Dec 2026 18:48:16 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_3d5c7258418d18f94680b94379f7c3f2.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149681</guid>
+      <link>https://www.aa.com.tr/tr/dunya/arap-koalisyonu-suudi-arabistan-in-baskenti-riyad-daki-bir-gokdelen-belirlenemeyen-muhimmatla-hedef-alindi/4149681</link>
+      <title>Arap Koalisyonu: Suudi Arabistan’ın başkenti Riyad’daki bir gökdelen belirlenemeyen mühimmatla hedef alındı</title>
+      <description>Yemen'deki meşru hükümeti destekleyen Arap Koalisyonu, Suudi Arabistan'ın başkenti Riyad'daki bir gökdelenin Husiler tarafından belirlenemeyen mühimmatla hedef alındığını bildirdi.</description>
+      <pubDate>Sun, 06 Dec 2026 18:50:26 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_7e44c8e8f6e0bb0b8571b2551ae9c9cb.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149603</guid>
+      <link>https://www.aa.com.tr/tr/spor/besiktas-3-puana-fabio-mirettiyle-ulasti/4149603</link>
+      <title>Beşiktaş, 3 puana Fabio Miretti'yle ulaştı</title>
+      <description>Trendyol Süper Lig'in 14. haftasında Samsunspor'u konuk eden Beşiktaş, rakibini 6-2 mağlup etti.</description>
+      <pubDate>Sun, 06 Dec 2026 17:02:46 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_16c582257cab25c7566f1cdc3f16beac.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149649</guid>
+      <link>https://www.aa.com.tr/tr/gundem/hukuk-okulunun-9uncusu-genc-hukukculari-uzman-isimlerle-bulusturdu/4149649</link>
+      <title>Hukuk Okulunun 9'uncusu genç hukukçuları uzman isimlerle buluşturdu</title>
+      <description>Hukukçular Derneği tarafından bu yıl 9'uncusu düzenlenen "Hukuk Okulu 9", Türkiye'nin farklı üniversitelerinden 2 binden fazla hukuk fakültesi öğrencisini bir araya getirdi.</description>
+      <pubDate>Sun, 06 Dec 2026 18:01:16 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_0561b653a5de8aed119b044c51a1434c.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149602</guid>
+      <link>https://www.aa.com.tr/tr/spor/genclerbirligi-ile-eyupspor-berabere-kaldi/4149602</link>
+      <title>Gençlerbirliği ile Eyüpspor berabere kaldı</title>
+      <description>Trendyol Süper Lig'in 14. haftasında Gençlerbirliği ile Eyüpspor 0-0 berabere kaldı.</description>
+      <pubDate>Sun, 06 Dec 2026 17:02:31 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_458aacbf16c41f4e7999330d08063119.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149646</guid>
+      <link>https://www.aa.com.tr/tr/gundem/tika-baskani-eren-iraktaki-temaslarini-ve-yuruttukleri-projeleri-aaya-degerlendirdi/4149646</link>
+      <title>TİKA Başkanı Eren, Irak'taki temaslarını ve yürüttükleri projeleri AA'ya değerlendirdi</title>
+      <description>Türk İşbirliği ve Koordinasyon Ajansı (TİKA) Başkanı Abdullah Eren, Irak'ın Bağdat, Kerkük ve Erbil kentlerini kapsayan üç günlük ziyaretinin ilk gününde Bağdat'ta çeşitli temaslarda bulunduklarını ve bölgedeki projeleri incelediklerini belirtti.
+ </description>
+      <pubDate>Sun, 06 Dec 2026 17:57:15 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_58990926a920d10ae171bfe1a1d3b01a.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149640</guid>
+      <link>https://www.aa.com.tr/tr/gundem/kocaeli-erzurum-ve-sakaryada-kar-nedeniyle-egitime-bir-gun-ara-verildi/4149640</link>
+      <title>Kocaeli, Erzurum ve Sakarya'da kar nedeniyle eğitime bir gün ara verildi</title>
+      <description>Kocaeli'de beklenen kuvvetli kar nedeniyle 7 Aralık Pazartesi günü eğitime bir gün ara verildi. Erzurum ve Sakarya'da da olumsuz hava koşulları nedeniyle yarın eğitime ara verildi.</description>
+      <pubDate>Sun, 06 Dec 2026 17:47:07 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_ea13ae2723413b7991f0eca3eb9dc93c.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149636</guid>
+      <link>https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorludan-bati-trakya-turklerine-verilen-cezaya-tepki/4149636</link>
+      <title>AK Parti Genel Başkan Yardımcısı Zorlu'dan Batı Trakya Türklerine verilen cezaya tepki</title>
+      <description>AK Parti Genel Başkan Yardımcısı Zorlu, Batı Trakya'nın İskeçe kentindeki Çınar Camisi davasında 4 Batı Trakya Türk azınlığı mensubu hakkında verilen 17'şer aylık hapis cezalarının para cezasına çevrilerek istinaf mahkemesince onanmasını kınadı.</description>
+      <pubDate>Sun, 06 Dec 2026 17:39:25 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_e92548582fbc4a107b7553a551e59b86.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149578</guid>
+      <link>https://www.aa.com.tr/tr/dunya/rosatom-sarovdaki-kazanin-nukleer-teknolojilerle-ilgisi-yok/4149578</link>
+      <title>Rosatom: Sarov'daki kazanın nükleer teknolojilerle ilgisi yok</title>
+      <description>Rusya Devlet Nükleer Enerji Kuruluşu Rosatom'un Genel Müdürü Aleksey Likhachev, Rusya'nın Sarov kentindeki nükleer merkezde 5 kişinin hayatını kaybettiği kazanın nükleer teknolojilerle ilgisi olmadığını söyledi.</description>
+      <pubDate>Sun, 06 Dec 2026 16:31:55 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_438d87deecf7bb69a96fa977681d58a3.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149613</guid>
+      <link>https://www.aa.com.tr/tr/gundem/bazi-illerde-kar-etkili-oldu/4149613</link>
+      <title>Bazı illerde kar etkili oldu</title>
+      <description>Bazı iller karın ardından beyaza büründü.</description>
+      <pubDate>Sun, 06 Dec 2026 17:09:33 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_b01ecfb0e1cabf4084e6007e1601fb70.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149542</guid>
+      <link>https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-06-aralik-2026/4149542</link>
+      <title>60 saniyede bugün (06 Aralık 2026)</title>
+      <description>Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet’in katkılarıyla...</description>
+      <pubDate>Sun, 06 Dec 2026 15:52:54 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_b0a185459d67be88ceebb8fc3e428fe4.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149594</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumu-guclu-bir-diyalog-ve-isbirligi-platformu-haline-geldi/4149594</link>
+      <title>2. Palandöken Ekonomi Forumu, güçlü bir diyalog ve işbirliği platformu haline geldi</title>
+      <description>Uluslararası Balkan Üniversitesi (IBU) Rektör Yardımcısı Dr. Ahmet Lökçe, Palandöken Ekonomi Forumu'nun Orta Koridor ülkeleri, Kafkasya ve Balkanları buluşturan güçlü bir diyalog ve işbirliği platformu haline geldiğini belirtti.</description>
+      <pubDate>Sun, 06 Dec 2026 16:57:44 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_c93eeee66c0e02c51c7e6f314bcb37a3.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149590</guid>
+      <link>https://www.aa.com.tr/tr/gundem/dmm-hakim-ve-savcilarin-uyap-uzerinden-saglik-verilerine-erisebilecegi-iddialarini-yalanladi/4149590</link>
+      <title>DMM, "hakim ve savcıların UYAP üzerinden sağlık verilerine erişebileceği" iddialarını yalanladı</title>
+      <description>Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), UYAP'ın e-Nabız'la entegrasyonu sonucunda hakim ve savcıların, vatandaşların tüm kişisel sağlık verilerine erişebileceği iddialarını yalanladı.</description>
+      <pubDate>Sun, 06 Dec 2026 16:51:16 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_9f661f173b3b5c66dc5b96a5a68398a6.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149576</guid>
+      <link>https://www.aa.com.tr/tr/gundem/turkiye-pakistanda-dun-meydana-gelen-teror-saldirisini-en-guclu-bicimde-kinadi/4149576</link>
+      <title>Türkiye, Pakistan'da dün meydana gelen terör saldırısını en güçlü biçimde kınadı</title>
+      <description>Dışişleri Bakanlığı, Pakistan'ın Belucistan eyaletinde maden çalışanlarının kaldığı kampı hedef alan dünkü terör saldırısını en güçlü biçimde kınadı.</description>
+      <pubDate>Sun, 06 Dec 2026 16:31:15 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_5938d664667701654e59127276d4b37e.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149572</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/rusyada-akaryakit-piyasasinda-zorluklar-devam-ediyor/4149572</link>
+      <title>Rusya'da akaryakıt piyasasında zorluklar devam ediyor</title>
+      <description>Rusya Başbakan Yardımcısı Aleksandr Novak, ülkede akaryakıt piyasasındaki durumun oldukça zor olduğunu ve iç piyasadaki arz sıkıntısını gidermek için petrol şirketleriyle çalıştıklarını söyledi.</description>
+      <pubDate>Sun, 06 Dec 2026 16:28:43 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_db8d27d5df71ad3717e97097bfe16502.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149568</guid>
+      <link>https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticaret-operasyonlari-bae-aciklarinda-demirli-bir-tanker-tanimlanamayan-cisimle-vuruldu/4149568</link>
+      <title>İngiltere Deniz Ticaret Operasyonları: BAE açıklarında demirli bir tanker tanımlanamayan cisimle vuruldu</title>
+      <description>İngiltere Deniz Ticaret Operasyonları (UKMTO), Birleşik Arap Emirlikleri'nin (BAE) Hor Fakkan kenti açıklarında demirli halde bulunan bir tankerin tanımlanamayan bir cisimle vurulduğunu bildirdi.</description>
+      <pubDate>Sun, 06 Dec 2026 16:24:03 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_62891337e38360e79e8380b998f1e2c1.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149565</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/gazprom-avrupada-dogal-gaz-depolarindan-cekilen-gaz-miktari-rekor-kirdi/4149565</link>
+      <title>Gazprom: Avrupa'da doğal gaz depolarından çekilen gaz miktarı rekor kırdı</title>
+      <description>Rus enerji şirketi Gazprom, 4 Aralık'ta Avrupa'daki yeraltı doğal gaz depolarından geçmiş yılların aynı günlerine kıyasla rekor miktarda gaz çekildiğini bildirdi.</description>
+      <pubDate>Sun, 06 Dec 2026 16:19:59 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_6089248ff0d00e7ea5c174acb7a31400.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149561</guid>
+      <link>https://www.aa.com.tr/tr/gundem/karsta-atli-kizakcilar-mesaiye-basladi/4149561</link>
+      <title>Kars'ta atlı kızakçılar mesaiye başladı</title>
+      <description>Türkiye'nin önemli kış turizm merkezlerinden Sarıkamış Kayak Merkezi'nde karın ardından atlı kızakçılar mesaiye başladı.</description>
+      <pubDate>Sun, 06 Dec 2026 16:13:51 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_df92d4bcb9595f3ba059f2687438961c.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149560</guid>
+      <link>https://www.aa.com.tr/tr/dunya/brukselde-artan-fare-sorunu-icin-mucadele-plani-hazirlandi/4149560</link>
+      <title>Brüksel'de artan fare sorunu için mücadele planı hazırlandı</title>
+      <description>Belçika'nın başkenti Brüksel'de artan fare sorunu nedeniyle belediye, temizlik ve atık yönetiminin iyileştirilmesi, önleyici tedbirlerin artırılması ve kemirgenlerle mücadele çalışmalarının güçlendirilmesini içeren yeni bir plan hazırladı.</description>
+      <pubDate>Sun, 06 Dec 2026 16:11:22 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_973417b422dc934ea3576a12226d3b26.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149495</guid>
+      <link>https://www.aa.com.tr/tr/spor/erzurumspor-ile-kocaelispor-berabere-kaldi/4149495</link>
+      <title>Erzurumspor ile Kocaelispor berabere kaldı</title>
+      <description>Trendyol Süper Lig'in 14. haftasında oynanan Erzurumspor-Kocaelispor karşılaşması 2-2 beraberlikle tamamlandı.</description>
+      <pubDate>Sun, 06 Dec 2026 14:46:14 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_47d491aa935897d1f776484287b0441b.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149539</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/turkiyeden-suriyeye-500-megavat-elektrik-saglayacak-iletim-hatti-halepte-acildi/4149539</link>
+      <title>Türkiye'den Suriye'ye 500 megavat elektrik sağlayacak iletim hattı Halep'te açıldı</title>
+      <description>Türkiye'nin Suriye'ye 500 megavat elektrik ihracatını sağlayacak iletim hattı projesi, Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar ile Suriye Enerji Bakanı Muhammed el-Beşir'in katılımıyla Halep'te düzenlenen törenle hizmete açıldı.</description>
+      <pubDate>Sun, 06 Dec 2026 15:46:18 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_27f79ea82d3cf76e7dd05619cf4e2aaf.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149526</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/asya-kalkinma-bankasi-bugune-kadar-turkiyeye-3-1-milyar-dolar-finansman-sagladi/4149526</link>
+      <title>Asya Kalkınma Bankası bugüne kadar Türkiye'ye 3,1 milyar dolar finansman sağladı</title>
+      <description>Asya Kalkınma Bankası Türkiye Direktörü Keiju Mitsuhashi, Türkiye'ye sağladıkları finansmana ilişkin, "Şu ana kadar kamu ve özel sektörleri içeren 3,1 milyar dolar finansman sağladık." dedi.</description>
+      <pubDate>Sun, 06 Dec 2026 15:23:20 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_8a54ef0f08922608cc2c0230f2976bce.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149522</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/otomotiv-endustrisinin-kasim-ihracati-3-4-milyar-dolari-asti/4149522</link>
+      <title>Otomotiv endüstrisinin kasım ihracatı 3,4 milyar doları aştı</title>
+      <description>Türkiye otomotiv endüstrisi, geçen ay 3 milyar 420 milyon dolarlık ihracata imza attı.</description>
+      <pubDate>Sun, 06 Dec 2026 15:20:36 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_4dc89e637980705953a3511d36ef4401.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4149513</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/orta-koridorun-gelismesiyle-erzurumda-yatirim-ve-istihdamin-artmasi-bekleniyor/4149513</link>
+      <title>Orta Koridor'un gelişmesiyle Erzurum'da yatırım ve istihdamın artması bekleniyor</title>
+      <description>Prof. Dr. Mustafa Ilıcalı,  "Zengezur Koridoru, Kalkınma Yolu Projesi bunlar gerçekleştiğinde Orta Koridor'daki talepler arttıkça bu bölgeye bu iş olarak, istihdam olarak, üretim olarak gelecek." dedi.</description>
+      <pubDate>Sun, 06 Dec 2026 14:59:15 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_39be59d1f7d83022201742e49c64cae7.jpg</image>
+    </item>
+  </channel>
+</rss>

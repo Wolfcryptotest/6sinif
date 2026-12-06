@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[BBC Turkish]]></title>
+        <description><![CDATA[BBC Turkish - Haberler - BBC News Türkçe]]></description>
+        <link>https://www.bbc.co.uk/turkce</link>
+        <image>
+            <url>http://www.bbc.co.uk/turkce/images/gel/rss_logo.gif</url>
+            <title>BBC Turkish</title>
+            <link>https://www.bbc.co.uk/turkce</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sun, 06 Dec 2026 16:59:18 GMT</lastBuildDate>
+        <atom:link href="https://feeds.bbci.co.uk/turkce/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Telif Hakları BBC'ye aittir ]]></copyright>
+        <language><![CDATA[tr]]></language>
+        <ttl>15</ttl>
+        <item>
+            <title><![CDATA[Kavala'nın avukatlarından HSK'ya suç duyurusu, Adalet Bakanlığı'na kanun yararına bozma başvurusu]]></title>
+            <description><![CDATA[Osman Kavala'nın avukatları, Avrupa İnsan Hakları Mahkemesi (AİHM) kararına rağmen yargılamanın yenilenmesi ve tahliye taleplerini reddeden mahkemelerin başkan ve üyeleri hakkında HSK'ya şikâyet ve suç duyurusunda bulundu. Avukatlar ayrıca Adalet Bakanlığı'na kanun yararına bozma başvurusu yaptı.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cxnv46v0n2jzo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cxnv46v0n2jzo#0</guid>
+            <pubDate>Sun, 06 Dec 2026 13:19:21 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9d3f/live/2b83c680-f175-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Kıbrıslı Türkler milletvekili ve belediye seçimleri için oy kullandı]]></title>
+            <description><![CDATA[Kıbrıs'ın kuzeyindeki Türk yönetiminde seçmenler milletvekilliği ve yerel seçimler için sandığa gitti. Seçmenin gündeminde ne var? Hangi partiler yarışıyor? Uzmanlar ve siyasetçiler seçimlere dair merak edilenleri BBC Türkçe'ye anlattı.]]></description>
+            <link>https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/c5pv97e9zlvjo#0</guid>
+            <pubDate>Sun, 06 Dec 2026 16:02:52 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e8be/live/8ed4a7a0-f18d-11f1-9de7-17714087e269.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Çin'in kökleri Soğuk Savaş'a uzanan nadir element stratejisi]]></title>
+            <description><![CDATA[Gündelik hayatta kullandığımız pek çok yüksek teknoloji ürünlerinin üretimi nadir toprak metallerine bağlı. Çin, bu nadir toprak elementlerinin ve onlarla üretilen ürünlerin küresel tedarik zincirini kontrol altında tutmak için, ABD'nin 1950'lerde Sovyetler Birliği'ne karşı geliştirdiği bir stratejik silahı kullanabilir. ]]></description>
+            <link>https://www.bbc.com/turkce/articles/cv4gn97nej1wo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cv4gn97nej1wo#0</guid>
+            <pubDate>Sun, 06 Dec 2026 09:12:17 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2518/live/e2a3a680-f18b-11f1-9de7-17714087e269.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Ezidilerin kutsal mekânı 'Şeyh Hevinda Ziyareti' yeniden açıldı]]></title>
+            <description><![CDATA[Batman'da restore edilen ve Ezidilerin kutsal mekânlarından biri olan tarihi Şeyh Hevinda Ziyaretgahı yeniden ziyarete açıldı.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cm0qj3kv780yo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cm0qj3kv780yo#0</guid>
+            <pubDate>Sun, 06 Dec 2026 09:42:15 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4279/live/4a2e2430-f158-11f1-bd3b-e523f043f3c5.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Agatha Christie'nin 11 günlük kayboluşu nasıl en büyük gizemi haline geldi?]]></title>
+            <description><![CDATA[Roman yazarı Agatha Christie, Aralık 1926'da ortadan kaybolduktan sonra Harrogate'deki bir otelde bulundu.]]></description>
+            <link>https://www.bbc.com/turkce/articles/ckp806n8lq0po?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/ckp806n8lq0po#0</guid>
+            <pubDate>Sun, 06 Dec 2026 15:30:53 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e0cc/live/6fa96490-ee51-11f1-b874-cd6f22e3a956.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Nazi liderlerinin zihinlerini inceleyen ve buldukları karşısında dehşete düşen psikiyatrist]]></title>
+            <description><![CDATA[80 yıl önce bir Amerikalı doktor, Adolf Hitler'i destekleyenlerin işlediği dehşet verici suçlara bilimsel bir açıklama bulmaya çalıştı. Ulaştığı sonuçlar onu derinden sarstı.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cqvg2rld1m7no?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cqvg2rld1m7no#1</guid>
+            <pubDate>Sun, 06 Dec 2026 10:50:48 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e3e2/live/8dbf9ab0-ef07-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[İngiltere'ye botla geçmeye çalışırken ölen Türk kız çocuğunun ölümüyle ilgili iki gözaltı]]></title>
+            <description><![CDATA[İngiliz polisi, İngiltere ve Fransa arasındaki Manş Denizi'ni botlarla geçmeye çalışan göçmenler arasında yer alan 11 yaşındaki bir Türk kız çocuğunun yanı sıra iki erkeğin de hayatını kaybettiğini açıkladı.]]></description>
+            <link>https://www.bbc.com/turkce/articles/c6x29rq4pnl1o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/c6x29rq4pnl1o#1</guid>
+            <pubDate>Sun, 06 Dec 2026 14:11:09 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2645/live/1ffccef0-f0b3-11f1-a018-a520eb14a056.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[ABD ordusunda 65 yıl sonra ilk infaz: Nidal Hasan kurşuna dizilerek idam edildi]]></title>
+            <description><![CDATA[ABD Yüksek Mahkemesi'nin infazı durdurma yönündeki acil talebi reddetmesinin ardından, Nidal Hasan 5 Aralık Cumartesi günü kurşuna dizilerek idam edildi. ]]></description>
+            <link>https://www.bbc.com/turkce/articles/ckjwjzdlvd05o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/ckjwjzdlvd05o#1</guid>
+            <pubDate>Sun, 06 Dec 2026 08:40:58 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c8f/live/2538ed30-c40e-11f1-bc2e-018d645d8d21.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Avrupa aşırı sağının Roma buluşması: Meloni, Le Pen, Abascal aynı festivalde]]></title>
+            <description><![CDATA[İtalya Başbakanı Giorgia Meloni'nin partisi İtalya'nın Kardeşleri (FdI) tarafından her yıl düzenlenen "Atreju" festivali bu yıl Avrupa'nın büyük ülkelerinde yükselen aşırı sağın buluşmasına sahne oluyor. ]]></description>
+            <link>https://www.bbc.com/turkce/articles/cqn0dkdx4y40o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cqn0dkdx4y40o#1</guid>
+            <pubDate>Sun, 06 Dec 2026 16:14:18 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0893/live/e0368f80-f009-11f1-8975-399a36592ce4.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Beyin cerrahları çok dilli hastaların dil becerilerini nasıl koruyor? ]]></title>
+            <description><![CDATA[Çok dilli hastalar beyin ameliyatı sırasında dillerini kaybetme riskiyle karşı karşıya. Ancak cerrahlar, bu hastaların dil yetilerini korumak için bazı yöntemler geliştirdiler.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cm0qj4ww45jno?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cm0qj4ww45jno#1</guid>
+            <pubDate>Sun, 06 Dec 2026 09:57:16 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f59d/live/289239f0-ef06-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Naomi Klein: Teknoloji balonu patladığında 2008 krizinden daha kötü olacak]]></title>
+            <description><![CDATA[Kapitalizmi eleştiren Kanadalı yazar dünyanın, kârı değil insanların temel ihtiyaçlarını karşılamayı önceliklendiren bir ekonomiye ihtiyaç duyduğuna inanıyor.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cwn70jgnk3vvo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cwn70jgnk3vvo#3</guid>
+            <pubDate>Sat, 05 Dec 2026 10:27:59 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a4a8/live/4eabf160-e8d7-11f1-a3b9-79c60ec9ab33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Kış kaşıntınız mı var? İşte nedenleri ve tedavisi  ]]></title>
+            <description><![CDATA[Uzmanlar, kış aylarında cildin kaşıntılı ve kuru hissetmesinin nedenlerini ve belirtileri hafifletmek için neler yapabileceğinizi açıklıyor.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cqdr1e5drek3o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cqdr1e5drek3o#3</guid>
+            <pubDate>Sat, 05 Dec 2026 09:13:22 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3b87/live/15a6f7a0-efe1-11f1-a14b-41252eb5a417.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Anthropic yatırımcısı: Yapay zeka sınırlanmazsa yaşanabilecekleri hiçbir hükümet kavramış değil]]></title>
+            <description><![CDATA[Anthropic'in önde gelen yatırımcılarından biri olan Jaan Tallinn, yapay zeka geliştirilmesini düzenlemeye yönelik adımlar atılmadığı takdirde önümüzdeki birkaç yıl içinde neler yaşanacağının "hiçbir hükümet tarafından gerçekten kavranmadığını" söyledi.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cq8e0g6e6w7jo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cq8e0g6e6w7jo#3</guid>
+            <pubDate>Sat, 05 Dec 2026 11:58:03 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/78bc/live/0330e420-f0a2-11f1-bfdd-1def33bf93bb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['Akışta kalmak' nedir ve neden mutluluğun anahtarı olarak görülüyor?]]></title>
+            <description><![CDATA[Bazı insanlar bir konuya öylesine derinlemesine dalarlar ki zaman adeta yok olmuş gibi görünür ve en iyi çalışmalarını bu durumdayken ortaya koyduklarını söylerler. Açlık hissetmezler ve dikkat dağıtıcı unsurlardan uzak durmayı başarırlar.
+Yoğun odaklanmanın yaşandığı bu durum, psikologların "akışa kapılmak (flow)" olarak adlandırdığı şey.]]></description>
+            <link>https://www.bbc.com/turkce/articles/c893rnglx05do?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/c893rnglx05do#3</guid>
+            <pubDate>Sat, 05 Dec 2026 18:13:59 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f100/live/5cd69b30-ecda-11f1-9dd4-5745227989aa.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Çin'de insanların robotlara aşık olmasını önlemek için yeni tasarı]]></title>
+            <description><![CDATA[Çin, kullanıcıların insansı robotlara duygusal olarak bağımlı hâle gelmesini önlemek için robotların insan olmadıklarını düzenli olarak hatırlatmasını ve fiziksel temas öncesinde kullanıcıdan onay alınmasını öngören bir taslak hazırladı.]]></description>
+            <link>https://www.bbc.com/turkce/articles/c6qx5ygr88j2o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/c6qx5ygr88j2o#3</guid>
+            <pubDate>Fri, 04 Dec 2026 00:42:19 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Abone olmak için tıklayın]]></title>
+            <description><![CDATA[BBC Türkçe'nin Türkiye ve dünyadaki gelişmelerle ilgili haberleri artık telefonunuzda]]></description>
+            <link>https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i#4</guid>
+            <pubDate>Mon, 15 Apr 2024 11:20:59 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45da/live/56e64420-2264-11ef-80aa-699d54c46324.png"/>
+        </item>
+    </channel>
+</rss>

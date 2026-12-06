@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<channel>
+<title>CNN TÜRK</title>
+<link>https://www.cnnturk.com</link>
+<description><![CDATA[Son Haberler]]></description>
+<language>tr</language>
+<managingEditor>internet@cnnturk.com (Internet CNN Türk)</managingEditor>
+<category>Haber</category>
+<image>
+<title>CNN TÜRK</title>
+<link>https://www.cnnturk.com</link>
+<url>https://static.cnnturk.com/images/favicon/cnnturk-logo.png</url>
+</image>
+<item>
+<guid isPermaLink="true">6b158f4f4f03f81c0c438369</guid>
+<link>https://www.cnnturk.com/magazin/sendul-saban-oyuncu-ve-karakterleri-sendul-saban-konusu-nedir-oyunculari-kimler-sendul-saban-ne-zaman-cekildi-3502660</link>
+<title><![CDATA[ŞENDUL ŞABAN OYUNCU VE KARAKTERLERİ: Şendul Şaban konusu nedir, oyuncuları kimler? Şendul Şaban ne zaman çekildi?]]></title>
+<description><![CDATA[Şendul Şaban filmi televizyon ekranlarında yayınlanıyor. Konusu ve oyuncuları ile ön planda olan Şendul Şaban filmi hakkında detaylar merak konusu oldu. Senaryosunu ve yönetmenliğini usta sinemacı Kartal Tibet’in üstlendiği Şendul Şaban, 1985 yılında izleyiciyle buluştuğu günden bu yana unutulmaz replikleri ve toplumsal taşlamalarıyla gündemde kalmayı başarıyor. Peki Şendul Şaban konusu nedir, oyuncuları kimler? ]]></description>
+<pubDate>Sun, 06 Dec 2026 19:41:59 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/sendul-saban-oyuncu-ve-karakterleri-sendul-saban-konusu-nedir-oyunculari-kimler-sendul-saban-ne-zaman-cekildi-3502660"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1590564f03f81c0c43836b.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b158d5e4f03f81c0c438360</guid>
+<link>https://www.cnnturk.com/magazin/bitirim-ikili-3-konusu-nedir-bitirim-ikili-3-oyunculari-kimler-3502658</link>
+<title><![CDATA[Bitirim İkili 3 konusu nedir? Bitirim İkili 3 oyuncuları kimler?]]></title>
+<description><![CDATA[Bitirim İkili 3 filmi televizyon ekranlarında yayınlanıyor. Başrollerinde Chris Tucker ile Jackie Chan gibi ünlü oyuncuların yer aldığı Bitirim İkili 3 filmi macera dolu sahneleriyle dikkat çekiyor. Hem macera hem de komedi türündeki Bitirim İkili 3 filmi hakkında detaylar merak ediliyor. Peki Bitirim İkili 3 konusu nedir? Bitirim İkili 3 oyuncuları kimler?]]></description>
+<pubDate>Sun, 06 Dec 2026 19:35:17 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/bitirim-ikili-3-konusu-nedir-bitirim-ikili-3-oyunculari-kimler-3502658"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b158ec34f03f81c0c438362.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b158d64ae3eda199b7465c8</guid>
+<link>https://www.cnnturk.com/video/turkiye/izmirde-yoldan-cikan-otobusun-kaza-ani-kamerada-3502659</link>
+<title><![CDATA[İzmir'de yoldan çıkan otobüsün kaza anı kamerada]]></title>
+<description><![CDATA[İzmir'de belediye otobüsünün kontrolden çıktığı kazada ortalık savaş alanına döndü. Yokuş aşağı kayan otobüs, park halindeki araçlara çarptı. O anlar güvenlik kamerasına saniye saniye yansıdı.]]></description>
+<pubDate>Sun, 06 Dec 2026 19:35:24 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/izmirde-yoldan-cikan-otobusun-kaza-ani-kamerada-3502659"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b158e18ae3eda199b7465ca.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b158c8e6e5b668b4d94e115</guid>
+<link>https://www.cnnturk.com/spor/futbol/nenad-bjelica-vlahovicin-golunde-net-faul-vardi-3502657</link>
+<title><![CDATA[Nenad Bjelica: Vlahovic'in golünde net faul vardı]]></title>
+<description><![CDATA[Nenad Bjelica, takımı Samsunspor’un Beşiktaş ile oynadığı maçın ardından açıklamalarda bulundu.]]></description>
+<pubDate>Sun, 06 Dec 2026 19:28:13 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/nenad-bjelica-vlahovicin-golunde-net-faul-vardi-3502657"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b158cb06e5b668b4d94e117.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b158b329c55bf9d872a0425</guid>
+<link>https://www.cnnturk.com/turkiye/disisleri-bakani-hakan-fidan-savaslarin-sona-ermesini-istiyoruz-3502656</link>
+<title><![CDATA[Dışişleri Bakanı Hakan Fidan: Savaşların sona ermesini istiyoruz]]></title>
+<description><![CDATA[Dışişleri Bakanı Hakan Fidan, bugün en önemli sorunun ABD-İran arasındaki savaşın tekrar başlaması ve yaygınlaşması olduğunu belirterek, "Umarız bir sonuca ulaşılır. Bu şu anda en çok dilediğimiz husus. İki tane savaşın da biz sona ermesini istiyoruz. Biri İran, diğeri Ukrayna. Bu ikisi bizim için gerçekten çok sıkıntılı konu." dedi.]]></description>
+<pubDate>Sun, 06 Dec 2026 19:20:42 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/disisleri-bakani-hakan-fidan-savaslarin-sona-ermesini-istiyoruz-3502656"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b158b579c55bf9d872a0427.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b158a6fae3eda199b7465bf</guid>
+<link>https://www.cnnturk.com/video/dunya/putin-5-cocuk-sahibi-olun-3502655</link>
+<title><![CDATA[Putin: “5 çocuk sahibi olun”]]></title>
+<description><![CDATA[Cumhurbaşkanı Recep Tayyip Erdoğan’ın yıllardır dile getirdiği çok çocuklu aile çağrısının ardından, Rusya Devlet Başkanı Vladimir Putin de benzer bir adımla sahneye çıktı. Doğal nüfus kaybını durdurmayı Kremlin’in bir numaralı önceliği ilan eden Putin, Ruslara "5 ve hatta ninelerimiz gibi 7-8 çocuk yapın" çağrısında bulundu.]]></description>
+<pubDate>Sun, 06 Dec 2026 19:35:41 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/dunya/putin-5-cocuk-sahibi-olun-3502655"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b158b16ae3eda199b7465c2.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1536c49c55bf9d872a0396</guid>
+<link>https://www.cnnturk.com/spor/futbol/live-trabzonspor-corum-fk-maci-canli-anlatim-karadenizde-3-puan-mucadelesi-3502468</link>
+<title><![CDATA[Trabzonspor - Çorum FK Maçı Canlı Anlatım | Karadeniz'de 3 puan mücadelesi]]></title>
+<description><![CDATA[Trabzonspor, Trendyol Süper Lig'in 14. haftasında Arca Çorum FK ile karşılaşıyor. beIN Sports 1, beIN Connect ve TOD ekranlarından naklen yayınlanan bu müsabakanın canlı anlatımı burada. ]]></description>
+<pubDate>Sun, 06 Dec 2026 19:46:41 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/live-trabzonspor-corum-fk-maci-canli-anlatim-karadenizde-3-puan-mucadelesi-3502468"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1536df9c55bf9d872a0398.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1584ca9c55bf9d872a040b</guid>
+<link>https://www.cnnturk.com/dunya/turkiye-dahil-8-ulke-baris-icin-berlinde-bulusacak-3502653</link>
+<title><![CDATA[Türkiye dahil 8 ülke barış için Berlin'de buluşacak]]></title>
+<description><![CDATA[Almanya Dışişleri Bakanı Johann Wadephul, Pakistan'da yaptığı açıklamada, ABD-İran savaşına diplomatik çözüm bulunması amacıyla 18 Aralık'ta Berlin'de Türkiye'nin de aralarında bulunduğu 8 ülkenin dışişleri bakanlarının bir araya geleceğini duyurdu.
+
+]]></description>
+<pubDate>Sun, 06 Dec 2026 18:53:50 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/dunya/turkiye-dahil-8-ulke-baris-icin-berlinde-bulusacak-3502653"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1584f19c55bf9d872a040d.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1582d6ae3eda199b7465ac</guid>
+<link>https://www.cnnturk.com/video/dunya/ingiliz-istihbarati-2027-barissizlik-dunyasi-yili-3502652</link>
+<title><![CDATA[İngiliz istihbaratı: “2027 barışsızlık dünyası yılı”]]></title>
+<description><![CDATA[Katar'da düzenlenen Doha Forumu'nda konuşan İngiltere istihbaratının dümenindeki isim 2027 için tedirgin edici mesajlar verdi. "Barışsızlık dünyası görüyorum" diyen MI6 Başkanı, "Rusya savaşta kendini yok ediyor" diye konuştu.]]></description>
+<pubDate>Sun, 06 Dec 2026 18:59:41 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/dunya/ingiliz-istihbarati-2027-barissizlik-dunyasi-yili-3502652"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b15835cae3eda199b7465ae.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b157fcd4f03f81c0c438357</guid>
+<link>https://www.cnnturk.com/spor/futbol/trabzonspor-corum-fk-maci-nereden-izlenir-trabzonspor-corum-fk-maci-hangi-kanalda-saat-kacta-sifreli-mi-sifresiz-mi-3502650</link>
+<title><![CDATA[TRABZONSPOR ÇORUM FK MAÇI NEREDEN İZLENİR? Trabzonspor Çorum FK maçı hangi kanalda, saat kaçta? Şifreli mi şifresiz mi?]]></title>
+<description><![CDATA[Trabzonspor ile Çorum FK karşı karşıya geliyor. Futbol tutkunları nefes kesen mücadeleyi nereden ve nasıl izleyeceğini sorgulamaya başladı. İki taraf da 90 dakika boyunca sahada gol arayacak. Trabzonspor Çorum FK maçının ilk 11'leri belli oldu. Peki Trabzonspor Çorum FK maçı nereden izlenir? Trabzonspor Çorum FK maçı hangi kanalda, saat kaçta? Şifreli mi şifresiz mi? Detaylar haberimizde...]]></description>
+<pubDate>Sun, 06 Dec 2026 18:39:08 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/trabzonspor-corum-fk-maci-nereden-izlenir-trabzonspor-corum-fk-maci-hangi-kanalda-saat-kacta-sifreli-mi-sifresiz-mi-3502650"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b15819a4f03f81c0c43835a.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b157bcb4f03f81c0c438350</guid>
+<link>https://www.cnnturk.com/ekonomi/sans-topu-sonuclari-6-aralik-sans-topu-sonuclari-aciklandi-mi-mpi-sans-topu-sonuc-sorgulama-ekrani-3502647</link>
+<title><![CDATA[ŞANS TOPU SONUÇLARI: 6 Aralık Şans Topu sonuçları açıklandı mı? MPİ Şans Topu sonuç sorgulama ekranı]]></title>
+<description><![CDATA[Şans Topu çekilişi gündemdeki yerini aldı. Noter huzurunda ve canlı yayında gerçekleştirilen Şans Topu çekilişine ilişkin detaylar merak konusu oldu. 6 Aralık 2026 Pazar akşamı Şans Topu çekilişinin sonuçlarının hangi numaralar olduğu merakla sorgulanıyor. Peki 6 Aralık Şans Topu sonuçları açıklandı mı? İşte MPİ Şans Topu sonuç sorgulama ekranı...]]></description>
+<pubDate>Sun, 06 Dec 2026 18:28:36 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/ekonomi/sans-topu-sonuclari-6-aralik-sans-topu-sonuclari-aciklandi-mi-mpi-sans-topu-sonuc-sorgulama-ekrani-3502647"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b157f224f03f81c0c438352.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b157b56ae3eda199b7465a0</guid>
+<link>https://www.cnnturk.com/video/turkiye/genclerin-emek-ve-tatmin-algisi-degismeye-basladi-hedef-hizli-kazanc-ve-luks-yasam-oldu-3502646</link>
+<title><![CDATA[Gençlerin emek ve tatmin algısı değişmeye başladı… Hedef hızlı kazanç ve lüks yaşam oldu]]></title>
+<description><![CDATA[Sanal medya, gençlerin sorumluluk, emek ve başarı algısını değiştirmeye başladı. Uzmanlar, gençlerin lüks yaşam algısının ve kısa vadeli sonuç odaklılığının öne çıktığını belirtiyor.]]></description>
+<pubDate>Sun, 06 Dec 2026 19:00:03 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/genclerin-emek-ve-tatmin-algisi-degismeye-basladi-hedef-hizli-kazanc-ve-luks-yasam-oldu-3502646"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b157d1bae3eda199b7465a7.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b157afbfb52983302556196</guid>
+<link>https://www.cnnturk.com/video/ekonomi/maasa-zam-gelmeden-etiketler-degisti-3502645</link>
+<title><![CDATA[Maaşa zam gelmeden etiketler değişti]]></title>
+<description><![CDATA[Vatandaşın beklediği ücret artışları henüz netleşmeden bazı fırsatçı işletmeler parayı daha cebe girmeden almanın peşinde. Ürün ve hizmetlerde aralık ayı adeta "ön zam", yılbaşı ise "ikinci zam" ayı oldu. Bakanlıklar bu dönem denetimleri sıkılaştırırken, vatandaşlar da şikâyetlerini iletmeye başladı.]]></description>
+<pubDate>Sun, 06 Dec 2026 18:15:49 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/ekonomi/maasa-zam-gelmeden-etiketler-degisti-3502645"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b157c00fb5298330255619d.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b157862fb52983302556188</guid>
+<link>https://www.cnnturk.com/video/ekonomi/kafe-ve-restoranlarda-limit-dayatmasi-3502641</link>
+<title><![CDATA[Kafe ve restoranlarda "limit" dayatması]]></title>
+<description><![CDATA[Dışarıda yemek yemek isteyenleri bu kez menü fiyatları değil, rezervasyon koşulları da zorluyor. Bazı restoran, kafe ve lokantalarda kişi başı 3 bin lirayı aşan harcama şartı getiriliyor. Üstelik masada oturma süresi saatle sınırlandırılıyor. CNN TÜRK ekibinden Emel Telli ve Kameraman Yasin Kamaloğlu da o restoranlardan birini aradı.]]></description>
+<pubDate>Sun, 06 Dec 2026 18:10:38 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/ekonomi/kafe-ve-restoranlarda-limit-dayatmasi-3502641"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b15795cfb52983302556191.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1573f24f03f81c0c438331</guid>
+<link>https://www.cnnturk.com/spor/futbol/athletic-bilbao-real-madrid-maci-canli-izle-athletic-bilbao-real-madrid-maci-ne-zaman-saat-kacta-hangi-kanalda-arda-guler-ilk-3502633</link>
+<title><![CDATA[ATHLETIC BILBAO - REAL MADRID MAÇI CANLI İZLE| Athletic Bilbao - Real Madrid maçı ne zaman, saat kaçta hangi kanalda? Arda Güler ilk 11'de mi? İşte maç kadroları...]]></title>
+<description><![CDATA[Athletic Bilbao Real Madrid maçı, Arda Güler ilk 11'de mi, Arda Güler oynayacak mı, Real Madrid maç kadrosu ve La Liga puan durumu futbolseverlerin en çok araştırdığı konular arasında yer alıyor. İspanya La Liga'da zirve mücadelesini sürdüren Real Madrid, zorlu San Mamés deplasmanında Athletic Bilbao karşısında kritik bir sınava çıkacak. Real Sociedad maçındaki performansı ve attığı golle dikkat çeken milli yıldız Arda Güler'in karşılaşmaya ilk 11'de başlayıp başlamayacağı büyük merak konusu oldu. Jose Mourinho'nun tercihleri ve açıklanacak kadro, Türk futbolseverler tarafından yakından takip ediliyor.]]></description>
+<pubDate>Sun, 06 Dec 2026 17:59:37 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/athletic-bilbao-real-madrid-maci-canli-izle-athletic-bilbao-real-madrid-maci-ne-zaman-saat-kacta-hangi-kanalda-arda-guler-ilk-3502633"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1574f94f03f81c0c438334.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1571834f03f81c0c43831d</guid>
+<link>https://www.cnnturk.com/egitim/kocaelinde-okullar-tatil-mi-7-aralik-pazartesi-kocaeli-kar-yagisi-okullar-tatil-mi-kocaeli-valiligi-kar-tatili-aciklamasi-3502629</link>
+<title><![CDATA[KOCAELİ’NDE OKULLAR TATİL Mİ? 7 Aralık Pazartesi Kocaeli Kar Yağışı Okullar Tatil Mi? Kocaeli Valiliği Kar Tatili Açıklaması...]]></title>
+<description><![CDATA[Kocaeli'nde okullar tatil mi, 7 Aralık Pazartesi Kocaeli'nde kar tatili var mı, Kocaeli Valiliği okul tatili açıklaması ve son dakika kar tatili haberleri öğrenci ve veliler tarafından yakından takip ediliyor. Balkanlar üzerinden yurda giriş yapan soğuk hava dalgası ve Trakya'da etkisini göstermeye başlayan kar yağışı sonrası gözler Kocaeli için yapılacak resmi açıklamalara çevrildi. AKOM ve Kocaeli Valiliği'nden yapılan açıklamaya göre Kocaeli'nde kar yağışı başladı. Kocaeli Valiliği'nden son dakika Kocaeli okul tatil açıklaması geldi...]]></description>
+<pubDate>Sun, 06 Dec 2026 17:55:54 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/egitim/kocaelinde-okullar-tatil-mi-7-aralik-pazartesi-kocaeli-kar-yagisi-okullar-tatil-mi-kocaeli-valiligi-kar-tatili-aciklamasi-3502629"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1571bd6e5b668b4d94e0db.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1518b59c55bf9d872a0371</guid>
+<link>https://www.cnnturk.com/spor/futbol/live-besiktas-6-2-samsunspor-mac-ozeti-kartal-8-gollu-macta-evinde-farka-gitti-3502381</link>
+<title><![CDATA[Beşiktaş 6-2 Samsunspor | MAÇ ÖZETİ - Kartal, 8 gollü maçta evinde farka gitti]]></title>
+<description><![CDATA[Beşiktaş, Trendyol Süper Lig'in 14. haftasında sahasında Samsunspor'u 6-2 mağlup etti. Siyah-beyazlıların gollerini Vlahovic, Oh (2) ve Miretti (3) attı. Konuk ekibin iki golünü de Bayo kaydetti.]]></description>
+<pubDate>Sun, 06 Dec 2026 17:53:34 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/live-besiktas-6-2-samsunspor-mac-ozeti-kartal-8-gollu-macta-evinde-farka-gitti-3502381"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1574bf6e5b668b4d94e0f0.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b0beadc6b516b82fe25a5eb</guid>
+<link>https://www.cnnturk.com/egitim/somestr-tatili-ne-zaman-2027-somestr-tatiline-kac-gun-kaldi-somestr-tatili-ne-zaman-kac-gun-surecek-3499272</link>
+<title><![CDATA[SÖMESTR TATİLİ NE ZAMAN 2027: Sömestr tatiline kaç gün kaldı? Sömestr tatili ne zaman, kaç gün sürecek?]]></title>
+<description><![CDATA[Sömestr tatili 2026-2027, 15 tatil ne zaman, yarıyıl tatili kaç gün sürecek ve MEB çalışma takvimi öğrenci, veli ve öğretmenlerin en çok araştırdığı konular arasında yer alıyor. İlk ara tatilin tamamlanmasının ardından gözler eğitim öğretim yılının en uzun dinlenme dönemine çevrildi. Milli Eğitim Bakanlığı tarafından yayımlanan akademik takvim doğrultusunda milyonlarca öğrenci karne dönemine hazırlanırken, yarıyıl tatili süresince hem dinlenme hem de yeni döneme hazırlık yapma fırsatı bulacak. Bu süreçte öğrenciler ders eksiklerini tamamlarken aileler de tatil planları için takvimi yakından takip ediyor.]]></description>
+<pubDate>Sun, 06 Dec 2026 17:51:38 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/egitim/somestr-tatili-ne-zaman-2027-somestr-tatiline-kac-gun-kaldi-somestr-tatili-ne-zaman-kac-gun-surecek-3499272"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b0bebf86b516b82fe25a5ed.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b116ed2ae3eda199b745fc4</guid>
+<link>https://www.cnnturk.com/spor/futbol/sampiyonlar-ligi-6-hafta-mac-programi-uefa-sampiyonlar-liginde-6-hafta-maclari-ne-zaman-galatasaray-ve-fenerbahce-maclari-ne-3501282</link>
+<title><![CDATA[ŞAMPİYONLAR LİGİ 6. HAFTA MAÇ PROGRAMI: UEFA Şampiyonlar Ligi'nde 6. Hafta Maçları Ne Zaman? Galatasaray ve Fenerbahçe Maçları Ne Zaman Oynanacak?]]></title>
+<description><![CDATA[Şampiyonlar Ligi 6. hafta maçları, UEFA Şampiyonlar Ligi maç programı, Devler Ligi fikstürü, Galatasaray AEK Atina maçı ve Fenerbahçe LASK maçı futbolseverlerin gündeminde ilk sıralarda yer alıyor. Avrupa'nın en prestijli kulüp organizasyonunda lig aşaması tüm heyecanıyla sürerken, takımlar üst tura yükselme yolunda kritik puanlar için sahaya çıkacak. Temsilcilerimiz Galatasaray ve Fenerbahçe de zorlu deplasman mücadelelerinde avantaj elde etmeyi hedefliyor. Özellikle puan tablosundaki sıralamaları doğrudan etkileyecek karşılaşmalar öncesinde gözler açıklanacak kadrolar ve teknik ekiplerin tercihlerine çevrilmiş durumda.]]></description>
+<pubDate>Sun, 06 Dec 2026 17:51:34 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/sampiyonlar-ligi-6-hafta-mac-programi-uefa-sampiyonlar-liginde-6-hafta-maclari-ne-zaman-galatasaray-ve-fenerbahce-maclari-ne-3501282"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b116ef8ae3eda199b745fc6.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1511bf4f03f81c0c438203</guid>
+<link>https://www.cnnturk.com/turkiye/6-aralik-2026-hava-durumu-hava-nasil-olacak-istanbul-ankara-ve-yurt-genelinde-hava-durumu-nasil-kar-yagisi-ve-soguk-hava-etkisini-3502335</link>
+<title><![CDATA[6 ARALIK 2026 HAVA DURUMU: Hava Nasıl Olacak? İstanbul, Ankara ve Yurt Genelinde Hava Durumu Nasıl? Kar Yağışı ve Soğuk Hava Etkisini Artırıyor!]]></title>
+<description><![CDATA[6 Aralık 2026 hava durumu, Meteoroloji hava durumu tahmini, kar yağışı, sağanak yağmur ve fırtına uyarısı vatandaşlar tarafından yoğun şekilde araştırılıyor. Balkanlar üzerinden gelen soğuk hava dalgasının etkisini artırmasıyla birlikte yurt genelinde sıcaklıklarda belirgin düşüş yaşanıyor. Özellikle Marmara, İç Anadolu ve Karadeniz'in yüksek kesimlerinde kar yağışı etkili olurken, birçok bölgede kuvvetli rüzgar ve sağanak yağış bekleniyor. Meteoroloji uzmanları, buzlanma ve don olaylarına karşı vatandaşların dikkatli olması gerektiğini belirtirken, hava koşullarına bağlı ulaşım aksaklıkları ve günlük yaşamı etkileyebilecek gelişmeler de yakından takip ediliyor.]]></description>
+<pubDate>Sun, 06 Dec 2026 17:51:29 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/6-aralik-2026-hava-durumu-hava-nasil-olacak-istanbul-ankara-ve-yurt-genelinde-hava-durumu-nasil-kar-yagisi-ve-soguk-hava-etkisini-3502335"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b15124f4f03f81c0c438205.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1513034f03f81c0c43820b</guid>
+<link>https://www.cnnturk.com/magazin/reyting-sonuclari-5-aralik-2026-dun-aksamin-reyting-birincisi-kim-oldu-guller-ve-gunahlar-guldur-guldur-show-kim-milyoner-olmak-3502350</link>
+<title><![CDATA[REYTİNG SONUÇLARI 5 ARALIK 2026 | Dün Akşamın Reyting Birincisi Kim Oldu? Güller ve Günahlar, Güldür Güldür Show, Kim Milyoner Olmak İster?, Başkalarının Hayatı, Gönül Dağı, Ali İhsan Varol ile Kumbara, MasterChef Türkiye Reyting Sonucu]]></title>
+<description><![CDATA[5 Aralık Cumartesi reyting sonuçları yoğun şekilde sorgulanıyor. Televizyon ekranlarında dün akşam yayınlanan yapımların reyting performansı izleyiciler tarafından yakından takip ediliyor. Güller ve Günahlar, Güldür Güldür Show, Kim Milyoner Olmak İster?, Başkalarının Hayatı, Gönül Dağı, Ali İhsan Varol ile Kumbara,  MasterChef Türkiye programlarının izlenme oranlarını merak eden seyirciler, “Reyting sonuçları açıklandı mı?” ve “Hangi yapım zirvede?” sorularına yanıt arıyor. 5 Aralık Cumartesi akşamı televizyon ekranlarında büyük rekabet yaşandı. İzleyiciler, birbirinden iddialı yapımlar arasında tercih yaparken gecenin reyting sonuçları da merak konusu oldu. 
+
+]]></description>
+<pubDate>Sun, 06 Dec 2026 17:51:25 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/reyting-sonuclari-5-aralik-2026-dun-aksamin-reyting-birincisi-kim-oldu-guller-ve-gunahlar-guldur-guldur-show-kim-milyoner-olmak-3502350"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1514b74f03f81c0c438218.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1532f34f03f81c0c438277</guid>
+<link>https://www.cnnturk.com/spor/gunun-maclari-6-aralik-2026-bugunku-maclar-neler-besiktas-samsunspor-maci-hangi-kanalda-formula-1-abu-dabi-grand-prix-hangi-kanalda-3502465</link>
+<title><![CDATA[GÜNÜN MAÇLARI 6 ARALIK 2026: Bugünkü Maçlar Neler? Beşiktaş Samsunspor Maçı Hangi Kanalda? Formula 1 Abu Dabi Grand Prix Hangi Kanalda, Saat Kaçta? 6 Aralık Pazar Günün Maçları]]></title>
+<description><![CDATA[6 Aralık günün maçları, Avrupa maçları takvimi araştırılıyor. Milli aranın sona ermesinin ardından gözler lig fikstürlerine çevrildi. 6 Aralık Pazar günü Trendyol Süper Lig Beşiktaş Samsunspor maçı, Premier Lig, La Liga, Bundesliga, Serie A ve Fransa Liuge 1 maçları oynanacak. Öte yandan Formula 1 Abu Dabi Grand Prix, Basketbol Süper Ligi,  NBA, EuroLeague maçları ve tenis maçları da oynanacak. Karşılaşmaları canlı takip emek isteyen sporseverlerin odağı da gün boyu ekranlara çevrildi. Süper Lig, TFF 1. Lig, Premier Lig, Bundesliga, La Liga, Serie A, Ligue 1, Championship, Portekiz Premier Lig gibi önemli liglerin yanı sıra, basketbol ve voleybol maçlarının günün spor takviminde yer alıp almadığı merak ediliyor.  Peki, bugün hangi maçlar var? 6 Aralık Pazar günün maçları neler? Bugünkü maçlar saat kaçta, hangi kanalda? Beşiktaş Samsunspor maçı hangi kanalda, saat kaçta? Formula 1 Abu Dabi Grand Prix saat kaçta, hangi kanalda? İşte 6 Aralık Pazar günün maçları..]]></description>
+<pubDate>Sun, 06 Dec 2026 17:51:21 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/gunun-maclari-6-aralik-2026-bugunku-maclar-neler-besiktas-samsunspor-maci-hangi-kanalda-formula-1-abu-dabi-grand-prix-hangi-kanalda-3502465"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1534f24f03f81c0c43827b.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b152aa64f03f81c0c43825b</guid>
+<link>https://www.cnnturk.com/egitim/ankarada-yarin-okullar-tatil-mi-7-aralik-pazartesi-ankara-kar-yagisi-okullar-tatil-mi-ankara-valiligi-kar-tatili-aciklamasi-3502427</link>
+<title><![CDATA[ANKARA’DA OKULLAR TATİL Mİ? 7 Aralık Pazartesi Ankara Kar Yağışı Okullar Tatil Mi? Ankara Valiliği Kar Tatili Açıklaması]]></title>
+<description><![CDATA[Ankara'da okullar tatil mi, 7 Aralık Pazartesi Ankara'da kar tatili var mı, Ankara Valiliği okul tatili açıklaması ve son dakika kar tatili haberleri öğrenci ve veliler tarafından yakından takip ediliyor. Ankara Valiliği'nden yapılan açıklamaya göre Ankara'da kar yağışı başladı. Balkanlar üzerinden yurda giriş yapan soğuk hava dalgası ve 3 gündür Ankara'da etkisini gösteren kar yağışı sonrası gözler Ankara için yapılacak resmi açıklamalara çevrildi. Peki, Ankara'da okullar tatil mi? Yarın Ankara'da okul var mı? Ankara'da 7 Aralık Pazartesi okullar tatil mi? ]]></description>
+<pubDate>Sun, 06 Dec 2026 17:51:16 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/egitim/ankarada-yarin-okullar-tatil-mi-7-aralik-pazartesi-ankara-kar-yagisi-okullar-tatil-mi-ankara-valiligi-kar-tatili-aciklamasi-3502427"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b15053d4f03f81c0c4381e3.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6afc39c637590369f48f646e</guid>
+<link>https://www.cnnturk.com/ekonomi/milli-piyango-yilbasi-biletleri-fiyat-listesi-2027-ceyrek-yarim-ve-tam-bilet-ucretleri-ne-kadar-3494384</link>
+<title><![CDATA[MP YILBAŞI BİLETLERİ FİYAT LİSTESİ 2027 | Çeyrek, Yarım ve Tam Bilet Ücretleri Ne Kadar?]]></title>
+<description><![CDATA[Milli Piyango yılbaşı biletleri ne kadar, 2027 Milli Piyango yılbaşı çekilişi, çeyrek bilet fiyatı, yarım bilet fiyatı, tam bilet fiyatı, 1 milyar TL büyük ikramiye aramaları yeni yıl yaklaşırken hız kazandı. 2027 Yılbaşı Özel Çekilişi için biletler satışa çıkarken, büyük ikramiyenin bu yıl 1 milyar TL olarak belirlenmesi heyecanı artırdı. Yılbaşı çekilişine katılmak isteyen vatandaşlar, bilet fiyatlarını ve satış noktalarını araştırmaya başladı. Bu yıl ayrıca büyük ikramiyenin tamamının talihlilere dağıtılacak olması da çekilişe olan ilgiyi artıran en önemli detaylar arasında yer alıyor.]]></description>
+<pubDate>Sun, 06 Dec 2026 17:51:12 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/ekonomi/milli-piyango-yilbasi-biletleri-fiyat-listesi-2027-ceyrek-yarim-ve-tam-bilet-ucretleri-ne-kadar-3494384"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6afc3a4037590369f48f6470.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1563e54f03f81c0c4382fd</guid>
+<link>https://www.cnnturk.com/magazin/emin-olcay-saglik-durumu-kurtlar-vadisinin-omer-babasi-emin-olcay-kalp-krizi-mi-gecirdi-son-durumu-nasil-emin-olcay-kac-yasinda-nereli-3502598</link>
+<title><![CDATA[EMİN OLCAY KALP KRİZİ SON DAKİKA: Kurtlar Vadisi'nin Ömer Babası Emin Olcay Kalp Krizi Mi Geçirdi, Son Durumu Nasıl? Emin Olcay Kaç Yaşında, Nereli?]]></title>
+<description><![CDATA[Emin Olcay sağlık durumu, Emin Olcay kimdir, Kurtlar Vadisi Ömer Baba, Emin Olcay kaç yaşında ve Emin Olcay nereli soruları son günlerde internet kullanıcıları tarafından yoğun şekilde araştırılıyor. Türk televizyon tarihinin en unutulmaz yapımlarından Kurtlar Vadisi'nde canlandırdığı Ömer Baba karakteriyle geniş kitleler tarafından tanınan Emin Olcay, başarılı oyunculuk kariyeri ve ekran performansıyla hafızalarda önemli bir yer edindi. Hayatı ve kariyeri yeniden gündeme gelen deneyimli sanatçı hakkında biyografik bilgiler ve oyunculuk geçmişi merak konusu olmaya devam ediyor.]]></description>
+<pubDate>Sun, 06 Dec 2026 17:51:08 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/emin-olcay-saglik-durumu-kurtlar-vadisinin-omer-babasi-emin-olcay-kalp-krizi-mi-gecirdi-son-durumu-nasil-emin-olcay-kac-yasinda-nereli-3502598"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1562404f03f81c0c4382f1.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b15041b4f03f81c0c4381d3</guid>
+<link>https://www.cnnturk.com/egitim/yarin-istanbulda-okullar-tatil-mi-7-aralik-pazartesi-istanbul-kar-yagisi-okullar-tatil-mi-istanbul-valiligi-kar-tatili-aciklamasi-3502325</link>
+<title><![CDATA[İSTANBUL’DA OKULLAR TATİL Mİ? 7 Aralık Pazartesi İstanbul Kar Yağışı Okullar Tatil Mi? İstanbul Valiliği Kar Tatili Açıklaması]]></title>
+<description><![CDATA[İstanbul'da okullar tatil mi, 7 Aralık Pazartesi İstanbul'da kar tatili var mı, İstanbul Valiliği okul tatili açıklaması ve son dakika kar tatili haberleri öğrenci ve veliler tarafından yakından takip ediliyor. Balkanlar üzerinden yurda giriş yapan soğuk hava dalgası ve Trakya'da etkisini göstermeye başlayan kar yağışı sonrası gözler İstanbul için yapılacak resmi açıklamalara çevrildi. AKOM ve İstanbul Valiliği'nden yapılan açıklamaya göre İstanbul'da kar yağışı başladı. ]]></description>
+<pubDate>Sun, 06 Dec 2026 17:50:16 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/egitim/yarin-istanbulda-okullar-tatil-mi-7-aralik-pazartesi-istanbul-kar-yagisi-okullar-tatil-mi-istanbul-valiligi-kar-tatili-aciklamasi-3502325"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1565c04f03f81c0c438303.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b153f7b4f03f81c0c438284</guid>
+<link>https://www.cnnturk.com/spor/futbol/besiktas-samsunspor-canli-izle-sifresiz-besiktas-samsunspor-maci-nereden-izlenir-mac-hangi-kanalda-saat-kacta-besiktas-samsun-3502470</link>
+<title><![CDATA[BEŞİKTAŞ SAMSUNSPOR CANLI İZLE ŞİFRESİZ| Beşiktaş Samsunspor Maçı Nereden İzlenir? Maç Hangi Kanalda, Saat Kaçta? Beşiktaş Samsun Maç Kadroları...]]></title>
+<description><![CDATA[Beşiktaş Samsunspor canlı izle, Beşiktaş Samsunspor canlı izle, BJK Samsun maçı nereden izlenir, Beşiktaş Samsunspor maç kadroları ve Beşiktaş Samsunspor muhtemel 11'ler futbolseverlerin gündeminde ilk sıralarda yer alıyor. Trendyol Süper Lig'de üst sıraları yakından ilgilendiren mücadelede Beşiktaş, taraftarı önünde Samsunspor'u konuk etmeye hazırlanıyor. Siyah-beyazlı ekip, ligde çıkışını sürdürerek zirve yarışında puan kaybı yaşamak istemezken, Samsunspor ise zorlu deplasmandan puan ya da puanlarla ayrılmanın hesaplarını yapıyor. Karşılaşma öncesinde teknik direktörlerin tercih edeceği kadrolar ve sahaya süreceği ilk 11'ler büyük merak konusu olmaya devam ediyor. Peki, Beşiktaş Samsunspor maçı nereden izlenir?]]></description>
+<pubDate>Sun, 06 Dec 2026 17:50:12 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/besiktas-samsunspor-canli-izle-sifresiz-besiktas-samsunspor-maci-nereden-izlenir-mac-hangi-kanalda-saat-kacta-besiktas-samsun-3502470"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1540414f03f81c0c438287.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b155fce4f03f81c0c4382e6</guid>
+<link>https://www.cnnturk.com/spor/futbol/trabzonspor-corum-fk-canli-izle-trabzonspor-arca-corum-fk-maci-nereden-izlenir-mac-hangi-kanalda-saat-kacta-iste-ts-corum-mac-3502556</link>
+<title><![CDATA[TRABZONSPOR ÇORUM FK CANLI İZLE| Trabzonspor Arca Çorum FK Maçı Nereden İzlenir? Maç Hangi Kanalda, Saat Kaçta? İşte TS Çorum Maç Kadroları..]]></title>
+<description><![CDATA[Trabzonspor Çorum FK maçı, Trabzonspor Arca Çorum FK canlı izle, TS Çorum maçı nereden izlenir, Trabzonspor Çorum FK maç kadroları ve Trabzonspor Çorum FK ilk 11'ler futbolseverlerin gündeminde ilk sıralarda yer alıyor. Bordo-mavililer, taraftarı önünde çıkacağı mücadelede tur avantajını elde etmek isterken, Arca Çorum FK ise güçlü rakibi karşısında sürpriz bir sonuca imza atmanın hesaplarını yapıyor. Karşılaşma öncesinde teknik ekiplerin sahaya süreceği ilk 11'ler, sakat ve eksik oyuncular ile resmi maç kadroları futbolseverler tarafından yakından takip ediliyor.]]></description>
+<pubDate>Sun, 06 Dec 2026 18:32:42 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/trabzonspor-corum-fk-canli-izle-trabzonspor-arca-corum-fk-maci-nereden-izlenir-mac-hangi-kanalda-saat-kacta-iste-ts-corum-mac-3502556"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b155fd94f03f81c0c4382e8.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b156f704f03f81c0c43830b</guid>
+<link>https://www.cnnturk.com/turkiye/istanbulda-kar-yagisi-hangi-ilcelerde-etkili-olacak-istanbulda-kar-yagisi-hangi-saatlerde-artacak-ne-zaman-akom-ve-meteoroloji-3502625</link>
+<title><![CDATA[İstanbul Kar Yağışı Hangi İlçelerde Etkili Olacak? İstanbul'da Kar Yağışı Hangi Saatlerde Artacak, Ne Zaman? AKOM ve Meteoroloji Saat Verdi]]></title>
+<description><![CDATA[İstanbul'da kar yağışı başladı mı, İstanbul'a kar ne zaman artacak, Meteoroloji kar uyarısı, AKOM hava durumu ve İstanbul hava durumu son dakika başlıkları vatandaşların gündeminde üst sıralarda yer alıyor. Sibirya kökenli soğuk hava dalgasının etkisini artırmasıyla birlikte megakentte sıcaklıkların hissedilir seviyede düşmesi beklenirken, Meteoroloji ve AKOM tarafından peş peşe uyarılar yapıldı. Özellikle İstanbul'un yüksek kesimlerinde karla karışık yağmur ve kar yağışı ihtimalinin öne çıktığı belirtilirken, vatandaşlar kar yağışının hangi ilçelerde etkili olacağını araştırıyor. Soğuk hava nedeniyle buzlanma, don ve ulaşımda aksama riskine karşı dikkatli olunması isteniyor.]]></description>
+<pubDate>Sun, 06 Dec 2026 17:49:45 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/istanbulda-kar-yagisi-hangi-ilcelerde-etkili-olacak-istanbulda-kar-yagisi-hangi-saatlerde-artacak-ne-zaman-akom-ve-meteoroloji-3502625"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b15707c4f03f81c0c43830f.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b15007e4f03f81c0c4381c9</guid>
+<link>https://www.cnnturk.com/egitim/yarin-okullar-tatil-mi-7-aralik-pazartesi-okul-var-mi-hangi-illerde-kar-tatili-var-istanbul-ankara-corum-yozgat-kirklareli-3502322</link>
+<title><![CDATA[7 ARALIK OKULLAR TATİL Mİ? Yarın Okul Var Mı? Hangi İllerde Kar Tatili Var? İstanbul, Ankara, Çorum, Yozgat, Kırklareli, Edirne'de Okullar Tatil Mi?]]></title>
+<description><![CDATA[7 Aralık Pazartesi okullar tatil mi, 6 Aralık okullar tatil mi, kar tatili son dakika, valilik duyuruları, eğitime ara verildi mi ve okul tatili haberleri aramalarındaki yoğunluk sürerken, tatil kararlarının il ve ilçe bazında ilgili valiliklerin açıklamaları takip ediliyor. Balkanlar üzerinden gelen soğuk hava dalgası ile birlikte birçok bölgede hava sıcaklıkları düşerken, kar yağışı ve olumsuz hava koşulları nedeniyle gözler valiliklerden yapılacak resmi açıklamalara çevrildi. Özellikle İstanbul'da 7 Aralık Pazartesi günü şiddetli kar yağışı bekleniyor. Bu nedenle eğitimle ilgili son gelişmeler ve resmi duyurular vatandaşlar tarafından dikkatle takip edilmeye devam ediyor. Peki, yarın okullar tatil mi? 7 Aralık Pazartesi okul var mı? Hangi illerde okullar tatil edildi? 7 Aralık Pazartesi İstanbul ve Ankara'da okullar tatil mi?]]></description>
+<pubDate>Sun, 06 Dec 2026 19:18:25 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/egitim/yarin-okullar-tatil-mi-7-aralik-pazartesi-okul-var-mi-hangi-illerde-kar-tatili-var-istanbul-ankara-corum-yozgat-kirklareli-3502322"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b0ef5384f03f81c0c43795a.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b157201ae3eda199b746595</guid>
+<link>https://www.cnnturk.com/video/turkiye/o-soyledi-erdogan-cifti-duygulandi-gorme-engelli-meryem-muzik-ogretmeni-olmak-istiyor-3502630</link>
+<title><![CDATA[O söyledi Erdoğan çifti duygulandı… Görme engelli Meryem müzik öğretmeni olmak istiyor]]></title>
+<description><![CDATA[3 Aralık Dünya Engelliler Günü'nde sahneye çıkan 11 yaşındaki görme engelli Meryem Aladağ, Aşık Veysel'in "Uzun İnce Bir Yoldayım" türküsünü seslendirmişti. Türküsüyle Cumhurbaşkanı Erdoğan ve eşi Emine Erdoğan'ı duygulandıran minik Meryem, Erdoğan çiftiyle tanışmanın heyecanını anlattı. Müzik ve atletizm alanında başarılar elde eden Meryem'in en büyük hayali ise müzik öğretmeni olmak.]]></description>
+<pubDate>Sun, 06 Dec 2026 19:00:36 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/o-soyledi-erdogan-cifti-duygulandi-gorme-engelli-meryem-muzik-ogretmeni-olmak-istiyor-3502630"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1573b8ae3eda199b74659b.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1572fb4f03f81c0c438324</guid>
+<link>https://www.cnnturk.com/magazin/daha-17ye-bes-odul-birden-universitelilerin-tercihi-daha-17-3502632</link>
+<title><![CDATA['Daha 17'ye Beş Ödül Birden! Üniversitelilerin Tercihi 'Daha 17']]></title>
+<description><![CDATA[Kanal D’nin fenomen dizisi Daha 17’nin başarısı bir kez daha tescillendi. Kadir Has Üniversitesi tarafından düzenlenen Media All Ödülleri’nde gecenin yıldızı olan yapım, beş kategoride ödüle layık görüldü.]]></description>
+<pubDate>Sun, 06 Dec 2026 18:01:24 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/daha-17ye-bes-odul-birden-universitelilerin-tercihi-daha-17-3502632"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1573124f03f81c0c438326.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b15722f6e5b668b4d94e0e2</guid>
+<link>https://www.cnnturk.com/spor/futbol/samsunspor-yonetimi-besiktas-macinda-stadi-terk-etti-3502631</link>
+<title><![CDATA[Samsunspor Yönetimi, Beşiktaş maçında stadı terk etti]]></title>
+<description><![CDATA[Samsunsporlu yöneticiler, Başkan Yüksel Yıldırım’a yönelik “hakaret de küfürlü” tezahüratlara tepki olarak Beşiktaş Tüpraş Stadyumu’ndan ayrıldı]]></description>
+<pubDate>Sun, 06 Dec 2026 17:39:43 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/samsunspor-yonetimi-besiktas-macinda-stadi-terk-etti-3502631"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1573886e5b668b4d94e0e9.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b156f3bfb5298330255617b</guid>
+<link>https://www.cnnturk.com/video/ekonomi/ikinci-palandoken-ekonomi-forumunda-bakanlardan-onemli-aciklamalar-3502624</link>
+<title><![CDATA[İkinci Palandöken Ekonomi Forumu'nda Bakanlardan önemli açıklamalar]]></title>
+<description><![CDATA[Küresel sermaye nereye yöneliyor? Türkiye bu yatırımlardan nasıl daha fazla pay alabilir? Erzurum'da düzenlenen İkinci Palandöken Ekonomi Forumu bu sorular gündemdeydi. Kürsüye çıkan Bakanlar, kendi alanlarında ekonomiyi ele aldı.]]></description>
+<pubDate>Sun, 06 Dec 2026 17:36:57 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/ekonomi/ikinci-palandoken-ekonomi-forumunda-bakanlardan-onemli-aciklamalar-3502624"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b157136fb52983302556181.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1574e5a30aa28cad725434</guid>
+<link>https://www.cnnturk.com/yerel-haberler/istanbul/beyoglu/beyoglunda-4-katli-metruk-binada-meydana-gelen-cokme-kamerada-3502637</link>
+<title><![CDATA[Beyoğlu'nda 4 katlı metruk binada meydana gelen çökme kamerada]]></title>
+<description><![CDATA[Beyoğlu'nda 4 katlı metruk binada meydana gelen çökme kamerada]]></description>
+<pubDate>Sun, 06 Dec 2026 17:36:47 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/yerel-haberler/istanbul/beyoglu/beyoglunda-4-katli-metruk-binada-meydana-gelen-cokme-kamerada-3502637"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1574e3a30aa28cad72542e.jpg</image>
+</item>
+</channel>
+</rss>
