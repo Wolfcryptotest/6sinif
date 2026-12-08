@@ -71,7 +71,7 @@ try {
 const sonHafta = Math.max(0, ...[...ozBul.values()].map((o) => o.hafta), ...ozetEski.map((o) => o.hafta || 0));
 for (const h of sonHafta ? [sonHafta, sonHafta - 1] : [0]) {
   const q = (h ? h + '. Hafta ' : '') + 'Maç ÖZETİ Trendyol Süper Lig beIN SPORTS';
-  try { const html = await al('https://www.youtube.com/results?search_query=' + encodeURIComponent(q)); for (const v of ytSayfaVideolari(html)) ozEkle(ozetCoz(v.t, 'https://www.youtube.com/watch?v=' + v.id, null), 'arama'); }
+  try { const html = await al('https://www.youtube.com/results?search_query=' + encodeURIComponent(q)); const vl = ytSayfaVideolari(html); console.log('arama', JSON.stringify(q), html.length, vl.length, vl.slice(0, 4).map((v) => v.t).join(' ## ')); for (const v of vl) ozEkle(ozetCoz(v.t, 'https://www.youtube.com/watch?v=' + v.id, null), 'arama'); }
   catch (e) { console.log('özet arama hata', e.message); }
 }
 try {
@@ -86,10 +86,14 @@ const ayni = (a, b) => { a = isimK(a); b = isimK(b); return a && b && a.slice(0,
 let sonuc = [];
 try {
   const d = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10).replace(/-/g, '');
-  const j = JSON.parse(await al('https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?limit=400&dates=' + d(60) + '-' + d(-1)));
-  for (const e of j.events || []) {
-    const c = (e.competitions || [])[0] || {}, ev = (c.competitors || []).find((x) => x.homeAway === 'home'), dp = (c.competitors || []).find((x) => x.homeAway === 'away');
-    if (ev && dp && ((c.status || {}).type || {}).completed) sonuc.push({ ev: ev.team.displayName, dep: dp.team.displayName, eg: +ev.score, dg: +dp.score, tarih: e.date });
+  for (let w = 0; w < 8; w++) { // ESPN uzun tarih aralığını reddediyor: haftalık sor
+    try {
+      const j = JSON.parse(await al('https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=' + d(w * 7 + 6) + '-' + d(w * 7 - 1)));
+      for (const e of j.events || []) {
+        const c = (e.competitions || [])[0] || {}, ev = (c.competitors || []).find((x) => x.homeAway === 'home'), dp = (c.competitors || []).find((x) => x.homeAway === 'away');
+        if (ev && dp && ((c.status || {}).type || {}).completed) sonuc.push({ ev: ev.team.displayName, dep: dp.team.displayName, eg: +ev.score, dg: +dp.score, tarih: e.date });
+      }
+    } catch (e) { console.log('espn hata', e.message); }
   }
 } catch (e) { console.log('espn hata', e.message); }
 for (const o of [...ozBul.values(), ...ozetEski]) {
