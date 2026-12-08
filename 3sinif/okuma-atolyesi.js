@@ -423,6 +423,64 @@
   const VK = "https://tr.wikisource.org";
   function SECKI_YAZAR(y) { return SECKI.some((x) => x[1] === y); }
   const LISE = NO >= 9;
+  // Sitede yazılmış sadeleştirilmiş uyarlamalar (internet gerekmez). Dede Korkut Kitabı anonimdir, kamu malıdır; metinler özgün sadeleştirmedir.
+  // Olay örgüsü Dede Korkut Kitabı'nın bilinen anlatımına (Dresden ve Vatikan yazmaları) bağlı kalınarak yazıldı; her esere 5 anlama sorusu (YEREL_SORU).
+  const DK_KAYNAK = "Kaynak: Dede Korkut Kitabı (anonim; Dresden ve Vatikan yazmaları). Eser kamu malıdır. Bu metin, ortaokul öğrencileri için sitemizde sadeleştirilerek yeniden anlatılmıştır.";
+  const YEREL = {
+    "Dede Korkut: Deli Dumrul": { ad: "Deli Dumrul", yazar: "Dede Korkut (sadeleştirilmiş)", tur: "Hikâye", sinif: 6, kaynak: DK_KAYNAK, par: [
+      "Oğuzlar zamanında Duha Koca oğlu Deli Dumrul adında bir yiğit vardı. Gücüne çok güvenir, kendinden başka yiğit tanımazdı.",
+      "Dumrul, kuru bir çayın üstüne bir köprü yaptırdı. Köprüden geçenden otuz üç akçe, geçmeyenden ise döve döve kırk akçe alırdı. Bunu neden mi yapıyordu? \"Benden güçlü bir yiğit varsa gelsin, benimle dövüşsün\" diyor, adının her yerde duyulmasını istiyordu.",
+      "Bir gün köprünün yakınına bir oba konakladı. Obada yakışıklı bir yiğit hastalanıp öldü. Kimi \"Oğul!\" diye, kimi \"Kardeş!\" diye ağlıyor, herkes yas tutuyordu.",
+      "Deli Dumrul atını sürüp geldi: \"Bre, benim köprümün başında niye ağlıyorsunuz?\" diye sordu. Obadakiler: \"Hanım, bir yiğidimiz öldü. Al kanatlı Azrail gelip canını aldı\" dediler.",
+      "Dumrul öfkelendi: \"Azrail dediğiniz kimdir ki yiğitlerin canını alır? Ey yüce Allah, Azrail'i bana göster; onunla savaşayım, o yiğidin canını kurtarayım!\" dedi. Sonra evine döndü.",
+      "Dumrul'un bu kibirli sözleri Allah'ın hoşuna gitmedi. Azrail'e, Dumrul'un karşısına çıkmasını emretti.",
+      "Dumrul kırk yiğidiyle oturup yiyip içerken Azrail birden içeri girdi. Onu kapıdakilerin hiçbiri görmemişti. Dumrul \"Sen kimsin?\" diye bağırdı. \"Ben Azrail'im, senin canını almaya geldim\" cevabını aldı.",
+      "Dumrul hemen kılıcını çekip Azrail'in üstüne yürüdü. Azrail bir güvercin olup pencereden uçup gitti. Dumrul kahkahalarla güldü: \"Yiğitlerim, gördünüz mü? Azrail'i öyle korkuttum ki kuş olup kaçtı. Doğanımı getirin, onu yakalayayım!\"",
+      "Dumrul atına binip doğanıyla ava çıktı. Dönüş yolunda Azrail atının önüne çıktı. At ürktü, şaha kalktı ve Dumrul'u yere attı. Azrail, Dumrul'un göğsüne çöktü.",
+      "Az önce böbürlenen Dumrul şimdi yalvarıyordu: \"Aman Azrail, canımı alma!\" Azrail: \"Bana yalvarma; Allah'a yalvar. Ben yalnızca O'nun emrini yerine getiririm\" dedi.",
+      "Dumrul kibrinden pişman oldu ve Allah'a yalvardı. Allah, Dumrul'un duasını kabul etti ve şöyle buyurdu: \"Dumrul kendi canının yerine bir can bulursa onu bağışlarım.\"",
+      "Dumrul önce babasına koştu. \"Baba, canımın yerine canını verir misin?\" diye sordu. Babası: \"Oğul, sana sürülerimi, malımı mülkümü vereyim ama canımı veremem. Can çok tatlıdır\" dedi.",
+      "Sonra anasına gitti. Anası da: \"Oğul, seni dokuz ay karnımda taşıdım, büyüttüm, emek verdim. Ama canımı veremem\" dedi.",
+      "Dumrul son olarak eşinin yanına gitti. Onunla vedalaşmak istiyordu: \"Ben gidiyorum. Benden sonra çocuklarımızı yalnız bırakma\" dedi. Eşi ağladı: \"Ne diyorsun? Senin canına benim canım kurban olsun. Ben senin için canımı veririm\" dedi.",
+      "Dumrul eşinin bu sevgisi karşısında çok duygulandı. Allah'a şöyle dua etti: \"Allah'ım, ya ikimizin canını birlikte al ya da ikimizi birlikte bağışla.\"",
+      "Allah, Dumrul'un duasını kabul etti. Dumrul ile eşine yüz kırk yıl ömür verdi; Dumrul'un anasının ve babasının canını aldı.",
+      "Dedem Korkut gelip bu hikâyeyi anlattı. Hikâye bize şunu öğretir: Gücüne güvenip böbürlenme; sevginin ve fedakârlığın değerini bil."
+    ] },
+    "Dede Korkut: Dirse Han Oğlu Boğaç Han": { ad: "Dirse Han Oğlu Boğaç Han", yazar: "Dede Korkut (sadeleştirilmiş)", tur: "Hikâye", sinif: 6, kaynak: DK_KAYNAK, par: [
+      "Bir gün Oğuzların büyük hanı Bayındır Han büyük bir şölen verdi. Bir ak otağ, bir kızıl otağ, bir de kara otağ kurdurdu. \"Oğlu olanı ak otağa, kızı olanı kızıl otağa, oğlu kızı olmayanı kara otağa oturtun\" dedi. Kara otağdakilerin altına kara keçe serildi, önlerine kara koyun yahnisi kondu.",
+      "Dirse Han'ın hiç çocuğu yoktu. Onu da kara otağa oturttular. Dirse Han buna çok üzüldü, kırıldı. Şöleni bırakıp öfkeyle evine döndü ve olanları eşine anlattı.",
+      "Eşi ona şöyle öğüt verdi: \"Bir şölen ver. Açları doyur, çıplakları giydir, borçluların borcunu öde. Herkesin hayır duasını al. Belki Allah bize de bir evlat verir.\" Dirse Han, eşinin dediklerini yaptı. Bir süre sonra bir oğulları oldu.",
+      "Oğlan büyüdü, on beş yaşına geldi. Bir gün Bayındır Han'ın meydanında arkadaşlarıyla oynuyordu. O sırada Bayındır Han'ın azgın boğası meydana salındı. Çocuklar korkup kaçtı; Dirse Han'ın oğlu ise kaçmadı.",
+      "Boğa üstüne saldırınca oğlan, boğanın alnına sert bir yumruk vurdu. Boğa geri geri gitti. Oğlan yeniden vurdu ve boğayı yere serdi. Bunu görenler hayran kaldı.",
+      "Dedem Korkut geldi ve oğlana ad koydu: \"Bayındır Han'ın meydanında boğayı yendiği için bu oğlanın adı Boğaç olsun.\" Sonra Dirse Han'a döndü: \"Oğluna beylik ver, taht ver\" dedi. Dirse Han da oğluna beylik ve taht verdi.",
+      "Dirse Han'ın yanında kırk namert vardı. Boğaç'ın beylik almasını kıskandılar. Dirse Han'a gelip oğlunu kötülediler, onun hakkında yalanlar söylediler. Dirse Han bu iftiralara inandı.",
+      "Kırk namerdin sözüne kanan Dirse Han, oğlunu yanına alıp ava çıktı. Boğaç bir geyiği kovalayıp babasının önünden geçerken Dirse Han oğlunu okla vurdu. Boğaç atından düştü. Namertler, Dirse Han'ı alıp evine götürdüler.",
+      "Boğaç'ın anası oğlunun dönmediğini görünce çok merak etti. Yanına kırk kız alıp oğlunu aramaya çıktı.",
+      "Bu sırada yerde yaralı yatan Boğaç'ın yanına Hızır geldi. Eliyle yarasını üç kez sıvazladı ve \"Bu yaradan sana ölüm yoktur. Dağ çiçeği ile ananın sütü yarana merhemdir\" dedi.",
+      "Anası sonunda oğlunu buldu. Boğaç, Hızır'ın söylediklerini anasına anlattı. Kızlar dağlardan çiçek topladı. Anası çiçekleri kendi sütüyle karıştırıp oğlunun yarasına sürdü. Boğaç kısa sürede iyileşti. Anası bunu bir süre herkesten, Dirse Han'dan bile gizledi.",
+      "Bir gün kırk namert, Boğaç'ın iyileştiğini öğrendi. Çok korktular: \"Dirse Han oğlunun yaşadığını öğrenirse yaptığımızı anlar ve bizi cezalandırır\" dediler. Dirse Han'ı yakalayıp ellerini bağladılar ve onu düşmanlara götürmeye başladılar.",
+      "Boğaç'ın anası oğluna koştu: \"Oğul, babanı kurtar!\" dedi. Boğaç, kendisini vuran babasına kin tutmadı. Kırk yiğidiyle yola çıktı, namertlerle savaştı ve babasını kurtardı.",
+      "Dirse Han oğlunun yaşadığını görünce çok sevindi; yalanlara inanıp ona kıydığı için derin bir pişmanlık duydu. Bayındır Han, Boğaç'a beylik ve taht verdi.",
+      "Dedem Korkut gelip bu hikâyeyi anlattı. Hikâye bize şunu öğretir: Duyduğun her söze hemen inanma; iyilik eden iyilik bulur."
+    ] }
+  };
+  const YEREL_SORU = {
+    "Dede Korkut: Deli Dumrul": [
+      ["Deli Dumrul, köprüsünden geçmeyen kişilerden ne alıyordu?", "Döve döve kırk akçe", ["Otuz üç akçe", "Hiçbir şey almıyordu", "Birer koyun"]],
+      ["Dumrul'un Azrail'e meydan okumasına yol açan olay hangisidir?", "Köprünün yakınındaki obada bir yiğidin ölmesi", ["Babasının hastalanması", "Köprüsünün sel sularıyla yıkılması", "Bir yiğidin onu dövüşe çağırması"]],
+      ["Allah, Dumrul'u hangi şartla bağışlayacağını bildirdi?", "Kendi canının yerine bir can bulursa", ["Köprüsünü yıkarsa", "Kırk akçe sadaka verirse", "Azrail'i yakalarsa"]],
+      ["Dumrul'un yerine canını vermeye kim razı oldu?", "Eşi", ["Babası", "Anası", "Kırk yiğidi"]],
+      ["Bu hikâyenin vermek istediği ana düşünce hangisidir?", "İnsan gücüne güvenip kibirlenmemeli; gerçek sevgi fedakârlıkla görünür.", ["Köprü yapan zengin olur.", "Güçlü olan her zaman kazanır.", "Ava çıkan kişi dikkatli olmalıdır."]]
+    ],
+    "Dede Korkut: Dirse Han Oğlu Boğaç Han": [
+      ["Dirse Han, Bayındır Han'ın şöleninde neden kara otağa oturtuldu?", "Oğlu ve kızı olmadığı için", ["Şölene geç kaldığı için", "Bayındır Han'a küstüğü için", "Kara rengi sevdiği için"]],
+      ["Dirse Han, eşinin öğüdüyle ne yaptı?", "Açları doyurdu, çıplakları giydirdi, borçluların borcunu ödedi.", ["Bayındır Han'la savaştı.", "Uzak bir ülkeye göç etti.", "Kırk namerdi cezalandırdı."]],
+      ["Oğlana \"Boğaç\" adını kim, neden verdi?", "Dede Korkut; meydanda boğayı yendiği için", ["Bayındır Han; şölende ilk o konuştuğu için", "Dirse Han; doğduğu gün boğa doğduğu için", "Anası; Hızır öyle söylediği için"]],
+      ["Hızır'a göre Boğaç'ın yarasına ne merhem olacaktı?", "Dağ çiçeği ile ana sütü", ["Kara koyun yahnisi", "Pınar suyu ile bal", "Kırk kızın duası"]],
+      ["Dirse Han oğlunu neden okla vurdu?", "Kırk namerdin oğlu hakkındaki yalanlarına inandığı için", ["Oğlu boğayı öldürdüğü için kızdığı için", "Avda onu geyik sandığı için", "Bayındır Han öyle emrettiği için"]]
+    ]
+  };
+  const yerelEser = (t) => (Object.prototype.hasOwnProperty.call(YEREL, t) ? YEREL[t] : null);
   // Öne çıkanlar: [Vikikaynak sayfa adı, yazar, tür, önerilen en küçük sınıf]. 9 = yalnız lise (ortaokulda görünmez); 5–8 öneridir, kapalı değildir.
   // Önerilen sınıf: çocuk kahramanlı, sade dilli eserler 5; savaş, şiddet ya da ağır konulu eserler 7–8; içeriği ayrıca gözden geçirilmemiş olanlar ihtiyatla 8. Yazar içindeki sıra, okullarda en çok okunanlardan başlar (öneri sırası).
   const SECKI = [
@@ -436,6 +494,7 @@
     ["Çakmak", "Ömer Seyfettin", "Hikâye", 8], ["Büyücü", "Ömer Seyfettin", "Hikâye", 8], ["İlk Namaz", "Ömer Seyfettin", "Hikâye", 5], ["Bir Hatıra", "Ömer Seyfettin", "Hikâye", 8],
     ["Aleko", "Ömer Seyfettin", "Hikâye", 8], ["Kurumuş Ağaçlar", "Ömer Seyfettin", "Hikâye", 8], ["Dünyanın Düzeni", "Ömer Seyfettin", "Hikâye", 8], ["Velinimet", "Ömer Seyfettin", "Hikâye", 8],
     ["Korkunç Bir Ceza", "Ömer Seyfettin", "Hikâye", 8], ["Yuf Borusu Seni Bekliyor", "Ömer Seyfettin", "Hikâye", 8], ["Kır Sineği", "Ömer Seyfettin", "Hikâye", 8], ["Vire", "Ömer Seyfettin", "Hikâye", 7],
+    ...Object.entries(YEREL).map(([t, e]) => [t, e.yazar, e.tur, e.sinif]),
     ["Parayı Veren Düdüğü Çalar", "Nasreddin Hoca", "Fıkra", 5], ["O Konuşursa Bu da Düşünür", "Nasreddin Hoca", "Fıkra", 5], ["Beni Baş Aşağı Gömün", "Nasreddin Hoca", "Fıkra", 5],
     ["Çok Gezseydi Bizim Eve de Uğrardı", "Nasreddin Hoca", "Fıkra", 5], ["Allah Versin", "Nasreddin Hoca", "Fıkra", 5],
     ["Küfe", "Mehmet Âkif Ersoy", "Şiir", 6], ["Seyfi Baba", "Mehmet Âkif Ersoy", "Şiir", 8], ["Küçük Asker", "Tevfik Fikret", "Şiir", 5], ["Ağustos Böceği ile Karınca", "Tevfik Fikret", "Şiir", 5],
@@ -470,6 +529,7 @@
   const vkv = () => { const k = kv(); k.vk = k.vk || {}; k.alinti = k.alinti || []; k.ayar = k.ayar || { boy: NO <= 8 ? 21 : 19, aralik: 1.75, font: "serif", tema: "acik" }; k.dk = k.dk || {}; return k; };
   const katalog = {}; // sayfa adı → {ad, yazar, tur, raf}
   SECKI.forEach((x, i) => (katalog[x[0]] = { ad: x[0], yazar: x[1], tur: x[2], sira: i, sinif: x[3] }));
+  Object.entries(YEREL).forEach(([t, e]) => { if (katalog[t]) Object.assign(katalog[t], { ad: e.ad, kaynak: e.kaynak, yerel: true }); });
   const sinifUygun = (t) => !(katalog[t] && katalog[t].sinif > NO); // önerilen sınıfı gelmemiş eser değil (bilinmeyenler uygun sayılır)
   const rafYukle = async (raf) => {
     const an = "vk-raf-" + raf.id, c = yerel.al(an);
@@ -504,6 +564,7 @@
   }
   // Eseri getir: önbellek → Vikikaynak. Kısa ana sayfa + alt sayfalar varsa bölümler sırayla birleştirilir.
   async function eserGetir(t, ilerle) {
+    const ye = yerelEser(t); if (ye) return { t: Date.now(), b: [{ ad: "", par: ye.par }], eksik: false, yerel: true };
     const an = "vk-m-" + t, c = yerel.al(an); if (c && c.b) return c;
     const ana = await vkSayfa(t), b = [];
     if (ana.alt.length && wc(ana.par.join(" ")) < 600) {
@@ -563,7 +624,7 @@
   // KITAP_SORU: metni doğrulanmış eserler için çoktan seçmeli anlama soruları. Anahtar Vikikaynak sayfa adıdır.
   // Biçim: "Kaşağı": [[soru, doğru, [yanlış, yanlış, yanlış]], ...] (her esere 5 soru — Adem'in isteği). Soru yalnızca metin okunup doğrulandıktan sonra eklenir.
   // Sorusu olmayan her eserde öğrenci türe göre "okuma kartı"nı doldurur (kendi cümleleriyle) ve ne kadar anladığını kendisi değerlendirir.
-  const KITAP_SORU = window.KITAP_SORU || {};
+  const KITAP_SORU = Object.assign({}, YEREL_SORU, window.KITAP_SORU || {});
   const KART_SORU = {
     Şiir: ["Şiir neyi anlatıyor? (konusu)", "En çok beğendiğin dize hangisi? Neden?", "Şiir sende hangi duyguyu uyandırdı?"],
     Fıkra: ["Fıkrada kimler var, olay nerede geçiyor?", "Fıkrayı güldüren nokta ne?", "Bu fıkra bize hangi dersi veriyor?"],
@@ -641,7 +702,7 @@
         <div class="vk-raflar">${[["secki", "⭐ Öne çıkanlar"], ...RAFLAR.map((r) => [r.id, r.ikon + " " + r.ad])].map(([id, ad]) => `<button class="kt-chip ${id === raf && !ara ? "on" : ""}" data-raf="${id}">${esc(ad)}</button>`).join("")}</div>
         <div id="vkListe" class="vk-liste"><p class="oa-not">Yükleniyor…</p></div>
         <p style="text-align:center"><button class="oa-btn ik" id="vkZar">🎲 Bana bir eser seç</button></p>
-        <p class="oa-not">Metinler <a href="${VK}" target="_blank" rel="noopener">Vikikaynak</a>'tan (özgür kütüphane) alınır; telifi serbest eserlerdir. Açmak için internet gerekir; bir kez açtığın eser bu cihazda saklanır, sonra internetsiz de okunur. Eski yazımlı eserlerde bazı kelimeler bugünkünden farklı yazılmış olabilir.</p>`;
+        <p class="oa-not">Metinler <a href="${VK}" target="_blank" rel="noopener">Vikikaynak</a>'tan (özgür kütüphane) alınır; telifi serbest eserlerdir. Açmak için internet gerekir; bir kez açtığın eser bu cihazda saklanır, sonra internetsiz de okunur. Eski yazımlı eserlerde bazı kelimeler bugünkünden farklı yazılmış olabilir. Dede Korkut hikâyeleri sitemizde sadeleştirilmiştir ve internetsiz de açılır.</p>`;
       const liste = el.querySelector("#vkListe"), inp = el.querySelector("#vkAra");
       inp.oninput = () => { ara = inp.value; clearTimeout(inp._z); inp._z = setTimeout(() => { listele(); el.querySelectorAll("[data-raf]").forEach((b) => b.classList.toggle("on", !ara && b.dataset.raf === raf)); }, 200); };
       el.querySelectorAll("[data-raf]").forEach((b) => (b.onclick = () => { raf = b.dataset.raf; ara = ""; ciz(); }));
@@ -742,7 +803,7 @@
             </div></div>
           ${eser.eksik ? `<p class="vk-uyari">⚠️ Vikikaynak'ta bu eserin metninin eksik olabileceği belirtilmiş.</p>` : ""}
           <article class="vk-metin ${A.font}" lang="tr" style="font-size:${A.boy}px;line-height:${A.aralik}">
-            ${no === 0 ? `<div class="vk-bas"><h1>${esc(e.ad)}</h1><p>${esc(e.yazar || "")}</p></div>` : ""}
+            ${no === 0 ? `<div class="vk-bas"><h1>${esc(e.ad)}</h1><p>${esc(e.yazar || "")}</p>${e.kaynak ? `<p class="vk-kaynak" style="font-size:.7em;opacity:.75;line-height:1.45">📜 ${esc(e.kaynak)}</p>` : ""}</div>` : ""}
             ${p.ad && (no === 0 || P[no - 1].bol !== p.bol) ? `<h2>${esc(p.ad)}</h2>` : ""}
             ${p.par.map((x) => `<p>${esc(x)}</p>`).join("")}
           </article>
@@ -819,7 +880,7 @@
         el.querySelector("#vkAnla").onclick = () => anlamaAc(t, geriKitaplik);
         const on = el.querySelector("#vkOneri"); if (on) on.onclick = () => eserAc(o);
         el.querySelector("#vkKit").onclick = geriKitaplik;
-        el.querySelector("#vkPaylas").onclick = () => paylas(`${e.ad}${e.yazar ? " — " + e.yazar : ""} okudum${d.puan ? " " + "⭐".repeat(d.puan) : ""}. Sen de ücretsiz oku: ${vkAdres(t)}`);
+        el.querySelector("#vkPaylas").onclick = () => paylas(`${e.ad}${e.yazar ? " — " + e.yazar : ""} okudum${d.puan ? " " + "⭐".repeat(d.puan) : ""}. Sen de ücretsiz oku: ${e.yerel ? location.origin + location.pathname : vkAdres(t)}`);
       };
       parcaCiz(yKonum || 0);
     }, e.ad, () => { const s = document.querySelector(".vk-secim"); if (s) s.remove(); geriKitaplik(); });
