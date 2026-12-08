@@ -1013,7 +1013,7 @@ async function ozetYouTube() {
   const l = [];
   for (const e of x.getElementsByTagName('entry')) {
     const g = (t) => (e.getElementsByTagName(t)[0] || {}), t = (g('title').textContent || '').trim(), k = t.toLocaleLowerCase('tr');
-    if (!/özet|ozet/.test(k) && !/\d+\s*-\s*\d+/.test(t)) continue;
+    if (/highlights/.test(k) || !/özet|ozet/.test(k)) continue; // uluslararası 'Highlights' videoları Türkiye'de engelli
     if (/1\. lig|premier|bundesliga|ligue|la liga|serie a|şampiyonlar|avrupa ligi|konferans|basketbol|nba|euroleague/.test(k)) continue;
     const temiz = t.replace(/\s*[|│].*$/, '').replace(/\s*-?\s*highlights\s*\/?\s*(özet|ozet)?.*$/i, '').replace(/\s*-?\s*maç özeti.*$/i, '').replace(/\s*\((?!\s*\d{1,2}\s*-\s*\d{1,2}\s*\))[^)]*\)\s*$/, '').replace(/\(\s*(\d{1,2})\s*-\s*(\d{1,2})\s*\)/, ' $1-$2 ').replace(/\s+/g, ' ').trim();
     const m = temiz.match(/^(.+?)\s+(\d{1,2})\s*-\s*(\d{1,2})\s+(.+)$/) || temiz.match(/^(.+?)\s+-\s+(.+)$/);
@@ -1028,7 +1028,7 @@ function ozetCiz(el, l, not) {
   const gruplar = [...new Set(l.map((x) => x.grup))];
   el.innerHTML = gruplar.map((g) => '<h3 class="oz-hafta">' + esc(g) + '</h3><ul class="maclar oz-list">' + l.filter((x) => x.grup === g).map((x) => {
     const gs = /galatasaray/i.test(x.ev + x.dep);
-    return '<li class="oz-mac' + (gs ? ' gs' : '') + '" data-ozet="' + esc(x.url) + '" title="Çift tıkla: özeti izle"><span class="t ev">' + esc(x.ev) + '</span><b class="skor">' + (x.eg == null ? 'vs' : x.eg + ' - ' + x.dg) + '</b><span class="t dep">' + esc(x.dep) + '</span><span class="oz-oynat">▶</span></li>';
+    return '<li class="oz-mac' + (gs ? ' gs' : '') + '" data-ozet="' + esc(x.url || '') + '" data-ev="' + esc(x.ev) + '" data-dep="' + esc(x.dep) + '" title="Çift tıkla: özeti izle"><span class="t ev">' + esc(x.ev) + '</span><b class="skor">' + (x.eg == null ? 'vs' : x.eg + ' - ' + x.dg) + '</b><span class="t dep">' + esc(x.dep) + '</span><span class="oz-oynat">▶</span></li>';
   }).join('') + '</ul>').join('') + (not ? '<p class="note">' + not + '</p>' : '');
 }
 async function loadOzetler(zorla) {
@@ -1038,7 +1038,7 @@ async function loadOzetler(zorla) {
     if (zorla) { try { store.set('c:' + VERI_URL + 'ozet.json', null); } catch (e) { /* geç */ } }
     if (!el0.querySelector('.oz-list')) el0.innerHTML = '<div class="skeleton"></div><div class="skeleton"></div>';
     const j = JSON.parse(await getText(VERI_URL + 'ozet.json', 15));
-    if (j.liste && j.liste.length) { ozetCiz(el0, j.liste.map((x) => Object.assign({ grup: x.hafta ? x.hafta + '. hafta' : 'Son özetler' }, x)), 'Son güncelleme: ' + new Date(j.zaman).toLocaleTimeString('tr', { hour: '2-digit', minute: '2-digit' })); return; }
+    if (j.liste && j.liste.length) { ozetCiz(el0, j.liste.map((x) => Object.assign({ grup: x.hafta ? x.hafta + '. hafta' : 'Son maçlar' }, x)), 'Son güncelleme: ' + new Date(j.zaman).toLocaleTimeString('tr', { hour: '2-digit', minute: '2-digit' })); return; }
   } catch (e) { /* yedek yöntemlere geç */ }
   try {
     const yt = await ozetYouTube();
@@ -1072,7 +1072,32 @@ async function loadOzetlerSite(zorla) {
     el.innerHTML = '<p class="note">Özet listesi şu an alınamadı.</p><button class="btn sm" id="ozetSite">beIN Sports özet sayfasını aç</button>';
   }
 }
-document.addEventListener('dblclick', (e) => { const li = e.target.closest('[data-ozet]'); if (li) { e.preventDefault(); openUrl(li.dataset.ozet, 'Maç özeti', false, true); } });
+// Videosu listede olmayan maç: beIN SPORTS Türkiye özetini cihazdan (Türkiye'den) ara; bulunamazsa YouTube aramasını aç
+const takimK = (x) => String(x).toLocaleLowerCase('tr').replace(/[çğıöşüâî]/g, (c) => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u', â: 'a', î: 'i' })[c]).replace(/[^a-z ]/g, ' ').split(/\s+/).filter((w) => w && !['fk', 'sk', 'as', 'jk', 'sf', 'istanbul', 'caykur', 'rams', 'fatih', 'kulubu'].includes(w))[0] || '';
+async function ozetBul(ev, dep) {
+  const k = 'ozBul:' + takimK(ev) + '|' + takimK(dep), c = store.get(k, null);
+  if (c) return c;
+  try {
+    const html = await getText('https://www.youtube.com/results?hl=tr&gl=TR&search_query=' + encodeURIComponent(ev + ' ' + dep + ' hafta maç özeti beIN SPORTS Türkiye'), 60, { bellek: true });
+    const a = takimK(ev).slice(0, 5), b = takimK(dep).slice(0, 5);
+    for (const re of [/"videoRenderer":\{"videoId":"([\w-]{11})"[\s\S]{0,1500}?"title":\{"runs":\[\{"text":"((?:[^"\\]|\\.)*)"/g, /"contentId":"([\w-]{11})"[\s\S]{0,2500}?"title":\{"content":"((?:[^"\\]|\\.)*)"/g]) {
+      let m; while ((m = re.exec(html))) {
+        const t = m[2].replace(/\\u0026/g, '&'), tk = t.toLocaleLowerCase('tr'), n = takimK(t.split('-')[0]).slice(0, 5), n2 = takimK((t.split('-')[1] || '').split('|')[0]).slice(0, 5);
+        if (/highlights/.test(tk) || !/hafta\s*maç\s*özet/.test(tk) || n !== a || n2 !== b) continue;
+        const u = 'https://www.youtube.com/watch?v=' + m[1]; store.set(k, u); return u;
+      }
+    }
+  } catch (e) { /* aramayı aç */ }
+  return null;
+}
+document.addEventListener('dblclick', async (e) => {
+  const li = e.target.closest('[data-ozet]'); if (!li) return; e.preventDefault();
+  if (li.dataset.ozet) { openUrl(li.dataset.ozet, 'Maç özeti', false, true); return; }
+  toast('Özet aranıyor…');
+  const u = await ozetBul(li.dataset.ev, li.dataset.dep);
+  if (u) li.dataset.ozet = u;
+  openUrl(u || 'https://www.youtube.com/results?search_query=' + encodeURIComponent(li.dataset.ev + ' ' + li.dataset.dep + ' hafta maç özeti beIN SPORTS Türkiye'), 'Maç özeti', false, true);
+});
 document.addEventListener('click', (e) => { if (e.target.closest('#ozetYenile')) loadOzetler(true); else if (e.target.closest('#ozetSite')) openUrl(OZET_SAYFA, 'beIN Sports', false, true); });
 const sporYukle = { puan: loadPuan, fikstur: loadFikstur, maclar: loadLigMaclar, ozet: () => loadOzetler(), haber: () => {} };
 function sporAlt(a) {
