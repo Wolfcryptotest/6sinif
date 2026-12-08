@@ -7,7 +7,7 @@ const blok = (bas, son) => { const i = src.indexOf(bas), j = src.indexOf(son, i)
 const kod = blok('const GN =', 'const SPOR_LINK') + blok('const OZET_KAYNAK', 'const DUR') + blok('const HABER_KANAL', 'let VH');
 const { HABER, SPOR, OZET_KAYNAK, HABER_KANAL, SEHIR_KAYNAK, ECZANE_KAYNAK } = new Function(kod + ';return {HABER,SPOR,OZET_KAYNAK,HABER_KANAL,SEHIR_KAYNAK:typeof SEHIR_KAYNAK==="undefined"?[]:SEHIR_KAYNAK,ECZANE_KAYNAK:typeof ECZANE_KAYNAK==="undefined"?[]:ECZANE_KAYNAK};')();
 const ad = (u) => { let h = 0x811c9dc5; for (let i = 0; i < u.length; i++) { h ^= u.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(16).padStart(8, '0') + '.txt'; };
-const UA = { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36', 'accept-language': 'tr-TR,tr;q=0.9' };
+const UA = { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36', 'accept-language': 'tr-TR,tr;q=0.9', cookie: 'PREF=gl=TR&hl=tr; CONSENT=YES+1' };
 const al = async (u) => { const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(20000) }); if (!r.ok) throw new Error(r.status + ' ' + u); return r.text(); };
 const eski = (() => { try { return JSON.parse(fs.readFileSync(out + '/kanal.json', 'utf8')); } catch { return {}; } })();
 const kanal = {};
@@ -69,6 +69,18 @@ try {
     if (id) ozEkle(ozetCoz(t, 'https://www.youtube.com/watch?v=' + id, p), 'rss');
   }
 } catch (e) { console.log('özet rss hata', e.message); }
+// beIN SPORTS Türkiye oynatma listeleri: "Süper Lig" + "özet" geçen listelerin RSS'i (her biri son 15 video)
+try {
+  const html = await al('https://www.youtube.com/channel/' + OZ_KANAL + '/playlists?hl=tr&gl=TR');
+  const pls = []; const re = /"(?:playlistId|contentId)":"(PL[\w-]{16,40})"[\s\S]{0,3000}?"(?:title":\{"simpleText":"|title":\{"content":"|text":")((?:[^"\\]|\\.)*)"/g; let m;
+  while ((m = re.exec(html))) if (!pls.some((p) => p.id === m[1])) pls.push({ id: m[1], t: deesc(m[2]) });
+  console.log('listeler: ' + pls.length + ' ' + pls.slice(0, 25).map((p) => p.id + '=' + p.t).join(' ## '));
+  for (const pl of pls.filter((p) => /süper lig/i.test(p.t) && /özet/i.test(p.t)).slice(0, 4)) {
+    try { const x = await al('https://www.youtube.com/feeds/videos.xml?playlist_id=' + pl.id);
+      for (const e of x.split('<entry>').slice(1)) { const id = (e.match(/<yt:videoId>([^<]+)/) || [])[1], t = deesc((e.match(/<title>([^<]+)/) || [])[1] || ''), pb = (e.match(/<published>([^<]+)/) || [])[1]; if (id) ozEkle(ozetCoz(t, 'https://www.youtube.com/watch?v=' + id, pb), 'liste'); }
+    } catch (e) { console.log('liste hata', pl.id, e.message); }
+  }
+} catch (e) { console.log('listeler hata', e.message); }
 // RSS yalnız son 15 videoyu verir: son iki haftanın özetlerini YouTube aramasıyla tamamla
 const sonHafta = Math.max(0, ...[...ozBul.values()].map((o) => o.hafta), ...ozetEski.map((o) => o.hafta || 0));
 for (const q of [...(sonHafta ? [sonHafta, sonHafta - 1] : []).map((h) => h + '. Hafta Maç ÖZETİ Trendyol Süper Lig beIN SPORTS'), 'Highlights/Özet Trendyol Süper Lig', 'Maç ÖZETİ Trendyol Süper Lig beIN SPORTS']) {
@@ -106,7 +118,8 @@ try {
   for (let i = 0; i < ara.length; i += 4) {
     await Promise.all(ara.slice(i, i + 4).map(async (m) => {
       try {
-        const html = await al('https://www.youtube.com/results?search_query=' + encodeURIComponent(m.ev + ' ' + m.dep + ' hafta maç özeti beIN SPORTS Türkiye'));
+        const html = await al('https://www.youtube.com/results?gl=TR&hl=tr&search_query=' + encodeURIComponent(m.ev + ' ' + m.dep + ' hafta maç özeti beIN SPORTS Türkiye'));
+        if (!globalThis.__ornek) { globalThis.__ornek = 1; console.log('örnek arama', m.ev, m.dep, ytSayfaVideolari(html).slice(0, 5).map((v) => v.t).join(' ## ')); }
         for (const v of ytSayfaVideolari(html)) { const o = ozetCoz(v.t, 'https://www.youtube.com/watch?v=' + v.id, null); if (o && ayni(o.ev, m.ev) && ayni(o.dep, m.dep)) { ozEkle(o, 'macArama'); bulunan++; break; } }
       } catch (e) { /* sonraki saat */ }
     }));
