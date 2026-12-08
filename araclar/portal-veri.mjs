@@ -41,7 +41,8 @@ function ozetCoz(t, url, tarih) {
   const k = t.toLocaleLowerCase('tr');
   if (!/özet|ozet/.test(k)) return null;
   if (BASKA_LIG.test(k)) return null;
-  if (!/süper lig|super lig/.test(k) || !/\d+\.\s*hafta|highlights/.test(k)) return null; // beIN biçimleri // yalnız beIN biçimi: "Ev - Dep | 14. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig"
+  if (/highlights/.test(k)) return null; // uluslararası kanal: Türkiye'de engelli
+  if (!/süper lig|super lig/.test(k) || !/\d+\.\s*hafta\s*maç\s*özet/.test(k)) return null; // yalnız beIN SPORTS Türkiye biçimi: "Ev - Dep | 14. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig" // yalnız beIN biçimi: "Ev - Dep | 14. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig"
   const temiz = t.replace(/\s*[|│].*$/, '').replace(/\s*-?\s*highlights\s*\/?\s*(özet|ozet)?.*$/i, '').replace(/\s*-?\s*maç özeti.*$/i, '').replace(/\s*\((?!\s*\d{1,2}\s*-\s*\d{1,2}\s*\))[^)]*\)\s*$/, '').replace(/\(\s*(\d{1,2})\s*-\s*(\d{1,2})\s*\)/, ' $1-$2 ').replace(/\s+/g, ' ').trim();
   const m = temiz.match(/^(.+?)\s+(\d{1,2})\s*-\s*(\d{1,2})\s+(.+)$/) || temiz.match(/^(.+?)\s+-\s+(.+)$/);
   if (!m) return null;
@@ -97,6 +98,21 @@ try {
     } catch (e) { /* o gün geç */ }
   }));
 } catch (e) { console.log('espn hata', e.message); }
+// Her oynanmış maç için beIN SPORTS Türkiye özetini ara (listede yoksa). Bir kez bulunan özet saklanır, tekrar aranmaz.
+{
+  const var_ = (m) => [...ozBul.values(), ...ozetEski].some((o) => ayni(o.ev, m.ev) && ayni(o.dep, m.dep));
+  const ara = sonuc.filter((m) => !var_(m) && Date.now() - Date.parse(m.tarih) > 2 * 36e5).sort((a, b) => b.tarih.localeCompare(a.tarih)).slice(0, 60);
+  let bulunan = 0;
+  for (let i = 0; i < ara.length; i += 4) {
+    await Promise.all(ara.slice(i, i + 4).map(async (m) => {
+      try {
+        const html = await al('https://www.youtube.com/results?search_query=' + encodeURIComponent(m.ev + ' ' + m.dep + ' hafta maç özeti beIN SPORTS Türkiye'));
+        for (const v of ytSayfaVideolari(html)) { const o = ozetCoz(v.t, 'https://www.youtube.com/watch?v=' + v.id, null); if (o && ayni(o.ev, m.ev) && ayni(o.dep, m.dep)) { ozEkle(o, 'macArama'); bulunan++; break; } }
+      } catch (e) { /* sonraki saat */ }
+    }));
+  }
+  console.log('maç araması: ' + ara.length + ' maç, ' + bulunan + ' özet');
+}
 for (const o of [...ozBul.values(), ...ozetEski]) {
   if (o.eg != null) continue;
   const s = sonuc.filter((x) => ayni(x.ev, o.ev) && ayni(x.dep, o.dep)).sort((a, b) => b.tarih.localeCompare(a.tarih))[0];
