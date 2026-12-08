@@ -807,7 +807,9 @@ function uygulamaAc(a) {
   if (!sema) { openUrl(a.url, a.ad, false, true); return; }
   let gitti = false; const izle = () => { if (document.hidden) gitti = true; };
   document.addEventListener('visibilitychange', izle);
-  try { window.location.href = sema; } catch (e) { /* geç */ }
+  const AL = plug('AppLauncher');
+  if (AL && AL.openUrl) AL.openUrl({ url: sema }).then((r) => { if (r && r.completed) gitti = true; }).catch(() => { try { window.location.href = sema; } catch (e) { /* geç */ } });
+  else { try { window.location.href = sema; } catch (e) { /* geç */ } }
   setTimeout(() => { document.removeEventListener('visibilitychange', izle); if (!gitti && !document.hidden) openUrl(a.url, a.ad, false, true); }, 1600);
 }
 // Sosyal alt sekmeleri: Uygulamalar / YouTube
@@ -823,7 +825,7 @@ $('#apps').addEventListener('click', (e) => {
   const del = e.target.closest('[data-del]');
   if (del) { const l = apps(); l.splice(+del.dataset.del, 1); store.set('apps', l); renderApps(); return; }
   const b = e.target.closest('.app[data-i]'); if (!b || editMode) return;
-  const a = apps()[+b.dataset.i]; openUrl(a.url, a.ad, false, true);
+  const a = apps()[+b.dataset.i]; uygulamaAc(a); // telefonda yüklüyse asıl uygulama açılır
 });
 $('#addApp').addEventListener('submit', (e) => {
   e.preventDefault(); const f = new FormData(e.target), ad = String(f.get('ad')).trim(), url = String(f.get('url')).trim();
