@@ -24,6 +24,7 @@
   </button>
 </header>
 
+<nav class="ust-menu" id="ustMenu" hidden></nav>
 <main id="main">
   <!-- ANA SAYFA -->
   <section class="view active" id="v-ana">
@@ -32,8 +33,22 @@
       <button class="btn" id="sabahIzle">▶ İzle</button>
     </div>
     <div class="hero" id="heroWeather"><div class="skeleton tall"></div></div>
-    <div class="card"><div class="card-head"><h2>7 günlük</h2><button class="link mgm" data-u="https://www.mgm.gov.tr/tahmin/il-ve-ilceler.aspx?il=Gaziantep">MGM ›</button></div><div class="days" id="days"><div class="skeleton tall"></div></div></div>
-    <div class="card yaver-kart">
+    <div class="card basliklar" id="baslikKart">
+      <div class="card-head"><h2>Tüm başlıklar</h2></div>
+      <div class="bl-grid">
+        <div class="bl"><button class="bl-ana" data-hb="haber">📰 Haber</button><div class="bl-alt"><button data-hb="haber:0">Gündem</button><button data-hb="haber:1">Siyaset</button><button data-hb="haber:2">Ekonomi</button><button data-hb="haber:3">Dünya</button><button data-hb="haber:4">Gaziantep</button><button data-hb="haber:5">Teknoloji</button></div></div>
+        <div class="bl"><button class="bl-ana" data-hb="kaydir:vhKart">🎬 Video</button><div class="bl-alt"><button data-hb="sabah">Sabah bülteni</button><button data-hb="kaydir:vhKart">Video haber</button><button data-hb="kaydir:gunCard">Günün özeti</button></div></div>
+        <div class="bl"><button class="bl-ana" data-hb="spor">⚽ Spor</button><div class="bl-alt"><button data-hb="spor:haber:0">Galatasaray</button><button data-hb="spor:haber:1">GS Transfer</button><button data-hb="spor:haber:2">Süper Lig</button><button data-hb="spor:haber:3">Gaziantep FK</button><button data-hb="spor:puan">Puan durumu</button><button data-hb="spor:fikstur">GS Fikstür</button><button data-hb="spor:maclar">Maçlar</button></div></div>
+        <div class="bl"><button class="bl-ana" data-hb="namaz">🕌 Namaz</button><div class="bl-alt"><button data-hb="namaz">Vakitler</button><button data-hb="namaz:kuranCard">Kur'an-ı Kerim</button><button data-hb="namaz:hadisCard">Hadis-i Şerif</button></div></div>
+        <div class="bl"><button class="bl-ana" data-hb="sehir">📍 Şehir</button><div class="bl-alt"><button data-hb="sehir">Nöbetçi eczane</button><button data-hb="sehir:sehirKartlar">Gaziantep'te olaylar</button><button data-hb="sehir:quakes">Depremler</button><button data-hb="sehir:sehirLinks">Şehir hizmetleri</button></div></div>
+        <div class="bl"><button class="bl-ana" data-hb="dinle">🎧 Dinle</button><div class="bl-alt"><button data-hb="dinle:muzik">Müzik</button><button data-hb="dinle:radyo">Radyo</button><button data-hb="dinle:kitap">Sesli kitap</button></div></div>
+        <div class="bl"><button class="bl-ana" data-hb="piyasa">📈 Piyasa</button><div class="bl-alt"><button data-hb="piyasa">Piyasa ekranı</button><button data-hb="kaydir:piyasa">Kısa özet</button></div></div>
+        <div class="bl"><button class="bl-ana" data-hb="sosyal">▶ Sosyal</button><div class="bl-alt"><button data-hb="sosyal:uyg">Uygulamalar</button><button data-hb="sosyal:yt">YouTube kanallarım</button></div></div>
+      </div>
+    </div>
+    <div class="card namaz-mini" id="namazMini"><div class="card-head"><h2>Namaz vakitleri</h2><button class="link" data-go="namaz">Kur'an · Hadis ›</button></div><div class="vakitler" id="vakitMini"><div class="skeleton"></div></div></div>
+    <div class="card" id="gunlukKart"><div class="card-head"><h2>7 günlük</h2><button class="link mgm" data-u="https://www.mgm.gov.tr/tahmin/il-ve-ilceler.aspx?il=Gaziantep">MGM ›</button></div><div class="days" id="days"><div class="skeleton tall"></div></div></div>
+    <div class="card yaver-kart" id="yaverKart">
       <div class="card-head"><h2>Yaver'e sor</h2><button class="link" id="yaverAc2">Sohbet ›</button></div>
       <div class="chips" id="yaverHizli"><button data-s="__brifing">🔊 Günlük özet</button><button data-s="__sohbet">🎙 Sesli sohbet</button><button data-s="__bulten">📺 Video bülten</button><button data-s="Bugün ve yarın Gaziantep'te hava nasıl, şemsiye lazım mı?">Hava</button><button data-s="Galatasaray'da son durum ne? Transfer ve maç haberlerini özetle.">Galatasaray</button><button data-s="Piyasalar bugün nasıl? Dolar, euro, altın ve bitcoin.">Piyasa</button></div>
     </div>
@@ -42,7 +57,7 @@
       <ol class="ozet-list" id="saatList"><li><div class="skeleton"></div></li></ol>
       <p class="note">Son bir saatte en çok haber sitesinin verdiği haberler; sayı, kaç ayrı kaynağın haberi verdiğini gösterir.</p>
     </div>
-    <div class="card vh">
+    <div class="card vh" id="vhKart">
       <div class="card-head"><h2>Video haber</h2><button class="link" id="vhBulten" hidden>▶ Art arda izle</button></div>
       <div id="vhList"><div class="skeleton tall"></div></div>
       <p class="note">Haber kanallarının videoları saat saat, en yeni üstte. Özetler Yaver'den; Yaver kapalıysa videonun kendi açıklamasından.</p>
@@ -52,10 +67,10 @@
       <div id="gunList"></div>
       <p class="note">Uygulama açık kaldıkça (bilgisayarda arka planda da) her saatin öne çıkan haberleri buraya eklenir; 7 gün saklanır.</p>
     </details>
-    <div class="card"><div class="card-head"><h2>Piyasalar</h2><button class="link" id="piyasaTum">📈 Tümü ›</button></div><div class="ticker" id="piyasa"><div class="skeleton"></div></div><p class="note" id="piyasaNot"></p></div>
-    <div class="card gs"><div class="card-head"><h2>Galatasaray</h2><button class="link" data-go="spor">Tümü</button></div><div id="gsSiradaki"></div><ul class="news" id="gsMini"></ul></div>
-    <div class="card"><div class="card-head"><h2>Şehirde son olay</h2><button class="link" data-go="sehir">Şehir ›</button></div><div id="sehirMini"><span class="note">—</span></div></div>
-    <div class="card"><div class="card-head"><h2>Son deprem</h2><button class="link" data-go="sehir">Liste</button></div><div id="depremMini"></div></div>
+    <div class="card" id="piyasaKart"><div class="card-head"><h2>Piyasalar</h2><button class="link" id="piyasaTum">📈 Tümü ›</button></div><div class="ticker" id="piyasa"><div class="skeleton"></div></div><p class="note" id="piyasaNot"></p></div>
+    <div class="card gs" id="gsKart"><div class="card-head"><h2>Galatasaray</h2><button class="link" data-go="spor">Tümü</button></div><div id="gsSiradaki"></div><ul class="news" id="gsMini"></ul></div>
+    <div class="card" id="sehirKart"><div class="card-head"><h2>Şehirde son olay</h2><button class="link" data-go="sehir">Şehir ›</button></div><div id="sehirMini"><span class="note">—</span></div></div>
+    <div class="card" id="depremKart"><div class="card-head"><h2>Son deprem</h2><button class="link" data-go="sehir">Liste</button></div><div id="depremMini"></div></div>
   </section>
 
   <!-- HABERLER -->
@@ -66,11 +81,12 @@
 
   <!-- SPOR -->
   <section class="view" id="v-spor">
-    <div class="seg" id="sporSeg"><button data-sp="haber" class="on">Haberler</button><button data-sp="puan">Puan</button><button data-sp="fikstur">GS Fikstür</button><button data-sp="maclar">Maçlar</button></div>
+    <div class="seg" id="sporSeg"><button data-sp="haber" class="on">Haberler</button><button data-sp="puan">Puan</button><button data-sp="fikstur">GS Fikstür</button><button data-sp="maclar">Maçlar</button><button data-sp="ozet">Özetler</button></div>
     <div class="sp" data-sp="haber"><div class="chips" id="sporChips"></div><ul class="news big" id="sporList"></ul></div>
     <div class="sp card" data-sp="puan" hidden><div class="card-head"><h2>Süper Lig puan durumu</h2><span class="note" id="puanSezon"></span></div><div class="scroll"><table class="puan" id="puanTablo"><tr><td><div class="skeleton"></div></td></tr></table></div><p class="note">O: oynanan · G/B/M: galibiyet, beraberlik, mağlubiyet · Av: averaj · P: puan. Renkli çizgi Avrupa ve düşme hattını gösterir.</p></div>
     <div class="sp" data-sp="fikstur" hidden><div class="card"><h2>Sıradaki maçlar</h2><ul class="maclar" id="gsSonraki"><li><div class="skeleton"></div></li></ul></div><div class="card"><h2>Son maçlar</h2><ul class="maclar" id="gsSonuc"><li><div class="skeleton"></div></li></ul></div></div>
     <div class="sp card" data-sp="maclar" hidden><div class="card-head"><h2>Süper Lig · bu hafta</h2><button class="link" id="maclarYenile">Yenile</button></div><ul class="maclar" id="ligMaclar"><li><div class="skeleton"></div></li></ul><p class="note">Canlı maçlarda skor dakikada bir yenilenir.</p></div>
+    <div class="sp card" data-sp="ozet" hidden><div class="card-head"><h2>Süper Lig · maç özetleri</h2><button class="link" id="ozetYenile">Yenile</button></div><p class="note">Maça <b>çift tıkla</b>, özet portalın içinde açılır.</p><div id="ozetListe"><div class="skeleton"></div></div></div>
   </section>
 
   <!-- SOSYAL -->
@@ -136,12 +152,12 @@
 
   <!-- ŞEHİR -->
   <section class="view" id="v-sehir">
+    <div class="sehir-bas"><h2>Gaziantep'te neler oluyor</h2><button class="link" id="sehirYenile">Yenile</button></div>
+    <div id="sehirKartlar"><div class="card"><div class="skeleton"></div></div></div>
     <div class="card ecz-kart"><h2>💊 Nöbetçi eczaneler</h2><p class="note" id="eczTarih"></p>
       <div class="seg mini" id="eczSeg"><button data-i="sahinbey" class="on">Şahinbey</button><button data-i="sehitkamil">Şehitkamil</button></div>
       <ul class="ecz-list" id="eczList"><li><div class="skeleton"></div></li></ul>
     </div>
-    <div class="sehir-bas"><h2>Gaziantep'te neler oluyor</h2><button class="link" id="sehirYenile">Yenile</button></div>
-    <div id="sehirKartlar"><div class="card"><div class="skeleton"></div></div></div>
     <div class="card"><div class="card-head"><h2>Son depremler</h2><label class="switch-sm"><input type="checkbox" id="yakinOnly"> Yalnız 250 km içi</label></div><ul class="quakes" id="quakes"></ul><p class="note">Yalnız 4 ve üzeri, son 30 gün. Kaynak: AFAD (yedek: Kandilli).</p></div>
     <div class="card"><h2>Şehir hizmetleri</h2><div class="quick" id="sehirLinks"></div></div>
   </section>
@@ -176,6 +192,7 @@
       <div class="chans" id="ytChans"></div>
     </section>
     <section class="ayar" id="a-yaver"><h3>Yaver asistan</h3>
+      <p class="note" id="ollamaDurum"></p>
     <div class="row" style="display:block">
             <p class="note">Google AI Studio'dan (aistudio.google.com → Get API key) aldığın ücretsiz Gemini anahtarını buraya yapıştır. Anahtar yalnız bu cihazda saklanır, başka yere gönderilmez.</p>
       <input class="arama" id="yaverKey" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Gemini API anahtarı"><div class="yaver-tus"><button class="btn" id="yaverYapistir">📋 Panodan yapıştır ve kaydet</button><button class="btn ghost" id="yaverKeyKaydet">Kaydet</button></div>
@@ -184,6 +201,16 @@
       <p class="note" style="margin-bottom:4px">Yaver'in bilmesini istediğin notlar (projelerin, ajandan, önemli günler). Günlük özette bunları da hatırlatır:</p>
       <textarea class="arama" id="yaverNot" rows="4" placeholder="Ör. Lans projesi: rapor cuma teslim. Cumartesi Emir'in maçı."></textarea>
     </div>
+    </section>
+    <section class="ayar" id="a-havasehir"><h3>Hava durumu şehirleri</h3>
+      <p class="note">Ana sayfadaki hava kartı ve harita bu şehirler arasında geçiş yapar (kartın altındaki ⇄ düğmesi). İl adlarını virgülle yaz, ilk yazdığın açılışta gösterilir. Ör: Gaziantep, Karabük</p>
+      <input class="arama" id="havaSehirInput" placeholder="Gaziantep, Karabük">
+    </section>
+    <section class="ayar" id="a-kaynak"><h3>Haber kaynaklarım</h3>
+      <p class="note">Görmek istemediğin kaynaklar: haber listelerinde ve Şehir sekmesinde hiç çıkmaz. Kaynağın listede yazdığı adı (ör. A Haber) ya da site adresini (ör. ahaber.com.tr) yaz, virgülle ayır. Bir haberi okurken üstteki "🚫 Engelle" ile de ekleyebilirsin.</p>
+      <textarea class="arama" id="engelInput" rows="3" placeholder="A Haber, ..."></textarea>
+      <p class="note" style="margin-top:10px">Şehir sekmesine eklemek istediğin yerel haber sitelerinin RSS adresleri (her satıra bir tane). Buradan gelen haberler de aynı tekrar ayıklamasından geçer.</p>
+      <textarea class="arama" id="ekRssInput" rows="3" placeholder="https://..."></textarea>
     </section>
     <section class="ayar" id="a-sehir"><h3>Şehir: mahallelerim</h3>
       <p class="note">Bu mahallelerin geçtiği haberler Şehir sekmesinde Şehir sekmesindeki "Mahallem" kartında toplanır. Virgülle ayır.</p>
@@ -231,7 +258,7 @@
 <div class="oynatici" id="player" hidden><button id="pToggle" aria-label="Oynat/Durdur">❚❚</button><span id="pName"></span><button id="pClose" aria-label="Kapat">✕</button></div>
 <audio id="audio" preload="none" playsinline></audio>
 <div class="okuyucu" id="okuyucu" hidden>
-  <div class="ok-bar"><button id="okKapat" aria-label="Kapat">‹ Geri</button><span id="okKaynak"></span><button id="okBoyut" aria-label="Yazı boyutu">A±</button><button id="okAc">Sitede aç</button></div>
+  <div class="ok-bar"><button id="okKapat" aria-label="Kapat">‹ Geri</button><span id="okKaynak"></span><button id="okBoyut" aria-label="Yazı boyutu">A±</button><button id="okEngel" title="Bu kaynağın haberlerini bir daha gösterme">🚫 Engelle</button><button id="okAc">Sitede aç</button></div>
   <article id="okIcerik"></article>
 </div>
 <div class="scanner" id="scanner" hidden>

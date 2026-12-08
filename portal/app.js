@@ -2,6 +2,12 @@
 'use strict';
 /* ================= AYARLAR ================= */
 const CITY = { ad: 'Gaziantep', lat: 37.0662, lon: 37.3833 };
+// Sürüm 37: hava durumu için seçilebilir şehirler (Ayarlar → Hava durumu şehirleri). Namaz, deprem ve Şehir sekmesi Gaziantep'te kalır.
+const IL81 = {Adana:[37.00,35.32],'Adıyaman':[37.76,38.28],'Afyonkarahisar':[38.76,30.54],'Ağrı':[39.72,43.05],Amasya:[40.65,35.83],Ankara:[39.93,32.86],Antalya:[36.90,30.70],Artvin:[41.18,41.82],'Aydın':[37.85,27.85],'Balıkesir':[39.65,27.88],Bilecik:[40.14,29.98],'Bingöl':[38.88,40.50],Bitlis:[38.40,42.11],Bolu:[40.74,31.61],Burdur:[37.72,30.29],Bursa:[40.19,29.06],'Çanakkale':[40.15,26.41],'Çankırı':[40.60,33.62],'Çorum':[40.55,34.95],Denizli:[37.78,29.09],'Diyarbakır':[37.91,40.23],Edirne:[41.68,26.56],'Elazığ':[38.67,39.22],Erzincan:[39.75,39.49],Erzurum:[39.90,41.27],'Eskişehir':[39.78,30.52],Gaziantep:[37.0662,37.3833],Giresun:[40.91,38.39],'Gümüşhane':[40.46,39.48],Hakkari:[37.58,43.74],Hatay:[36.20,36.16],Isparta:[37.76,30.55],Mersin:[36.81,34.64],'İstanbul':[41.01,28.98],'İzmir':[38.42,27.14],Kars:[40.60,43.10],Kastamonu:[41.38,33.78],Kayseri:[38.73,35.49],'Kırklareli':[41.73,27.22],'Kırşehir':[39.15,34.17],Kocaeli:[40.77,29.92],Konya:[37.87,32.48],'Kütahya':[39.42,29.98],Malatya:[38.35,38.31],Manisa:[38.61,27.43],'Kahramanmaraş':[37.58,36.94],Mardin:[37.31,40.74],'Muğla':[37.22,28.36],'Muş':[38.75,41.51],'Nevşehir':[38.62,34.71],'Niğde':[37.97,34.68],Ordu:[40.98,37.88],Rize:[41.02,40.52],Sakarya:[40.78,30.40],Samsun:[41.29,36.33],Siirt:[37.93,41.94],Sinop:[42.03,35.15],Sivas:[39.75,37.02],'Tekirdağ':[40.98,27.51],Tokat:[40.31,36.55],Trabzon:[41.00,39.72],Tunceli:[39.11,39.55],'Şanlıurfa':[37.16,38.79],'Uşak':[38.68,29.41],Van:[38.50,43.38],Yozgat:[39.82,34.81],Zonguldak:[41.45,31.79],Aksaray:[38.37,34.03],Bayburt:[40.26,40.23],Karaman:[37.18,33.22],'Kırıkkale':[39.85,33.51],Batman:[37.88,41.13],'Şırnak':[37.52,42.46],'Bartın':[41.63,32.34],Ardahan:[41.11,42.70],'Iğdır':[39.92,44.05],Yalova:[40.65,29.27],'Karabük':[41.20,32.63],Kilis:[36.72,37.12],Osmaniye:[37.07,36.25],'Düzce':[40.84,31.16]};
+const HAVA_VARSAYILAN = 'Gaziantep';
+const ilBul = (ad) => { const a = String(ad || '').trim().toLocaleLowerCase('tr'); const k = Object.keys(IL81).find((x) => x.toLocaleLowerCase('tr') === a); return k ? { ad: k, lat: IL81[k][0], lon: IL81[k][1] } : null; };
+const havaSehirler = () => { const l = String(store.get('havaSehirler', HAVA_VARSAYILAN)).split(',').map(ilBul).filter(Boolean); return l.length ? l : [CITY]; };
+const WCITY = () => { const l = havaSehirler(); return l[(+store.get('havaSehirI', 0) || 0) % l.length]; };
 const GN = (q) => 'https://news.google.com/rss/search?q=' + encodeURIComponent(q) + '&hl=tr&gl=TR&ceid=TR:tr';
 const GT = (t) => 'https://news.google.com/rss/headlines/section/topic/' + t + '?hl=tr&gl=TR&ceid=TR:tr';
 // Az ama kapsamlı bölüm: her bölüm birkaç kaynağı birleştirir; aynı haber tek satıra iner ("4 kaynak").
@@ -16,7 +22,7 @@ const HABER = [
 ];
 const SPOR_RE = /(^|[^a-zçğıöşü])(maç|maçı|maçın|gol|golü|derbi|transfer|teknik direktör|futbol|basketbol|voleybol|süper lig|şampiyonlar ligi|avrupa ligi|pfdk|tff|uefa|galatasaray|fenerbahçe|beşiktaş|trabzonspor|başakşehir|göztepe|samsunspor|gaziantep fk|milli takım|hakem|penaltı|tribün|kulüb|teknik heyet|futbolcu|forvet|kaleci|stadyum|nba|euroleague|formula 1)/i;
 const SPOR = [
-  ['Galatasaray', GN('Galatasaray')], ['GS Transfer', GN('Galatasaray transfer')],
+  ['Galatasaray', GN('Galatasaray')],
   ['Süper Lig', GN('Süper Lig')], ['Gaziantep FK', GN('Gaziantep FK')], ['Tüm spor', GT('SPORTS')]
 ];
 // Şehir gündemi: Gaziantep geneli + Şahinbey + mahalleler + olay/kesinti/belediye aramaları
@@ -68,6 +74,8 @@ const HICRI = ['Muharrem', 'Safer', 'Rebiülevvel', 'Rebiülahir', 'Cemaziyelevv
 const $ = (s) => document.querySelector(s);
 const isNative = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const WEB = /github\.io$/.test(location.hostname) || /[?&]web=1/.test(location.search);
+// Sürüm 37: masaüstü uygulamasında üst başlık uygulamanın kendi şeridine taşındı (tek satır)
+if (location.protocol === 'file:' && !isNative) document.documentElement.classList.add('masaustu');
 const ST = WEB ? window.sessionStorage : window.localStorage;
 const plug = (n) => (window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins[n]) || null;
 const esc = (v) => String(v == null ? '' : v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -216,7 +224,7 @@ function yerelOzet(par) { // anahtar yokken: en çok tekrar eden kelimeleri taş
 async function haberOzet(m) {
   const kutu = $('#okOzet'); if (!kutu) return;
   const yaz = (maddeler, kim) => { if (!$('#okOzet')) return; kutu.innerHTML = '<b>Kısa özet' + (kim ? ' · ' + kim : '') + '</b><ul>' + maddeler.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>'; };
-  if (store.get('yaverKey', '')) {
+  if (yaverHazir() || await ollamaKontrol()) {
     try {
       const r = await _yaverSor('Başlık: ' + m.baslik + '\n\nMetin:\n' + m.par.join('\n').slice(0, 12000), { aramasiz: true, sistem: 'Türkçe haber özetleyicisin. Verilen haberi 3-5 kısa maddeyle özetle: kim, ne dedi/ne oldu, hangi konulara değindi, önemli rakam ve kararlar. Her madde tek cümle, en fazla 20 kelime. Yorum katma, metinde olmayanı ekleme. Sadece maddeleri yaz, her satır "- " ile başlasın.' });
       const md = r.t.split('\n').map((x) => x.replace(/^[\s•*\-–]+/, '').trim()).filter((x) => x.length > 3);
@@ -238,9 +246,9 @@ async function okuyucu(link, kaynak) {
     const m = makaleCikar(html, adres), uzun = m.par.join(' ').length;
     if (uzun < 200) throw new Error('metin yok');
     ic.innerHTML = '<h1>' + esc(m.baslik) + '</h1>' + (m.resim ? '<img alt="" src="' + esc(m.resim) + '">' : '') + (m.ozet && !m.par[0].startsWith(m.ozet.slice(0, 40)) ? '<p class="ozet">' + esc(m.ozet) + '</p>' : '') +
-      (uzun > 1400 ? '<div class="ok-ozet" id="okOzet"><b>Kısa özet</b><span class="note">Hazırlanıyor…</span></div>' : '') +
+      (uzun > 500 ? '<div class="ok-ozet" id="okOzet"><b>Kısa özet</b><span class="note">Hazırlanıyor…</span></div>' : '') +
       m.par.map((p) => p.startsWith('## ') ? '<h3>' + esc(p.slice(3)) + '</h3>' : '<p>' + esc(p) + '</p>').join('') + '<p class="not">Okuma modu · reklamlar ve çerez uyarıları gizlendi. Fotoğraf ve video için "Sitede aç".</p>';
-    if (uzun > 1400) haberOzet(m);
+    if (uzun > 500) haberOzet(m);
   } catch (e) {
     okKapat(true); openUrl(okAdres, kaynak); // okunamadıysa siteyi temizleyiciyle aç
   }
@@ -250,6 +258,7 @@ window.addEventListener('popstate', () => okKapat(false));
 document.addEventListener('click', (e) => {
   if (e.target.closest('#okKapat')) return okKapat();
   if (e.target.closest('#okAc')) return openUrl(okAdres, $('#okKaynak').textContent);
+  if (e.target.closest('#okEngel')) { const ad = $('#okKaynak').textContent.trim(); if (ad && confirm(ad + ' kaynağından gelen haberler bir daha gösterilmesin mi?')) { okKapat(); kaynakEngelle(ad); } return; }
   if (e.target.closest('#okBoyut')) { const f = ({ 16: 18, 18: 21, 21: 16 })[store.get('okf', 18)] || 18; store.set('okf', f); $('#okIcerik').style.setProperty('--okf', f + 'px'); return; }
   const a = e.target.closest('a[data-open]');
   if (!a) return;
@@ -280,7 +289,26 @@ function parseRSS(xml) {
     let img = (enc && /image|jpe?g|png|webp/i.test((enc.getAttribute('type') || '') + enc.getAttribute('url')) && enc.getAttribute('url')) || (mc && mc.getAttribute('url')) || '';
     if (!img) { const m = ((g('description') || '') + (ce ? ce.textContent : '')).match(/<img[^>]+src=["']([^"']+)["']/i); if (m && !/googleusercontent|gstatic|pixel|1x1/.test(m[1])) img = m[1]; }
     return { title: title.trim(), link: g('link').trim(), src: src.trim(), date: new Date(g('pubDate')), img: /^https:/.test(img) ? img : '' };
-  }).filter((x) => x.title && /^https?:/.test(x.link));
+  }).filter((x) => x.title && /^https?:/.test(x.link) && !kaynakEngelli(x));
+}
+// Sürüm 37: kullanıcının görmek istemediği haber kaynakları (Ayarlar → Haber kaynaklarım). Ad ya da site adresiyle.
+const ENGEL_VARSAYILAN = 'A Haber, ahaber.com.tr';
+const kucukTR = (t) => String(t || '').toLocaleLowerCase('tr').trim();
+const engelliler = () => String(store.get('engelliKaynak', ENGEL_VARSAYILAN)).split(',').map(kucukTR).filter(Boolean);
+function kaynakEngelli(x) {
+  const l = engelliler(); if (!l.length) return false;
+  const src = kucukTR(x.src), kisa = src.replace(/^www\./, '').replace(/\.(com|net|org)(\.tr)?$/, '');
+  let host = ''; try { host = new URL(x.link).hostname.replace(/^www\./, ''); } catch (e) { /* geç */ }
+  return l.some((e) => src === e || kisa === e || src === e.replace(/^www\./, '') || (e.includes('.') && (host === e || host.endsWith('.' + e))));
+}
+function kaynakEngelle(ad) {
+  ad = String(ad || '').trim(); if (!ad) return;
+  const l = String(store.get('engelliKaynak', ENGEL_VARSAYILAN)).split(',').map((x) => x.trim()).filter(Boolean);
+  if (!l.some((x) => kucukTR(x) === kucukTR(ad))) l.push(ad);
+  store.set('engelliKaynak', l.join(', '));
+  const i = $('#engelInput'); if (i) i.value = l.join(', ');
+  toast(ad + ' artık gösterilmeyecek. Haberler yenileniyor…');
+  setTimeout(() => location.reload(), 900);
 }
 function newsHTML(items, n, mansetli) {
   if (!items.length) return '<li class="empty">Haber bulunamadı.</li>';
@@ -373,6 +401,7 @@ function havaOzet(h, start, d) { // önümüzdeki 24 saatin kısa özeti: en so�
   return s;
 }
 async function loadWeather() {
+  const CITY = WCITY(); // seçili hava şehri
   const u = 'https://api.open-meteo.com/v1/forecast?latitude=' + CITY.lat + '&longitude=' + CITY.lon +
     '&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,is_day' +
     '&hourly=temperature_2m,weather_code,precipitation_probability&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset' +
@@ -399,7 +428,11 @@ async function loadWeather() {
     hero.innerHTML = '<div class="hk">' + sky(c.weather_code, night) + '<div class="hk-t">' + Math.round(c.temperature_2m) + '°</div><div class="hk-b"><b>' + WX(c.weather_code) + '</b><span>' + CITY.ad + ' · En düşük ' + Math.round(d.temperature_2m_min[0]) + '° · En yüksek ' + Math.round(d.temperature_2m_max[0]) + '°</span><span>Hissedilen ' + Math.round(c.apparent_temperature) + '° · Nem %' + c.relative_humidity_2m + ' · Rüzgâr ' + Math.round(c.wind_speed_10m) + ' km/s</span></div></div>' +
       '<div class="hava-ozet">' + esc(havaOzet(w.hourly, start, d)) + '</div>' +
       '<div class="hs">' + w.hourly.time.slice(start, start + 24).map((t, k) => { const i = start + k, p = w.hourly.precipitation_probability[i] || 0, hh = +t.slice(11, 13), g = d.time.indexOf(t.slice(0, 10)), gece = g >= 0 ? !(t >= d.sunrise[g].slice(0, 13) && t < d.sunset[g].slice(0, 13)) : (hh < 7 || hh >= 18);
-        return '<div><span>' + (k ? t.slice(11, 13) : 'Şimdi') + '</span>' + sky(w.hourly.weather_code[i], gece) + '<b>' + Math.round(w.hourly.temperature_2m[i]) + '°</b><i class="' + (p >= 50 ? 'cok' : '') + '">' + (p >= 20 ? '%' + p : '') + '</i></div>'; }).join('') + '</div>';
+        return '<div><span>' + (k ? t.slice(11, 13) : 'Şimdi') + '</span>' + sky(w.hourly.weather_code[i], gece) + '<b>' + Math.round(w.hourly.temperature_2m[i]) + '°</b><i class="' + (p >= 50 ? 'cok' : '') + '">' + (p >= 20 ? '%' + p : '') + '</i></div>'; }).join('') + '</div>' +
+      '<div class="nowc" id="nowc"></div>' +
+      '<div class="wx-btn">' + (havaSehirler().length > 1 ? '<button data-sehir title="Sıradaki şehir">⇄ ' + esc(havaSehirler()[((+store.get('havaSehirI', 0) || 0) + 1) % havaSehirler().length].ad) + '</button>' : '') + '<button data-radar title="Yağış, radar, rüzgâr, bulut haritası">🗺 Harita &amp; Radar</button><button data-u="' + (CITY.ad === 'Gaziantep' ? 'https://mgm.gov.tr/sondurum/radar.aspx?rG=img&rR=27' : 'https://mgm.gov.tr/sondurum/radar.aspx') + '" data-t="MGM Radar">MGM Radar</button></div>';
+    if (!hero.dataset.tik) { hero.dataset.tik = '1'; hero.addEventListener('click', (e) => { if (e.target.closest('[data-sehir]')) { store.set('havaSehirI', (+store.get('havaSehirI', 0) || 0) + 1); loadWeather(); return; } if (e.target.closest('[data-radar]')) { radarAc(); return; } const b = e.target.closest('button[data-u]'); if (b) openUrl(b.dataset.u, b.dataset.t, false, true); }); }
+    loadNowcast();
     $('#days').innerHTML = d.time.map((t, i) => '<div><span>' + (i ? GUN[new Date(t + 'T12:00').getDay()] : 'Bugün') + '</span>' + sky(d.weather_code[i], false) + '<b>' + Math.round(d.temperature_2m_max[i]) + '°</b><small>' + Math.round(d.temperature_2m_min[i]) + '°</small><i>' + (d.precipitation_probability_max[i] >= 30 ? '%' + d.precipitation_probability_max[i] : '') + '</i></div>').join('');
   } catch (e) { $('#heroWeather').innerHTML = '<div class="hero-in"><div>Hava durumu yüklenemedi.</div></div>'; }
 }
@@ -429,6 +462,7 @@ function renderPrayer() {
   let cur = -1; VAKIT.forEach(([k], i) => { if (today.t[k] <= now) cur = i; });
   $('#hicri').textContent = today.hicri || '';
   $('#vakitTable').innerHTML = VAKIT.map(([k, ad], i) => '<div class="' + (i === cur ? 'now' : '') + '">' + ad + '<b>' + pad(today.t[k].getHours()) + ':' + pad(today.t[k].getMinutes()) + '</b></div>').join('');
+  { const vm = $('#vakitMini'); if (vm) vm.innerHTML = $('#vakitTable').innerHTML; }
   $('#today').textContent = tarihYaz(now);
   let next = null, nextAd = '';
   for (const [k, ad] of VAKIT) if (today.t[k] > now) { next = today.t[k]; nextAd = ad; break; }
@@ -577,18 +611,23 @@ async function loadSehir() {
   if (!$('#sehirKartlar')) return;
   const mah = mahalleler(), kaynak = mah.join(',') === MAHALLE_VARSAYILAN.split(',').map((x) => x.trim()).join(',') ? SEHIR_KAYNAK : sehirKaynak(mah.join(','));
   const all = [], now = Date.now();
-  await Promise.all(kaynak.map(async (u) => { try { parseRSS(await getText(u, 10)).forEach((x) => all.push(x)); } catch (e) { /* kaynak geç */ } }));
+  const ek = String(store.get('ekRss', '')).split(/[\s,]+/).filter((u) => /^https?:\/\//.test(u));
+  await Promise.all(kaynak.concat(ek).map(async (u) => { try { parseRSS(await getText(u, 10)).forEach((x) => { x.ek = ek.includes(u); all.push(x); }); } catch (e) { /* kaynak geç */ } }));
   if (!all.length && SEHIR.length) return;
   const IL = /adana|adıyaman|afyon|ağrı|amasya|ankara|antalya|artvin|aydın|balıkesir|bilecik|bingöl|bitlis|bolu|burdur|bursa|çanakkale|çankırı|çorum|denizli|diyarbakır|edirne|elazığ|erzincan|erzurum|eskişehir|giresun|gümüşhane|hakkari|hatay|ısparta|mersin|istanbul|izmir|kars|kastamonu|kayseri|kırklareli|kırşehir|kocaeli|konya|kütahya|malatya|manisa|kahramanmaraş|mardin|muğla|muş|nevşehir|niğde|ordu|rize|sakarya|samsun|siirt|sinop|sivas|tekirdağ|tokat|trabzon|tunceli|şanlıurfa|uşak|van|yozgat|zonguldak|aksaray|bayburt|karaman|kırıkkale|batman|şırnak|bartın|ardahan|ığdır|yalova|karabük|kilis|osmaniye|düzce/;
-  const ilgili = (t) => { const k = trKucuk(t); if (/gaziantep|antep/.test(k) || ILCELER.some((i) => k.includes(i))) return true; return !IL.test(k) && mah.some((m) => k.includes(trKucuk(m))); };
+  // Mahalle adı başka illerde ilçe/mahalle adı olabilir (ör. Karataş, Adana): başlıkta Gaziantep/ilçe yoksa ancak "mahallesi" diye geçiyorsa ya da Gaziantep yerel kaynağındansa al
+  const YEREL_KAYNAK = /antep|gaziantep|memohaber|olay gazetesi|gzt|kent ?antep|şahinbey|sehitkamil|şehitkamil|gaski/i;
+  const ilgili = (x) => { const k = trKucuk(x.title); if (/gaziantep|antep/.test(k) || ILCELER.some((i) => k.includes(i))) return true; if (x.ek) return !IL.test(k); if (IL.test(k)) return false;
+    return mah.some((m) => { const mk = trKucuk(m); return k.includes(mk) && (k.includes(mk + ' mahalle') || YEREL_KAYNAK.test(x.src || '')); }); };
   // 1) temizle, sınıflandır
   const tekil = new Set(), items = [];
   for (const x of all.sort((a, b) => b.date - a.date)) {
-    if (!(now - x.date < 3 * 864e5) || !ilgili(x.title) || tekil.has(x.title)) continue; tekil.add(x.title);
+    if (!(now - x.date < 3 * 864e5) || !ilgili(x) || tekil.has(x.title)) continue; tekil.add(x.title);
     const title = x.title.replace(/\s+[-|–]\s+(Gaziantep[^-|–]*|Son Dakika[^-|–]*)$/i, '').trim();
     const k = trKucuk(title), kat = sehirKat(title)[0];
     const yer = mah.filter((m) => k.includes(trKucuk(m))).concat(ILCELER.filter((i) => k.includes(i)));
-    items.push({ ...x, title, kat, mah: mah.find((m) => k.includes(trKucuk(m))) || '', sahinbey: k.includes('şahinbey'), w: kelimeler(title), yer,
+    const mahYer = (m) => { const mk = trKucuk(m); return k.includes(mk + ' mahalle') || new RegExp(mk + "['’](da|de|ta|te)(\\b|\\s|$)").test(k) || (x.ek && k.includes(mk)); };
+    items.push({ ...x, title, kat, mah: mah.find(mahYer) || '', sahinbey: k.includes('şahinbey'), w: kelimeler(title), yer,
       tur: kat === 'kesinti' ? (/elektrik|enerji|toroslar|tedaş/.test(k) ? 'elektrik' : /su |su$|gaski|su arıza|suyu/.test(k + ' ') ? 'su' : 'diger') : '' });
   }
   // 2) aynı olayı veren haberleri birleştir (en yeni başta kalır); kesintide aynı tür + aynı yer = tek haber, en günceli
@@ -608,7 +647,7 @@ async function loadSehir() {
 }
 // Yaver ile her olaya tek cümlelik özet (birden çok gazetenin başlığından); yoksa başka gazetenin başlığı alıntı olarak
 async function sehirOzetle() {
-  if (!store.get('yaverKey', '')) return;
+  if (!yaverHazir() && !(await ollamaKontrol())) return;
   const oz = store.get('sehirOzet', {}), son = store.get('sehirOzetT', 0);
   const eksik = SEHIR.filter((c) => !oz[c.id] && c.kat !== 'gundem').slice(0, 15);
   if (!eksik.length || Date.now() - son < 15 * 60000) return;
@@ -760,7 +799,17 @@ function renderApps() {
   $('#apps').innerHTML = gruplar.map((g, k) => g.length ? '<h3 class="app-grup">' + APP_GRUP[k][0] + '</h3><div class="apps">' + g.join('') + '</div>' : '').join('');
 }
 // Ana sayfadaki kısayollar (ör. Piyasalar → Binance)
-document.addEventListener('click', (e) => { const b = e.target.closest('[data-app]'); if (!b) return; const a = apps().find((x) => x.ad.toLowerCase().replace(/\s/g, '') === b.dataset.app) || APPS_DEFAULT.map((x) => ({ ad: x[0], url: x[1] })).find((x) => x.ad.toLowerCase().replace(/\s/g, '') === b.dataset.app); if (a) openUrl(a.url, a.ad, false, true); });
+document.addEventListener('click', (e) => { const b = e.target.closest('[data-app]'); if (!b) return; const a = apps().find((x) => x.ad.toLowerCase().replace(/\s/g, '') === b.dataset.app) || APPS_DEFAULT.map((x) => ({ ad: x[0], url: x[1] })).find((x) => x.ad.toLowerCase().replace(/\s/g, '') === b.dataset.app); if (a) uygulamaAc(a); });
+// Sürüm 37: telefonda ikon, yüklüyse asıl uygulamayı açar (Instagram, WhatsApp vb. uygulama içi tarayıcıda çoğu zaman çalışmıyor); yüklü değilse web sayfası açılır
+const UYG_SEMA = [[/web\.whatsapp|whatsapp\.com/, 'whatsapp://'], [/bip\.com/, 'bip://'], [/telegram\.(org|me)/, 'tg://'], [/mail\.google|gmail/, 'googlegmail://'], [/instagram\.com/, 'instagram://app'], [/facebook\.com/, 'fb://'], [/(^|\/\/|\.)x\.com|twitter\.com/, 'twitter://'], [/tiktok\.com/, 'snssdk1233://'], [/linkedin\.com/, 'linkedin://'], [/youtube\.com/, 'youtube://'], [/binance\.com/, 'bnc://'], [/tradingview\.com/, 'tradingview://']];
+function uygulamaAc(a) {
+  const sema = isNative && (UYG_SEMA.find((x) => x[0].test(a.url)) || [])[1];
+  if (!sema) { openUrl(a.url, a.ad, false, true); return; }
+  let gitti = false; const izle = () => { if (document.hidden) gitti = true; };
+  document.addEventListener('visibilitychange', izle);
+  try { window.location.href = sema; } catch (e) { /* geç */ }
+  setTimeout(() => { document.removeEventListener('visibilitychange', izle); if (!gitti && !document.hidden) openUrl(a.url, a.ad, false, true); }, 1600);
+}
 // Sosyal alt sekmeleri: Uygulamalar / YouTube
 function sosyalAlt(a) {
   store.set('sosyalAlt', a);
@@ -801,9 +850,27 @@ function initSettings() {
 }
 
 
+/* ================= HAVA: 90 DAKİKA (15 dk adım) ================= */
+async function loadNowcast() {
+  const CITY = WCITY(); // seçili hava şehri
+  const el = $('#nowc'); if (!el) return;
+  try {
+    const u = 'https://api.open-meteo.com/v1/forecast?latitude=' + CITY.lat + '&longitude=' + CITY.lon + '&minutely_15=temperature_2m,precipitation,weather_code,is_day&forecast_minutely_15=12&past_minutely_15=1&timezone=Europe%2FIstanbul';
+    const m = await getJSON(u, 20), q = m.minutely_15; if (!q || !q.time) return;
+    const simdi = Date.now(); let i0 = 0;
+    for (let i = 0; i < q.time.length; i++) if (new Date(q.time[i]).getTime() <= simdi) i0 = i;
+    const sec = [0, 2, 4, 6].map((k) => i0 + k).filter((i) => i < q.time.length);
+    if (!sec.length) return;
+    const yagis = q.precipitation.slice(i0, i0 + 7).reduce((a, b) => a + (b || 0), 0);
+    el.innerHTML = '<div class="nowc-h">Önümüzdeki 90 dk' + (yagis >= 0.1 ? ' · yağış bekleniyor (' + yagis.toFixed(1) + ' mm)' : ' · yağış beklenmiyor') + '</div><div class="nowc-r">' +
+      sec.map((i, k) => '<div><span>' + (k ? (k * 30) + ' dk' : 'Şimdi') + '</span>' + sky(q.weather_code[i], !q.is_day[i]) + '<b>' + Math.round(q.temperature_2m[i]) + '°</b><i>' + ((q.precipitation[i] || 0) >= 0.1 ? q.precipitation[i].toFixed(1) + ' mm' : '') + '</i></div>').join('') + '</div>';
+  } catch (e) { el.innerHTML = ''; }
+}
+
 /* ================= HAVA: MODEL KARŞILAŞTIRMASI ================= */
 const MODELS = [['ecmwf_ifs025', 'ECMWF'], ['icon_seamless', 'ICON'], ['gfs_seamless', 'GFS']];
 async function loadModels() {
+  const CITY = WCITY(); // seçili hava şehri
   const u = 'https://api.open-meteo.com/v1/forecast?latitude=' + CITY.lat + '&longitude=' + CITY.lon + '&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=Europe%2FIstanbul&forecast_days=7&models=' + MODELS.map((m) => m[0]).join(',');
   try {
     const d = (await getJSON(u, 60)).daily;
@@ -932,7 +999,67 @@ async function loadLigMaclar() {
     clearTimeout(ligT); if (ev.some((e) => (((e.competitions || [])[0] || {}).status || {}).type && e.competitions[0].status.type.state === 'in')) ligT = setTimeout(() => { if (store.get('sporAlt', 'haber') === 'maclar') loadLigMaclar(); }, 60000);
   } catch (e) { el.innerHTML = '<li class="empty">Maçlar yüklenemedi.</li>'; }
 }
-const sporYukle = { puan: loadPuan, fikstur: loadFikstur, maclar: loadLigMaclar, haber: () => {} };
+/* Sürüm 37: Süper Lig maç özetleri (beIN Sports'un özet sayfasındaki bağlantılardan sade sonuç listesi; çift tık = özet) */
+const OZET_SAYFA = 'https://www.beinsports.com.tr/mac-ozetleri-goller/super-lig';
+const TAKIM_AD = { galatasaray: 'Galatasaray', fenerbahce: 'Fenerbahçe', besiktas: 'Beşiktaş', trabzonspor: 'Trabzonspor', basaksehir: 'Başakşehir', 'rams-basaksehir': 'Başakşehir', kasimpasa: 'Kasımpaşa', goztepe: 'Göztepe', samsunspor: 'Samsunspor', kocaelispor: 'Kocaelispor', eyupspor: 'Eyüpspor', alanyaspor: 'Alanyaspor', antalyaspor: 'Antalyaspor', 'gaziantep-fk': 'Gaziantep FK', gaziantep: 'Gaziantep FK', kayserispor: 'Kayserispor', konyaspor: 'Konyaspor', rizespor: 'Rizespor', 'caykur-rizespor': 'Rizespor', genclerbirligi: 'Gençlerbirliği', karagumruk: 'Karagümrük', 'fatih-karagumruk': 'Karagümrük', corumspor: 'Çorum FK', 'corum-fk': 'Çorum FK', sivasspor: 'Sivasspor', hatayspor: 'Hatayspor', bodrumspor: 'Bodrum FK', 'bodrum-fk': 'Bodrum FK', amedspor: 'Amedspor', erzurumspor: 'Erzurumspor', 'erzurumspor-fk': 'Erzurumspor', adanaspor: 'Adanaspor', pendikspor: 'Pendikspor', istanbulspor: 'İstanbulspor', boluspor: 'Boluspor', manisaspor: 'Manisa FK', 'manisa-fk': 'Manisa FK', bandirmaspor: 'Bandırmaspor', keciorengucu: 'Keçiörengücü', igdir: 'Iğdır FK', 'igdir-fk': 'Iğdır FK', sakaryaspor: 'Sakaryaspor', esenler: 'Esenler Erokspor', 'esenler-erokspor': 'Esenler Erokspor', vanspor: 'Vanspor' };
+const takimAd = (sl) => TAKIM_AD[sl] || sl.split('-').map((w) => w.charAt(0).toLocaleUpperCase('tr') + w.slice(1)).join(' ');
+const OZET_KANAL = ['@beINSPORTSTurkiye', '@beinsportsturkiye', '@beINSPORTSTR'];
+async function ozetYouTube() {
+  let c = store.get('ozetKanal', null);
+  if (!c) { for (const h of OZET_KANAL) { try { c = await ytResolve(h); store.set('ozetKanal', c); break; } catch (e) { /* sıradaki */ } } }
+  if (!c) return [];
+  const x = new DOMParser().parseFromString(await getText('https://www.youtube.com/feeds/videos.xml?channel_id=' + c.id, 20, { bellek: true }), 'text/xml');
+  const l = [];
+  for (const e of x.getElementsByTagName('entry')) {
+    const g = (t) => (e.getElementsByTagName(t)[0] || {}), t = (g('title').textContent || '').trim(), k = t.toLocaleLowerCase('tr');
+    if (!/özet|ozet/.test(k) && !/\d+\s*-\s*\d+/.test(t)) continue;
+    if (/1\. lig|premier|bundesliga|ligue|la liga|serie a|şampiyonlar|avrupa ligi|konferans|basketbol|nba|euroleague/.test(k)) continue;
+    const temiz = t.replace(/\s*[|│].*$/, '').replace(/\s*\((?:[^)]*)\)\s*$/, '').replace(/\s*-?\s*maç özeti.*$/i, '').trim();
+    const m = temiz.match(/^(.+?)\s+(\d{1,2})\s*-\s*(\d{1,2})\s+(.+)$/) || temiz.match(/^(.+?)\s+-\s+(.+)$/);
+    if (!m) continue;
+    const hf = (t.match(/(\d{1,2})\.\s*hafta/i) || [])[1];
+    const skorlu = m.length === 5;
+    l.push({ url: 'https://www.youtube.com/watch?v=' + g('yt:videoId').textContent, hafta: hf ? +hf : 0, ev: (skorlu ? m[1] : m[1]).trim(), eg: skorlu ? +m[2] : null, dg: skorlu ? +m[3] : null, dep: (skorlu ? m[4] : m[2]).trim(), tarih: new Date(g('published').textContent) });
+  }
+  return l;
+}
+async function loadOzetler(zorla) {
+  const el0 = $('#ozetListe'); if (el0 && zorla) store.set('ozetKanal', store.get('ozetKanal', null));
+  try {
+    const yt = await ozetYouTube();
+    if (yt.length) {
+      const haftalar = [...new Set(yt.map((x) => x.hafta))].sort((a, b) => b - a);
+      el0.innerHTML = haftalar.map((h) => '<h3 class="oz-hafta">' + (h ? h + '. hafta' : 'Son özetler') + '</h3><ul class="maclar oz-list">' + yt.filter((x) => x.hafta === h).map((x) => {
+        const gs = /galatasaray/i.test(x.ev + x.dep);
+        return '<li class="oz-mac' + (gs ? ' gs' : '') + '" data-ozet="' + esc(x.url) + '" title="Çift tıkla: özeti izle"><span class="t ev">' + esc(x.ev) + '</span><b class="skor">' + (x.eg == null ? 'vs' : x.eg + ' - ' + x.dg) + '</b><span class="t dep">' + esc(x.dep) + '</span><span class="oz-oynat">▶</span></li>';
+      }).join('') + '</ul>').join('') + '<p class="note">Kaynak: beIN SPORTS Türkiye YouTube kanalı</p>';
+      return;
+    }
+  } catch (e) { /* beIN sitesine geç */ }
+  return loadOzetlerSite(zorla);
+}
+async function loadOzetlerSite(zorla) {
+  const el = $('#ozetListe'); if (!el) return;
+  if (zorla) { try { ST.removeItem('c:' + OZET_SAYFA); } catch (e) { /* geç */ } }
+  el.innerHTML = '<div class="skeleton"></div><div class="skeleton"></div>';
+  try {
+    const html = (await getText(OZET_SAYFA, 30)).replace(/\\u002F/gi, '/').replace(/\\\//g, '/');
+    const re = /\/mac-ozetleri-goller\/super-lig\/ozet\/(\d{4}-\d{4})\/(\d{1,2})\/([a-z0-9-]+?)-(\d{1,2})-(\d{1,2})-([a-z0-9-]+?)-mac-ozeti/g;
+    const gor = new Set(), l = []; let m;
+    while ((m = re.exec(html))) { const yol = m[0]; if (gor.has(yol)) continue; gor.add(yol); l.push({ url: 'https://www.beinsports.com.tr' + yol, sezon: m[1], hafta: +m[2], ev: takimAd(m[3]), eg: +m[4], dg: +m[5], dep: takimAd(m[6]) }); }
+    if (!l.length) throw new Error('bos');
+    const haftalar = [...new Set(l.map((x) => x.hafta))].sort((a, b) => b - a);
+    el.innerHTML = haftalar.map((h) => '<h3 class="oz-hafta">' + h + '. hafta</h3><ul class="maclar oz-list">' + l.filter((x) => x.hafta === h).map((x) => {
+      const gs = /galatasaray/i.test(x.ev + x.dep);
+      return '<li class="oz-mac' + (gs ? ' gs' : '') + '" data-ozet="' + esc(x.url) + '" title="Çift tıkla: özeti izle"><span class="t ev">' + esc(x.ev) + '</span><b class="skor">' + x.eg + ' - ' + x.dg + '</b><span class="t dep">' + esc(x.dep) + '</span><span class="oz-oynat">▶</span></li>';
+    }).join('') + '</ul>').join('');
+  } catch (e) {
+    el.innerHTML = '<p class="note">Özet listesi şu an alınamadı.</p><button class="btn sm" id="ozetSite">beIN Sports özet sayfasını aç</button>';
+  }
+}
+document.addEventListener('dblclick', (e) => { const li = e.target.closest('[data-ozet]'); if (li) { e.preventDefault(); openUrl(li.dataset.ozet, 'Maç özeti', false, true); } });
+document.addEventListener('click', (e) => { if (e.target.closest('#ozetYenile')) loadOzetler(true); else if (e.target.closest('#ozetSite')) openUrl(OZET_SAYFA, 'beIN Sports', false, true); });
+const sporYukle = { puan: loadPuan, fikstur: loadFikstur, maclar: loadLigMaclar, ozet: () => loadOzetler(), haber: () => {} };
 function sporAlt(a) {
   store.set('sporAlt', a);
   $('#sporSeg').querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.sp === a));
@@ -1200,7 +1327,7 @@ function gunCiz() {
 $('#saatYenile').onclick = () => { for (const u of OZET_KAYNAK) { try { ST.removeItem('c:' + u); } catch (e) { /* geç */ } } saatOzet(); };
 
 /* ================= VİDEO HABER: saat saat, en yeni üstte, kısa özetli + art arda izle ================= */
-const HABER_KANAL = ['@trthaber', '@ntv', '@haberturktv', '@cnnturk', '@aHaber', '@SozcuTelevizyonu'];
+const HABER_KANAL = ['@trthaber', '@ntv', '@haberturktv', '@cnnturk', '@SozcuTelevizyonu']; // A Haber kullanıcının isteğiyle çıkarıldı
 let VH = []; // son 24 saatin videoları
 // Açıklamadan düz bir özet (Yaver yokken ya da beklerken)
 function vhAciklamaOzet(d) {
@@ -1209,7 +1336,7 @@ function vhAciklamaOzet(d) {
   return (cumle[0] || '').slice(0, 180);
 }
 async function vhOzetle() { // Yaver (Gemini) ile saatte bir, özetlenmemiş videolara tek cümlelik özet
-  if (!store.get('yaverKey', '')) return;
+  if (!yaverHazir() && !(await ollamaKontrol())) return;
   const oz = store.get('vhOzet', {}), son = store.get('vhOzetT', 0);
   const eksik = VH.filter((v) => !oz[v.vid]).slice(0, 20);
   if (!eksik.length || Date.now() - son < 20 * 60000) return;
@@ -1458,6 +1585,125 @@ $('#dinleSeg').addEventListener('click', (e) => { const b = e.target.closest('bu
 document.addEventListener('click', (e) => { if (e.target.closest('[data-go="dinle"]')) dinleAlt(store.get('dinleAlt', 'muzik')); });
 
 
+/* ================= YAVER YEREL: bilgisayardaki Ollama (limitsiz, hızlı) + Yaver ses sunucusu ================= */
+// Bilgisayarda Ollama çalışıyorsa Yaver onu kullanır: anahtar yok, günlük sınır yok, cevap yazılırken akar.
+// Gemini anahtarı varsa yalnız Ollama'ya ulaşılamadığında yedek olarak devreye girer.
+// Ses: YAVER_BASLAT.bat ile açılan Yaver sunucusu (port 8765) konuşmayı yazıya çevirir (Whisper) ve doğal Türkçe sesle okur.
+const OLLAMA = { ok: null, model: '', t: 0 };
+const YSES = { ok: null, dinle: false, konus: false, t: 0 };
+const ollamaAdres = () => (store.get('ollamaAdres', '') || (isNative ? '' : 'http://127.0.0.1:11434')).replace(/\/+$/, '');
+const yaverSunucu = () => (store.get('yaverSunucu', '') || (isNative ? '' : 'http://127.0.0.1:8765')).replace(/\/+$/, '');
+async function zamanliFetch(url, ms, o = {}) { const c = new AbortController(); const t = setTimeout(() => c.abort(), ms); try { return await fetch(url, { ...o, signal: c.signal }); } finally { clearTimeout(t); } }
+let _ollamaSoz = null;
+async function ollamaKontrol(zorla) {
+  const a = ollamaAdres(); if (!a) { OLLAMA.ok = false; return false; }
+  if (!zorla && OLLAMA.ok !== null && Date.now() - OLLAMA.t < (OLLAMA.ok ? 300000 : 15000)) return OLLAMA.ok;
+  if (_ollamaSoz) return _ollamaSoz;
+  _ollamaSoz = (async () => {
+    try {
+      const r = await zamanliFetch(a + '/api/tags', 1500);
+      const ad = ((await r.json()).models || []).map((m) => m.name).filter((n) => !/embed/i.test(n));
+      const tercih = store.get('ollamaModel', '');
+      OLLAMA.model = ad.find((n) => n === tercih) || ad.find((n) => /^yaver(:|$)/.test(n)) || ad.find((n) => /^qwen/.test(n)) || ad[0] || '';
+      OLLAMA.ok = !!OLLAMA.model;
+    } catch (e) { OLLAMA.ok = false; }
+    OLLAMA.t = Date.now(); _ollamaSoz = null; return OLLAMA.ok;
+  })();
+  return _ollamaSoz;
+}
+async function yerelSesKontrol(zorla) {
+  const a = yaverSunucu(); if (!a) { YSES.ok = false; return false; }
+  if (!zorla && YSES.ok !== null && Date.now() - YSES.t < (YSES.ok && YSES.dinle ? 300000 : 15000)) return YSES.ok;
+  try { const j = await (await zamanliFetch(a + '/api/durum', 1500)).json(); YSES.ok = true; YSES.dinle = !!j.dinle; YSES.konus = !!j.konus; YSES.dinleDurum = j.dinle_durum || ''; }
+  catch (e) { YSES.ok = false; YSES.dinle = false; YSES.konus = false; }
+  YSES.t = Date.now(); return YSES.ok;
+}
+const yaverHazir = () => !!store.get('yaverKey', '') || OLLAMA.ok === true;
+const yaverTemizle = (t) => t.replace(/<think>[\s\S]*?(<\/think>|$)/g, '').replace(/\*\*(.+?)\*\*/g, '$1').replace(/^#+\s*/gm, '').replace(/^\s*[*-]\s+/gm, '• ').trim();
+async function ollamaSor(soru, opt = {}) {
+  const sistem = opt.sistem || yaverBaglam();
+  let g = opt.sistem ? [] : yaverGecmis.slice(-13);
+  if (g.length && g[g.length - 1].r === 'user') g = g.slice(0, -1); // son soru aşağıda ayrıca ekleniyor
+  const mesajlar = [{ role: 'system', content: sistem }].concat(g.map((m) => ({ role: m.r === 'user' ? 'user' : 'assistant', content: m.t })), [{ role: 'user', content: soru }]);
+  let r;
+  try {
+    r = await fetch(ollamaAdres() + '/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ model: OLLAMA.model, messages: mesajlar, stream: true, keep_alive: '60m', options: { num_ctx: 8192, temperature: 0.7 } }) });
+  } catch (e) { OLLAMA.ok = false; OLLAMA.t = Date.now(); throw new Error('ollama'); }
+  if (!r.ok) throw new Error('ollama');
+  let t = '';
+  const isle = (s) => { s = s.trim(); if (!s) return; let j; try { j = JSON.parse(s); } catch (e) { return; } if (j.error) throw new Error('ollama'); if (j.message && j.message.content) { t += j.message.content; if (opt.parca) opt.parca(yaverTemizle(t)); } };
+  if (r.body && r.body.getReader) {
+    const ok = r.body.getReader(), dc = new TextDecoder(); let tam = '';
+    for (;;) { const { done, value } = await ok.read(); if (done) break; tam += dc.decode(value, { stream: true }); let i; while ((i = tam.indexOf('\n')) >= 0) { isle(tam.slice(0, i)); tam = tam.slice(i + 1); } }
+    isle(tam);
+  } else (await r.text()).split('\n').forEach(isle);
+  t = yaverTemizle(t); if (!t) throw new Error('ollama');
+  return { t, kaynak: [], model: OLLAMA.model + ' · bilgisayarda' };
+}
+/* ---- doğal Türkçe ses: cümle cümle üretip çalar (ilk cümle hemen başlar) ---- */
+let sesCalan = null, sesJeton = 0;
+function yerelSus() { sesJeton++; if (sesCalan) { const a = sesCalan; sesCalan = null; try { a.pause(); } catch (e) { /* geç */ } if (a._bitir) a._bitir(); } }
+function cumleGrupla(t) {
+  const c = t.replace(/[*_#>`]/g, '').replace(/https?:\/\/\S+/g, '').replace(/•/g, '').match(/[^.!?…\n]+[.!?…]*/g) || [];
+  const g = []; let s = '';
+  for (const x of c.map((y) => y.trim()).filter(Boolean)) { if (s && (s + ' ' + x).length > (g.length ? 260 : 120)) { g.push(s); s = x; } else s = s ? s + ' ' + x : x; }
+  if (s) g.push(s); return g;
+}
+async function yerelKonus(t) { // true: okundu · false: ses sunucusu yok, tarayıcı sesine düş
+  if (!(await yerelSesKontrol()) || !YSES.konus) return false;
+  const jeton = ++sesJeton, gruplar = cumleGrupla(t); if (!gruplar.length) return true;
+  const getir = (m) => zamanliFetch(yaverSunucu() + '/api/seslendir', 25000, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ metin: m }) }).then((r) => (r.ok ? r.blob() : null)).catch(() => null);
+  let sonraki = getir(gruplar[0]);
+  for (let i = 0; i < gruplar.length; i++) {
+    const blob = await sonraki; if (jeton !== sesJeton) return true;
+    if (!blob) return i > 0;
+    if (i + 1 < gruplar.length) sonraki = getir(gruplar[i + 1]);
+    const u = URL.createObjectURL(blob), a = new Audio(u); sesCalan = a;
+    await new Promise((res) => { a._bitir = res; a.onended = a.onerror = () => res(); a.play().catch(() => res()); });
+    URL.revokeObjectURL(u); if (sesCalan === a) sesCalan = null; if (jeton !== sesJeton) return true;
+  }
+  return true;
+}
+/* ---- mikrofon: konuşmayı kaydeder, susunca (1,2 sn) Yaver sunucusunda yazıya çevirir ---- */
+let kayitBitir = null;
+async function kayitAl(cozerken) {
+  let akis;
+  try { akis = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } }); }
+  catch (e) { toast('Mikrofona erişilemedi. Mikrofon takılı mı?'); return ''; }
+  const ctx = new (window.AudioContext || window.webkitAudioContext)(), an = ctx.createAnalyser(); an.fftSize = 1024;
+  ctx.createMediaStreamSource(akis).connect(an);
+  const buf = new Float32Array(an.fftSize), parc = [];
+  const rec = new MediaRecorder(akis, MediaRecorder.isTypeSupported('audio/webm;codecs=opus') ? { mimeType: 'audio/webm;codecs=opus' } : undefined);
+  rec.ondataavailable = (e) => { if (e.data && e.data.size) parc.push(e.data); }; rec.start(250);
+  let konustu = false, iptal = false, sessizBas = 0, ortam = 0, ornek = 0; const bas = Date.now();
+  await new Promise((res) => {
+    let bitti = false; const son = () => { if (!bitti) { bitti = true; res(); } };
+    sohbetIptal = () => { iptal = true; son(); }; kayitBitir = son;
+    const tik = () => {
+      if (bitti) return;
+      an.getFloatTimeDomainData(buf); let s = 0; for (let i = 0; i < buf.length; i++) s += buf[i] * buf[i];
+      const rms = Math.sqrt(s / buf.length), now = Date.now();
+      if (now - bas < 350) { ortam += rms; ornek++; return setTimeout(tik, 50); } // ortam gürültüsünü ölç
+      const esik = Math.max(0.012, (ortam / Math.max(1, ornek)) * 2.8);
+      if (rms > esik) { konustu = true; sessizBas = 0; } else if (konustu) { if (!sessizBas) sessizBas = now; else if (now - sessizBas > 1200) return son(); }
+      if ((!konustu && now - bas > 9000) || now - bas > 45000) return son();
+      setTimeout(tik, 50);
+    };
+    tik();
+  });
+  sohbetIptal = null; kayitBitir = null;
+  await new Promise((r) => { rec.onstop = r; try { rec.stop(); } catch (e) { r(); } });
+  akis.getTracks().forEach((x) => x.stop()); try { ctx.close(); } catch (e) { /* geç */ }
+  if (!konustu || iptal || !parc.length) return '';
+  if (cozerken) cozerken();
+  try {
+    const r = await zamanliFetch(yaverSunucu() + '/api/dinle', 90000, { method: 'POST', headers: { 'Content-Type': 'audio/webm' }, body: new Blob(parc, { type: 'audio/webm' }) });
+    const j = await r.json(); return (j.metin || '').trim();
+  } catch (e) { return ''; }
+}
+ollamaKontrol(); yerelSesKontrol();
+
 /* ================= YAVER: Gemini (ücretsiz katman) ile sohbet eden kişisel asistan ================= */
 // Model sırası: Gemini Flash → Flash-Lite → Gemma. Ücretsiz katmanda Flash'ın günlük hakkı az (≈20), Gemma'nınki çok yüksek;
 // biri dolunca otomatik sonrakine geçilir. Anahtarın gerçekte hangi modelleri açtığı Google'dan bir kez sorulur (günde bir).
@@ -1532,6 +1778,7 @@ Aşağıdaki portal verileri şu anki gerçek verilerdir. Hava, namaz vakti, piy
 ` + parca.map((x) => '## ' + x[0] + '\n' + x[1]).join('\n\n') + (not ? "\n\n## Adem'in kendi notları (projeler, ajanda)\n" + not.slice(0, 2000) : '');
 }
 async function yaverSor(soru, opt = {}) {
+  if (await ollamaKontrol()) { try { return await ollamaSor(soru, opt); } catch (e) { if (!store.get('yaverKey', '')) throw e; } }
   const key = store.get('yaverKey', '');
   if (!key) throw new Error('anahtar');
   const sistem = opt.sistem || yaverBaglam();
@@ -1581,7 +1828,7 @@ async function yaverSor(soru, opt = {}) {
   if (dakika) throw new Error('yogun');
   throw new Error(Object.keys(yaverDolu()).length >= modeller.length ? 'sinir' : 'hata:' + son);
 }
-const YAVER_HATA = { anahtar: 'Yaver için önce Ayarlar\'dan Gemini anahtarını kaydet (aistudio.google.com → Get API key, ücretsiz).', 'anahtar-gecersiz': 'Gemini anahtarı kabul edilmedi. Ayarlar\'dan anahtarı kontrol et.', ag: 'İnternete ulaşılamadı.', sinir: 'Bugünkü ücretsiz hakların bitti (Flash, Flash-Lite ve Gemma modellerinin hepsi). Saat 11:00\'de yenilenir. Bu arada portaldaki bilgilerle kısa bir özet:', yogun: 'Kısa sürede çok soru gitti, Google bir dakikalık bekleme istedi. Bir dakika sonra tekrar sor.' };
+const YAVER_HATA = { ollama: 'Bilgisayardaki Ollama cevap vermedi. Ollama açık mı? (YAVER_BASLAT.bat)', anahtar: 'Yaver için önce Ayarlar\'dan Gemini anahtarını kaydet (aistudio.google.com → Get API key, ücretsiz).', 'anahtar-gecersiz': 'Gemini anahtarı kabul edilmedi. Ayarlar\'dan anahtarı kontrol et.', ag: 'İnternete ulaşılamadı.', sinir: 'Bugünkü ücretsiz hakların bitti (Flash, Flash-Lite ve Gemma modellerinin hepsi). Saat 11:00\'de yenilenir. Bu arada portaldaki bilgilerle kısa bir özet:', yogun: 'Kısa sürede çok soru gitti, Google bir dakikalık bekleme istedi. Bir dakika sonra tekrar sor.' };
 function yaverYedekOzet() { // Gemini yokken bile en azından düz bir özet
   const h = metin('#heroWeather', 200).split('\n').slice(0, 3).join(', ').replace(/\.+$/, '');
   const n = metin('#saatList', 600).split('\n').filter((x) => x.length > 25 && !/kaynak/.test(x)).slice(0, 3);
@@ -1589,10 +1836,12 @@ function yaverYedekOzet() { // Gemini yokken bile en azından düz bir özet
 }
 function yaverCiz() {
   const a = $('#yaverAkis');
-  if (!store.get('yaverKey', '')) {
+  if (!yaverHazir()) {
+    if (OLLAMA.ok === null && ollamaAdres()) { a.innerHTML = '<div class="yaver-bos">Yaver\'e bağlanıyorum…</div>'; ollamaKontrol().then(() => { if (!$('#yaver').hidden) yaverCiz(); }); return; }
     a.innerHTML = '<div class="yaver-kur"><b>Yaver\'i çalıştırmak için bir kez anahtar gerekiyor</b><p>Ücretsiz Gemini anahtarını kopyalayıp buraya yapıştır, gerisi hazır.</p>' +
       '<button class="btn" id="yk1">1 · Anahtar sayfasını aç</button><p class="note">Açılan sayfada "Wolf Portal Yaver" anahtarına dokun, kopyala simgesine bas, sonra bu ekrana geri dön.</p>' +
-      '<button class="btn" id="yk2">2 · Panodan yapıştır ve kaydet</button><p class="note" id="yk3"></p></div>';
+      '<button class="btn" id="yk2">2 · Panodan yapıştır ve kaydet</button><p class="note" id="yk3"></p>' + (isNative ? '' : '<p class="note"><b>Daha iyisi:</b> bilgisayarda YAVER_BASLAT.bat çalıştır. Yaver bilgisayarındaki Ollama ile anahtarsız ve limitsiz çalışır; bu ekran kendiliğinden kapanır.</p><button class="btn" id="yk4">Ollama\'yı tekrar dene</button>') + '</div>';
+    if ($('#yk4')) $('#yk4').onclick = async () => { $('#yk4').textContent = 'Bakılıyor…'; if (await ollamaKontrol(true)) yaverCiz(); else $('#yk4').textContent = 'Ollama bulunamadı · tekrar dene'; };
     $('#yk1').onclick = () => openUrl('https://aistudio.google.com/apikey', 'Gemini anahtarı', false, true);
     $('#yk2').onclick = async () => {
       const m = $('#yk3'); let t = '';
@@ -1622,18 +1871,19 @@ function yaverSus() { const TTS = plug('TextToSpeech'); if (TTS) TTS.stop().catc
 let yaverMesgul = false;
 async function yaverGonder(soru, sesli, sessiz) {
   soru = (soru || '').trim(); if (!soru || yaverMesgul) return '';
-  if (!store.get('yaverKey', '')) { yaverCiz(); return; }
+  if (!yaverHazir() && !(await ollamaKontrol())) { yaverCiz(); return; }
   yaverMesgul = true; $('#yaverGonder').disabled = true;
   yaverGecmis.push({ r: 'user', t: soru }); yaverCiz();
   const bekle = document.createElement('div'); bekle.className = 'ym o bekle'; bekle.innerHTML = '<span class="yaziyor"><i></i><i></i><i></i></span>'; $('#yaverAkis').appendChild(bekle); $('#yaverAkis').scrollTop = 1e9;
-  let cevap, k = [];
-  try { const r = await yaverSor(soru); cevap = r.t; k = r.kaynak; }
+  let cevap, k = [], akti = false;
+  const parca = (t) => { akti = true; bekle.className = 'ym o'; bekle.textContent = t; $('#yaverAkis').scrollTop = 1e9; };
+  try { const r = await yaverSor(soru, { parca }); cevap = r.t; k = r.kaynak; }
   catch (e) { const m = e.message; cevap = (YAVER_HATA[m] || 'Yaver şu an cevap veremedi (' + m + ').') + (m === 'sinir' || m === 'yogun' ? '\n' + yaverYedekOzet() : ''); }
   yaverGecmis.push({ r: 'model', t: cevap, k }); yaverGecmis = yaverGecmis.slice(-30); store.set('yaverGecmis', yaverGecmis);
   bekle.remove(); yaverCiz();
   // yazıyormuş gibi kelime kelime göster (daha doğal)
   const son = $('#yaverAkis').lastElementChild, ilk = son && son.firstChild;
-  if (ilk && ilk.nodeType === 3 && !(sesli || store.get('yaverSes', false))) {
+  if (!akti && ilk && ilk.nodeType === 3 && !(sesli || store.get('yaverSes', false))) {
     const tum = ilk.textContent, kel = tum.split(/(\s+)/); ilk.textContent = '';
     for (let n = 0; n < kel.length; n += 3) { ilk.textContent += kel.slice(n, n + 3).join(''); $('#yaverAkis').scrollTop = 1e9; await new Promise((r) => setTimeout(r, 28)); }
     ilk.textContent = tum;
@@ -1704,7 +1954,7 @@ function dinle() { // söylenen cümleyi döndürür; 1,5 sn sessizlikte biter, 
   });
 }
 async function sohbetBaslat() {
-  if (!store.get('yaverKey', '')) { yaverAc(); return; }
+  if (!yaverHazir() && !(await ollamaKontrol())) { yaverAc(); return; }
   const d = dinleyici();
   if (!d) { toast('Sesli sohbet için telefona yeni sürümü kurman gerekiyor (KURULUM_DOSYALARI). Şimdilik klavyedeki mikrofonu kullanabilirsin.'); yaverAc(); return; }
   if (d.tur === 'n') {
@@ -1749,9 +1999,18 @@ $('#yaverSoru').addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e
 $('#yaverSoru').addEventListener('input', (e) => { e.target.style.height = 'auto'; e.target.style.height = Math.min(120, e.target.scrollHeight) + 'px'; });
 // Sesle sorma: tarayıcı destekliyorsa (masaüstü Chrome/Edge). Telefonda klavyedeki mikrofon kullanılabilir.
 (() => {
-  const SR = window.SpeechRecognition || window.webkitSpeechRecognition; if (!SR) return;
-  const btn = $('#yaverMik'); btn.hidden = false; let rec = null;
-  btn.onclick = () => {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition; if (!SR && isNative) return;
+  const btn = $('#yaverMik'); btn.hidden = false; let rec = null, kayit = false;
+  btn.onclick = async () => {
+    if (kayit) { if (kayitBitir) kayitBitir(); return; }
+    if (!isNative && (await yerelSesKontrol()) && YSES.dinle) {
+      kayit = true; btn.classList.add('on'); yaverSus();
+      const t = await kayitAl(() => { btn.textContent = '…'; });
+      kayit = false; btn.classList.remove('on'); btn.textContent = '🎤';
+      if (t) yaverGonder(t, true); else toast('Seni duyamadım, tekrar dene.');
+      return;
+    }
+    if (!SR) { toast('Sesle sormak için bilgisayarda YAVER_BASLAT.bat açık olmalı.'); return; }
     if (rec) { rec.stop(); return; }
     rec = new SR(); rec.lang = 'tr-TR'; rec.interimResults = false; btn.classList.add('on');
     rec.onresult = (e) => { const t = e.results[0][0].transcript; yaverGonder(t, true); };
@@ -1760,11 +2019,34 @@ $('#yaverSoru').addEventListener('input', (e) => { e.target.style.height = 'auto
     rec.start();
   };
 })();
+// Masaüstü sesi: Yaver sunucusu (doğal Türkçe ses + Whisper); yoksa eski yöntemler
+{
+  const eskiKonus = yaverKonus, eskiBekle = konusBekle, eskiSus = yaverSus, eskiDinleyici = dinleyici, eskiDinle = dinle, eskiBaslat = sohbetBaslat;
+  yaverKonus = (t) => { if (plug('TextToSpeech')) return eskiKonus(t); eskiSus(); yerelKonus(t).then((ok) => { if (!ok) eskiKonus(t); }); };
+  konusBekle = async (t) => { if (plug('TextToSpeech')) return eskiBekle(t); if (await yerelKonus(t)) return; return eskiBekle(t); };
+  yaverSus = () => { yerelSus(); eskiSus(); };
+  dinleyici = () => { const N = plug('SpeechRecognition'); if (N) return { tur: 'n', N }; if (!isNative && YSES.dinle) return { tur: 'y' }; return eskiDinleyici(); };
+  dinle = () => (dinleyici() && dinleyici().tur === 'y' ? kayitAl(() => sohbetDurum('dusunuyor', 'Anlıyorum…', '')) : eskiDinle());
+  sohbetBaslat = async () => {
+    await Promise.all([ollamaKontrol(), yerelSesKontrol(true)]);
+    if (!isNative && !YSES.dinle) { toast(YSES.ok ? 'Ses tanıma hazırlanıyor (' + (YSES.dinleDurum || 'yükleniyor') + '). Biraz sonra tekrar dene.' : 'Sesli sohbet için bilgisayarda YAVER_BASLAT.bat açık olmalı.'); if ($('#yaver').hidden) yaverAc(); return; }
+    return eskiBaslat();
+  };
+}
 // Ayarlar
 (() => {
   const k = $('#yaverKey'), d = $('#yaverKeyDurum');
+  const yerelDurum = async () => {
+    const o = $('#ollamaDurum'); if (!o) return;
+    if (isNative) { o.textContent = ''; return; }
+    o.textContent = 'Bilgisayardaki Yaver kontrol ediliyor…';
+    const [ok, ses] = await Promise.all([ollamaKontrol(true), yerelSesKontrol(true)]);
+    o.textContent = (ok ? 'Ollama bağlı ✓ (' + OLLAMA.model + ') · limitsiz, anahtar gerekmez' : 'Ollama bulunamadı · YAVER_BASLAT.bat ile aç') +
+      ' · Ses: ' + (ses ? (YSES.dinle ? 'dinleme ✓' : 'dinleme ' + (YSES.dinleDurum || 'yok')) + (YSES.konus ? ', doğal okuma ✓' : ', okuma Windows sesiyle') : 'Yaver sunucusu kapalı');
+  };
+  $('#openSettings').addEventListener('click', yerelDurum);
   const durum = () => {
-    if (!store.get('yaverKey', '')) { d.textContent = 'Henüz anahtar yok.'; return; }
+    if (!store.get('yaverKey', '')) { d.textContent = OLLAMA.ok ? 'Gemini anahtarı yok (gerek de yok, Ollama kullanılıyor).' : 'Henüz anahtar yok.'; return; }
     const sc = store.get('yaverSayac', {}), n = sc.g === new Date().toDateString() ? sc.n : 0, dl = Object.keys(yaverDolu());
     const ml = (store.get('yaverModelListe', null) || {}).m || YAVER_MODELLER;
     d.textContent = 'Anahtar kayıtlı ✓ · Bugün ' + n + ' istek · Modeller: ' + ml.map((m) => m + (dl.includes(m) ? ' (bugün dolu)' : '')).join(', ');
@@ -1835,12 +2117,13 @@ greet();
 $('#today').textContent = tarihYaz(new Date());
 quick('#sehirLinks', SEHIR_LINK);
 chips('#haberChips', HABER, '#haberList', 'haberSel');
+if (!store.get('gsTrKalkti', false)) { store.set('sporSel', 0); store.set('gsTrKalkti', true); } // GS Transfer sekmesi kaldırıldı: seçim Galatasaray'a döner
 chips('#sporChips', SPOR, '#sporList', 'sporSel');
 renderApps(); initSettings();
 if (WEB) $('#v-sosyal .lead').textContent = 'Web sürümünde WhatsApp, Instagram gibi siteler güvenlik gereği sayfa içine gömülemez, yeni sekmede açılır. Uygulama içinde açılması için masaüstü Wolf Portal ya da telefon/tablet uygulamasını kullan.';
 $('#yakinOnly').addEventListener('change', renderQuakes);
 loadHome();
-go(store.get('tab', 'ana'));
+go('ana'); // açılışta her zaman ana sayfa
 if (store.get('tab', 'ana') === 'dinle') dinleAlt(store.get('dinleAlt', 'muzik'));
 sporAlt(store.get('sporAlt', 'haber'));
 setInterval(() => { renderPrayer(); }, 30000);
@@ -1853,4 +2136,102 @@ setInterval(loadSehir, 15 * 60000); setInterval(loadEczane, 60 * 60000);
 let y0 = null;
 window.addEventListener('touchstart', (e) => { y0 = window.scrollY === 0 ? e.touches[0].clientY : null; }, { passive: true });
 window.addEventListener('touchend', (e) => { if (y0 != null && e.changedTouches[0].clientY - y0 > 110) { toast('Yenileniyor…'); for (const k of Object.keys(ST)) if (k.startsWith('c:')) ST.removeItem(k); loadHome(); const a = document.querySelector('#haberChips .on'), b = document.querySelector('#sporChips .on'); if (a) a.click(); if (b) b.click(); } y0 = null; }, { passive: true });
+
+/* ================= ANA SAYFA: TÜM BAŞLIKLAR ================= */
+function baslikKaydir(id) { setTimeout(() => { const el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 120); }
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-hb]'); if (!b) return;
+  const [bol, a, c] = b.dataset.hb.split(':');
+  try {
+    if (bol === 'kaydir') return baslikKaydir(a);
+    if (bol === 'sabah') { const s = $('#sabahIzle'); if (s && !$('#sabahKart').hidden) s.click(); else baslikKaydir('vhKart'); return; }
+    if (bol === 'piyasa') { const p = $('#piyasaAc'); if (p) p.click(); return; }
+    go(bol);
+    if (bol === 'haber' && a != null) { const x = document.querySelector('#haberChips button[data-i="' + a + '"]'); if (x) x.click(); }
+    else if (bol === 'spor' && a) { sporAlt(a); if (c != null) { const x = document.querySelector('#sporChips button[data-i="' + c + '"]'); if (x) x.click(); } }
+    else if (bol === 'dinle' && a) dinleAlt(a);
+    else if (bol === 'sosyal' && a) sosyalAlt(a);
+    else if ((bol === 'namaz' || bol === 'sehir') && a) baslikKaydir(a);
+  } catch (err) { console.error(err); }
+});
+// Masaüstü uygulaması sol şeritteki W ile ana sayfaya döndürür
+window.__wolfAna = () => go('ana');
+
+/* ================= GENİŞ EKRAN: MYNET BENZERİ ÜST MENÜ + 3 SÜTUN ================= */
+(function genisDuzen() {
+  const ana = document.getElementById('v-ana'); if (!ana) return;
+  const SUTUN = [
+    ['saatCard', 'gunCard', 'gsKart'],
+    ['sabahKart', 'vhKart', 'sehirKart', 'depremKart'],
+    ['heroWeather', 'gunlukKart', 'namazMini', 'piyasaKart', 'yaverKart']
+  ];
+  const sira = [...ana.children];
+  // Üst menü: "Tüm başlıklar" kutusundan kurulur (aynı alt başlıklar, açılır menü)
+  const menu = document.getElementById('ustMenu');
+  menu.innerHTML = '<div class="um-i"><button class="um-ana" data-go="ana">🏠 Ana Sayfa</button></div>' +
+    [...document.querySelectorAll('#baslikKart .bl')].map((bl) => '<div class="um-i">' + bl.querySelector('.bl-ana').outerHTML.replace('bl-ana', 'um-ana') + '<div class="um-alt">' + bl.querySelector('.bl-alt').innerHTML + '</div></div>').join('');
+  menu.addEventListener('click', (e) => { if (e.target.closest('[data-hb],[data-go]')) { const a = document.activeElement; if (a && a.blur) a.blur(); } });
+  const mq = window.matchMedia('(min-width:1100px)');
+  const uygula = () => {
+    document.body.classList.toggle('genis', mq.matches);
+    menu.hidden = !mq.matches;
+    if (mq.matches) {
+      if (ana.querySelector('.kolonlar')) return;
+      const wrap = document.createElement('div'); wrap.className = 'kolonlar';
+      SUTUN.forEach((ids) => { const k = document.createElement('div'); k.className = 'kolon'; ids.forEach((id) => { const el = document.getElementById(id); if (el) k.appendChild(el); }); wrap.appendChild(k); });
+      // Listede olmayan kartlar son sütuna
+      sira.forEach((el) => { if (el.id !== 'baslikKart' && !wrap.contains(el) && el.parentNode === ana) wrap.lastChild.appendChild(el); });
+      ana.appendChild(wrap);
+    } else {
+      const wrap = ana.querySelector('.kolonlar'); if (!wrap) return;
+      sira.forEach((el) => ana.appendChild(el)); wrap.remove();
+    }
+  };
+  mq.addEventListener('change', uygula); uygula();
+})();
 }
+
+/* Sürüm 37: Ayarlar → Haber kaynaklarım */
+(function () {
+  const e = $('#engelInput'), r = $('#ekRssInput'); if (!e || !r) return;
+  e.value = store.get('engelliKaynak', ENGEL_VARSAYILAN); r.value = store.get('ekRss', '');
+  e.addEventListener('change', () => { store.set('engelliKaynak', e.value.split(',').map((x) => x.trim()).filter(Boolean).join(', ')); toast('Kaydedildi. Haberler yenileniyor…'); setTimeout(() => location.reload(), 900); });
+  r.addEventListener('change', () => { store.set('ekRss', r.value.trim()); toast('Kaydedildi. Şehir haberleri yenileniyor…'); loadSehir(); });
+})();
+
+/* Sürüm 37: uygulama içi harita & radar (Windy, reklamsız gömülü harita; ECMWF yağış, radar, rüzgâr, sıcaklık, bulut) */
+const RADAR_KAT = [['rain', 'Yağış'], ['radar', 'Radar'], ['wind', 'Rüzgâr'], ['temp', 'Sıcaklık'], ['clouds', 'Bulut'], ['thunder', 'Fırtına']];
+function radarAdres(c, kat) {
+  return 'https://embed.windy.com/embed2.html?lat=' + c.lat + '&lon=' + c.lon + '&detailLat=' + c.lat + '&detailLon=' + c.lon + '&width=650&height=450&zoom=7&level=surface&overlay=' + kat + '&product=ecmwf&menu=&message=true&marker=true&calendar=now&pressure=&type=map&location=coordinates&detail=&metricWind=km%2Fh&metricTemp=%C2%B0C&radarRange=-1';
+}
+function radarAc(kat) {
+  kat = kat || store.get('radarKat', 'rain'); store.set('radarKat', kat);
+  let box = $('#radarBox');
+  if (!box) {
+    box = document.createElement('div'); box.id = 'radarBox'; box.className = 'radar-box';
+    box.innerHTML = '<div class="radar-bar"><b id="radarSehir"></b><div class="radar-kat" id="radarKat"></div><button id="radarKapat">✕ Kapat</button></div><iframe id="radarFrame" title="Hava haritası" allow="fullscreen"></iframe>';
+    document.body.appendChild(box);
+    box.addEventListener('click', (e) => {
+      if (e.target.closest('#radarKapat')) { box.hidden = true; $('#radarFrame').src = 'about:blank'; return; }
+      const k = e.target.closest('[data-rk]'); if (k) radarAc(k.dataset.rk);
+      const s = e.target.closest('[data-rs]'); if (s) { store.set('havaSehirI', +s.dataset.rs); loadWeather(); radarAc(); }
+    });
+  }
+  const c = WCITY(), l = havaSehirler();
+  $('#radarSehir').innerHTML = l.length > 1 ? l.map((x, i) => '<button data-rs="' + i + '" class="' + (x.ad === c.ad ? 'on' : '') + '">' + esc(x.ad) + '</button>').join('') : esc(c.ad);
+  $('#radarKat').innerHTML = RADAR_KAT.map((k) => '<button data-rk="' + k[0] + '" class="' + (k[0] === kat ? 'on' : '') + '">' + k[1] + '</button>').join('');
+  $('#radarFrame').src = radarAdres(c, kat);
+  box.hidden = false;
+}
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const b = $('#radarBox'); if (b && !b.hidden) { b.hidden = true; $('#radarFrame').src = 'about:blank'; } } });
+/* Ayarlar → Hava durumu şehirleri */
+(function () {
+  const i = $('#havaSehirInput'); if (!i) return;
+  i.value = store.get('havaSehirler', HAVA_VARSAYILAN);
+  i.addEventListener('change', () => {
+    const ok = i.value.split(',').map((x) => x.trim()).filter(Boolean), bulunan = ok.map(ilBul), yok = ok.filter((x, k) => !bulunan[k]);
+    const l = bulunan.filter(Boolean).map((x) => x.ad);
+    store.set('havaSehirler', l.join(', ') || HAVA_VARSAYILAN); store.set('havaSehirI', 0); i.value = store.get('havaSehirler', HAVA_VARSAYILAN);
+    toast(yok.length ? 'Bulunamadı: ' + yok.join(', ') + ' (il adını Türkçe yaz)' : 'Kaydedildi'); loadWeather();
+  });
+})();
