@@ -1074,20 +1074,39 @@ async function loadOzetlerSite(zorla) {
 }
 // Videosu listede olmayan maç: beIN SPORTS Türkiye özetini cihazdan (Türkiye'den) ara; bulunamazsa YouTube aramasını aç
 const takimK = (x) => String(x).toLocaleLowerCase('tr').replace(/[çğıöşüâî]/g, (c) => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u', â: 'a', î: 'i' })[c]).replace(/[^a-z ]/g, ' ').split(/\s+/).filter((w) => w && !['fk', 'sk', 'as', 'jk', 'sf', 'istanbul', 'caykur', 'rams', 'fatih', 'kulubu'].includes(w))[0] || '';
+// YouTube arama sonucundan (JSON ya da sayfa) video kimliği + başlık çiftleri
+function ytAdaylar(metin) {
+  metin = metin.replace(/\\x([0-9a-f]{2})/gi, (_, h) => String.fromCharCode(parseInt(h, 16))); // bazen ytInitialData kaçışlı metin olarak gelir
+  const l = [];
+  for (const re of [/"videoRenderer":\{"videoId":"([\w-]{11})"[\s\S]{0,4000}?"title":\{"runs":\[\{"text":"((?:[^"\\]|\\.)*)"/g, /"contentId":"([\w-]{11})"[\s\S]{0,4000}?"title":\{"content":"((?:[^"\\]|\\.)*)"/g]) {
+    let m; while ((m = re.exec(metin))) l.push({ id: m[1], t: m[2].replace(/\\u0026/g, '&').replace(/\\"/g, '"') });
+  }
+  return l;
+}
 async function ozetBul(ev, dep) {
   const k = 'ozBul:' + takimK(ev) + '|' + takimK(dep), c = store.get(k, null);
   if (c) return c;
-  try {
-    const html = await getText('https://www.youtube.com/results?hl=tr&gl=TR&search_query=' + encodeURIComponent(ev + ' ' + dep + ' hafta maç özeti beIN SPORTS Türkiye'), 60, { bellek: true });
-    const a = takimK(ev).slice(0, 5), b = takimK(dep).slice(0, 5);
-    for (const re of [/"videoRenderer":\{"videoId":"([\w-]{11})"[\s\S]{0,1500}?"title":\{"runs":\[\{"text":"((?:[^"\\]|\\.)*)"/g, /"contentId":"([\w-]{11})"[\s\S]{0,2500}?"title":\{"content":"((?:[^"\\]|\\.)*)"/g]) {
-      let m; while ((m = re.exec(html))) {
-        const t = m[2].replace(/\\u0026/g, '&'), tk = t.toLocaleLowerCase('tr'), n = takimK(t.split('-')[0]).slice(0, 5), n2 = takimK((t.split('-')[1] || '').split('|')[0]).slice(0, 5);
-        if (/highlights/.test(tk) || !/hafta\s*maç\s*özet/.test(tk) || n !== a || n2 !== b) continue;
-        const u = 'https://www.youtube.com/watch?v=' + m[1]; store.set(k, u); return u;
-      }
+  const q = ev + ' ' + dep + ' hafta maç özeti beIN SPORTS Türkiye', a = takimK(ev).slice(0, 5), b = takimK(dep).slice(0, 5);
+  const uygun = (l) => {
+    for (const v of l) {
+      const tk = v.t.toLocaleLowerCase('tr'), parca = v.t.split(/\s+-\s+|\s*\(\d+\s*-\s*\d+\)\s*/);
+      const n = takimK(parca[0] || '').slice(0, 5), n2 = takimK(String(parca[1] || '').split('|')[0]).slice(0, 5);
+      if (!/highlights/.test(tk) && /hafta\s*maç\s*özet/.test(tk) && n === a && n2 === b) return 'https://www.youtube.com/watch?v=' + v.id;
     }
-  } catch (e) { /* aramayı aç */ }
+    return null;
+  };
+  const kaynaklar = [];
+  // 1) YouTube'un kendi arama servisi (JSON). Bilgisayar ve telefon uygulamasında çalışır (tarayıcıda CORS engeli var).
+  if (!WEB) kaynaklar.push(async () => {
+    const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 10000);
+    const r = await fetch('https://www.youtube.com/youtubei/v1/search?prettyPrint=false', { method: 'POST', signal: ctl.signal, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ context: { client: { clientName: 'WEB', clientVersion: '2.20241201.01.00', hl: 'tr', gl: 'TR' } }, query: q }) });
+    clearTimeout(tm); return r.ok ? r.text() : '';
+  });
+  // 2) Arama sayfası
+  kaynaklar.push(() => getText('https://www.youtube.com/results?hl=tr&gl=TR&search_query=' + encodeURIComponent(q), 60, { bellek: true }));
+  for (const f of kaynaklar) {
+    try { const u = uygun(ytAdaylar(await f())); if (u) { store.set(k, u); return u; } } catch (e) { /* sıradaki */ }
+  }
   return null;
 }
 document.addEventListener('dblclick', async (e) => {
