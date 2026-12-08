@@ -2225,6 +2225,9 @@ document.addEventListener('click', (e) => {
 });
 // Masaüstü uygulaması sol şeritteki W ile ana sayfaya döndürür
 window.__wolfAna = () => go('ana');
+// Masaüstü uygulaması: bölüm menüsü üst şeritte; şerit buradan menüyü okur ve tıklananı buraya iletir
+window.__wolfGit = (hb) => { const b = document.createElement('button'); b.hidden = true; b.dataset.hb = hb; document.body.appendChild(b); b.click(); b.remove(); window.scrollTo(0, 0); };
+window.__wolfMenu = () => JSON.stringify([...document.querySelectorAll('#ustMenu .um-i')].map((i) => { const a = i.querySelector('.um-ana'); return { t: a.textContent.trim(), hb: a.dataset.hb || a.dataset.go, alt: [...i.querySelectorAll('.um-alt button')].map((b) => ({ t: b.textContent.trim(), hb: b.dataset.hb })) }; }));
 
 /* ================= GENİŞ EKRAN: MYNET BENZERİ ÜST MENÜ + 3 SÜTUN ================= */
 (function genisDuzen() {

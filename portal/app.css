@@ -564,3 +564,7 @@ html.masaustu header.top{display:none}
 .oz-mac .skor{min-width:52px;text-align:center;font-size:16px}
 .oz-mac.gs{background:rgba(253,185,18,.14)}
 .oz-oynat{color:#c8102e;text-align:center}
+
+/* masaüstü uygulaması: bölüm menüsü üst şeritte, portalın kendi menü satırı gizli */
+html.masaustu .ust-menu{display:none!important}
+html.masaustu body.genis main{padding-top:10px}
