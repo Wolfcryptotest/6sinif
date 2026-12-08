@@ -1015,7 +1015,7 @@ async function ozetYouTube() {
     const g = (t) => (e.getElementsByTagName(t)[0] || {}), t = (g('title').textContent || '').trim(), k = t.toLocaleLowerCase('tr');
     if (!/özet|ozet/.test(k) && !/\d+\s*-\s*\d+/.test(t)) continue;
     if (/1\. lig|premier|bundesliga|ligue|la liga|serie a|şampiyonlar|avrupa ligi|konferans|basketbol|nba|euroleague/.test(k)) continue;
-    const temiz = t.replace(/\s*[|│].*$/, '').replace(/\s*-?\s*maç özeti.*$/i, '').replace(/\s*\((?!\s*\d{1,2}\s*-\s*\d{1,2}\s*\))[^)]*\)\s*$/, '').replace(/\(\s*(\d{1,2})\s*-\s*(\d{1,2})\s*\)/, ' $1-$2 ').replace(/\s+/g, ' ').trim();
+    const temiz = t.replace(/\s*[|│].*$/, '').replace(/\s*-?\s*highlights\s*\/?\s*(özet|ozet)?.*$/i, '').replace(/\s*-?\s*maç özeti.*$/i, '').replace(/\s*\((?!\s*\d{1,2}\s*-\s*\d{1,2}\s*\))[^)]*\)\s*$/, '').replace(/\(\s*(\d{1,2})\s*-\s*(\d{1,2})\s*\)/, ' $1-$2 ').replace(/\s+/g, ' ').trim();
     const m = temiz.match(/^(.+?)\s+(\d{1,2})\s*-\s*(\d{1,2})\s+(.+)$/) || temiz.match(/^(.+?)\s+-\s+(.+)$/);
     if (!m) continue;
     const hf = (t.match(/(\d{1,2})\.\s*hafta/i) || [])[1];
@@ -1024,8 +1024,22 @@ async function ozetYouTube() {
   }
   return l;
 }
+function ozetCiz(el, l, not) {
+  const gruplar = [...new Set(l.map((x) => x.grup))];
+  el.innerHTML = gruplar.map((g) => '<h3 class="oz-hafta">' + esc(g) + '</h3><ul class="maclar oz-list">' + l.filter((x) => x.grup === g).map((x) => {
+    const gs = /galatasaray/i.test(x.ev + x.dep);
+    return '<li class="oz-mac' + (gs ? ' gs' : '') + '" data-ozet="' + esc(x.url) + '" title="Çift tıkla: özeti izle"><span class="t ev">' + esc(x.ev) + '</span><b class="skor">' + (x.eg == null ? 'vs' : x.eg + ' - ' + x.dg) + '</b><span class="t dep">' + esc(x.dep) + '</span><span class="oz-oynat">▶</span></li>';
+  }).join('') + '</ul>').join('') + (not ? '<p class="note">' + not + '</p>' : '');
+}
 async function loadOzetler(zorla) {
-  const el0 = $('#ozetListe'); if (el0 && zorla) store.set('ozetKanal', store.get('ozetKanal', null));
+  const el0 = $('#ozetListe'); if (!el0) return;
+  // 1) Sunucuda (GitHub botu, saatte iki kez) hazırlanan liste: skorlar ESPN'den, videolar beIN SPORTS YouTube'dan
+  try {
+    if (zorla) { try { store.set('c:' + VERI_URL + 'ozet.json', null); } catch (e) { /* geç */ } }
+    if (!el0.querySelector('.oz-list')) el0.innerHTML = '<div class="skeleton"></div><div class="skeleton"></div>';
+    const j = JSON.parse(await getText(VERI_URL + 'ozet.json', 15));
+    if (j.liste && j.liste.length) { ozetCiz(el0, j.liste.map((x) => Object.assign({ grup: x.hafta ? x.hafta + '. hafta' : 'Son özetler' }, x)), 'Son güncelleme: ' + new Date(j.zaman).toLocaleTimeString('tr', { hour: '2-digit', minute: '2-digit' })); return; }
+  } catch (e) { /* yedek yöntemlere geç */ }
   try {
     const yt = await ozetYouTube();
     if (yt.length) {
