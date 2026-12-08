@@ -42,7 +42,7 @@ function ozetCoz(t, url, tarih) {
   if (!/özet|ozet/.test(k)) return null;
   if (BASKA_LIG.test(k)) return null;
   if (!/süper lig|super lig/.test(k) || !/\d+\.\s*hafta|highlights/.test(k)) return null; // beIN biçimleri // yalnız beIN biçimi: "Ev - Dep | 14. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig"
-  const temiz = t.replace(/\s*[|│].*$/, '').replace(/\s*-?\s*maç özeti.*$/i, '').replace(/\s*\((?!\s*\d{1,2}\s*-\s*\d{1,2}\s*\))[^)]*\)\s*$/, '').replace(/\(\s*(\d{1,2})\s*-\s*(\d{1,2})\s*\)/, ' $1-$2 ').replace(/\s+/g, ' ').trim();
+  const temiz = t.replace(/\s*[|│].*$/, '').replace(/\s*-\s*highlights\s*\/?\s*(özet|ozet)?.*$/i, '').replace(/\s*-?\s*maç özeti.*$/i, '').replace(/\s*\((?!\s*\d{1,2}\s*-\s*\d{1,2}\s*\))[^)]*\)\s*$/, '').replace(/\(\s*(\d{1,2})\s*-\s*(\d{1,2})\s*\)/, ' $1-$2 ').replace(/\s+/g, ' ').trim();
   const m = temiz.match(/^(.+?)\s+(\d{1,2})\s*-\s*(\d{1,2})\s+(.+)$/) || temiz.match(/^(.+?)\s+-\s+(.+)$/);
   if (!m) return null;
   const sk = m.length === 5, hf = (t.match(/(\d{1,2})\.\s*hafta/i) || [])[1];
@@ -69,8 +69,7 @@ try {
 } catch (e) { console.log('özet rss hata', e.message); }
 // RSS yalnız son 15 videoyu verir: son iki haftanın özetlerini YouTube aramasıyla tamamla
 const sonHafta = Math.max(0, ...[...ozBul.values()].map((o) => o.hafta), ...ozetEski.map((o) => o.hafta || 0));
-for (const h of sonHafta ? [sonHafta, sonHafta - 1] : [0]) {
-  const q = (h ? h + '. Hafta ' : '') + 'Maç ÖZETİ Trendyol Süper Lig beIN SPORTS';
+for (const q of [...(sonHafta ? [sonHafta, sonHafta - 1] : []).map((h) => h + '. Hafta Maç ÖZETİ Trendyol Süper Lig beIN SPORTS'), 'Highlights/Özet Trendyol Süper Lig', 'Maç ÖZETİ Trendyol Süper Lig beIN SPORTS']) {
   try { const html = await al('https://www.youtube.com/results?search_query=' + encodeURIComponent(q)); const vl = ytSayfaVideolari(html); console.log('arama', JSON.stringify(q), html.length, vl.length, vl.slice(0, 4).map((v) => v.t).join(' ## ')); for (const v of vl) ozEkle(ozetCoz(v.t, 'https://www.youtube.com/watch?v=' + v.id, null), 'arama'); }
   catch (e) { console.log('özet arama hata', e.message); }
 }
@@ -108,9 +107,23 @@ const anahtar = (o) => (o.ev + '|' + o.dep).toLocaleLowerCase('tr').replace(/[^a
 const yeni = [...ozBul.values()], tumu = [];
 const gor = new Set();
 for (const o of [...yeni.filter((o) => !o.site), ...yeni.filter((o) => o.site), ...ozetEski]) {
-  const a = anahtar(o) + '|' + o.hafta; if (gor.has(a) || gor.has(o.url)) continue; gor.add(a); gor.add(o.url);
+  const a = anahtar(o) + '|' + (o.macTarih ? o.macTarih.slice(0, 10) : o.hafta); if (gor.has(a) || gor.has(o.url)) continue; gor.add(a); gor.add(o.url);
   o.ilk = o.ilk || (ozetEski.find((e) => e.url === o.url) || {}).ilk || new Date().toISOString(); tumu.push(o);
 }
 tumu.sort((a, b) => (b.hafta - a.hafta) || String(b.macTarih || b.tarih || b.ilk).localeCompare(String(a.macTarih || a.tarih || a.ilk)));
+// Gruplama: tarihleri birbirine 3 günden yakın maçlar aynı hafta; grupta hafta numarası bilinen varsa "14. hafta"
+{
+  const AY = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+  const tr = (x) => new Date(new Date(x).getTime() + 3 * 36e5);
+  const tl = tumu.filter((o) => o.macTarih).sort((a, b) => b.macTarih.localeCompare(a.macTarih));
+  let g = [];
+  const bitir = () => { if (!g.length) return; const hf = Math.max(...g.map((o) => o.hafta || 0)); const a = tr(g[g.length - 1].macTarih), b = tr(g[0].macTarih);
+    const ad = hf ? hf + '. hafta' : (a.getUTCMonth() === b.getUTCMonth() ? (a.getUTCDate() === b.getUTCDate() ? '' : a.getUTCDate() + '–') + b.getUTCDate() + ' ' + AY[b.getUTCMonth()] : a.getUTCDate() + ' ' + AY[a.getUTCMonth()] + ' – ' + b.getUTCDate() + ' ' + AY[b.getUTCMonth()]);
+    g.forEach((o) => { o.grup = ad; if (!o.hafta && hf) o.hafta = hf; }); g = []; };
+  for (const o of tl) { if (g.length && Date.parse(g[g.length - 1].macTarih) - Date.parse(o.macTarih) > 3 * 864e5) bitir(); g.push(o); }
+  bitir();
+  tumu.forEach((o) => { if (!o.grup) o.grup = o.hafta ? o.hafta + '. hafta' : 'Son özetler'; });
+  tumu.sort((a, b) => String(b.macTarih || b.tarih || b.ilk).localeCompare(String(a.macTarih || a.tarih || a.ilk)));
+}
 fs.writeFileSync(out + '/ozet.json', JSON.stringify({ zaman: new Date().toISOString(), kaynak: ozSay, liste: tumu.slice(0, 80) }));
 console.log('özet: ' + tumu.length + ' maç', JSON.stringify(ozSay));
