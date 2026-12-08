@@ -1003,9 +1003,10 @@ async function loadLigMaclar() {
 const OZET_SAYFA = 'https://www.beinsports.com.tr/mac-ozetleri-goller/super-lig';
 const TAKIM_AD = { galatasaray: 'Galatasaray', fenerbahce: 'Fenerbahçe', besiktas: 'Beşiktaş', trabzonspor: 'Trabzonspor', basaksehir: 'Başakşehir', 'rams-basaksehir': 'Başakşehir', kasimpasa: 'Kasımpaşa', goztepe: 'Göztepe', samsunspor: 'Samsunspor', kocaelispor: 'Kocaelispor', eyupspor: 'Eyüpspor', alanyaspor: 'Alanyaspor', antalyaspor: 'Antalyaspor', 'gaziantep-fk': 'Gaziantep FK', gaziantep: 'Gaziantep FK', kayserispor: 'Kayserispor', konyaspor: 'Konyaspor', rizespor: 'Rizespor', 'caykur-rizespor': 'Rizespor', genclerbirligi: 'Gençlerbirliği', karagumruk: 'Karagümrük', 'fatih-karagumruk': 'Karagümrük', corumspor: 'Çorum FK', 'corum-fk': 'Çorum FK', sivasspor: 'Sivasspor', hatayspor: 'Hatayspor', bodrumspor: 'Bodrum FK', 'bodrum-fk': 'Bodrum FK', amedspor: 'Amedspor', erzurumspor: 'Erzurumspor', 'erzurumspor-fk': 'Erzurumspor', adanaspor: 'Adanaspor', pendikspor: 'Pendikspor', istanbulspor: 'İstanbulspor', boluspor: 'Boluspor', manisaspor: 'Manisa FK', 'manisa-fk': 'Manisa FK', bandirmaspor: 'Bandırmaspor', keciorengucu: 'Keçiörengücü', igdir: 'Iğdır FK', 'igdir-fk': 'Iğdır FK', sakaryaspor: 'Sakaryaspor', esenler: 'Esenler Erokspor', 'esenler-erokspor': 'Esenler Erokspor', vanspor: 'Vanspor' };
 const takimAd = (sl) => TAKIM_AD[sl] || sl.split('-').map((w) => w.charAt(0).toLocaleUpperCase('tr') + w.slice(1)).join(' ');
-const OZET_KANAL = ['@beINSPORTSTurkiye', '@beinsportsturkiye', '@beINSPORTSTR'];
+const OZET_KANAL = ['@beINSPORTSTürkiye', '@beINSPORTSTurkiye', '@beinsportsturkiye'];
+const OZET_KANAL_ID = { id: 'UCPe9vNjHF1kEExT5kHwc7aw', ad: 'beIN SPORTS Türkiye' }; // sabit: kanal adı çözülemese de çalışsın
 async function ozetYouTube() {
-  let c = store.get('ozetKanal', null);
+  let c = store.get('ozetKanal2', null) || OZET_KANAL_ID;
   if (!c) { for (const h of OZET_KANAL) { try { c = await ytResolve(h); store.set('ozetKanal', c); break; } catch (e) { /* sıradaki */ } } }
   if (!c) return [];
   const x = new DOMParser().parseFromString(await getText('https://www.youtube.com/feeds/videos.xml?channel_id=' + c.id, 20, { bellek: true }), 'text/xml');
@@ -1014,7 +1015,7 @@ async function ozetYouTube() {
     const g = (t) => (e.getElementsByTagName(t)[0] || {}), t = (g('title').textContent || '').trim(), k = t.toLocaleLowerCase('tr');
     if (!/özet|ozet/.test(k) && !/\d+\s*-\s*\d+/.test(t)) continue;
     if (/1\. lig|premier|bundesliga|ligue|la liga|serie a|şampiyonlar|avrupa ligi|konferans|basketbol|nba|euroleague/.test(k)) continue;
-    const temiz = t.replace(/\s*[|│].*$/, '').replace(/\s*\((?:[^)]*)\)\s*$/, '').replace(/\s*-?\s*maç özeti.*$/i, '').trim();
+    const temiz = t.replace(/\s*[|│].*$/, '').replace(/\s*-?\s*maç özeti.*$/i, '').replace(/\s*\((?!\s*\d{1,2}\s*-\s*\d{1,2}\s*\))[^)]*\)\s*$/, '').replace(/\(\s*(\d{1,2})\s*-\s*(\d{1,2})\s*\)/, ' $1-$2 ').replace(/\s+/g, ' ').trim();
     const m = temiz.match(/^(.+?)\s+(\d{1,2})\s*-\s*(\d{1,2})\s+(.+)$/) || temiz.match(/^(.+?)\s+-\s+(.+)$/);
     if (!m) continue;
     const hf = (t.match(/(\d{1,2})\.\s*hafta/i) || [])[1];
