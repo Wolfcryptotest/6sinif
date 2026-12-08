@@ -86,23 +86,23 @@ const ayni = (a, b) => { a = isimK(a); b = isimK(b); return a && b && a.slice(0,
 let sonuc = [];
 try {
   const d = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10).replace(/-/g, '');
-  for (const u of ['scoreboard', 'scoreboard?dates=20261206', 'scoreboard?dates=20261201-20261208&limit=100']) { try { const r = await fetch('https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/' + u); console.log('espn deneme', u, r.status, (await r.text()).length); } catch (e) { console.log('espn deneme', u, e.message); } }
-  for (let w = 0; w < 8; w++) { // ESPN uzun tarih aralığını reddediyor: haftalık sor
+  // ESPN tarih aralığını kabul etmiyor (400): son 45 günü gün gün sor
+  await Promise.all(Array.from({ length: 46 }, (_, n) => d(n - 1)).map(async (gun) => {
     try {
-      const j = JSON.parse(await al('https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=' + d(w * 7 + 6) + '-' + d(w * 7 - 1)));
+      const j = JSON.parse(await al('https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=' + gun));
       for (const e of j.events || []) {
         const c = (e.competitions || [])[0] || {}, ev = (c.competitors || []).find((x) => x.homeAway === 'home'), dp = (c.competitors || []).find((x) => x.homeAway === 'away');
         if (ev && dp && ((c.status || {}).type || {}).completed) sonuc.push({ ev: ev.team.displayName, dep: dp.team.displayName, eg: +ev.score, dg: +dp.score, tarih: e.date });
       }
-    } catch (e) { console.log('espn hata', e.message); }
-  }
+    } catch (e) { /* o gün geç */ }
+  }));
 } catch (e) { console.log('espn hata', e.message); }
 for (const o of [...ozBul.values(), ...ozetEski]) {
   if (o.eg != null) continue;
   const s = sonuc.filter((x) => ayni(x.ev, o.ev) && ayni(x.dep, o.dep)).sort((a, b) => b.tarih.localeCompare(a.tarih))[0];
   if (s) { o.eg = s.eg; o.dg = s.dg; o.macTarih = s.tarih; }
 }
-console.log('espn sonuç: ' + sonuc.length);
+console.log('espn sonuç: ' + sonuc.length + ', skorsuz özet: ' + [...ozBul.values()].filter((o) => o.eg == null).map((o) => o.ev + '-' + o.dep).join(', '));
 // Aynı maç hem YouTube'da hem sitede varsa YouTube'u tut; eski kayıtları ekle; en yeni 80 maç
 const anahtar = (o) => (o.ev + '|' + o.dep).toLocaleLowerCase('tr').replace(/[^a-zçğıöşü|]/g, '').slice(0, 40);
 const yeni = [...ozBul.values()], tumu = [];
