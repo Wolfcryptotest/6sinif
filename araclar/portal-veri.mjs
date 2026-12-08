@@ -57,9 +57,9 @@ function ytSayfaVideolari(html) {
   for (const re of [re1, re2]) { let m; while ((m = re.exec(html))) l.push({ id: m[1], t: deesc(m[2]) }); }
   return l;
 }
-const ozetEski = (() => { try { return JSON.parse(fs.readFileSync(out + '/ozet.json', 'utf8')).liste || []; } catch { return []; } })()
-  .map((o) => o.site ? o : (() => { const y = ozetCoz(o.baslik || '', o.url, o.tarih); return y && Object.assign(y, { eg: o.eg, dg: o.dg, macTarih: o.macTarih, ilk: o.ilk }); })())
-  .filter((o) => o && (o.macTarih || o.site) && Date.now() - Date.parse(o.ilk || 0) < 45 * 864e5); // eski/yanlış kayıtları at, adları yeniden çöz
+const ozetEski = (() => { try { const j = JSON.parse(fs.readFileSync(out + '/ozet.json', 'utf8')); return j.videolar || []; } catch { return []; } })()
+  .map((o) => o.site ? o : ozetCoz(o.baslik || '', o.url, o.tarih) && o)
+  .filter((o) => o && Date.now() - Date.parse(o.ilk || 0) < 60 * 864e5); // geçerli (beIN Türkiye) videolar
 const ozBul = new Map(), ozSay = {};
 const ozEkle = (o, kay) => { if (o && !ozBul.has(o.url)) { ozBul.set(o.url, o); ozSay[kay] = (ozSay[kay] || 0) + 1; } };
 try {
@@ -113,7 +113,7 @@ try {
 // Her oynanmış maç için beIN SPORTS Türkiye özetini ara (listede yoksa). Bir kez bulunan özet saklanır, tekrar aranmaz.
 {
   const var_ = (m) => [...ozBul.values(), ...ozetEski].some((o) => ayni(o.ev, m.ev) && ayni(o.dep, m.dep));
-  const ara = sonuc.filter((m) => !var_(m) && Date.now() - Date.parse(m.tarih) > 2 * 36e5).sort((a, b) => b.tarih.localeCompare(a.tarih)).slice(0, 60);
+  const ara = sonuc.filter((m) => !var_(m) && Date.now() - Date.parse(m.tarih) > 2 * 36e5).sort((a, b) => b.tarih.localeCompare(a.tarih)).slice(0, 20);
   let bulunan = 0;
   for (let i = 0; i < ara.length; i += 4) {
     await Promise.all(ara.slice(i, i + 4).map(async (m) => {
@@ -126,34 +126,39 @@ try {
   }
   console.log('maç araması: ' + ara.length + ' maç, ' + bulunan + ' özet');
 }
-for (const o of [...ozBul.values(), ...ozetEski]) {
-  if (o.eg != null) continue;
-  const s = sonuc.filter((x) => ayni(x.ev, o.ev) && ayni(x.dep, o.dep)).sort((a, b) => b.tarih.localeCompare(a.tarih))[0];
-  if (s) { o.eg = s.eg; o.dg = s.dg; o.macTarih = s.tarih; }
+// Liste = ESPN'deki oynanmış maçlar (eksiksiz). Bulunan beIN Türkiye videosu varsa url; yoksa portal cihazdan arar.
+const TR_AD = ['Galatasaray', 'Fenerbahçe', 'Beşiktaş', 'Trabzonspor', 'Başakşehir', 'Kasımpaşa', 'Göztepe', 'Samsunspor', 'Kocaelispor', 'Eyüpspor', 'Alanyaspor', 'Antalyaspor', 'Gaziantep FK', 'Kayserispor', 'Konyaspor', 'Çaykur Rizespor', 'Gençlerbirliği', 'Karagümrük', 'Çorum FK', 'Amed SF', 'Erzurumspor FK', 'Sivasspor', 'Hatayspor', 'Bodrum FK', 'Adana Demirspor', 'Pendikspor', 'Iğdır FK', 'Manisa FK', 'Bandırmaspor', 'Sakaryaspor', 'Esenler Erokspor', 'Ankaragücü', 'İstanbulspor', 'Ümraniyespor', 'Boluspor', 'Keçiörengücü', 'Vanspor'];
+const trAd = (x) => TR_AD.find((t) => ayni(t, x)) || x;
+const vids = [...ozBul.values(), ...ozetEski];
+const now = new Date().toISOString();
+vids.forEach((o) => { o.ilk = o.ilk || (ozetEski.find((e) => e.url === o.url) || {}).ilk || now; });
+const gorV = new Set(), videolar = vids.filter((o) => !gorV.has(o.url) && gorV.add(o.url));
+const gorM = new Set(), tumu = [];
+for (const m of sonuc.sort((a, b) => b.tarih.localeCompare(a.tarih))) {
+  const k = isimK(m.ev) + '|' + isimK(m.dep) + '|' + m.tarih.slice(0, 10); if (gorM.has(k)) continue; gorM.add(k);
+  const v = videolar.filter((o) => ayni(o.ev, m.ev) && ayni(o.dep, m.dep)).sort((a, b) => (a.site ? 1 : 0) - (b.site ? 1 : 0))[0];
+  tumu.push({ ev: trAd(m.ev), dep: trAd(m.dep), eg: m.eg, dg: m.dg, macTarih: m.tarih, url: v ? v.url : null, hafta: v ? v.hafta : 0 });
 }
-console.log('espn sonuç: ' + sonuc.length + ', skorsuz özet: ' + [...ozBul.values()].filter((o) => o.eg == null).map((o) => o.ev + '-' + o.dep).join(', '));
-// Aynı maç hem YouTube'da hem sitede varsa YouTube'u tut; eski kayıtları ekle; en yeni 80 maç
-const anahtar = (o) => isimK(o.ev) + '|' + isimK(o.dep);
-const yeni = [...ozBul.values()].filter((o) => o.macTarih || o.site || (o.tarih && Date.now() - Date.parse(o.tarih) < 10 * 864e5)), tumu = []; // ESPN'de karşılığı olmayan (eski sezon / tahmin) videoları alma
-const gor = new Set();
-for (const o of [...yeni.filter((o) => !o.site), ...yeni.filter((o) => o.site), ...ozetEski]) {
-  const a = anahtar(o) + '|' + (o.macTarih ? o.macTarih.slice(0, 10) : o.hafta); if (gor.has(a) || gor.has(o.url)) continue; gor.add(a); gor.add(o.url);
-  o.ilk = o.ilk || (ozetEski.find((e) => e.url === o.url) || {}).ilk || new Date().toISOString(); tumu.push(o);
-}
-tumu.sort((a, b) => (b.hafta - a.hafta) || String(b.macTarih || b.tarih || b.ilk).localeCompare(String(a.macTarih || a.tarih || a.ilk)));
-// Gruplama: tarihleri birbirine 3 günden yakın maçlar aynı hafta; grupta hafta numarası bilinen varsa "14. hafta"
+// Gruplama: tarihleri 3 günden yakın maçlar bir hafta. Bir haftanın numarası beIN başlığından biliniyorsa
+// diğer haftalar ona göre sayılır (1-2 maçlık ertelenmiş maç kümeleri sayılmaz, tarihle yazılır).
 {
   const AY = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
   const tr = (x) => new Date(new Date(x).getTime() + 3 * 36e5);
-  const tl = tumu.filter((o) => o.macTarih).sort((a, b) => b.macTarih.localeCompare(a.macTarih));
-  let g = [];
-  const bitir = () => { if (!g.length) return; const hf = Math.max(...g.map((o) => o.hafta || 0)); const a = tr(g[g.length - 1].macTarih), b = tr(g[0].macTarih);
-    const ad = hf ? hf + '. hafta' : (a.getUTCMonth() === b.getUTCMonth() ? (a.getUTCDate() === b.getUTCDate() ? '' : a.getUTCDate() + '–') + b.getUTCDate() + ' ' + AY[b.getUTCMonth()] : a.getUTCDate() + ' ' + AY[a.getUTCMonth()] + ' – ' + b.getUTCDate() + ' ' + AY[b.getUTCMonth()]);
-    g.forEach((o) => { o.grup = ad; if (!o.hafta && hf) o.hafta = hf; }); g = []; };
-  for (const o of tl) { if (g.length && Date.parse(g[g.length - 1].macTarih) - Date.parse(o.macTarih) > 3 * 864e5) bitir(); g.push(o); }
-  bitir();
-  tumu.forEach((o) => { if (!o.grup) o.grup = o.hafta ? o.hafta + '. hafta' : 'Son özetler'; });
-  tumu.sort((a, b) => String(b.macTarih || b.tarih || b.ilk).localeCompare(String(a.macTarih || a.tarih || a.ilk)));
+  const tl = tumu.slice().sort((a, b) => b.macTarih.localeCompare(a.macTarih));
+  const kume = []; let g = [];
+  for (const o of tl) { if (g.length && Date.parse(g[g.length - 1].macTarih) - Date.parse(o.macTarih) > 3 * 864e5) { kume.push(g); g = []; } g.push(o); }
+  if (g.length) kume.push(g);
+  const tarihAd = (g) => { const a = tr(g[g.length - 1].macTarih), b = tr(g[0].macTarih); return a.getUTCMonth() === b.getUTCMonth() ? (a.getUTCDate() === b.getUTCDate() ? '' : a.getUTCDate() + '–') + b.getUTCDate() + ' ' + AY[b.getUTCMonth()] : a.getUTCDate() + ' ' + AY[a.getUTCMonth()] + ' – ' + b.getUTCDate() + ' ' + AY[b.getUTCMonth()]; };
+  const tam = kume.map((g) => g.length >= 3);
+  const bilinen = kume.findIndex((g, k) => tam[k] && g.some((o) => o.hafta));
+  const no = kume.map(() => 0);
+  if (bilinen >= 0) {
+    no[bilinen] = Math.max(...kume[bilinen].map((o) => o.hafta || 0));
+    for (let k = bilinen + 1, h = no[bilinen]; k < kume.length; k++) if (tam[k]) no[k] = --h > 0 ? h : 0;
+    for (let k = bilinen - 1, h = no[bilinen]; k >= 0; k--) if (tam[k]) no[k] = ++h;
+  }
+  kume.forEach((g, k) => g.forEach((o) => { o.hafta = no[k] || o.hafta || 0; o.grup = no[k] ? no[k] + '. hafta · ' + tarihAd(g) : tarihAd(g); }));
+  tumu.sort((a, b) => b.macTarih.localeCompare(a.macTarih));
 }
-fs.writeFileSync(out + '/ozet.json', JSON.stringify({ zaman: new Date().toISOString(), kaynak: ozSay, liste: tumu.slice(0, 80) }));
-console.log('özet: ' + tumu.length + ' maç', JSON.stringify(ozSay));
+fs.writeFileSync(out + '/ozet.json', JSON.stringify({ zaman: new Date().toISOString(), kaynak: ozSay, liste: tumu.slice(0, 90), videolar: videolar.slice(0, 150) }));
+console.log('özet: ' + tumu.length + ' maç, ' + tumu.filter((o) => o.url).length + ' videolu', JSON.stringify(ozSay));
