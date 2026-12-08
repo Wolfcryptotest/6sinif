@@ -30,3 +30,60 @@ await Promise.all(urls.map(async (u) => {
 }));
 fs.writeFileSync(out + '/liste.json', JSON.stringify({ zaman: new Date().toISOString(), urls: tamam }));
 console.log(tamam.length + '/' + urls.length + ' kaynak, ' + Object.keys(kanal).length + ' kanal');
+
+/* ---- Süper Lig maç özetleri: sunucuda hazırlanan liste (ozet.json). Portal önce bunu okur. ----
+   Kaynaklar: beIN SPORTS Türkiye kanalının RSS'i + kanal "Videolar" sayfası + YouTube araması (yeniden eskiye) + beIN sitesi.
+   Önceki listeyle birleştirilir; böylece bir kaynak bir saat çalışmasa da liste boş kalmaz. */
+const OZ_KANAL = 'UCPe9vNjHF1kEExT5kHwc7aw';
+const BASKA_LIG = /1\.\s*lig|premier|bundesliga|ligue|la liga|laliga|serie a|şampiyonlar|avrupa ligi|konferans|basketbol|nba|euroleague|kadın|u19|u21|hazırlık|türkiye kupası|ziraat|süper kupa/i;
+const deesc = (s) => s.replace(/\\u0026/g, '&').replace(/\\"/g, '"').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
+function ozetCoz(t, url, tarih) {
+  const k = t.toLocaleLowerCase('tr');
+  if (!/özet|ozet/.test(k)) return null;
+  if (BASKA_LIG.test(k)) return null;
+  if (!/süper lig|super lig|\d+\.\s*hafta/.test(k)) return null;
+  const temiz = t.replace(/\s*[|│].*$/, '').replace(/\s*-?\s*maç özeti.*$/i, '').replace(/\s*\((?!\s*\d{1,2}\s*-\s*\d{1,2}\s*\))[^)]*\)\s*$/, '').replace(/\(\s*(\d{1,2})\s*-\s*(\d{1,2})\s*\)/, ' $1-$2 ').replace(/\s+/g, ' ').trim();
+  const m = temiz.match(/^(.+?)\s+(\d{1,2})\s*-\s*(\d{1,2})\s+(.+)$/) || temiz.match(/^(.+?)\s+-\s+(.+)$/);
+  if (!m) return null;
+  const sk = m.length === 5, hf = (t.match(/(\d{1,2})\.\s*hafta/i) || [])[1];
+  return { url, baslik: t, hafta: hf ? +hf : 0, ev: m[1].trim(), eg: sk ? +m[2] : null, dg: sk ? +m[3] : null, dep: (sk ? m[4] : m[2]).trim(), tarih: tarih || null };
+}
+// YouTube sayfa içi verisinden (ytInitialData) video kimliği + başlık çiftleri
+function ytSayfaVideolari(html) {
+  const l = [];
+  const re1 = /"videoRenderer":\{"videoId":"([\w-]{11})"[\s\S]{0,1500}?"title":\{"runs":\[\{"text":"((?:[^"\\]|\\.)*)"/g;
+  const re2 = /"contentId":"([\w-]{11})"[\s\S]{0,2500}?"title":\{"content":"((?:[^"\\]|\\.)*)"/g;
+  for (const re of [re1, re2]) { let m; while ((m = re.exec(html))) l.push({ id: m[1], t: deesc(m[2]) }); }
+  return l;
+}
+const ozetEski = (() => { try { return JSON.parse(fs.readFileSync(out + '/ozet.json', 'utf8')).liste || []; } catch { return []; } })();
+const ozBul = new Map(), ozSay = {};
+const ozEkle = (o, kay) => { if (o && !ozBul.has(o.url)) { ozBul.set(o.url, o); ozSay[kay] = (ozSay[kay] || 0) + 1; } };
+try {
+  const x = await al('https://www.youtube.com/feeds/videos.xml?channel_id=' + OZ_KANAL);
+  for (const e of x.split('<entry>').slice(1)) {
+    const id = (e.match(/<yt:videoId>([^<]+)/) || [])[1], t = deesc((e.match(/<title>([^<]+)/) || [])[1] || ''), p = (e.match(/<published>([^<]+)/) || [])[1];
+    if (id) ozEkle(ozetCoz(t, 'https://www.youtube.com/watch?v=' + id, p), 'rss');
+  }
+} catch (e) { console.log('özet rss hata', e.message); }
+for (const [kay, u] of [['kanal', 'https://www.youtube.com/channel/' + OZ_KANAL + '/videos'], ['arama', 'https://www.youtube.com/results?search_query=' + encodeURIComponent('trendyol süper lig maç özeti beIN SPORTS') + '&sp=CAI%253D']]) {
+  try { for (const v of ytSayfaVideolari(await al(u))) ozEkle(ozetCoz(v.t, 'https://www.youtube.com/watch?v=' + v.id, null), kay); }
+  catch (e) { console.log('özet ' + kay + ' hata', e.message); }
+}
+try {
+  const html = (await al('https://www.beinsports.com.tr/mac-ozetleri-goller/super-lig')).replace(/\\u002F/gi, '/').replace(/\\\//g, '/');
+  const re = /\/mac-ozetleri-goller\/super-lig\/ozet\/(\d{4}-\d{4})\/(\d{1,2})\/([a-z0-9-]+?)-(\d{1,2})-(\d{1,2})-([a-z0-9-]+?)-mac-ozeti/g; let m;
+  const tAd = (sl) => sl.split('-').map((w) => w.charAt(0).toLocaleUpperCase('tr') + w.slice(1)).join(' ');
+  while ((m = re.exec(html))) ozEkle({ url: 'https://www.beinsports.com.tr' + m[0], hafta: +m[2], ev: tAd(m[3]), eg: +m[4], dg: +m[5], dep: tAd(m[6]), tarih: null, site: 1 }, 'site');
+} catch (e) { console.log('özet site hata', e.message); }
+// Aynı maç hem YouTube'da hem sitede varsa YouTube'u tut; eski kayıtları ekle; en yeni 80 maç
+const anahtar = (o) => (o.ev + '|' + o.dep).toLocaleLowerCase('tr').replace(/[^a-zçğıöşü|]/g, '').slice(0, 40);
+const yeni = [...ozBul.values()], tumu = [];
+const gor = new Set();
+for (const o of [...yeni.filter((o) => !o.site), ...yeni.filter((o) => o.site), ...ozetEski]) {
+  const a = anahtar(o) + '|' + o.hafta; if (gor.has(a) || gor.has(o.url)) continue; gor.add(a); gor.add(o.url);
+  o.ilk = o.ilk || (ozetEski.find((e) => e.url === o.url) || {}).ilk || new Date().toISOString(); tumu.push(o);
+}
+tumu.sort((a, b) => String(b.tarih || b.ilk).localeCompare(String(a.tarih || a.ilk)) || (b.hafta - a.hafta));
+fs.writeFileSync(out + '/ozet.json', JSON.stringify({ zaman: new Date().toISOString(), kaynak: ozSay, liste: tumu.slice(0, 80) }));
+console.log('özet: ' + tumu.length + ' maç', JSON.stringify(ozSay));
