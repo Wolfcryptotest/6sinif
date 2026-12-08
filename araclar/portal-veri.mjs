@@ -41,7 +41,7 @@ function ozetCoz(t, url, tarih) {
   const k = t.toLocaleLowerCase('tr');
   if (!/özet|ozet/.test(k)) return null;
   if (BASKA_LIG.test(k)) return null;
-  if (!/süper lig|super lig|\d+\.\s*hafta/.test(k)) return null;
+  if (!/süper lig|super lig/.test(k) || !/\d+\.\s*hafta/.test(k)) return null; // yalnız beIN biçimi: "Ev - Dep | 14. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig"
   const temiz = t.replace(/\s*[|│].*$/, '').replace(/\s*-?\s*maç özeti.*$/i, '').replace(/\s*\((?!\s*\d{1,2}\s*-\s*\d{1,2}\s*\))[^)]*\)\s*$/, '').replace(/\(\s*(\d{1,2})\s*-\s*(\d{1,2})\s*\)/, ' $1-$2 ').replace(/\s+/g, ' ').trim();
   const m = temiz.match(/^(.+?)\s+(\d{1,2})\s*-\s*(\d{1,2})\s+(.+)$/) || temiz.match(/^(.+?)\s+-\s+(.+)$/);
   if (!m) return null;
@@ -56,7 +56,8 @@ function ytSayfaVideolari(html) {
   for (const re of [re1, re2]) { let m; while ((m = re.exec(html))) l.push({ id: m[1], t: deesc(m[2]) }); }
   return l;
 }
-const ozetEski = (() => { try { return JSON.parse(fs.readFileSync(out + '/ozet.json', 'utf8')).liste || []; } catch { return []; } })();
+const ozetEski = (() => { try { return JSON.parse(fs.readFileSync(out + '/ozet.json', 'utf8')).liste || []; } catch { return []; } })()
+  .filter((o) => (o.site || ozetCoz(o.baslik || '', o.url, o.tarih)) && Date.now() - Date.parse(o.ilk || 0) < 45 * 864e5); // eski/yanlış kayıtları at
 const ozBul = new Map(), ozSay = {};
 const ozEkle = (o, kay) => { if (o && !ozBul.has(o.url)) { ozBul.set(o.url, o); ozSay[kay] = (ozSay[kay] || 0) + 1; } };
 try {
@@ -66,9 +67,12 @@ try {
     if (id) ozEkle(ozetCoz(t, 'https://www.youtube.com/watch?v=' + id, p), 'rss');
   }
 } catch (e) { console.log('özet rss hata', e.message); }
-for (const [kay, u] of [['kanal', 'https://www.youtube.com/channel/' + OZ_KANAL + '/videos'], ['arama', 'https://www.youtube.com/results?search_query=' + encodeURIComponent('trendyol süper lig maç özeti beIN SPORTS') + '&sp=CAI%253D']]) {
-  try { for (const v of ytSayfaVideolari(await al(u))) ozEkle(ozetCoz(v.t, 'https://www.youtube.com/watch?v=' + v.id, null), kay); }
-  catch (e) { console.log('özet ' + kay + ' hata', e.message); }
+// RSS yalnız son 15 videoyu verir: son iki haftanın özetlerini YouTube aramasıyla tamamla
+const sonHafta = Math.max(0, ...[...ozBul.values()].map((o) => o.hafta), ...ozetEski.map((o) => o.hafta || 0));
+for (const h of sonHafta ? [sonHafta, sonHafta - 1] : [0]) {
+  const q = (h ? h + '. Hafta ' : '') + 'Maç ÖZETİ Trendyol Süper Lig beIN SPORTS';
+  try { const html = await al('https://www.youtube.com/results?search_query=' + encodeURIComponent(q)); for (const v of ytSayfaVideolari(html)) ozEkle(ozetCoz(v.t, 'https://www.youtube.com/watch?v=' + v.id, null), 'arama'); }
+  catch (e) { console.log('özet arama hata', e.message); }
 }
 try {
   const html = (await al('https://www.beinsports.com.tr/mac-ozetleri-goller/super-lig')).replace(/\\u002F/gi, '/').replace(/\\\//g, '/');
@@ -76,6 +80,24 @@ try {
   const tAd = (sl) => sl.split('-').map((w) => w.charAt(0).toLocaleUpperCase('tr') + w.slice(1)).join(' ');
   while ((m = re.exec(html))) ozEkle({ url: 'https://www.beinsports.com.tr' + m[0], hafta: +m[2], ev: tAd(m[3]), eg: +m[4], dg: +m[5], dep: tAd(m[6]), tarih: null, site: 1 }, 'site');
 } catch (e) { console.log('özet site hata', e.message); }
+// Skorlar: beIN başlıklarında skor yok -> ESPN Süper Lig sonuçlarından eşleştir (son 60 gün)
+const isimK = (x) => x.toLocaleLowerCase('tr').replace(/[çğıöşüâî]/g, (c) => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u', â: 'a', î: 'i' })[c]).replace(/[^a-z ]/g, ' ').split(/\s+/).filter((w) => w && !['fk', 'sk', 'as', 'jk', 'sf', 'istanbul', 'caykur', 'rams', 'fatih', 'kulubu'].includes(w))[0] || '';
+const ayni = (a, b) => { a = isimK(a); b = isimK(b); return a && b && a.slice(0, 5) === b.slice(0, 5); };
+let sonuc = [];
+try {
+  const d = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10).replace(/-/g, '');
+  const j = JSON.parse(await al('https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?limit=400&dates=' + d(60) + '-' + d(-1)));
+  for (const e of j.events || []) {
+    const c = (e.competitions || [])[0] || {}, ev = (c.competitors || []).find((x) => x.homeAway === 'home'), dp = (c.competitors || []).find((x) => x.homeAway === 'away');
+    if (ev && dp && ((c.status || {}).type || {}).completed) sonuc.push({ ev: ev.team.displayName, dep: dp.team.displayName, eg: +ev.score, dg: +dp.score, tarih: e.date });
+  }
+} catch (e) { console.log('espn hata', e.message); }
+for (const o of [...ozBul.values(), ...ozetEski]) {
+  if (o.eg != null) continue;
+  const s = sonuc.filter((x) => ayni(x.ev, o.ev) && ayni(x.dep, o.dep)).sort((a, b) => b.tarih.localeCompare(a.tarih))[0];
+  if (s) { o.eg = s.eg; o.dg = s.dg; o.macTarih = s.tarih; }
+}
+console.log('espn sonuç: ' + sonuc.length);
 // Aynı maç hem YouTube'da hem sitede varsa YouTube'u tut; eski kayıtları ekle; en yeni 80 maç
 const anahtar = (o) => (o.ev + '|' + o.dep).toLocaleLowerCase('tr').replace(/[^a-zçğıöşü|]/g, '').slice(0, 40);
 const yeni = [...ozBul.values()], tumu = [];
@@ -84,6 +106,6 @@ for (const o of [...yeni.filter((o) => !o.site), ...yeni.filter((o) => o.site), 
   const a = anahtar(o) + '|' + o.hafta; if (gor.has(a) || gor.has(o.url)) continue; gor.add(a); gor.add(o.url);
   o.ilk = o.ilk || (ozetEski.find((e) => e.url === o.url) || {}).ilk || new Date().toISOString(); tumu.push(o);
 }
-tumu.sort((a, b) => String(b.tarih || b.ilk).localeCompare(String(a.tarih || a.ilk)) || (b.hafta - a.hafta));
+tumu.sort((a, b) => (b.hafta - a.hafta) || String(b.macTarih || b.tarih || b.ilk).localeCompare(String(a.macTarih || a.tarih || a.ilk)));
 fs.writeFileSync(out + '/ozet.json', JSON.stringify({ zaman: new Date().toISOString(), kaynak: ozSay, liste: tumu.slice(0, 80) }));
 console.log('özet: ' + tumu.length + ' maç', JSON.stringify(ozSay));
