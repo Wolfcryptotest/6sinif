@@ -1413,9 +1413,42 @@ if (WEB) {
   $('#webExit').onclick = cikis;
   let son = Date.now();
   ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach((ev) => window.addEventListener(ev, () => { son = Date.now(); }, { passive: true }));
+  /* Sürüm 202612080830: "Bu cihazı hatırla" — ayarlar bu cihazda kullanıcının PIN'iyle şifrelenip saklanır (PIN sitede değil, yalnız cihazda) */
+  const CIHAZ = 'wpCihaz';
+  const pinAnahtar = async (pin, salt) => crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: 250000, hash: 'SHA-256' }, await crypto.subtle.importKey('raw', new TextEncoder().encode(pin), 'PBKDF2', false, ['deriveKey']), { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+  const cihazOku = () => { try { return JSON.parse(localStorage.getItem(CIHAZ) || 'null'); } catch (e) { return null; } };
+  let cihazKey = null, cihazSalt = null;
+  const oturumKopya = () => { const o = {}; for (let i = 0; i < sessionStorage.length; i++) { const k = sessionStorage.key(i); if (k && !/^c:/.test(k) && k !== 'wpPinK') o[k] = sessionStorage.getItem(k); } return o; };
+  async function cihazKaydet() {
+    if (!cihazKey) return;
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, cihazKey, new TextEncoder().encode(JSON.stringify(oturumKopya())));
+    const eski = cihazOku() || {};
+    localStorage.setItem(CIHAZ, JSON.stringify({ s: b64uE(cihazSalt), iv: b64uE(iv), ct: b64uE(ct), t: Date.now(), yanlis: 0, v: eski.v || 1 }));
+  }
+  const b64uE = (b) => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  // Ayarlar → Bilgisayar ve web girişi: PIN belirleme
+  { const pa = $('#pinAyar'); if (pa) { pa.hidden = false;
+      const durum = () => { const c = cihazOku(); $('#pinOto').checked = !!localStorage.getItem('wpOto'); $('#pinDurum').innerHTML = c ? 'Bu cihaz hatırlanıyor' + (localStorage.getItem('wpOto') ? ' (PIN sorulmuyor)' : ' (girişte PIN soruluyor)') + '. Değiştirmek için yeni PIN yazıp kaydet. <a href="#" id="pinSil">Bu cihazı unut</a>' : 'Bu cihaz hatırlanmıyor: her girişte karekod ya da kod istenir.'; const sil = $('#pinSil'); if (sil) sil.onclick = (e) => { e.preventDefault(); localStorage.removeItem(CIHAZ); localStorage.removeItem('wpOto'); sessionStorage.removeItem('wpPinK'); cihazKey = null; durum(); toast('Bu cihaz unutuldu'); }; };
+      durum();
+      $('#pinKaydet').onclick = async () => {
+        const pin = $('#pinYeni').value.trim();
+        if (!/^\d{4,12}$/.test(pin)) { toast('PIN 4-12 rakam olmalı'); return; }
+        cihazSalt = crypto.getRandomValues(new Uint8Array(16));
+        const ham = await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: cihazSalt, iterations: 250000, hash: 'SHA-256' }, await crypto.subtle.importKey('raw', new TextEncoder().encode(pin), 'PBKDF2', false, ['deriveBits']), 256);
+        cihazKey = await crypto.subtle.importKey('raw', ham, 'AES-GCM', false, ['encrypt', 'decrypt']);
+        sessionStorage.setItem('wpPinK', JSON.stringify({ s: b64uE(cihazSalt), k: b64uE(ham) }));
+        if ($('#pinOto').checked) localStorage.setItem('wpOto', b64uE(ham)); else localStorage.removeItem('wpOto');
+        await cihazKaydet(); $('#pinYeni').value = ''; durum();
+        toast($('#pinOto').checked ? 'Bu cihaz hatırlandı. Bir daha PIN ya da karekod sorulmayacak.' : 'Bu cihaz hatırlandı. Sonraki girişte yalnız PIN sorulacak.');
+      };
+  } }
+  const SURE = localStorage.getItem('wpOto') && cihazOku() ? 30 * 864e5 : cihazOku() ? 2 * 36e5 : IDLE; // hatırlanan cihazda boşta kilit gevşek
   const ok = store.get('webOk', 0);
-  if (ok && Date.now() - ok < IDLE) {
-    setInterval(() => { if (Date.now() - son > IDLE) cikis(); else store.set('webOk', Date.now()); }, 30000);
+  if (ok && Date.now() - ok < SURE) {
+    // PIN ile açıldıysa anahtar bu sekmede tutulur; ayarlar her yarım dakikada cihaz kaydına da yazılır
+    (async () => { try { const raw = sessionStorage.getItem('wpPinK'); if (raw && cihazOku()) { const j = JSON.parse(raw); cihazSalt = fromB64u(j.s); cihazKey = await crypto.subtle.importKey('raw', fromB64u(j.k), 'AES-GCM', false, ['encrypt', 'decrypt']); } } catch (e) { /* geç */ } })();
+    setInterval(() => { if (Date.now() - son > SURE) cikis(); else { store.set('webOk', Date.now()); cihazKaydet().catch(() => {}); } }, 30000);
   } else {
     const gate = $('#webGate'); gate.hidden = false; document.body.style.overflow = 'hidden';
     const b64u = (b) => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
@@ -1451,6 +1484,42 @@ if (WEB) {
       }, 2000);
     };
     $('#wgNew').onclick = yeniKod; yeniKod();
+    const kayit = cihazOku();
+    if (kayit) {
+      const oto = localStorage.getItem('wpOto');
+      if (oto) { (async () => { try {
+        const key = await crypto.subtle.importKey('raw', fromB64u(oto), 'AES-GCM', false, ['decrypt']);
+        const veri = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromB64u(kayit.iv) }, key, fromB64u(kayit.ct))));
+        clearInterval(poll); clearInterval(cd);
+        Object.entries(veri).forEach(([k, v]) => { try { sessionStorage.setItem(k, v); } catch (e) { /* geç */ } });
+        sessionStorage.setItem('wpPinK', JSON.stringify({ s: kayit.s, k: oto }));
+        store.set('webOk', Date.now()); location.reload();
+      } catch (e) { localStorage.removeItem('wpOto'); } })(); }
+      $('#wgPin').hidden = false; setTimeout(() => $('#wgPinIn').focus(), 100);
+      const pinAc = async () => {
+        const pin = $('#wgPinIn').value.trim(), msg = $('#wgPinMsg'); if (!pin) return;
+        msg.textContent = 'Açılıyor…'; $('#wgPinAc').disabled = true;
+        try {
+          const salt = fromB64u(kayit.s), rawKey = await crypto.subtle.deriveBits({ name: 'PBKDF2', salt, iterations: 250000, hash: 'SHA-256' }, await crypto.subtle.importKey('raw', new TextEncoder().encode(pin), 'PBKDF2', false, ['deriveBits']), 256);
+          const key = await crypto.subtle.importKey('raw', rawKey, 'AES-GCM', false, ['decrypt']);
+          const veri = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromB64u(kayit.iv) }, key, fromB64u(kayit.ct))));
+          clearInterval(poll); clearInterval(cd);
+          Object.entries(veri).forEach(([k, v]) => { try { sessionStorage.setItem(k, v); } catch (e) { /* geç */ } });
+          sessionStorage.setItem('wpPinK', JSON.stringify({ s: kayit.s, k: b64u(rawKey) }));
+          kayit.yanlis = 0; localStorage.setItem(CIHAZ, JSON.stringify(kayit));
+          store.set('webOk', Date.now()); location.reload();
+        } catch (e) {
+          kayit.yanlis = (kayit.yanlis || 0) + 1;
+          if (kayit.yanlis >= 5) { localStorage.removeItem(CIHAZ); msg.textContent = '5 kez yanlış PIN: bu cihazın kaydı silindi. Karekodla gir ve PIN\'i yeniden belirle.'; $('#wgPinIn').disabled = true; }
+          else { localStorage.setItem(CIHAZ, JSON.stringify(kayit)); msg.textContent = 'PIN yanlış (' + (5 - kayit.yanlis) + ' hakkın kaldı).'; }
+          $('#wgPinIn').value = '';
+        }
+        $('#wgPinAc').disabled = false;
+      };
+      $('#wgPinAc').onclick = pinAc;
+      $('#wgPinIn').addEventListener('keydown', (e) => { if (e.key === 'Enter') pinAc(); });
+      $('#wgPinUnut').onclick = (e) => { e.preventDefault(); if (confirm('Bu cihazdaki kayıtlı ayarlar silinsin mi?')) { localStorage.removeItem(CIHAZ); location.reload(); } };
+    }
     const kodGir = async () => {
       const kod = $('#wgKod').value.replace(/\D/g, ''); const msg = $('#wgKodMsg');
       if (kod.length !== 6) { msg.textContent = '6 haneli kodu yaz'; return; }
@@ -2189,7 +2258,6 @@ window.__wolfAna = () => go('ana');
   };
   mq.addEventListener('change', uygula); uygula();
 })();
-}
 
 /* Sürüm 37: Ayarlar → Haber kaynaklarım */
 (function () {
@@ -2235,3 +2303,4 @@ document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const b 
     toast(yok.length ? 'Bulunamadı: ' + yok.join(', ') + ' (il adını Türkçe yaz)' : 'Kaydedildi'); loadWeather();
   });
 })();
+}
