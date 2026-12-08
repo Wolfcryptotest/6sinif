@@ -58,7 +58,7 @@ function ytSayfaVideolari(html) {
 }
 const ozetEski = (() => { try { return JSON.parse(fs.readFileSync(out + '/ozet.json', 'utf8')).liste || []; } catch { return []; } })()
   .map((o) => o.site ? o : (() => { const y = ozetCoz(o.baslik || '', o.url, o.tarih); return y && Object.assign(y, { eg: o.eg, dg: o.dg, macTarih: o.macTarih, ilk: o.ilk }); })())
-  .filter((o) => o && Date.now() - Date.parse(o.ilk || 0) < 45 * 864e5); // eski/yanlış kayıtları at, adları yeniden çöz
+  .filter((o) => o && (o.macTarih || o.site) && Date.now() - Date.parse(o.ilk || 0) < 45 * 864e5); // eski/yanlış kayıtları at, adları yeniden çöz
 const ozBul = new Map(), ozSay = {};
 const ozEkle = (o, kay) => { if (o && !ozBul.has(o.url)) { ozBul.set(o.url, o); ozSay[kay] = (ozSay[kay] || 0) + 1; } };
 try {
