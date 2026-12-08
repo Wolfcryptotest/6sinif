@@ -41,7 +41,7 @@ function ozetCoz(t, url, tarih) {
   const k = t.toLocaleLowerCase('tr');
   if (!/özet|ozet/.test(k)) return null;
   if (BASKA_LIG.test(k)) return null;
-  if (!/süper lig|super lig/.test(k) || !/\d+\.\s*hafta/.test(k)) return null; // yalnız beIN biçimi: "Ev - Dep | 14. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig"
+  if (!/süper lig|super lig/.test(k) || !/\d+\.\s*hafta|highlights/.test(k)) return null; // beIN biçimleri // yalnız beIN biçimi: "Ev - Dep | 14. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig"
   const temiz = t.replace(/\s*[|│].*$/, '').replace(/\s*-?\s*maç özeti.*$/i, '').replace(/\s*\((?!\s*\d{1,2}\s*-\s*\d{1,2}\s*\))[^)]*\)\s*$/, '').replace(/\(\s*(\d{1,2})\s*-\s*(\d{1,2})\s*\)/, ' $1-$2 ').replace(/\s+/g, ' ').trim();
   const m = temiz.match(/^(.+?)\s+(\d{1,2})\s*-\s*(\d{1,2})\s+(.+)$/) || temiz.match(/^(.+?)\s+-\s+(.+)$/);
   if (!m) return null;
@@ -86,6 +86,7 @@ const ayni = (a, b) => { a = isimK(a); b = isimK(b); return a && b && a.slice(0,
 let sonuc = [];
 try {
   const d = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10).replace(/-/g, '');
+  for (const u of ['scoreboard', 'scoreboard?dates=20261206', 'scoreboard?dates=20261201-20261208&limit=100']) { try { const r = await fetch('https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/' + u); console.log('espn deneme', u, r.status, (await r.text()).length); } catch (e) { console.log('espn deneme', u, e.message); } }
   for (let w = 0; w < 8; w++) { // ESPN uzun tarih aralığını reddediyor: haftalık sor
     try {
       const j = JSON.parse(await al('https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=' + d(w * 7 + 6) + '-' + d(w * 7 - 1)));
