@@ -25,6 +25,10 @@ const SPOR = [
   ['Galatasaray', GN('Galatasaray')],
   ['Süper Lig', GN('Süper Lig')], ['Gaziantep FK', GN('Gaziantep FK')], ['Tüm spor', GT('SPORTS')]
 ];
+// Gaziantep yerel gazeteleri (doğrudan RSS; çoğu zaman ulusal basından hızlı). 12.2026'da botla denendi.
+// TAM: yalnız Gaziantep haberi verir (başlıkta "Gaziantep" yazmasa da alınır). KARMA: ulusal haber de verir (Gaziantep/ilçe/mahalle geçmeli).
+const YEREL_TAM = ['https://www.memohaber.com/rss/son-dakika', 'https://www.gazianteppostasi.com/rss.xml', 'https://www.27haber.com/rss', 'https://www.gunesgazetesi.net/rss.xml'];
+const YEREL_KARMA = ['https://gaziantephaber.net/rss', 'https://www.haber27.com/service/rss.php'];
 // Şehir gündemi: Gaziantep geneli + Şahinbey + mahalleler + olay/kesinti/belediye aramaları
 const MAHALLE_VARSAYILAN = 'Şahintepe, Karataş, Akkent';
 const sehirKaynak = (mah) => [
@@ -32,8 +36,9 @@ const sehirKaynak = (mah) => [
   GN('(' + mah.split(',').map((m) => '"' + m.trim() + '"').filter((m) => m.length > 2).join(' OR ') + ') Gaziantep when:7d'),
   GN('Gaziantep (kaza OR yangın OR silahlı OR bıçaklı OR kavga OR gözaltı OR operasyon) when:2d'),
   GN('Gaziantep ("elektrik kesintisi" OR "su kesintisi" OR GASKİ OR "Toroslar EDAŞ") when:3d'),
-  GN('("Gaziantep Büyükşehir" OR "Şahinbey Belediyesi" OR "Gaziantep Valiliği") when:3d')
-];
+  GN('("Gaziantep Büyükşehir" OR "Şahinbey Belediyesi" OR "Gaziantep Valiliği") when:3d'),
+  GN('Gaziantep ("okullar tatil" OR "meteorolojik uyarı" OR "sarı kod" OR "turuncu kod" OR AFAD OR "Gaziantep Emniyet" OR "İl Milli Eğitim") when:3d')
+].concat(YEREL_TAM, YEREL_KARMA);
 const SEHIR_KAYNAK = sehirKaynak(MAHALLE_VARSAYILAN);
 // Nöbetçi eczane: aynı listeyi veren birkaç site; biri açılmazsa sıradaki denenir
 const ECZANE_ILCE = [['sahinbey', 'Şahinbey'], ['sehitkamil', 'Şehitkamil']];
@@ -612,12 +617,12 @@ async function loadSehir() {
   const mah = mahalleler(), kaynak = mah.join(',') === MAHALLE_VARSAYILAN.split(',').map((x) => x.trim()).join(',') ? SEHIR_KAYNAK : sehirKaynak(mah.join(','));
   const all = [], now = Date.now();
   const ek = String(store.get('ekRss', '')).split(/[\s,]+/).filter((u) => /^https?:\/\//.test(u));
-  await Promise.all(kaynak.concat(ek).map(async (u) => { try { parseRSS(await getText(u, 10)).forEach((x) => { x.ek = ek.includes(u); all.push(x); }); } catch (e) { /* kaynak geç */ } }));
+  await Promise.all(kaynak.concat(ek).map(async (u) => { try { parseRSS(await getText(u, 10)).forEach((x) => { x.ek = ek.includes(u); x.yerel = YEREL_TAM.includes(u); all.push(x); }); } catch (e) { /* kaynak geç */ } }));
   if (!all.length && SEHIR.length) return;
   const IL = /adana|adıyaman|afyon|ağrı|amasya|ankara|antalya|artvin|aydın|balıkesir|bilecik|bingöl|bitlis|bolu|burdur|bursa|çanakkale|çankırı|çorum|denizli|diyarbakır|edirne|elazığ|erzincan|erzurum|eskişehir|giresun|gümüşhane|hakkari|hatay|ısparta|mersin|istanbul|izmir|kars|kastamonu|kayseri|kırklareli|kırşehir|kocaeli|konya|kütahya|malatya|manisa|kahramanmaraş|mardin|muğla|muş|nevşehir|niğde|ordu|rize|sakarya|samsun|siirt|sinop|sivas|tekirdağ|tokat|trabzon|tunceli|şanlıurfa|uşak|van|yozgat|zonguldak|aksaray|bayburt|karaman|kırıkkale|batman|şırnak|bartın|ardahan|ığdır|yalova|karabük|kilis|osmaniye|düzce/;
   // Mahalle adı başka illerde ilçe/mahalle adı olabilir (ör. Karataş, Adana): başlıkta Gaziantep/ilçe yoksa ancak "mahallesi" diye geçiyorsa ya da Gaziantep yerel kaynağındansa al
-  const YEREL_KAYNAK = /antep|gaziantep|memohaber|olay gazetesi|gzt|kent ?antep|şahinbey|sehitkamil|şehitkamil|gaski/i;
-  const ilgili = (x) => { const k = trKucuk(x.title); if (/gaziantep|antep/.test(k) || ILCELER.some((i) => k.includes(i))) return true; if (x.ek) return !IL.test(k); if (IL.test(k)) return false;
+  const YEREL_KAYNAK = /antep|gaziantep|memohaber|olay gazetesi|gzt|kent ?antep|şahinbey|sehitkamil|şehitkamil|gaski|postası|27haber|haber27|güneş gazetesi/i;
+  const ilgili = (x) => { const k = trKucuk(x.title); if (/gaziantep|antep/.test(k) || ILCELER.some((i) => k.includes(i))) return true; if (x.yerel) return !IL.test(k) && !SPOR_RE.test(k); if (x.ek) return !IL.test(k); if (IL.test(k)) return false;
     return mah.some((m) => { const mk = trKucuk(m); return k.includes(mk) && (k.includes(mk + ' mahalle') || YEREL_KAYNAK.test(x.src || '')); }); };
   // 1) temizle, sınıflandır
   const tekil = new Set(), items = [];
@@ -2246,6 +2251,21 @@ async function loadHome() {
 greet();
 $('#today').textContent = tarihYaz(new Date());
 quick('#sehirLinks', SEHIR_LINK);
+// Şehir sosyal medya: en hızlı haber/videolar çoğu zaman burada. Hesaplar Ayarlar → Şehir'den eklenir ("Ad | adres" her satıra bir).
+const SEHIR_SOSYAL_GENEL = [
+  ['X: Gaziantep canlı', 'En yeni paylaşımlar', 'https://x.com/search?q=gaziantep&f=live'],
+  ['YouTube: Gaziantep', 'Bugün yüklenenler', 'https://www.youtube.com/results?search_query=gaziantep+son+dak%C4%B1ka&sp=EgIIAg%253D%253D'],
+  ['Instagram: #gaziantep', 'Son paylaşımlar', 'https://www.instagram.com/explore/tags/gaziantep/'],
+  ['TikTok: Gaziantep', 'Videolar', 'https://www.tiktok.com/search?q=gaziantep%20haber']
+];
+function sehirSosyalCiz() {
+  const el = $('#sehirSosyal'); if (!el) return;
+  const benim = String(store.get('sehirSosyal', '')).split('\n').map((l) => l.split('|').map((x) => x.trim())).filter((x) => x[1] && /^https?:\/\//.test(x[1])).map((x) => [x[0] || x[1], 'Takip ettiğim', x[1]]);
+  el.innerHTML = benim.concat(SEHIR_SOSYAL_GENEL).map((l) => '<button data-u="' + esc(l[2]) + '" data-t="' + esc(l[0]) + '">' + esc(l[0]) + '<small>' + esc(l[1]) + '</small></button>').join('');
+}
+sehirSosyalCiz();
+document.addEventListener('click', (e) => { const b = e.target.closest('#sehirSosyal button'); if (b) openUrl(b.dataset.u, b.dataset.t, false, true); });
+(function () { const t = $('#sehirSosyalInput'); if (!t) return; t.value = store.get('sehirSosyal', ''); t.addEventListener('change', () => { store.set('sehirSosyal', t.value.trim()); sehirSosyalCiz(); toast('Kaydedildi'); }); })();
 chips('#haberChips', HABER, '#haberList', 'haberSel');
 if (!store.get('gsTrKalkti', false)) { store.set('sporSel', 0); store.set('gsTrKalkti', true); } // GS Transfer sekmesi kaldırıldı: seçim Galatasaray'a döner
 chips('#sporChips', SPOR, '#sporList', 'sporSel');

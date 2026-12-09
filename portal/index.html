@@ -159,6 +159,7 @@
       <ul class="ecz-list" id="eczList"><li><div class="skeleton"></div></li></ul>
     </div>
     <div class="card"><div class="card-head"><h2>Son depremler</h2><label class="switch-sm"><input type="checkbox" id="yakinOnly"> Yalnız 250 km içi</label></div><ul class="quakes" id="quakes"></ul><p class="note">Yalnız 4 ve üzeri, son 30 gün. Kaynak: AFAD (yedek: Kandilli).</p></div>
+    <div class="card"><h2>📱 Gaziantep sosyal medya</h2><p class="note">Haber ve videolar çoğu zaman önce burada çıkar. Takip ettiğin hesapları Ayarlar → Şehir'den ekle.</p><div class="quick" id="sehirSosyal"></div></div>
     <div class="card"><h2>Şehir hizmetleri</h2><div class="quick" id="sehirLinks"></div></div>
   </section>
 </main>
@@ -221,6 +222,9 @@
     <section class="ayar" id="a-sehir"><h3>Şehir: mahallelerim</h3>
       <p class="note">Bu mahallelerin geçtiği haberler Şehir sekmesinde Şehir sekmesindeki "Mahallem" kartında toplanır. Virgülle ayır.</p>
       <input class="arama" id="mahalleInput" placeholder="Şahintepe, Karataş, Akkent">
+      <h3 style="margin-top:14px">Şehir sosyal medya hesaplarım</h3>
+      <p class="note">Her satıra bir hesap: <b>Ad | adres</b>. Örnek: <i>Gaziantep Gündem | https://www.instagram.com/hesapadi/</i> (Instagram, X, YouTube, TikTok, Telegram). Şehir sekmesinde düğme olarak çıkar.</p>
+      <textarea class="arama" id="sehirSosyalInput" rows="3" placeholder="Ad | https://..."></textarea>
     </section>
     <section class="ayar" id="a-din"><h3>Kur'an ve hadis</h3>
     <label class="row"><span>Ayet ve hadis kendiliğinden değişsin</span>
