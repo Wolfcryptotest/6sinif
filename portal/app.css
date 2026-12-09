@@ -588,3 +588,7 @@ html.masaustu body.genis main{padding-top:10px}
 .oz-mac.trk{background:#fff6e6}
 
 .nowc:empty{display:none}
+
+/* Bilgisayar uygulaması: portalın kendi başlığı gizli; sekme çubuğu en üste yapışsın (alttaki satırın üstüne binmesin) */
+html.masaustu .seg{top:0}
+html.masaustu .seg.mini{position:static}

@@ -1032,7 +1032,7 @@ async function gsMaclar() {
 async function loadFikstur() {
   const { sonraki, gecmis } = await gsMaclar();
   $('#gsSonraki').innerHTML = sonraki ? (sonraki.slice(0, 8).map((e) => macHTML(e, { gs: 1 })).join('') || '<li class="empty">Planlanmış maç yok.</li>') : '<li class="empty">Fikstür yüklenemedi.</li>';
-  $('#gsSonuc').innerHTML = gecmis ? (gecmis.slice(-8).reverse().map((e) => macHTML(e, { gs: 1 })).join('') || '<li class="empty">Henüz maç yok.</li>') : '<li class="empty">Sonuçlar yüklenemedi.</li>';
+  $('#gsSonuc').innerHTML = gecmis ? (gecmis.slice().sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 8).map((e) => macHTML(e, { gs: 1 })).join('') || '<li class="empty">Henüz maç yok.</li>') : '<li class="empty">Sonuçlar yüklenemedi.</li>';
 }
 async function gsSiradaki() { // ana sayfadaki Galatasaray kartı: sıradaki maç + geri sayım
   const el = $('#gsSiradaki'); if (!el) return;
