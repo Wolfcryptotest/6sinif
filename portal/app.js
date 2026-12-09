@@ -1091,7 +1091,7 @@ function ozetCiz(el, l, not) {
   const gruplar = [...new Set(l.map((x) => x.grup))];
   el.innerHTML = gruplar.map((g) => '<h3 class="oz-hafta">' + esc(g) + '</h3><ul class="maclar oz-list">' + l.filter((x) => x.grup === g).map((x) => {
     const gs = /galatasaray/i.test(x.ev + x.dep), vurgu = gs ? ' gs' : x.rm ? ' rm' : x.tr && kupaGoster ? ' trk' : '';
-    return '<li class="oz-mac' + vurgu + '" data-ozet="' + esc(x.url || '') + '" data-ev="' + esc(x.ev) + '" data-dep="' + esc(x.dep) + '" data-tarih="' + esc(x.macTarih || '') + '" data-hafta="' + esc(x.hafta || '') + '" data-kupa="' + esc(x.kupa || '') + '" title="' + (DOKUNMATIK ? 'Dokun' : 'Çift tıkla') + ': özeti izle">' + '<span class="t ev">' + (kupaGoster && x.kupa ? '<small class="oz-kupa" title="' + esc(x.kupa) + '">' + esc(KUPA_KISA[x.kupa] || x.kupa) + '</small>' : '') + esc(x.ev) + '</span><b class="skor">' + (x.eg == null ? 'vs' : x.eg + ' - ' + x.dg) + '</b><span class="t dep">' + esc(x.dep) + '</span><span class="oz-oynat">▶</span></li>';
+    return '<li class="oz-mac' + vurgu + '" data-ozet="' + esc(x.url || '') + '" data-ev="' + esc(x.ev) + '" data-dep="' + esc(x.dep) + '" data-tarih="' + esc(x.macTarih || '') + '" data-hafta="' + esc(x.hafta || '') + '" data-kupa="' + esc(x.kupa || '') + '" title="Tıkla: özeti izle">' + '<span class="t ev">' + (kupaGoster && x.kupa ? '<small class="oz-kupa" title="' + esc(x.kupa) + '">' + esc(KUPA_KISA[x.kupa] || x.kupa) + '</small>' : '') + esc(x.ev) + '</span><b class="skor">' + (x.eg == null ? 'vs' : x.eg + ' - ' + x.dg) + '</b><span class="t dep">' + esc(x.dep) + '</span></li>';
   }).join('') + '</ul>').join('') + (not ? '<p class="note">' + not + '</p>' : '');
 }
 async function loadOzetler(zorla) {
@@ -1116,7 +1116,7 @@ async function loadOzetler(zorla) {
       const haftalar = [...new Set(yt.map((x) => x.hafta))].sort((a, b) => b - a);
       el0.innerHTML = haftalar.map((h) => '<h3 class="oz-hafta">' + (h ? h + '. hafta' : 'Son özetler') + '</h3><ul class="maclar oz-list">' + yt.filter((x) => x.hafta === h).map((x) => {
         const gs = /galatasaray/i.test(x.ev + x.dep);
-        return '<li class="oz-mac' + (gs ? ' gs' : '') + '" data-ozet="' + esc(x.url) + '" title="Çift tıkla: özeti izle"><span class="t ev">' + esc(x.ev) + '</span><b class="skor">' + (x.eg == null ? 'vs' : x.eg + ' - ' + x.dg) + '</b><span class="t dep">' + esc(x.dep) + '</span><span class="oz-oynat">▶</span></li>';
+        return '<li class="oz-mac' + (gs ? ' gs' : '') + '" data-ozet="' + esc(x.url) + '" title="Çift tıkla: özeti izle"><span class="t ev">' + esc(x.ev) + '</span><b class="skor">' + (x.eg == null ? 'vs' : x.eg + ' - ' + x.dg) + '</b><span class="t dep">' + esc(x.dep) + '</span></li>';
       }).join('') + '</ul>').join('') + '<p class="note">Kaynak: beIN SPORTS Türkiye YouTube kanalı</p>';
       return;
     }
@@ -1136,7 +1136,7 @@ async function loadOzetlerSite(zorla) {
     const haftalar = [...new Set(l.map((x) => x.hafta))].sort((a, b) => b - a);
     el.innerHTML = haftalar.map((h) => '<h3 class="oz-hafta">' + h + '. hafta</h3><ul class="maclar oz-list">' + l.filter((x) => x.hafta === h).map((x) => {
       const gs = /galatasaray/i.test(x.ev + x.dep);
-      return '<li class="oz-mac' + (gs ? ' gs' : '') + '" data-ozet="' + esc(x.url) + '" title="Çift tıkla: özeti izle"><span class="t ev">' + esc(x.ev) + '</span><b class="skor">' + x.eg + ' - ' + x.dg + '</b><span class="t dep">' + esc(x.dep) + '</span><span class="oz-oynat">▶</span></li>';
+      return '<li class="oz-mac' + (gs ? ' gs' : '') + '" data-ozet="' + esc(x.url) + '" title="Çift tıkla: özeti izle"><span class="t ev">' + esc(x.ev) + '</span><b class="skor">' + x.eg + ' - ' + x.dg + '</b><span class="t dep">' + esc(x.dep) + '</span></li>';
     }).join('') + '</ul>').join('');
   } catch (e) {
     el.innerHTML = '<p class="note">Özet listesi şu an alınamadı.</p><button class="btn sm" id="ozetSite">beIN Sports özet sayfasını aç</button>';
@@ -1215,8 +1215,8 @@ async function ozetBul(ev, dep, tarih, hafta) {
 }
 // Telefonda/tablette tek dokunuş yeter (çift dokunma iPhone'da ekranı büyütmeye çalışabilir); bilgisayarda çift tık
 const DOKUNMATIK = isNative || (window.matchMedia && matchMedia('(pointer: coarse)').matches);
-document.addEventListener('click', (e) => { if (!DOKUNMATIK) return; const li = e.target.closest('[data-ozet]'); if (li) ozetOynat(li, e); });
-document.addEventListener('dblclick', (e) => { if (DOKUNMATIK) return; const li = e.target.closest('[data-ozet]'); if (li) ozetOynat(li, e); });
+// Maça (takım adlarına) tek tık/dokunuş: özet açılır (oynat düğmesi kaldırıldı, kullanıcı isteği)
+document.addEventListener('click', (e) => { const li = e.target.closest('[data-ozet]'); if (li) ozetOynat(li, e); });
 async function ozetOynat(li, e) {
   e.preventDefault();
   if (li.dataset.ozet) { openUrl(li.dataset.ozet, 'Maç özeti', false, true); return; }

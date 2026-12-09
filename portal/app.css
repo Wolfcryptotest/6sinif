@@ -558,7 +558,7 @@ html.masaustu header.top{display:none}
 /* sürüm 37: maç özetleri */
 .oz-hafta{margin:12px 0 4px;font-size:14px;opacity:.75}
 .oz-list{margin:0;padding:0;list-style:none}
-.oz-mac{display:grid;grid-template-columns:1fr auto 1fr 28px;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;cursor:pointer;user-select:none}
+.oz-mac{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;cursor:pointer;user-select:none}
 .oz-mac:hover{background:rgba(125,15,31,.08)}
 .oz-mac .ev{text-align:right}
 .oz-mac .skor{min-width:52px;text-align:center;font-size:16px}
@@ -592,3 +592,4 @@ html.masaustu body.genis main{padding-top:10px}
 /* Bilgisayar uygulaması: portalın kendi başlığı gizli; sekme çubuğu en üste yapışsın (alttaki satırın üstüne binmesin) */
 html.masaustu .seg{top:0}
 html.masaustu .seg.mini{position:static}
+.oz-mac:hover .t{text-decoration:underline}
