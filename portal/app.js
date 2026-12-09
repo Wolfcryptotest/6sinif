@@ -480,10 +480,10 @@ async function loadWeather() {
       '<div class="hava-ozet">' + esc(havaOzet(w.hourly, start, d)) + '</div>' +
       '<div class="hs">' + w.hourly.time.slice(start, start + 24).map((t, k) => { const i = start + k, p = w.hourly.precipitation_probability[i] || 0, hh = +t.slice(11, 13), g = d.time.indexOf(t.slice(0, 10)), gece = g >= 0 ? !(t >= d.sunrise[g].slice(0, 13) && t < d.sunset[g].slice(0, 13)) : (hh < 7 || hh >= 18);
         return '<div><span>' + (k ? t.slice(11, 13) : 'Şimdi') + '</span>' + sky(w.hourly.weather_code[i], gece) + '<b>' + Math.round(w.hourly.temperature_2m[i]) + '°</b><i class="' + (p >= 50 ? 'cok' : '') + '">' + (p >= 20 ? '%' + p : '') + '</i></div>'; }).join('') + '</div>' +
-      '<div class="nowc" id="nowc"></div>' +
+
       '<div class="wx-btn">' + (havaSehirler().length > 1 ? '<button data-sehir title="Sıradaki şehir">⇄ ' + esc(havaSehirler()[((+store.get('havaSehirI', 0) || 0) + 1) % havaSehirler().length].ad) + '</button>' : '') + '<button data-radar title="Yağış, radar, rüzgâr, bulut haritası">🗺 Harita &amp; Radar</button><button data-u="' + (CITY.ad === 'Gaziantep' ? 'https://mgm.gov.tr/sondurum/radar.aspx?rG=img&rR=27' : 'https://mgm.gov.tr/sondurum/radar.aspx') + '" data-t="MGM Radar">MGM Radar</button></div>';
     if (!hero.dataset.tik) { hero.dataset.tik = '1'; hero.addEventListener('click', (e) => { if (e.target.closest('[data-sehir]')) { store.set('havaSehirI', (+store.get('havaSehirI', 0) || 0) + 1); loadWeather(); return; } if (e.target.closest('[data-radar]')) { radarAc(); return; } const b = e.target.closest('button[data-u]'); if (b) openUrl(b.dataset.u, b.dataset.t, false, true); }); }
-    loadNowcast();
+    // 90 dk kısa vadeli tahmin kutusu kullanıcı isteğiyle tamamen kaldırıldı (12.2026)
     $('#days').innerHTML = d.time.map((t, i) => '<div><span>' + (i ? GUN[new Date(t + 'T12:00').getDay()] : 'Bugün') + '</span>' + sky(d.weather_code[i], false) + '<b>' + Math.round(d.temperature_2m_max[i]) + '°</b><small>' + Math.round(d.temperature_2m_min[i]) + '°</small><i>' + (d.precipitation_probability_max[i] >= 30 ? '%' + d.precipitation_probability_max[i] : '') + '</i></div>').join('');
   } catch (e) { $('#heroWeather').innerHTML = '<div class="hero-in"><div>Hava durumu yüklenemedi.</div></div>'; }
 }
