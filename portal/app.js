@@ -1081,7 +1081,7 @@ function ozetCiz(el, l, not) {
   const gruplar = [...new Set(l.map((x) => x.grup))];
   el.innerHTML = gruplar.map((g) => '<h3 class="oz-hafta">' + esc(g) + '</h3><ul class="maclar oz-list">' + l.filter((x) => x.grup === g).map((x) => {
     const gs = /galatasaray/i.test(x.ev + x.dep), vurgu = gs ? ' gs' : x.rm ? ' rm' : x.tr && kupaGoster ? ' trk' : '';
-    return '<li class="oz-mac' + vurgu + '" data-ozet="' + esc(x.url || '') + '" data-ev="' + esc(x.ev) + '" data-dep="' + esc(x.dep) + '" data-tarih="' + esc(x.macTarih || '') + '" data-hafta="' + esc(x.hafta || '') + '" data-kupa="' + esc(x.kupa || '') + '" title="Çift tıkla: özeti izle">' + (kupaGoster && x.kupa ? '<span class="oz-kupa">' + esc(x.kupa) + '</span>' : '') + '<span class="t ev">' + esc(x.ev) + '</span><b class="skor">' + (x.eg == null ? 'vs' : x.eg + ' - ' + x.dg) + '</b><span class="t dep">' + esc(x.dep) + '</span><span class="oz-oynat">▶</span></li>';
+    return '<li class="oz-mac' + vurgu + '" data-ozet="' + esc(x.url || '') + '" data-ev="' + esc(x.ev) + '" data-dep="' + esc(x.dep) + '" data-tarih="' + esc(x.macTarih || '') + '" data-hafta="' + esc(x.hafta || '') + '" data-kupa="' + esc(x.kupa || '') + '" title="' + (DOKUNMATIK ? 'Dokun' : 'Çift tıkla') + ': özeti izle">' + (kupaGoster && x.kupa ? '<span class="oz-kupa">' + esc(x.kupa) + '</span>' : '') + '<span class="t ev">' + esc(x.ev) + '</span><b class="skor">' + (x.eg == null ? 'vs' : x.eg + ' - ' + x.dg) + '</b><span class="t dep">' + esc(x.dep) + '</span><span class="oz-oynat">▶</span></li>';
   }).join('') + '</ul>').join('') + (not ? '<p class="note">' + not + '</p>' : '');
 }
 async function loadOzetler(zorla) {
@@ -1203,8 +1203,12 @@ async function ozetBul(ev, dep, tarih, hafta) {
   }
   return null;
 }
-document.addEventListener('dblclick', async (e) => {
-  const li = e.target.closest('[data-ozet]'); if (!li) return; e.preventDefault();
+// Telefonda/tablette tek dokunuş yeter (çift dokunma iPhone'da ekranı büyütmeye çalışabilir); bilgisayarda çift tık
+const DOKUNMATIK = isNative || (window.matchMedia && matchMedia('(pointer: coarse)').matches);
+document.addEventListener('click', (e) => { if (!DOKUNMATIK) return; const li = e.target.closest('[data-ozet]'); if (li) ozetOynat(li, e); });
+document.addEventListener('dblclick', (e) => { if (DOKUNMATIK) return; const li = e.target.closest('[data-ozet]'); if (li) ozetOynat(li, e); });
+async function ozetOynat(li, e) {
+  e.preventDefault();
   if (li.dataset.ozet) { openUrl(li.dataset.ozet, 'Maç özeti', false, true); return; }
   toast('Özet aranıyor…');
   const kupa = li.dataset.kupa || '';
@@ -1212,7 +1216,7 @@ document.addEventListener('dblclick', async (e) => {
   if (u) li.dataset.ozet = u;
   const ara = li.dataset.ev + ' ' + li.dataset.dep + (kupa ? ' ' + kupa + ' maç özeti' : ' hafta maç özeti beIN SPORTS Türkiye');
   openUrl(u || 'https://www.youtube.com/results?search_query=' + encodeURIComponent(ara), 'Maç özeti', false, true);
-});
+}
 document.addEventListener('click', (e) => { if (e.target.closest('#ozetYenile')) loadOzetler(true); else if (e.target.closest('#ozetSite')) openUrl(OZET_SAYFA, 'beIN Sports', false, true); });
 const sporYukle = { puan: loadPuan, fikstur: loadFikstur, maclar: loadLigMaclar, ozet: () => loadOzetler(), haber: () => {} };
 function sporAlt(a) {
