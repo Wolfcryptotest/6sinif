@@ -583,6 +583,8 @@ html.masaustu body.genis main{padding-top:10px}
 
 .oz-seg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 .oz-seg button{flex:1 1 auto;white-space:nowrap}
-.oz-mac .oz-kupa{font-size:11px;color:#7b0e1c;background:#7b0e1c14;border-radius:6px;padding:1px 6px;margin-right:6px;white-space:nowrap}
+.oz-mac .oz-kupa{display:inline-block;font-size:10px;font-weight:700;color:#7b0e1c;background:#7b0e1c14;border-radius:5px;padding:1px 5px;margin-right:6px;vertical-align:middle;white-space:nowrap}
 .oz-mac.rm{background:#f3f0ff}
 .oz-mac.trk{background:#fff6e6}
+
+.nowc:empty{display:none}

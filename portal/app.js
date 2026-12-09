@@ -112,23 +112,28 @@ const veriAd = (u) => { let h = 0x811c9dc5; for (let i = 0; i < u.length; i++) {
 // Veri tazeyse (90 dk) önce o; eskiyse önce canlı kaynaklar, en son eski veri.
 const VERI = WEB ? fetch(VERI_URL + 'liste.json', { cache: 'no-store' }).then((r) => r.ok ? r.json() : null).then((j) => j && { set: new Set(j.urls), taze: Date.now() - Date.parse(j.zaman) < 90 * 60000 }).catch(() => null) : Promise.resolve(null);
 const BELLEK = new Map(); // büyük/çok sayıda yanıt (YouTube) telefon belleğini doldurmasın diye yalnız oturumda tutulur
+const tekGetir = async (u, ms) => { const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), ms); try { const r = await fetch(u, { signal: ctl.signal }); if (!r.ok) throw new Error(r.status); return await r.text(); } finally { clearTimeout(tm); } };
 async function getText(url, maxAgeMin = 10, opt = {}) {
   const key = 'c:' + url, c = opt.bellek ? BELLEK.get(key) || null : store.get(key, null);
+  const yaz = (v) => { if (opt.bellek) BELLEK.set(key, { t: Date.now(), v }); else store.set(key, { t: Date.now(), v }); return v; };
   if (c && Date.now() - c.t < maxAgeMin * 60000) return c.v;
+  // Hızlı açılış: dakikalık olmayan veride son kayıt hemen gösterilir, yenisi arka planda alınır (bir sonraki açılışta görünür)
+  if (c && !opt.taze && maxAgeMin >= 10 && Date.now() - c.t < 24 * 3600000) { if (!getText.arka.has(url)) { getText.arka.add(url); getText(url, maxAgeMin, { ...opt, taze: true }).catch(() => {}).finally(() => getText.arka.delete(url)); } return c.v; }
   const e = encodeURIComponent(url), vekil = store.get('vekil', ''), veri = WEB && !CORS_OK.test(url) ? await VERI : null;
   const vd = veri && veri.set.has(url) ? [VERI_URL + veriAd(url)] : [];
-  const tries = isNative ? [url] : (veri && veri.taze ? vd : []).concat((!WEB || CORS_OK.test(url)) ? [url] : [], vekil ? [vekil + e] : [], ['https://corsproxy.io/?url=' + e, 'https://api.allorigins.win/raw?url=' + e, 'https://api.codetabs.com/v1/proxy?quest=' + e], veri && !veri.taze ? vd : []);
+  // Bilgisayar: asıl site ile GitHub botunun kopyası aynı anda; hangisi önce gelirse (şirket ağı bazı siteleri engelleyebilir)
+  if (!WEB && !isNative) {
+    try { return yaz(await Promise.any([tekGetir(url, 6000), tekGetir(VERI_URL + veriAd(url), 6000)])); } catch (x) { /* vekillere geç */ }
+  }
+  const vekiller = (vekil ? [vekil + e] : []).concat(['https://corsproxy.io/?url=' + e, 'https://api.allorigins.win/raw?url=' + e, 'https://api.codetabs.com/v1/proxy?quest=' + e]);
+  const tries = isNative ? [url] : !WEB ? vekiller : (veri && veri.taze ? vd : []).concat(CORS_OK.test(url) ? [url] : [], vekiller, veri && !veri.taze ? vd : []);
   for (const u of tries) {
-    try {
-      const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), isNative ? 12000 : 7000);
-      const r = await fetch(u, { signal: ctl.signal }); clearTimeout(tm);
-      if (!r.ok) continue;
-      const v = await r.text(); if (opt.bellek) BELLEK.set(key, { t: Date.now(), v }); else store.set(key, { t: Date.now(), v }); return v;
-    } catch (e) { /* sıradakini dene */ }
+    try { return yaz(await tekGetir(u, isNative ? 12000 : 7000)); } catch (x) { /* sıradakini dene */ }
   }
   if (c) return c.v; // internet yoksa son kayıt
   throw new Error('yüklenemedi');
 }
+getText.arka = new Set();
 const getJSON = async (u, m) => JSON.parse(await getText(u, m));
 
 const MASAUSTU_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
@@ -245,7 +250,7 @@ const HABER_BILGI = new Map(), HABER_ALT = new Map();
 const temizMetin = (h) => { try { return (new DOMParser().parseFromString('<div>' + String(h || '') + '</div>', 'text/html').body.textContent || '').replace(/\s+/g, ' ').trim(); } catch (e) { return ''; } };
 async function sayfaGetir(adres) {
   if (WEB) return getText(adres, 60, { bellek: true }); // tarayıcıda doğrudan okunamaz: vekil
-  const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 12000);
+  const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 8000);
   try { return await sayfaMetni(await fetch(adres, { signal: ctl.signal })); } finally { clearTimeout(tm); }
 }
 // Aynı haberi veren kaynakları okuma moduna kaydet: doğrudan siteler (Google Haberler yönlendirmesi olmayan) önce denenir
@@ -260,10 +265,14 @@ function altKaydet(kumeler) {
 const okumaDk = (n) => Math.max(1, Math.round(n / 1100)); // ~180 kelime/dk
 async function okuyucu(link, kaynak) {
   const box = $('#okuyucu'), ic = $('#okIcerik');
-  okAdres = link; $('#okKaynak').textContent = kaynak || ''; ic.innerHTML = '<div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>';
+  okAdres = link; $('#okKaynak').textContent = kaynak || '';
+  // Beklerken boş ekran olmasın: başlık ve RSS'teki kısa bilgi hemen, haberin tamamı arkadan
+  const b0 = HABER_BILGI.get(link) || {}, acik0 = b0.desc && b0.title && !b0.desc.startsWith(b0.title.slice(0, 30)) && b0.desc.length > 40 ? b0.desc : '';
+  ic.innerHTML = (b0.title ? '<h1>' + esc(b0.title) + '</h1>' : '') + (acik0 ? '<div class="ok-ozet"><b>Kısa bilgi</b><p>' + esc(acik0.slice(0, 600)) + '</p></div>' : '') + '<p class="note">Haber yükleniyor…</p><div class="skeleton"></div><div class="skeleton"></div>';
   box.hidden = false; box.scrollTop = 0; history.pushState({ ok: 1 }, '');
-  const adaylar = [link].concat((HABER_ALT.get(link) || []).filter((u) => u !== link)).slice(0, 4);
+  const adaylar = [link].concat((HABER_ALT.get(link) || []).filter((u) => u !== link)).slice(0, 3), bitis = Date.now() + 16000;
   for (const [n, aday] of adaylar.entries()) {
+    if (n && Date.now() > bitis) break; // çok bekletme
     try {
       const adres = await gercekLink(aday);
       const html = await sayfaGetir(adres);
@@ -907,8 +916,8 @@ async function loadNowcast() {
     const sec = [0, 2, 4, 6].map((k) => i0 + k).filter((i) => i < q.time.length);
     if (!sec.length) return;
     const yagis = q.precipitation.slice(i0, i0 + 7).reduce((a, b) => a + (b || 0), 0);
-    el.innerHTML = '<div class="nowc-h">Önümüzdeki 90 dk' + (yagis >= 0.1 ? ' · yağış bekleniyor (' + yagis.toFixed(1) + ' mm)' : ' · yağış beklenmiyor') + '</div><div class="nowc-r">' +
-      sec.map((i, k) => '<div><span>' + (k ? (k * 30) + ' dk' : 'Şimdi') + '</span>' + sky(q.weather_code[i], !q.is_day[i]) + '<b>' + Math.round(q.temperature_2m[i]) + '°</b><i>' + ((q.precipitation[i] || 0) >= 0.1 ? q.precipitation[i].toFixed(1) + ' mm' : '') + '</i></div>').join('') + '</div>';
+    // Yer kaplamasın: yalnız yağış beklenirse tek satır uyarı (kullanıcı isteği, 12.2026)
+    el.innerHTML = yagis >= 0.1 ? '<div class="nowc-h">☔ Önümüzdeki 90 dakikada yağış bekleniyor (' + yagis.toFixed(1) + ' mm)</div>' : '';
   } catch (e) { el.innerHTML = ''; }
 }
 
@@ -1076,12 +1085,13 @@ function ozetSegCiz(secim) {
   const h = $('#ozetBaslik'); if (h) h.textContent = (OZET_LIG.find((o) => o[0] === secim) || OZET_LIG[0])[1] + ' · maç özetleri';
 }
 document.addEventListener('click', (e) => { const b = e.target.closest('#ozetSeg button[data-oz]'); if (!b) return; store.set('ozetLig', b.dataset.oz); $('#ozetListe').innerHTML = ''; loadOzetler(); });
+const KUPA_KISA = { 'Şampiyonlar Ligi': 'ŞL', 'Avrupa Ligi': 'AL', 'Konferans Ligi': 'KL', 'La Liga': 'LaLiga', 'Kral Kupası': 'Kupa' };
 function ozetCiz(el, l, not) {
   const kupaGoster = l.some((x) => x.kupa);
   const gruplar = [...new Set(l.map((x) => x.grup))];
   el.innerHTML = gruplar.map((g) => '<h3 class="oz-hafta">' + esc(g) + '</h3><ul class="maclar oz-list">' + l.filter((x) => x.grup === g).map((x) => {
     const gs = /galatasaray/i.test(x.ev + x.dep), vurgu = gs ? ' gs' : x.rm ? ' rm' : x.tr && kupaGoster ? ' trk' : '';
-    return '<li class="oz-mac' + vurgu + '" data-ozet="' + esc(x.url || '') + '" data-ev="' + esc(x.ev) + '" data-dep="' + esc(x.dep) + '" data-tarih="' + esc(x.macTarih || '') + '" data-hafta="' + esc(x.hafta || '') + '" data-kupa="' + esc(x.kupa || '') + '" title="' + (DOKUNMATIK ? 'Dokun' : 'Çift tıkla') + ': özeti izle">' + (kupaGoster && x.kupa ? '<span class="oz-kupa">' + esc(x.kupa) + '</span>' : '') + '<span class="t ev">' + esc(x.ev) + '</span><b class="skor">' + (x.eg == null ? 'vs' : x.eg + ' - ' + x.dg) + '</b><span class="t dep">' + esc(x.dep) + '</span><span class="oz-oynat">▶</span></li>';
+    return '<li class="oz-mac' + vurgu + '" data-ozet="' + esc(x.url || '') + '" data-ev="' + esc(x.ev) + '" data-dep="' + esc(x.dep) + '" data-tarih="' + esc(x.macTarih || '') + '" data-hafta="' + esc(x.hafta || '') + '" data-kupa="' + esc(x.kupa || '') + '" title="' + (DOKUNMATIK ? 'Dokun' : 'Çift tıkla') + ': özeti izle">' + '<span class="t ev">' + (kupaGoster && x.kupa ? '<small class="oz-kupa" title="' + esc(x.kupa) + '">' + esc(KUPA_KISA[x.kupa] || x.kupa) + '</small>' : '') + esc(x.ev) + '</span><b class="skor">' + (x.eg == null ? 'vs' : x.eg + ' - ' + x.dg) + '</b><span class="t dep">' + esc(x.dep) + '</span><span class="oz-oynat">▶</span></li>';
   }).join('') + '</ul>').join('') + (not ? '<p class="note">' + not + '</p>' : '');
 }
 async function loadOzetler(zorla) {

@@ -23,7 +23,9 @@ for (const h of HABER_KANAL) {
 }
 fs.writeFileSync(out + '/kanal.json', JSON.stringify(kanal));
 const LV = 'https://librivox.org/api/feed/audiobooks/?format=json&extended=1&limit=30';
-const urls = [...new Set([...HABER, ...SPOR].flatMap((x) => [].concat(x[1])).concat(SEHIR_KAYNAK, ECZANE_KAYNAK, [LV + '&language=Turkish', LV], OZET_KAYNAK, Object.values(kanal).map((c) => 'https://www.youtube.com/feeds/videos.xml?channel_id=' + c.id)))];
+// ESPN (puan durumu, GS fikstürü, haftanın maçları): bilgisayarın bulunduğu ağ ESPN'i engellerse portal bu kopyayı kullanır
+const ESPN_YEDEK = ['https://site.api.espn.com/apis/v2/sports/soccer/tur.1/standings', 'https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/GSID/schedule?fixture=true', 'https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/GSID/schedule', 'https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard'].map((u) => u.replace('GSID', '432'));
+const urls = [...new Set([...HABER, ...SPOR].flatMap((x) => [].concat(x[1])).concat(SEHIR_KAYNAK, ECZANE_KAYNAK, [LV + '&language=Turkish', LV], OZET_KAYNAK, Object.values(kanal).map((c) => 'https://www.youtube.com/feeds/videos.xml?channel_id=' + c.id), ESPN_YEDEK))];
 const tamam = [];
 await Promise.all(urls.map(async (u) => {
   try { const t = await al(u); if (t.length < 200) throw new Error('kısa'); fs.writeFileSync(out + '/' + ad(u), t); tamam.push(u); }
