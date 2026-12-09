@@ -95,7 +95,7 @@ try {
   while ((m = re.exec(html))) ozEkle({ url: 'https://www.beinsports.com.tr' + m[0], hafta: +m[2], ev: tAd(m[3]), eg: +m[4], dg: +m[5], dep: tAd(m[6]), tarih: null, site: 1 }, 'site');
 } catch (e) { console.log('özet site hata', e.message); }
 // Skorlar: beIN başlıklarında skor yok -> ESPN Süper Lig sonuçlarından eşleştir (son 60 gün)
-const isimK = (x) => x.toLocaleLowerCase('tr').replace(/[çğıöşüâî]/g, (c) => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u', â: 'a', î: 'i' })[c]).replace(/[^a-z ]/g, ' ').split(/\s+/).filter((w) => w && !['fk', 'sk', 'as', 'jk', 'sf', 'istanbul', 'caykur', 'rams', 'fatih', 'kulubu'].includes(w))[0] || '';
+const isimK = (x) => x.toLocaleLowerCase('tr').replace(/[çğıöşüâî]/g, (c) => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u', â: 'a', î: 'i' })[c]).replace(/[^a-z ]/g, ' ').split(/\s+/).filter((w) => w && !['fk', 'sk', 'as', 'jk', 'sf', 'istanbul', 'caykur', 'rams', 'fatih', 'kulubu', 'real', 'fc', 'cf', 'cd', 'ud', 'rcd', 'ac', 'sc', 'club', 'afc'].includes(w))[0] || '';
 const ayni = (a, b) => { a = isimK(a); b = isimK(b); return a && b && a.slice(0, 5) === b.slice(0, 5); };
 let sonuc = [];
 try {
@@ -129,7 +129,8 @@ try {
 }
 // Liste = ESPN'deki oynanmış maçlar (eksiksiz). Bulunan beIN Türkiye videosu varsa url; yoksa portal cihazdan arar.
 const TR_AD = ['Galatasaray', 'Fenerbahçe', 'Beşiktaş', 'Trabzonspor', 'Başakşehir', 'Kasımpaşa', 'Göztepe', 'Samsunspor', 'Kocaelispor', 'Eyüpspor', 'Alanyaspor', 'Antalyaspor', 'Gaziantep FK', 'Kayserispor', 'Konyaspor', 'Çaykur Rizespor', 'Gençlerbirliği', 'Karagümrük', 'Çorum FK', 'Amed SF', 'Erzurumspor FK', 'Sivasspor', 'Hatayspor', 'Bodrum FK', 'Adana Demirspor', 'Pendikspor', 'Iğdır FK', 'Manisa FK', 'Bandırmaspor', 'Sakaryaspor', 'Esenler Erokspor', 'Ankaragücü', 'İstanbulspor', 'Ümraniyespor', 'Boluspor', 'Keçiörengücü', 'Vanspor'];
-const trAd = (x) => TR_AD.find((t) => ayni(t, x)) || x;
+const YABANCI_TR = { 'AEK Athens': 'AEK Atina', 'Bayern Munich': 'Bayern Münih', 'FC Barcelona': 'Barcelona', 'Atlético Madrid': 'Atletico Madrid', 'Internazionale': 'Inter', 'AC Milan': 'Milan', 'Paris Saint-Germain': 'PSG', 'Sporting CP': 'Sporting Lizbon', 'Benfica': 'Benfica', 'Bayer Leverkusen': 'Leverkusen', 'Red Bull Salzburg': 'Salzburg', 'Olympiacos': 'Olympiakos', 'PAOK Salonika': 'PAOK', 'Club Brugge': 'Club Brugge', 'Young Boys': 'Young Boys', 'Lazio': 'Lazio', 'AS Roma': 'Roma', 'Juventus': 'Juventus', 'Napoli': 'Napoli', 'Borussia Dortmund': 'Dortmund', 'Eintracht Frankfurt': 'Eintracht Frankfurt', 'Manchester United': 'Manchester United', 'Manchester City': 'Manchester City', 'Tottenham Hotspur': 'Tottenham', 'FC Copenhagen': 'Kopenhag', 'Union St.-Gilloise': 'Union SG', 'Dinamo Zagreb': 'Dinamo Zagreb', 'Ferencvaros': 'Ferencvaros', 'Ajax Amsterdam': 'Ajax', 'Rangers': 'Rangers', 'Celtic': 'Celtic' };
+const trAd = (x) => YABANCI_TR[x] || TR_AD.find((t) => ayni(t, x)) || x;
 const vids = [...ozBul.values(), ...ozetEski];
 const now = new Date().toISOString();
 vids.forEach((o) => { o.ilk = o.ilk || (ozetEski.find((e) => e.url === o.url) || {}).ilk || now; });
@@ -161,5 +162,46 @@ for (const m of sonuc.sort((a, b) => b.tarih.localeCompare(a.tarih))) {
   kume.forEach((g, k) => g.forEach((o) => { o.hafta = no[k] || o.hafta || 0; o.grup = no[k] ? no[k] + '. hafta · ' + tarihAd(g) : tarihAd(g); }));
   tumu.sort((a, b) => b.macTarih.localeCompare(a.macTarih));
 }
-fs.writeFileSync(out + '/ozet.json', JSON.stringify({ zaman: new Date().toISOString(), kaynak: ozSay, liste: tumu.slice(0, 90), videolar: videolar.slice(0, 150) }));
+// UEFA kupaları: ESPN sonuçları (son 60 gün), tarihe göre gruplu; Türk takımlarının maçları işaretli. Video: portal cihazdan arar (TRT Spor vb.)
+const UEFA = [['sampiyonlar', 'uefa.champions', 'Şampiyonlar Ligi'], ['avrupa', 'uefa.europa', 'Avrupa Ligi'], ['konferans', 'uefa.europa.conf', 'Konferans Ligi'], ['laliga', 'esp.1', 'La Liga'], ['kral', 'esp.copa_del_rey', 'Kral Kupası']];
+const RM = /real madrid/i;
+const ligler = {};
+{
+  const AY = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+  const tr = (x) => new Date(new Date(x).getTime() + 3 * 36e5);
+  const gunAd = (g) => { const a = tr(g[g.length - 1].macTarih), b = tr(g[0].macTarih); return a.getUTCMonth() === b.getUTCMonth() ? (a.getUTCDate() === b.getUTCDate() ? '' : a.getUTCDate() + '–') + b.getUTCDate() + ' ' + AY[b.getUTCMonth()] : a.getUTCDate() + ' ' + AY[a.getUTCMonth()] + ' – ' + b.getUTCDate() + ' ' + AY[b.getUTCMonth()]; };
+  const d = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10).replace(/-/g, '');
+  const TR_ESPN = /galatasaray|fenerbah|besiktas|beşiktaş|trabzon|basaksehir|başakşehir|samsunspor|göztepe|goztepe|kasimpasa|kasımpaşa|konyaspor|antalyaspor|sivasspor|alanyaspor|rizespor|kayserispor|eyüpspor|eyupspor|gaziantep|kocaelispor|gençlerbirliği|genclerbirligi|amed|çorum|corum|erzurumspor|karagümrük|karagumruk/i;
+  for (const [ad, kod, kupa] of UEFA) {
+    const l = [];
+    await Promise.all(Array.from({ length: 61 }, (_, n) => d(n - 1)).map(async (gun) => {
+      try {
+        const j = JSON.parse(await al('https://site.api.espn.com/apis/site/v2/sports/soccer/' + kod + '/scoreboard?dates=' + gun));
+        for (const e of j.events || []) {
+          const c = (e.competitions || [])[0] || {}, ev = (c.competitors || []).find((x) => x.homeAway === 'home'), dp = (c.competitors || []).find((x) => x.homeAway === 'away');
+          if (!ev || !dp || !((c.status || {}).type || {}).completed) continue;
+          const isim = ev.team.displayName + ' ' + dp.team.displayName, rm = RM.test(isim) ? 1 : 0, trk = TR_ESPN.test(isim) ? 1 : 0;
+          if ((ad === 'laliga' || ad === 'kral') && !rm) continue; // İspanya'dan yalnız Real Madrid
+          l.push({ ev: trAd(ev.team.displayName), dep: trAd(dp.team.displayName), eg: +ev.score, dg: +dp.score, macTarih: e.date, url: null, tr: trk, rm, kupa, tur: ((c.notes || [])[0] || {}).headline || '' });
+        }
+      } catch (e) { /* o gün geç */ }
+    }));
+    const gor = new Set(), tl = l.filter((o) => { const k = o.ev + o.dep + o.macTarih.slice(0, 10); return !gor.has(k) && gor.add(k); }).sort((a, b) => b.macTarih.localeCompare(a.macTarih));
+    const kume = []; let g = [];
+    for (const o of tl) { if (g.length && Date.parse(g[g.length - 1].macTarih) - Date.parse(o.macTarih) > 3 * 864e5) { kume.push(g); g = []; } g.push(o); }
+    if (g.length) kume.push(g);
+    kume.forEach((g) => { const a = gunAd(g); g.forEach((o) => { o.grup = a; }); });
+    ligler[ad] = tl.slice(0, 120);
+    console.log('lig ' + ad + ': ' + tl.length + ' maç, Türk takımı ' + tl.filter((o) => o.tr).length + ', Real Madrid ' + tl.filter((o) => o.rm).length);
+  }
+  // Birleşik listeler: Avrupa'da Türk takımları + Real Madrid; Real Madrid'in tüm maçları
+  const grupla = (l) => { l.sort((a, b) => b.macTarih.localeCompare(a.macTarih)); const k = []; let g = []; for (const o of l) { if (g.length && Date.parse(g[g.length - 1].macTarih) - Date.parse(o.macTarih) > 3 * 864e5) { k.push(g); g = []; } g.push(o); } if (g.length) k.push(g); k.forEach((g) => { const a = gunAd(g); g.forEach((o) => { o.grup = a; }); }); return l; };
+  const kopya = (l) => l.map((o) => ({ ...o }));
+  ligler.avrupaTr = grupla(kopya([...ligler.sampiyonlar, ...ligler.avrupa, ...ligler.konferans].filter((o) => o.tr || o.rm)));
+  ligler.avrupaTum = grupla(kopya([...ligler.sampiyonlar, ...ligler.avrupa, ...ligler.konferans])).slice(0, 150);
+  ligler.realmadrid = grupla(kopya([...ligler.laliga, ...ligler.kral, ...ligler.sampiyonlar.filter((o) => o.rm)]));
+  for (const k of ['sampiyonlar', 'avrupa', 'konferans', 'laliga', 'kral']) delete ligler[k];
+  console.log('avrupaTr ' + ligler.avrupaTr.length + ', realmadrid ' + ligler.realmadrid.length);
+}
+fs.writeFileSync(out + '/ozet.json', JSON.stringify({ zaman: new Date().toISOString(), kaynak: ozSay, liste: tumu.slice(0, 90), ligler, videolar: videolar.slice(0, 150) }));
 console.log('özet: ' + tumu.length + ' maç, ' + tumu.filter((o) => o.url).length + ' videolu', JSON.stringify(ozSay));
