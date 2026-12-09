@@ -99,7 +99,7 @@ try {
 // Skorlar: beIN başlıklarında skor yok -> ESPN Süper Lig sonuçlarından eşleştir (son 60 gün)
 const isimK = (x) => x.toLocaleLowerCase('tr').replace(/[çğıöşüâî]/g, (c) => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u', â: 'a', î: 'i' })[c]).replace(/[^a-z ]/g, ' ').split(/\s+/).filter((w) => w && !['fk', 'sk', 'as', 'jk', 'sf', 'istanbul', 'caykur', 'rams', 'fatih', 'kulubu', 'real', 'fc', 'cf', 'cd', 'ud', 'rcd', 'ac', 'sc', 'club', 'afc'].includes(w))[0] || '';
 const ayni = (a, b) => { a = isimK(a); b = isimK(b); return a && b && a.slice(0, 5) === b.slice(0, 5); };
-let sonuc = [];
+let sonuc = []; const gelecekHam = new Map();
 try {
   const d = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10).replace(/-/g, '');
   // ESPN tarih aralığını kabul etmiyor (400): son 45 günü gün gün sor
@@ -109,7 +109,15 @@ try {
       for (const e of j.events || []) {
         const c = (e.competitions || [])[0] || {}, ev = (c.competitors || []).find((x) => x.homeAway === 'home'), dp = (c.competitors || []).find((x) => x.homeAway === 'away');
         if (ev && dp && ((c.status || {}).type || {}).completed) sonuc.push({ ev: ev.team.displayName, dep: dp.team.displayName, eg: +ev.score, dg: +dp.score, tarih: e.date });
+        else if (ev && dp) gelecekHam.set(e.id, e); // oynanmamış / oynanan: "bu hafta" listesi için
       }
+    } catch (e) { /* o gün geç */ }
+  }));
+  // Önümüzdeki günler (bu haftanın maçları): ESPN'in varsayılan listesi yalnız bir maç gününü veriyor
+  await Promise.all(Array.from({ length: 8 }, (_, n) => d(-2 - n)).map(async (gun) => {
+    try {
+      const j = JSON.parse(await al('https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=' + gun));
+      for (const e of j.events || []) if (!(((e.competitions || [])[0] || {}).status || {}).type?.completed) gelecekHam.set(e.id, e);
     } catch (e) { /* o gün geç */ }
   }));
 } catch (e) { console.log('espn hata', e.message); }
@@ -205,5 +213,7 @@ const ligler = {};
   for (const k of ['sampiyonlar', 'avrupa', 'konferans', 'laliga', 'kral']) delete ligler[k];
   console.log('avrupaTr ' + ligler.avrupaTr.length + ', realmadrid ' + ligler.realmadrid.length);
 }
-fs.writeFileSync(out + '/ozet.json', JSON.stringify({ zaman: new Date().toISOString(), kaynak: ozSay, liste: tumu.slice(0, 90), ligler, videolar: videolar.slice(0, 150) }));
+const gelecek = [...gelecekHam.values()].filter((e) => Date.parse(e.date) > Date.now() - 4 * 36e5 && Date.parse(e.date) < Date.now() + 9 * 864e5).sort((a, b) => a.date.localeCompare(b.date)).slice(0, 20);
+console.log('bu hafta: ' + gelecek.length + ' maç');
+fs.writeFileSync(out + '/ozet.json', JSON.stringify({ zaman: new Date().toISOString(), kaynak: ozSay, liste: tumu.slice(0, 90), ligler, gelecek, videolar: videolar.slice(0, 150) }));
 console.log('özet: ' + tumu.length + ' maç, ' + tumu.filter((o) => o.url).length + ' videolu', JSON.stringify(ozSay));
