@@ -12,6 +12,7 @@ const al = async (u) => { const r = await fetch(u, { headers: UA, signal: AbortS
 const eski = (() => { try { return JSON.parse(fs.readFileSync(out + '/kanal.json', 'utf8')); } catch { return {}; } })();
 const kanal = {};
 for (const h of HABER_KANAL) {
+  if (typeof h === 'object') { kanal[h.ad.toLowerCase()] = { id: h.id, ad: h.ad }; continue; } // kimliği bilinen kanal
   const k = h.replace(/^@/, '').toLowerCase();
   try {
     const html = await al('https://www.youtube.com/@' + h.replace(/^@/, ''));

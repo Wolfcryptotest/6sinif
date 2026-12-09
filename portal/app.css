@@ -577,3 +577,6 @@ html.masaustu body.genis main{padding-top:10px}
 .okuyucu .ok-tam>summary{cursor:pointer;font-weight:600;padding:10px 12px;border:1px solid #0002;border-radius:10px;list-style:none;user-select:none}
 .okuyucu .ok-tam>summary::after{content:' ▾'}
 .okuyucu .ok-tam[open]>summary::after{content:' ▴'}
+
+.vh-hazir{border:1px solid #7b0e1c33;background:#7b0e1c0a;border-radius:12px;padding:8px 10px;margin-bottom:10px}
+.vh-hazir h3{margin:2px 0 6px;font-size:15px}

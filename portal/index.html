@@ -58,9 +58,10 @@
       <p class="note">Son bir saatte en çok haber sitesinin verdiği haberler; sayı, kaç ayrı kaynağın haberi verdiğini gösterir.</p>
     </div>
     <div class="card vh" id="vhKart">
-      <div class="card-head"><h2>Video haber</h2><button class="link" id="vhBulten" hidden>▶ Art arda izle</button></div>
+      <div class="card-head"><h2>Video haber · son 24 saat</h2><button class="link" id="vhBulten" hidden>▶ Art arda izle</button></div>
+      <div class="vh-hazir" id="vhHazir" hidden></div>
       <div id="vhList"><div class="skeleton tall"></div></div>
-      <p class="note">Haber kanallarının videoları saat saat, en yeni üstte. Özetler Yaver'den; Yaver kapalıysa videonun kendi açıklamasından.</p>
+      <p class="note">Önce kanalların hazır gün özetleri, altında son 24 saatin videoları saat saat. "Art arda izle": hazır özetler + kısa haber videoları sırayla oynar (canlı yayınlar hariç). Kanallar: TRT Haber, NTV, Habertürk, CNN TÜRK, Sözcü TV, Halk TV, BBC News Türkçe, DW Türkçe, Gün Özeti.</p>
     </div>
     <details class="card gun" id="gunCard">
       <summary><h2 style="display:inline">Günün özeti</h2> <span class="note" id="gunSay"></span></summary>

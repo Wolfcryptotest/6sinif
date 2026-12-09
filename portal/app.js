@@ -1073,7 +1073,7 @@ function ozetCiz(el, l, not) {
   const gruplar = [...new Set(l.map((x) => x.grup))];
   el.innerHTML = gruplar.map((g) => '<h3 class="oz-hafta">' + esc(g) + '</h3><ul class="maclar oz-list">' + l.filter((x) => x.grup === g).map((x) => {
     const gs = /galatasaray/i.test(x.ev + x.dep);
-    return '<li class="oz-mac' + (gs ? ' gs' : '') + '" data-ozet="' + esc(x.url || '') + '" data-ev="' + esc(x.ev) + '" data-dep="' + esc(x.dep) + '" title="Çift tıkla: özeti izle"><span class="t ev">' + esc(x.ev) + '</span><b class="skor">' + (x.eg == null ? 'vs' : x.eg + ' - ' + x.dg) + '</b><span class="t dep">' + esc(x.dep) + '</span><span class="oz-oynat">▶</span></li>';
+    return '<li class="oz-mac' + (gs ? ' gs' : '') + '" data-ozet="' + esc(x.url || '') + '" data-ev="' + esc(x.ev) + '" data-dep="' + esc(x.dep) + '" data-tarih="' + esc(x.macTarih || '') + '" data-hafta="' + esc(x.hafta || '') + '" title="Çift tıkla: özeti izle"><span class="t ev">' + esc(x.ev) + '</span><b class="skor">' + (x.eg == null ? 'vs' : x.eg + ' - ' + x.dg) + '</b><span class="t dep">' + esc(x.dep) + '</span><span class="oz-oynat">▶</span></li>';
   }).join('') + '</ul>').join('') + (not ? '<p class="note">' + not + '</p>' : '');
 }
 async function loadOzetler(zorla) {
@@ -1128,17 +1128,24 @@ function ytAdaylar(metin) {
   }
   return l;
 }
-async function ozetBul(ev, dep) {
-  const k = 'ozBul:' + takimK(ev) + '|' + takimK(dep), c = store.get(k, null);
+// Sezon: Temmuz'dan itibaren yeni sezon (ör. 2026/27)
+const sezonOf = (t) => { const d = t ? new Date(t) : new Date(); const y = d.getMonth() >= 6 ? d.getFullYear() : d.getFullYear() - 1; return [y, (y + 1) % 100]; };
+async function ozetBul(ev, dep, tarih, hafta) {
+  const [sy, sk] = sezonOf(tarih);
+  const k = 'ozBul2:' + sy + ':' + takimK(ev) + '|' + takimK(dep), c = store.get(k, null);
   if (c) return c;
-  const q = ev + ' ' + dep + ' hafta maç özeti beIN SPORTS Türkiye', a = takimK(ev).slice(0, 5), b = takimK(dep).slice(0, 5);
+  const q = ev + ' - ' + dep + ' ' + (hafta ? hafta + '. ' : '') + 'hafta maç özeti ' + sy + '/' + String(sk).padStart(2, '0') + ' beIN SPORTS Türkiye', a = takimK(ev).slice(0, 5), b = takimK(dep).slice(0, 5);
   const uygun = (l) => {
+    let yedek = null;
     for (const v of l) {
       const tk = v.t.toLocaleLowerCase('tr'), parca = v.t.split(/\s+-\s+|\s*\(\d+\s*-\s*\d+\)\s*/);
       const n = takimK(parca[0] || '').slice(0, 5), n2 = takimK(String(parca[1] || '').split('|')[0]).slice(0, 5);
-      if (!/highlights/.test(tk) && /hafta\s*maç\s*özet/.test(tk) && n === a && n2 === b) return 'https://www.youtube.com/watch?v=' + v.id;
+      if (/highlights/.test(tk) || !/hafta\s*maç\s*özet/.test(tk) || n !== a || n2 !== b) continue;
+      const sz = tk.match(/(20\d\d)\s*[\/-]\s*(\d{2,4})/); if (sz && +sz[1] !== sy) continue; // başka sezonun özeti
+      const hf = (tk.match(/(\d{1,2})\.\s*hafta/) || [])[1]; if (hafta && hf && +hf !== +hafta) { yedek = yedek || v; continue; }
+      return 'https://www.youtube.com/watch?v=' + v.id;
     }
-    return null;
+    return yedek ? 'https://www.youtube.com/watch?v=' + yedek.id : null;
   };
   const kaynaklar = [];
   // 1) YouTube'un kendi arama servisi (JSON). Bilgisayar ve telefon uygulamasında çalışır (tarayıcıda CORS engeli var).
@@ -1158,7 +1165,7 @@ document.addEventListener('dblclick', async (e) => {
   const li = e.target.closest('[data-ozet]'); if (!li) return; e.preventDefault();
   if (li.dataset.ozet) { openUrl(li.dataset.ozet, 'Maç özeti', false, true); return; }
   toast('Özet aranıyor…');
-  const u = await ozetBul(li.dataset.ev, li.dataset.dep);
+  const u = await ozetBul(li.dataset.ev, li.dataset.dep, li.dataset.tarih, li.dataset.hafta);
   if (u) li.dataset.ozet = u;
   openUrl(u || 'https://www.youtube.com/results?search_query=' + encodeURIComponent(li.dataset.ev + ' ' + li.dataset.dep + ' hafta maç özeti beIN SPORTS Türkiye'), 'Maç özeti', false, true);
 });
@@ -1432,7 +1439,19 @@ function gunCiz() {
 $('#saatYenile').onclick = () => { for (const u of OZET_KAYNAK) { try { ST.removeItem('c:' + u); } catch (e) { /* geç */ } } saatOzet(); };
 
 /* ================= VİDEO HABER: saat saat, en yeni üstte, kısa özetli + art arda izle ================= */
-const HABER_KANAL = ['@trthaber', '@ntv', '@haberturktv', '@cnnturk', '@SozcuTelevizyonu']; // A Haber kullanıcının isteğiyle çıkarıldı
+// Haber kanalları (kanal kimliğiyle; eski @ntv/@cnnturk/@SozcuTelevizyonu adları magazin kanallarına gidiyordu). 12.2026'da denendi.
+// Yelpaze: devlet/iktidara yakın + ana akım + muhalif + uluslararası. A Haber kullanıcının isteğiyle yok.
+const HABER_KANAL = [
+  { ad: 'Gün Özeti', id: 'UCXjEo88xEwWlx9BdoYWeEgQ', ozet: true },
+  { ad: 'TRT Haber', id: 'UCBgTP2LOFVPmq15W-RH-WXA' }, { ad: 'NTV', id: 'UC9TDTjbOjFB9jADmPhSAPsw' },
+  { ad: 'Habertürk', id: 'UCn6dNfiRE_Xunu7iMyvD7AA' }, { ad: 'Habertürk Shorts', id: 'UCtTiOaItUMyfD2G3PA5eXDg' },
+  { ad: 'CNN TÜRK', id: 'UCV6zcRug6Hqp1UX_FdyUeBg' }, { ad: 'Sözcü TV', id: 'UCOulx_rep5O4i9y6AyDqVvw' },
+  { ad: 'Halk TV', id: 'UC5avms4sytWlJ5HEpMLNXWg' }, { ad: 'BBC News Türkçe', id: 'UCeMQiXmFNTtN3OHlNJxnnUw' },
+  { ad: 'DW Türkçe', id: 'UCpi_jv70749NkAmkdugyiPQ' }
+];
+// Hazır özet videoları: günün özeti / ana haber bülteni (kanalların kendi hazırladığı toplu özet)
+const OZET_VIDEO = /gün(?:ün)? özeti|gun ozeti|gündem özeti|günün haberleri|haber bülteni|ana haber|ana haberi|akşam haberleri|sabah haberleri|bir bakışta|dakikada gündem/i;
+const CANLI_VIDEO = /canlı yayın|canlı yayını|#canlı|\bcanli\b|\| canlı|full hd|meclis.*görüşme/i;
 let VH = []; // son 24 saatin videoları
 // Açıklamadan düz bir özet (Yaver yokken ya da beklerken)
 function vhAciklamaOzet(d) {
@@ -1465,17 +1484,20 @@ function vhCiz() {
     const o = oz[v.vid] || vhAciklamaOzet(v.d);
     return '<a class="vh-it" data-open data-title="YouTube" href="https://www.youtube.com/' + (v.kisa ? 'shorts/' : 'watch?v=') + esc(v.vid) + '"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + esc(v.vid) + '/mqdefault.jpg"><div><div class="t">' + (v.kisa ? '<span class="k">Kısa</span>' : '') + esc(v.t) + '</div>' + (o ? '<div class="o">' + esc(o) + '</div>' : '') + '<div class="s">' + esc(v.kanal) + ' · ' + esc(ago(v.pub)) + '</div></div></a>';
   }).join('')).join('') + (VH.length > 8 ? '<button class="link vh-tum">' + (acik ? 'Daha az göster' : 'Son 24 saatin tümü (' + VH.length + ' video) ›') + '</button>' : '');
+  const hazir = VH.filter((v) => v.ozet && !v.canli).slice(0, 4), hk = $('#vhHazir');
+  if (hk) { hk.hidden = !hazir.length; hk.innerHTML = '<h3>📋 Hazır günün özeti</h3>' + hazir.map((v) => '<a class="vh-it" data-open data-title="YouTube" href="https://www.youtube.com/' + (v.kisa ? 'shorts/' : 'watch?v=') + esc(v.vid) + '"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + esc(v.vid) + '/mqdefault.jpg"><div><div class="t">' + esc(v.t) + '</div><div class="note">' + esc(v.kanal) + ' · ' + esc(ago(v.pub)) + '</div></div></a>').join(''); }
   const n = vhBultenListe().length; $('#vhBulten').hidden = n < 2; $('#vhBulten').textContent = '▶ Art arda izle (' + n + ')';
   sabahKart();
 }
 $('#vhList').addEventListener('click', (e) => { if (e.target.closest('.vh-tum')) { const b = $('#vhList'); b.dataset.tum = b.dataset.tum === '1' ? '' : '1'; vhCiz(); } });
 // Art arda izleme listesi: önce kısa videolar, kanallar karışık sırada, en yeni başta (en fazla 30)
 function vhBultenListe() {
-  const kisa = VH.filter((v) => v.kisa), kaynak = (kisa.length >= 6 ? kisa : VH).slice(0, 60);
+  const oz = VH.filter((v) => v.ozet && !v.canli).slice(0, 3);
+  const kisa = VH.filter((v) => v.kisa && !v.ozet), kaynak = (kisa.length >= 6 ? kisa : VH.filter((v) => !v.canli && !v.ozet)).slice(0, 60);
   const kanallar = {}; for (const v of kaynak) (kanallar[v.kanal] = kanallar[v.kanal] || []).push(v);
   const out = []; const ks = Object.values(kanallar);
   for (let i = 0; out.length < 30 && ks.some((k) => k[i]); i++) for (const k of ks) if (k[i] && out.length < 30) out.push(k[i]);
-  return out;
+  return oz.concat(out);
 }
 function vhBultenAc() {
   const l = vhBultenListe(); if (!l.length) { toast('Şu an video yok'); return; }
@@ -1488,17 +1510,16 @@ function sabahKart() {
   $('#sabahSay').textContent = n + ' kısa haber videosu art arda oynar; biri bitince sıradaki başlar.';
 }
 async function videoHaber() {
-  const ids = store.get('vhIds', {}), now = Date.now(), all = [];
-  await Promise.all(HABER_KANAL.map(async (h) => {
+  const now = Date.now(), all = [];
+  await Promise.all(HABER_KANAL.map(async (c) => {
     try {
-      if (!ids[h]) { const c = await ytResolve(h); ids[h] = c; store.set('vhIds', ids); }
-      const c = ids[h];
       const x = new DOMParser().parseFromString(await getText('https://www.youtube.com/feeds/videos.xml?channel_id=' + c.id, 20, { bellek: true }), 'text/xml');
       for (const e of x.getElementsByTagName('entry')) {
         const g = (t) => (e.getElementsByTagName(t)[0] || {});
         const pub = new Date(g('published').textContent); if (now - pub > 864e5) continue;
         const href = g('link').getAttribute ? g('link').getAttribute('href') : '';
-        all.push({ vid: g('yt:videoId').textContent, t: g('title').textContent, d: g('media:description').textContent || '', kanal: c.ad, pub, kisa: /\/shorts\//.test(href) });
+        const t = g('title').textContent;
+        all.push({ vid: g('yt:videoId').textContent, t, d: g('media:description').textContent || '', kanal: c.ad, pub, kisa: /\/shorts\//.test(href), ozet: !!c.ozet || OZET_VIDEO.test(t), canli: CANLI_VIDEO.test(t) });
       }
     } catch (e) { /* kanal geç */ }
   }));
