@@ -81,6 +81,43 @@
   ]);
   function yakinZaman(n) { return { 60: [100, 30, 24], 24: [12, 60, 7], 7: [5, 10, 12], 12: [10, 24, 7], 30: [50, 15, 60], 15: [25, 30, 10] }[n]; }
 
+  // Romen rakamları (MAT.3.1.13 öğrenme-öğretme uygulamaları: 1'den 24'e kadar yazma, Romen rakamlı analog saat)
+  const ROM = (n) => { let s = ""; for (const [v, c] of [[10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]]) while (n >= v) { s += c; n -= v; } return s; };
+  window.ROMEN = ROM; // animasyonlu ders (animasyonlu-ders.js) de kullanır
+  // Sık yapılan hatalardan çeldiriciler: sağ/sol karıştırma (IV ↔ VI), bir fazla/eksik, aynı işareti 4 kez yazma
+  const romYanlis = (n) => {
+    const d = ROM(n), y = new Set();
+    if (/IV|IX/.test(d)) { y.add(d.replace("IV", "IIII").replace("IX", "VIIII")); y.add(d.replace("IV", "VI").replace("IX", "XI")); }
+    if (/VI$|XI$/.test(d)) y.add(d.replace(/VI$/, "IV").replace(/XI$/, "IX"));
+    if (n % 10 === 8) y.add(d.replace("VIII", "IIX"));
+    [n + 1, n - 1].filter((x) => x >= 1 && x <= 30).forEach((x) => y.add(ROM(x)));
+    y.delete(d); return [...y];
+  };
+  const sayiYanlis = (n) => { const d = ROM(n), y = new Set([n + 1, n - 1]); if (/IV|IX/.test(d)) y.add(n + 2); else if (/(VI|XI)$/.test(d)) y.add(n - 2); y.delete(n); return [...y].filter((x) => x > 0); }; // ±2: sağ/sol karıştırma (IV ↔ VI)
+  const romCoz = (n) => { const d = ROM(n); const p = []; let k = n; if (k >= 10) { p.push(`${Math.floor(k / 10) * 10} = ${"X".repeat(Math.floor(k / 10))}`); k %= 10; } if (k) p.push(`${k} = ${ROM(k)}`); return `${n} = ${p.join(", ")} → ${d}`; };
+  const romenHam = tiplerden([
+    [3, () => { const n = r(1, 24); return secim(`${ROM(n)} hangi sayıdır?`, n, sayiYanlis(n), romCoz(n)); }],
+    [3, () => { const n = r(1, 24); return secim(`${n} sayısı Romen rakamıyla nasıl yazılır?`, ROM(n), romYanlis(n), romCoz(n)); }],
+    [2, () => { const n = pick([4, 6, 9, 11, 14, 16, 19, 21, 24]); return sayi(`${ROM(n)} kaçtır? Sayıyla yaz.`, n, romCoz(n) + (/IV|IX/.test(ROM(n)) ? ". Küçük işaret büyüğün solunda: çıkarılır." : ". Küçük işaret büyüğün sağında: eklenir.")); }],
+    [2, () => { const h = r(1, 12), yan = [h % 12 + 1, (h + 10) % 12 + 1].map((x) => `Saat ${x}`); return secim(`Romen rakamlı bir saatte akrep ${ROM(h)} rakamını, yelkovan XII rakamını gösteriyor. Saat kaçtır?`, `Saat ${h}`, yan, `${ROM(h)} = ${h}. Yelkovan XII'de olduğu için saat tam ${h}.`); }],
+    [2, () => { const [ifade, dogru, coz] = pick([
+      ["IV, 6 sayısıdır.", false, "I, V'nin solunda: 5 − 1 = 4. 6 sayısı VI yazılır."],
+      ["IX, 9 sayısıdır.", true, "I, X'in solunda: 10 − 1 = 9."],
+      ["XI, 9 sayısıdır.", false, "I, X'in sağında: 10 + 1 = 11."],
+      ["XX, 20 sayısıdır.", true, "X + X = 10 + 10 = 20."],
+      ["10 sayısı VV diye yazılır.", false, "V yan yana tekrar edilmez. 10 = X."],
+      ["Aynı Romen rakamı en fazla üç kez yan yana yazılır.", true, "Bu yüzden 4 = IV, 9 = IX yazılır."],
+      ["4 sayısı IIII diye yazılır.", false, "Aynı işaret dört kez yan yana yazılmaz: 4 = IV."],
+      ["XXIV, 24 sayısıdır.", true, "XX = 20, IV = 4 → 24."],
+      ["Büyük işaretin sağındaki küçük işaret çıkarılır.", false, "Sağdaki eklenir, soldaki çıkarılır: VI = 6, IV = 4."]
+    ]); return dy(ifade, dogru, coz); }],
+    [1.5, () => { const n = pick([4, 9, 14, 19, 8, 18]); const yanlis = n % 10 === 8 ? ROM(n).replace("VIII", "IIX") : ROM(n).replace("IV", "IIII").replace("IX", "VIIII"); const dogrular = [r(1, 24), r(1, 24)].map(ROM).filter((x) => x !== yanlis); return secim(`Aşağıdakilerden hangisi YANLIŞ yazılmıştır?`, yanlis, dogrular, `${yanlis} yanlış; doğrusu ${ROM(n)} (${n}).`); }],
+    [1.5, () => { const l = karistir([...new Set([r(1, 24), r(1, 24), r(1, 24), r(1, 24)])]).slice(0, 4); if (l.length < 3) return null; const s = l.slice().sort((a, b) => a - b); return sirala("Romen rakamlarını küçükten büyüğe sırala.", s.map(ROM), s.map((x) => `${ROM(x)} = ${x}`).join(", "), "  "); }]
+  ]);
+  // Sesli okumada "XIV" harf harf okunsun: iks ı ve (ekranda değişmez)
+  const romenOku = (m) => String(m).replace(/\b[IVX]+\b/g, (x) => x.split("").map((c) => ({ I: "ı", V: "ve", X: "iks" })[c]).join(" "));
+  const romen = () => { const g = romenHam(); if (g && /\b[IVX]+\b/.test(g.soru)) g.okunacak = romenOku(g.soru); return g; };
+
   const uzunlukKutle = tiplerden([
     [3, () => { const t = pick([["m", 100, "cm"], ["kg", 1000, "g"]]); const n = r(2, 9); return sayi(`${n} ${t[0]} kaç ${t[2]} eder?`, n * t[1], `1 ${t[0]} = ${t[1]} ${t[2]}`, { birim: t[2] }); }],
     [2, () => { const m = r(1, 8), c = r(5, 95); return sayi(`${m} m ${c} cm kaç santimetredir?`, m * 100 + c, `${m} m = ${m * 100} cm, ${m * 100} + ${c} = ${m * 100 + c}`, { birim: "cm" }); }],
@@ -209,6 +246,7 @@
       { id: "mt2", ad: "Sayılar ve Nicelikler (2)", konular: [
         { id: "m7", ad: "Kesirler", ikon: "🍕", uret: kesir, bilgi: [["🍕", "Bir bütünü eş parçalara ayırabiliriz."], ["🌗", "Bütünü 2 eş parçaya ayırırsak her parça yarımdır: 1/2"], ["🍰", "Bütünü 4 eş parçaya ayırırsak her parça çeyrektir: 1/4"], ["🔢", "Kesirde üstteki sayı pay, alttaki sayı paydadır."], ["✂️", "Payda bütünün kaç parçaya ayrıldığını, pay kaç parçanın alındığını gösterir."], ["🧮", "3/5: bütün 5 eş parçaya ayrılmış, 3 parçası alınmış."]] },
         { id: "m8", ad: "Zaman Ölçme", ikon: "⏰", uret: zaman, bilgi: [["⏰", "Saatte kısa ok akreptir, saati gösterir. Uzun ok yelkovandır, dakikayı gösterir."], ["5️⃣", "Yelkovan bir sayıdan diğerine geçince 5 dakika geçer."], ["⏱️", "1 saat = 60 dakika, 1 dakika = 60 saniye"], ["📅", "1 gün = 24 saat, 1 hafta = 7 gün"], ["🗓️", "1 yıl = 12 ay. Yarım saat 30, çeyrek saat 15 dakikadır."], ["📱", "Dijital saatte 08:45 yazar: 8'i 45 dakika geçiyor demektir."]] },
+        { id: "m20", ad: "Romen Rakamları", ikon: "🏛️", uret: romen, bilgi: [["🏛️", "Romen rakamlarını çok eski zamanlarda Roma'da yaşayan insanlar kullanırdı. Bugün de bazı saatlerde, kitapların bölüm numaralarında ve yüzyılların yazılışında görürüz: XXI. yüzyıl."], ["☝️", "Üç temel işaret: I = 1, V = 5, X = 10."], ["➕", "Aynı işaret yan yana gelince toplanır: II = 2, III = 3, XX = 20. Bir işaret en fazla üç kez yan yana yazılır. V hiç tekrar edilmez."], ["👉", "Büyük işaretin SAĞINA gelen küçük işaret eklenir: VI = 5 + 1 = 6, VIII = 8, XII = 12."], ["👈", "Büyük işaretin SOLUNA gelen küçük işaret çıkarılır: IV = 5 − 1 = 4, IX = 10 − 1 = 9."], ["🧩", "Büyük sayıları parçala: 14 = 10 + 4 = X + IV = XIV. 19 = X + IX = XIX. 24 = XX + IV = XXIV."], ["🕰️", "Romen rakamlı saatlerde 1'den 12'ye kadar I'den XII'ye işaretler vardır. Akrep IX'u gösteriyorsa saat 9'dur."]] },
         { id: "m9", ad: "Uzunluk ve Kütle", ikon: "📏", uret: uzunlukKutle, bilgi: [["📏", "Uzunlukları metre (m) ve santimetre (cm) ile ölçeriz."], ["🔟", "1 metre = 100 santimetre"], ["⚖️", "Kütleyi kilogram (kg) ve gram (g) ile ölçeriz."], ["🍫", "1 kilogram = 1000 gram. Yarım kilogram 500 gramdır."], ["🐘", "Ağır şeyler kg, hafif şeyler g ile; uzun yollar m, kısa şeyler cm ile ölçülür."]] },
         { id: "m10", ad: "Paralarımız", ikon: "💰", uret: para, bilgi: [["💰", "Paramızın birimi Türk lirasıdır (TL)."], ["🪙", "1 lira = 100 kuruş"], ["💵", "Kâğıt paralar: 5, 10, 20, 50, 100 ve 200 TL"], ["🪙", "Madeni paralar: 1 TL, 50, 25, 10, 5 ve 1 kuruş"], ["🛒", "Alışverişte tam para verirsek para üstü almayız; fazla verirsek para üstü alırız."]] }
       ] },

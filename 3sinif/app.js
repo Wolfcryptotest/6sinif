@@ -209,6 +209,11 @@
     b1.onclick = () => git(() => ogren(id, k), "📖 " + k.ad);
     const b2 = $(`<button class="buyukbtn">🎮 Oyna (${k.tur || S.turGorev} görev)</button>`);
     b2.onclick = () => git(() => oyna(id, k), "🎮 " + k.ad);
+    if (window.ANIM_DERS && ANIM_DERS[k.id] && window.ANIM_DERS_OYNAT) {
+      const bA = $(`<button class="buyukbtn" style="--renk:#b45309">🎬 Animasyonlu Ders</button>`);
+      bA.onclick = () => git(() => ANIM_DERS_OYNAT(k, ekran, () => { yigin.pop(); git(() => oyna(id, k), "🎮 " + k.ad); }), "🎬 " + k.ad);
+      ekran.appendChild(bA);
+    }
     ekran.appendChild(b1); ekran.appendChild(b2);
     if (k.video) {
       const liste = Array.isArray(k.video) ? k.video : [["Video izle", k.video]];
