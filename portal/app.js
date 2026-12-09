@@ -993,7 +993,7 @@ const ESPN = 'https://site.api.espn.com/apis/';
 const GS_ID = '432';
 const TR_TAKIM = { 'Besiktas': 'Beşiktaş', 'Fenerbahce': 'Fenerbahçe', 'Istanbul Basaksehir': 'Başakşehir', 'Kasimpasa': 'Kasımpaşa', 'Caykur Rizespor': 'Ç. Rizespor', 'Goztepe': 'Göztepe', 'Genclerbirligi': 'Gençlerbirliği', 'Erzurum BB': 'Erzurumspor', 'Eyupspor': 'Eyüpspor', 'Fatih Karagumruk': 'Karagümrük', 'Amed SFK': 'Amedspor', 'Çorum FK': 'Çorum FK', 'Gaziantep FK': 'Gaziantep FK', 'Kayserispor': 'Kayserispor', 'Antalyaspor': 'Antalyaspor', 'Konyaspor': 'Konyaspor', 'Samsunspor': 'Samsunspor', 'Alanyaspor': 'Alanyaspor', 'Kocaelispor': 'Kocaelispor', 'Trabzonspor': 'Trabzonspor', 'Galatasaray': 'Galatasaray', 'Sivasspor': 'Sivasspor', 'Hatayspor': 'Hatayspor', 'Bodrumspor': 'Bodrumspor', 'Adana Demirspor': 'Adana Demirspor', 'Pendikspor': 'Pendikspor', 'Ankaragucu': 'Ankaragücü', 'AEK Athens': 'AEK Atina' };
 const takim = (t) => TR_TAKIM[t.displayName] || TR_TAKIM[t.location] || t.shortDisplayName || t.displayName;
-const logo = (t) => { const l = (t.logos || [])[0]; const h = (l && l.href) || t.logo || ''; return h ? '<img class="lg" loading="lazy" alt="" src="' + esc(h.replace('/500/', '/500/')) + '">' : '<span class="lg"></span>'; };
+const logo = (t) => { const l = (t.logos || [])[0]; const h = (l && l.href) || t.logo || ''; return h ? '<img class="lg" loading="lazy" alt="" src="' + esc(h.replace('/500/', '/500/')) + '" onerror="this.style.visibility=\'hidden\'">' : '<span class="lg"></span>'; };
 const LIG_AD = { 'tur.1': 'Süper Lig', 'uefa.champions': 'Şampiyonlar Ligi', 'uefa.europa': 'Avrupa Ligi', 'uefa.europa.conf': 'Konferans Ligi', 'tur.cup': 'Türkiye Kupası', 'tur.super_cup': 'Süper Kupa' };
 const skor = (c) => { const s = c.score; return s == null ? '' : typeof s === 'object' ? (s.displayValue != null ? s.displayValue : s.value) : s; };
 const gunSaat = (d) => d.toLocaleDateString('tr-TR', { day: 'numeric', month: 'short', weekday: 'short' }) + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
@@ -1044,14 +1044,30 @@ async function gsSiradaki() { // ana sayfadaki Galatasaray kartı: sıradaki ma�
   } catch (e) { el.innerHTML = ''; }
 }
 let ligT = null;
+// Maçlar: solda geçen haftanın sonuçları (tıkla = özet), sağda bu haftanın maçları (bot listesi + ESPN canlı skor)
 async function loadLigMaclar() {
-  const el = $('#ligMaclar');
-  try {
-    const j = await getJSON(ESPN + 'site/v2/sports/soccer/tur.1/scoreboard', 1);
-    const ev = (j.events || []).sort((a, b) => new Date(a.date) - new Date(b.date));
-    el.innerHTML = ev.map((e) => macHTML(e, { lig: 'Süper Lig' })).join('') || '<li class="empty">Bu hafta maç yok.</li>';
-    clearTimeout(ligT); if (ev.some((e) => (((e.competitions || [])[0] || {}).status || {}).type && e.competitions[0].status.type.state === 'in')) ligT = setTimeout(() => { if (store.get('sporAlt', 'haber') === 'maclar') loadLigMaclar(); }, 60000);
-  } catch (e) { el.innerHTML = '<li class="empty">Maçlar yüklenemedi.</li>'; }
+  const sol = $('#ligGecen'), el = $('#ligMaclar');
+  let oz = null;
+  try { oz = JSON.parse(await getText(VERI_URL + 'ozet.json', 15)); } catch (e) { /* yalnız ESPN */ }
+  // Sol: en son oynanan hafta
+  if (sol) {
+    const l = (oz && oz.liste) || [];
+    const g = l.length ? l[0].grup : '';
+    const hafta = l.filter((x) => x.grup === g);
+    $('#ligGecenBaslik').textContent = g ? 'Geçen hafta · ' + g : 'Geçen hafta';
+    sol.innerHTML = hafta.length ? hafta.map((x) => '<li class="oz-mac' + (/galatasaray/i.test(x.ev + x.dep) ? ' gs' : '') + '" data-ozet="' + esc(x.url || '') + '" data-ev="' + esc(x.ev) + '" data-dep="' + esc(x.dep) + '" data-tarih="' + esc(x.macTarih || '') + '" data-hafta="' + esc(x.hafta || '') + '" data-kupa="" title="Tıkla: özeti izle"><span class="t ev">' + esc(x.ev) + '</span><b class="skor">' + (x.eg == null ? 'vs' : x.eg + ' - ' + x.dg) + '</b><span class="t dep">' + esc(x.dep) + '</span></li>').join('') : '<li class="empty">Sonuçlar alınamadı.</li>';
+  }
+  // Sağ: bu haftanın maçları
+  const bot = new Map(((oz && oz.gelecek) || []).map((e) => [e.id, e]));
+  let canli = [];
+  try { const j = await getJSON(ESPN + 'site/v2/sports/soccer/tur.1/scoreboard', 1); canli = j.events || []; } catch (e) { /* ağ ESPN'i engelliyorsa bot listesi yeter */ }
+  for (const e of canli) bot.set(e.id, e); // canlı skor bot kaydının üstüne
+  const ev = [...bot.values()].filter((e) => Date.parse(e.date) > Date.now() - 4 * 36e5 || (((e.competitions || [])[0] || {}).status || {}).type?.state === 'in').sort((a, b) => new Date(a.date) - new Date(b.date));
+  if (!ev.length && !canli.length && !oz) { el.innerHTML = '<li class="empty">Maçlar yüklenemedi.</li>'; return; }
+  const sonHafta = oz && oz.liste && oz.liste[0] && oz.liste[0].hafta;
+  $('#ligBuBaslik').textContent = 'Bu hafta' + (sonHafta ? ' · ' + (sonHafta + 1) + '. hafta' : '');
+  el.innerHTML = ev.map((e) => macHTML(e, { lig: 'Süper Lig' })).join('') || '<li class="empty">Bu hafta maç yok.</li>';
+  clearTimeout(ligT); if (ev.some((e) => (((e.competitions || [])[0] || {}).status || {}).type?.state === 'in')) ligT = setTimeout(() => { if (store.get('sporAlt', 'haber') === 'maclar') loadLigMaclar(); }, 60000);
 }
 /* Sürüm 37: Süper Lig maç özetleri (beIN Sports'un özet sayfasındaki bağlantılardan sade sonuç listesi; çift tık = özet) */
 const OZET_SAYFA = 'https://www.beinsports.com.tr/mac-ozetleri-goller/super-lig';

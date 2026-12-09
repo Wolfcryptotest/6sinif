@@ -593,3 +593,8 @@ html.masaustu body.genis main{padding-top:10px}
 html.masaustu .seg{top:0}
 html.masaustu .seg.mini{position:static}
 .oz-mac:hover .t{text-decoration:underline}
+
+/* Maçlar: iki sütun (solda geçen hafta, sağda bu hafta); dar ekranda alt alta */
+.mac-iki{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.mac-iki h3{margin:4px 0 8px;font-size:15px}
+@media (max-width:820px){.mac-iki{grid-template-columns:1fr}}
