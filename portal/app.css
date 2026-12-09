@@ -598,3 +598,13 @@ html.masaustu .seg.mini{position:static}
 .mac-iki{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
 .mac-iki h3{margin:4px 0 8px;font-size:15px}
 @media (max-width:820px){.mac-iki{grid-template-columns:1fr}}
+
+/* Geniş ekran: Puan & Maçlar üç sütun, GS fikstürü iki sütun; lig arası şeridi */
+html.spor-genis .mac-iki.mac-uc{grid-template-columns:1.15fr 1fr 1fr}
+html.spor-genis .mac-puan .scroll{overflow:visible}
+html.spor-genis .mac-puan table.puan{font-size:13px}
+html.spor-genis .mac-puan table.puan td,html.spor-genis .mac-puan table.puan th{padding:5px 4px}
+html.spor-genis .mac-puan .note{font-size:11px}
+html.spor-genis .fik-iki:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+html.spor-genis .fik-iki>.card{margin:0}
+.ara-serit{list-style:none;text-align:center;font-size:13px;font-weight:600;color:#7b5b00;background:#fff4d6;border:1px dashed #e0b84a;border-radius:10px;padding:8px 10px;margin:8px 0}

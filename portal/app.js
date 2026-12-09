@@ -1029,10 +1029,21 @@ async function gsMaclar() {
   ]);
   return { sonraki, gecmis };
 }
+// Lig araları: iki maç arasında 12 günden uzun boşluk = ara. 20 Aralık – 15 Ocak'a denk geliyorsa devre arası, değilse milli maç arası
+const ARA_GUN = 12;
+const araTuru = (a, b) => { for (let t = Math.min(a, b); t <= Math.max(a, b); t += 864e5) { const d = new Date(t), m = d.getMonth(), g = d.getDate(); if ((m === 11 && g >= 20) || (m === 0 && g <= 15)) return 'Devre arası'; } return 'Milli maç arası'; };
+const tarihKisa = (t) => new Date(t).toLocaleDateString('tr', { day: 'numeric', month: 'long' });
+function araSerit(t1, t2) { const a = Math.min(t1, t2), b = Math.max(t1, t2); return '<li class="ara-serit">⏸ ' + araTuru(a, b) + ' · ' + tarihKisa(a + 864e5) + ' – ' + tarihKisa(b - 864e5) + ' · ' + Math.round((b - a) / 864e5) + ' gün maç yok</li>'; }
+function macListesiAralarla(l, opt) {
+  let h = '';
+  l.forEach((e, i) => { if (i) { const t0 = Date.parse(l[i - 1].date), t1 = Date.parse(e.date); if (Math.abs(t1 - t0) > ARA_GUN * 864e5) h += araSerit(t0, t1); } h += macHTML(e, opt); });
+  return h;
+}
 async function loadFikstur() {
   const { sonraki, gecmis } = await gsMaclar();
-  $('#gsSonraki').innerHTML = sonraki ? (sonraki.slice(0, 8).map((e) => macHTML(e, { gs: 1 })).join('') || '<li class="empty">Planlanmış maç yok.</li>') : '<li class="empty">Fikstür yüklenemedi.</li>';
-  $('#gsSonuc').innerHTML = gecmis ? (gecmis.slice().sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 8).map((e) => macHTML(e, { gs: 1 })).join('') || '<li class="empty">Henüz maç yok.</li>') : '<li class="empty">Sonuçlar yüklenemedi.</li>';
+  const ilk = sonraki && sonraki[0] && Date.parse(sonraki[0].date);
+  $('#gsSonraki').innerHTML = sonraki ? ((ilk && ilk - Date.now() > ARA_GUN * 864e5 ? araSerit(Date.now(), ilk) : '') + macListesiAralarla(sonraki.slice(0, 8), { gs: 1 }) || '<li class="empty">Planlanmış maç yok.</li>') : '<li class="empty">Fikstür yüklenemedi.</li>';
+  $('#gsSonuc').innerHTML = gecmis ? (macListesiAralarla(gecmis.slice().sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 8), { gs: 1 }) || '<li class="empty">Henüz maç yok.</li>') : '<li class="empty">Sonuçlar yüklenemedi.</li>';
 }
 async function gsSiradaki() { // ana sayfadaki Galatasaray kartı: sıradaki maç + geri sayım
   const el = $('#gsSiradaki'); if (!el) return;
@@ -1066,7 +1077,7 @@ async function loadLigMaclar() {
   if (!ev.length && !canli.length && !oz) { el.innerHTML = '<li class="empty">Maçlar yüklenemedi.</li>'; return; }
   const sonHafta = oz && oz.liste && oz.liste[0] && oz.liste[0].hafta;
   $('#ligBuBaslik').textContent = 'Bu hafta' + (sonHafta ? ' · ' + (sonHafta + 1) + '. hafta' : '');
-  el.innerHTML = ev.map((e) => macHTML(e, { lig: 'Süper Lig' })).join('') || '<li class="empty">Bu hafta maç yok.</li>';
+  el.innerHTML = macListesiAralarla(ev, { lig: 'Süper Lig' }) || '<li class="ara-serit">⏸ Bu hafta Süper Lig maçı yok · ' + araTuru(Date.now(), Date.now() + 7 * 864e5) + '</li>';
   clearTimeout(ligT); if (ev.some((e) => (((e.competitions || [])[0] || {}).status || {}).type?.state === 'in')) ligT = setTimeout(() => { if (store.get('sporAlt', 'haber') === 'maclar') loadLigMaclar(); }, 60000);
 }
 /* Sürüm 37: Süper Lig maç özetleri (beIN Sports'un özet sayfasındaki bağlantılardan sade sonuç listesi; çift tık = özet) */
@@ -1245,11 +1256,22 @@ async function ozetOynat(li, e) {
 }
 document.addEventListener('click', (e) => { if (e.target.closest('#ozetYenile')) loadOzetler(true); else if (e.target.closest('#ozetSite')) openUrl(OZET_SAYFA, 'beIN Sports', false, true); });
 const sporYukle = { puan: loadPuan, fikstur: loadFikstur, maclar: loadLigMaclar, ozet: () => loadOzetler(), haber: () => {} };
+// Geniş ekran (bilgisayar): Puan ve Maçlar tek ekranda üç sütun (puan | geçen hafta | bu hafta); GS fikstürü iki sütun
+const GENIS_SPOR = window.matchMedia && matchMedia('(min-width: 1200px)').matches;
+if (GENIS_SPOR) {
+  document.documentElement.classList.add('spor-genis');
+  const pb = document.querySelector('#sporSeg button[data-sp="puan"]'); if (pb) pb.hidden = true;
+  const mb = document.querySelector('#sporSeg button[data-sp="maclar"]'); if (mb) mb.textContent = 'Puan & Maçlar';
+  const puanKart = document.querySelector('#v-spor .sp[data-sp="puan"]'), ikili = document.querySelector('#v-spor .sp[data-sp="maclar"] .mac-iki');
+  if (puanKart && ikili) { const k = document.createElement('div'); k.className = 'mac-puan'; k.innerHTML = '<h3>Puan durumu <span class="note" id="puanSezon"></span></h3>'; while (puanKart.firstChild) { const c = puanKart.firstChild; if (c.classList && c.classList.contains('card-head')) { puanKart.removeChild(c); continue; } k.appendChild(c); } ikili.insertBefore(k, ikili.firstChild); ikili.classList.add('mac-uc'); puanKart.remove(); }
+}
 function sporAlt(a) {
+  if (GENIS_SPOR && a === 'puan') a = 'maclar';
   store.set('sporAlt', a);
   $('#sporSeg').querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.sp === a));
   document.querySelectorAll('#v-spor .sp').forEach((d) => { d.hidden = d.dataset.sp !== a; });
   sporYukle[a]();
+  if (GENIS_SPOR && a === 'maclar') loadPuan();
 }
 $('#sporSeg').addEventListener('click', (e) => { const b = e.target.closest('button[data-sp]'); if (b) sporAlt(b.dataset.sp); });
 $('#maclarYenile').onclick = () => { ST.removeItem('c:' + ESPN + 'site/v2/sports/soccer/tur.1/scoreboard'); loadLigMaclar(); };
