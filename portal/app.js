@@ -165,7 +165,7 @@ var n=0,iv=setInterval(function(){tik();if(++n>30)clearInterval(iv)},700);
 }catch(e){}})();`;
 
 /* ---------- Okuma modu: haberi uygulamanın içinde, reklamsız göster ---------- */
-const OKU = !WEB; // telefon ve masaüstü (doğrudan erişim var); web'de site yeni sekmede açılır
+const OKU = true; // her yerde önce portal içinde okuma modu (web'de sayfa vekille okunur)
 async function gercekLink(u) {
   let url; try { url = new URL(u); } catch (e) { return u; }
   if (url.hostname !== 'news.google.com') return u;
@@ -221,7 +221,7 @@ async function sayfaMetni(r) { // windows-1254 / iso-8859-9 sitelerde Türkçe k
   try { return new TextDecoder((cs || 'utf-8').toLowerCase()).decode(buf); } catch (e) { return new TextDecoder().decode(buf); }
 }
 function yerelOzet(par) { // anahtar yokken: en çok tekrar eden kelimeleri taşıyan 4 cümle (sırası korunur)
-  const cumle = par.join(' ').split(/(?<=[.!?])\s+/).filter((c) => c.length > 40 && c.length < 400);
+  const cumle = [...new Set(par.join(' ').split(/(?<=[.!?])\s+/).map((c) => c.trim()))].filter((c) => c.length > 40 && c.length < 400);
   const kel = {}; const durak = /^(ve|ile|bir|bu|da|de|için|olan|olarak|gibi|daha|çok|en|ki|mi|ne|ise|ama|şu|o|her|kadar|sonra|önce|dedi|ifade|etti|eden)$/;
   cumle.forEach((c) => c.toLocaleLowerCase('tr').match(/[a-zçğıöşü]{4,}/g)?.forEach((w) => { if (!durak.test(w)) kel[w] = (kel[w] || 0) + 1; }));
   const puan = cumle.map((c, i) => ({ c, i, p: (c.toLocaleLowerCase('tr').match(/[a-zçğıöşü]{4,}/g) || []).reduce((t, w) => t + (kel[w] || 0), 0) / Math.sqrt(c.length) + (i < 2 ? 2 : 0) }));
@@ -240,24 +240,59 @@ async function haberOzet(m) {
   const y = yerelOzet(m.par); if (y.length) yaz(y, 'otomatik'); else kutu.remove();
 }
 let okAdres = '';
+// Haber bağlantısı → RSS açıklaması ve aynı haberi veren diğer kaynaklar (okunamazsa sırayla denenir)
+const HABER_BILGI = new Map(), HABER_ALT = new Map();
+const temizMetin = (h) => { try { return (new DOMParser().parseFromString('<div>' + String(h || '') + '</div>', 'text/html').body.textContent || '').replace(/\s+/g, ' ').trim(); } catch (e) { return ''; } };
+async function sayfaGetir(adres) {
+  if (WEB) return getText(adres, 60, { bellek: true }); // tarayıcıda doğrudan okunamaz: vekil
+  const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 12000);
+  try { return await sayfaMetni(await fetch(adres, { signal: ctl.signal })); } finally { clearTimeout(tm); }
+}
+// Aynı haberi veren kaynakları okuma moduna kaydet: doğrudan siteler (Google Haberler yönlendirmesi olmayan) önce denenir
+function altKaydet(kumeler) {
+  for (const c of kumeler) {
+    const l = [...new Set((c.items || []).map((x) => x.link).filter(Boolean))];
+    if (l.length < 2) continue;
+    const sirali = l.filter((u) => !/news\.google\./.test(u)).concat(l.filter((u) => /news\.google\./.test(u)));
+    for (const u of l) HABER_ALT.set(u, [u].concat(sirali.filter((x) => x !== u)));
+  }
+}
+const okumaDk = (n) => Math.max(1, Math.round(n / 1100)); // ~180 kelime/dk
 async function okuyucu(link, kaynak) {
   const box = $('#okuyucu'), ic = $('#okIcerik');
   okAdres = link; $('#okKaynak').textContent = kaynak || ''; ic.innerHTML = '<div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>';
   box.hidden = false; box.scrollTop = 0; history.pushState({ ok: 1 }, '');
-  try {
-    const adres = await gercekLink(link); okAdres = adres;
-    if (!kaynak) $('#okKaynak').textContent = new URL(adres).hostname.replace(/^www\./, '');
-    const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 12000);
-    const html = await sayfaMetni(await fetch(adres, { signal: ctl.signal })); clearTimeout(tm);
-    const m = makaleCikar(html, adres), uzun = m.par.join(' ').length;
-    if (uzun < 200) throw new Error('metin yok');
-    ic.innerHTML = '<h1>' + esc(m.baslik) + '</h1>' + (m.resim ? '<img alt="" src="' + esc(m.resim) + '">' : '') + (m.ozet && !m.par[0].startsWith(m.ozet.slice(0, 40)) ? '<p class="ozet">' + esc(m.ozet) + '</p>' : '') +
-      (uzun > 500 ? '<div class="ok-ozet" id="okOzet"><b>Kısa özet</b><span class="note">Hazırlanıyor…</span></div>' : '') +
-      m.par.map((p) => p.startsWith('## ') ? '<h3>' + esc(p.slice(3)) + '</h3>' : '<p>' + esc(p) + '</p>').join('') + '<p class="not">Okuma modu · reklamlar ve çerez uyarıları gizlendi. Fotoğraf ve video için "Sitede aç".</p>';
-    if (uzun > 500) haberOzet(m);
-  } catch (e) {
-    okKapat(true); openUrl(okAdres, kaynak); // okunamadıysa siteyi temizleyiciyle aç
+  const adaylar = [link].concat((HABER_ALT.get(link) || []).filter((u) => u !== link)).slice(0, 4);
+  for (const [n, aday] of adaylar.entries()) {
+    try {
+      const adres = await gercekLink(aday);
+      const html = await sayfaGetir(adres);
+      const m = makaleCikar(html, adres), uzun = m.par.join(' ').length;
+      if (uzun < 200) throw new Error('metin yok');
+      if (okAdres !== link) return; // bu arada başka habere geçildi
+      okAdres = adres;
+      const kay = n === 0 && kaynak ? kaynak : new URL(adres).hostname.replace(/^www\./, '');
+      $('#okKaynak').textContent = kay;
+      const tamAcik = store.get('okTamAcik', false);
+      const govde = m.par.map((p) => p.startsWith('## ') ? '<h3>' + esc(p.slice(3)) + '</h3>' : '<p>' + esc(p) + '</p>').join('');
+      ic.innerHTML = '<h1>' + esc(m.baslik) + '</h1>' + (m.resim ? '<img alt="" src="' + esc(m.resim) + '">' : '') +
+        (uzun > 500
+          ? '<div class="ok-ozet" id="okOzet"><b>Kısa özet</b><span class="note">Hazırlanıyor…</span></div>' +
+            '<details class="ok-tam" id="okTam"' + (tamAcik ? ' open' : '') + '><summary>Haberin tamamı · ' + okumaDk(uzun) + ' dk okuma</summary>' + (m.ozet && !m.par[0].startsWith(m.ozet.slice(0, 40)) ? '<p class="ozet">' + esc(m.ozet) + '</p>' : '') + govde + '</details>'
+          : (m.ozet && !m.par[0].startsWith(m.ozet.slice(0, 40)) ? '<p class="ozet">' + esc(m.ozet) + '</p>' : '') + govde) +
+        '<p class="not">Okuma modu · reklamlar ve çerez uyarıları gizlendi' + (n ? ' · ilk kaynak açılmadı, aynı haber ' + esc(kay) + "'dan" : '') + '. Fotoğraf ve video için "Sitede aç".</p>';
+      const d = $('#okTam'); if (d) d.addEventListener('toggle', () => store.set('okTamAcik', d.open));
+      if (uzun > 500) haberOzet(m);
+      return;
+    } catch (e) { /* sıradaki kaynak */ }
   }
+  if (okAdres !== link) return;
+  // Hiçbiri okunamadı: reklamlı siteye atma, elimizdeki kısa bilgiyi göster
+  const b = HABER_BILGI.get(link) || {};
+  const acik = b.desc && b.title && !b.desc.startsWith(b.title.slice(0, 30)) && b.desc.length > 40 ? b.desc : '';
+  ic.innerHTML = '<h1>' + esc(b.title || 'Haber') + '</h1>' +
+    (acik ? '<div class="ok-ozet"><b>Kısa bilgi</b><p>' + esc(acik.slice(0, 600)) + '</p></div>' : '') +
+    '<p class="not">Bu sitenin metni portala alınamadı' + (adaylar.length > 1 ? ' (aynı haberi veren ' + adaylar.length + ' kaynak denendi)' : '') + '. İstersen üstteki <b>Sitede aç</b> ile reklam engelleyiciyle açabilirsin.</p>';
 }
 function okKapat(gecmisi) { const box = $('#okuyucu'); if (box.hidden) return; box.hidden = true; $('#okIcerik').innerHTML = ''; if (gecmisi !== false && history.state && history.state.ok) history.back(); }
 window.addEventListener('popstate', () => okKapat(false));
@@ -270,7 +305,7 @@ document.addEventListener('click', (e) => {
   if (!a) return;
   e.preventDefault();
   const yt = /youtube\.com|youtu\.be/.test(a.href);
-  if (OKU && !yt && !a.hasAttribute('data-site')) okuyucu(a.href, a.dataset.title || ''); else openUrl(a.href, a.dataset.title || '');
+  if (OKU && !yt && !a.hasAttribute('data-site')) { if (!HABER_BILGI.has(a.href)) HABER_BILGI.set(a.href, { title: (a.querySelector('.t') || a).textContent.trim().slice(0, 200), desc: '' }); okuyucu(a.href, a.dataset.title || ''); } else openUrl(a.href, a.dataset.title || '');
 });
 document.addEventListener('DOMContentLoaded', () => { const o = $('#okIcerik'); if (o) o.style.setProperty('--okf', store.get('okf', 18) + 'px'); });
 
@@ -294,7 +329,8 @@ function parseRSS(xml) {
     const enc = it.querySelector('enclosure'), mc = tag('media:content') || tag('media:thumbnail'), ce = tag('content:encoded');
     let img = (enc && /image|jpe?g|png|webp/i.test((enc.getAttribute('type') || '') + enc.getAttribute('url')) && enc.getAttribute('url')) || (mc && mc.getAttribute('url')) || '';
     if (!img) { const m = ((g('description') || '') + (ce ? ce.textContent : '')).match(/<img[^>]+src=["']([^"']+)["']/i); if (m && !/googleusercontent|gstatic|pixel|1x1/.test(m[1])) img = m[1]; }
-    return { title: title.trim(), link: g('link').trim(), src: src.trim(), date: new Date(g('pubDate')), img: /^https:/.test(img) ? img : '' };
+    const link = g('link').trim(); if (link) HABER_BILGI.set(link, { title: title.trim(), desc: temizMetin(g('description') || (ce ? ce.textContent : '')).slice(0, 800) });
+    return { title: title.trim(), link, src: src.trim(), date: new Date(g('pubDate')), img: /^https:/.test(img) ? img : '' };
   }).filter((x) => x.title && /^https?:/.test(x.link) && !kaynakEngelli(x));
 }
 // Sürüm 37: kullanıcının görmek istemediği haber kaynakları (Ayarlar → Haber kaynaklarım). Ad ya da site adresiyle.
@@ -649,6 +685,7 @@ async function loadSehir() {
     else kume.push({ ...it, items: [it], kaynaklar: new Set([it.src]), w: new Set(it.w) });
   }
   SEHIR = kume.map((c) => ({ ...c, n: c.kaynaklar.size, id: c.link }));
+  altKaydet(SEHIR);
   sehirCiz(); sehirOzetle();
 }
 // Yaver ile her olaya tek cümlelik özet (birden çok gazetenin başlığından); yoksa başka gazetenin başlığı alıntı olarak
@@ -1358,6 +1395,7 @@ function kumele(items, hepsi) {
     if (best && bs >= 0.45) { best.items.push(it); best.src.add(it.src || it.host); for (const x of w) best.w.add(x); if (it.date > best.son) best.son = it.date; }
     else k.push({ w, items: [it], src: new Set([it.src || it.host]), son: it.date, ilk: it });
   }
+  altKaydet(k);
   return k.map((c) => ({ t: c.ilk.title, link: c.ilk.link, src: c.ilk.src || c.ilk.host, n: c.src.size, son: +c.son || 0, img: (c.items.find((x) => x.img) || {}).img || '' })).sort((a, b) => b.n - a.n || b.son - a.son);
 }
 async function saatOzet() {

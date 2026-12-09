@@ -568,3 +568,12 @@ html.masaustu header.top{display:none}
 /* masaüstü uygulaması: bölüm menüsü üst şeritte, portalın kendi menü satırı gizli */
 html.masaustu .ust-menu{display:none!important}
 html.masaustu body.genis main{padding-top:10px}
+
+/* Okuma modu: önce kısa özet, haberin tamamı katlanır */
+.okuyucu .ok-ozet{font-size:calc(var(--okf,18px) * 1.02);line-height:1.55;border-left:4px solid var(--wine,#7b0e1c);background:#7b0e1c0d;padding:12px 14px;border-radius:10px;margin:12px 0}
+.okuyucu .ok-ozet ul{margin:6px 0 0;padding-left:20px}
+.okuyucu .ok-ozet li{margin:4px 0}
+.okuyucu .ok-tam{margin-top:10px}
+.okuyucu .ok-tam>summary{cursor:pointer;font-weight:600;padding:10px 12px;border:1px solid #0002;border-radius:10px;list-style:none;user-select:none}
+.okuyucu .ok-tam>summary::after{content:' ▾'}
+.okuyucu .ok-tam[open]>summary::after{content:' ▴'}
