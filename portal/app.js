@@ -29,6 +29,7 @@ const SPOR = [
 // TAM: yalnız Gaziantep haberi verir (başlıkta "Gaziantep" yazmasa da alınır). KARMA: ulusal haber de verir (Gaziantep/ilçe/mahalle geçmeli).
 const YEREL_TAM = ['https://www.memohaber.com/rss/son-dakika', 'https://www.gazianteppostasi.com/rss.xml', 'https://www.27haber.com/rss', 'https://www.gunesgazetesi.net/rss.xml'];
 const YEREL_KARMA = ['https://gaziantephaber.net/rss', 'https://www.haber27.com/service/rss.php'];
+const YEREL_AD = [['memohaber', 'Memo Haber'], ['gazianteppostasi', 'Gaziantep Postası'], ['27haber', '27 Haber'], ['gunesgazetesi', 'Güneş Gazetesi'], ['gaziantephaber.net', 'Gaziantep Haber'], ['haber27', 'Haber 27']];
 // Şehir gündemi: Gaziantep geneli + Şahinbey + mahalleler + olay/kesinti/belediye aramaları
 const MAHALLE_VARSAYILAN = 'Şahintepe, Karataş, Akkent';
 const sehirKaynak = (mah) => [
@@ -617,7 +618,7 @@ async function loadSehir() {
   const mah = mahalleler(), kaynak = mah.join(',') === MAHALLE_VARSAYILAN.split(',').map((x) => x.trim()).join(',') ? SEHIR_KAYNAK : sehirKaynak(mah.join(','));
   const all = [], now = Date.now();
   const ek = String(store.get('ekRss', '')).split(/[\s,]+/).filter((u) => /^https?:\/\//.test(u));
-  await Promise.all(kaynak.concat(ek).map(async (u) => { try { parseRSS(await getText(u, 10)).forEach((x) => { x.ek = ek.includes(u); x.yerel = YEREL_TAM.includes(u); all.push(x); }); } catch (e) { /* kaynak geç */ } }));
+  await Promise.all(kaynak.concat(ek).map(async (u) => { try { parseRSS(await getText(u, 10)).forEach((x) => { x.ek = ek.includes(u); x.yerel = YEREL_TAM.includes(u); if (!x.src) x.src = YEREL_AD.find((a) => u.includes(a[0]))?.[1] || ''; all.push(x); }); } catch (e) { /* kaynak geç */ } }));
   if (!all.length && SEHIR.length) return;
   const IL = /adana|adıyaman|afyon|ağrı|amasya|ankara|antalya|artvin|aydın|balıkesir|bilecik|bingöl|bitlis|bolu|burdur|bursa|çanakkale|çankırı|çorum|denizli|diyarbakır|edirne|elazığ|erzincan|erzurum|eskişehir|giresun|gümüşhane|hakkari|hatay|ısparta|mersin|istanbul|izmir|kars|kastamonu|kayseri|kırklareli|kırşehir|kocaeli|konya|kütahya|malatya|manisa|kahramanmaraş|mardin|muğla|muş|nevşehir|niğde|ordu|rize|sakarya|samsun|siirt|sinop|sivas|tekirdağ|tokat|trabzon|tunceli|şanlıurfa|uşak|van|yozgat|zonguldak|aksaray|bayburt|karaman|kırıkkale|batman|şırnak|bartın|ardahan|ığdır|yalova|karabük|kilis|osmaniye|düzce/;
   // Mahalle adı başka illerde ilçe/mahalle adı olabilir (ör. Karataş, Adana): başlıkta Gaziantep/ilçe yoksa ancak "mahallesi" diye geçiyorsa ya da Gaziantep yerel kaynağındansa al
