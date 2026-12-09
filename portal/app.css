@@ -580,3 +580,9 @@ html.masaustu body.genis main{padding-top:10px}
 
 .vh-hazir{border:1px solid #7b0e1c33;background:#7b0e1c0a;border-radius:12px;padding:8px 10px;margin-bottom:10px}
 .vh-hazir h3{margin:2px 0 6px;font-size:15px}
+
+.oz-seg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.oz-seg button{flex:1 1 auto;white-space:nowrap}
+.oz-mac .oz-kupa{font-size:11px;color:#7b0e1c;background:#7b0e1c14;border-radius:6px;padding:1px 6px;margin-right:6px;white-space:nowrap}
+.oz-mac.rm{background:#f3f0ff}
+.oz-mac.trk{background:#fff6e6}
