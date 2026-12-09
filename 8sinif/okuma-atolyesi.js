@@ -462,6 +462,28 @@
       "Boğaç'ın anası oğluna koştu: \"Oğul, babanı kurtar!\" dedi. Boğaç, kendisini vuran babasına kin tutmadı. Kırk yiğidiyle yola çıktı, namertlerle savaştı ve babasını kurtardı.",
       "Dirse Han oğlunun yaşadığını görünce çok sevindi; yalanlara inanıp ona kıydığı için derin bir pişmanlık duydu. Bayındır Han, Boğaç'a beylik ve taht verdi.",
       "Dedem Korkut gelip bu hikâyeyi anlattı. Hikâye bize şunu öğretir: Duyduğun her söze hemen inanma; iyilik eden iyilik bulur."
+    ] },
+    "Dede Korkut: Bamsı Beyrek": { ad: "Kam Püre Oğlu Bamsı Beyrek", yazar: "Dede Korkut (sadeleştirilmiş)", tur: "Hikâye", sinif: 7, kaynak: DK_KAYNAK, par: [
+      "Bir gün Bayındır Han, Oğuz beylerine büyük bir şölen verdi. Beylerden Kam Püre'nin hiç oğlu yoktu. Öbür beylerin oğullarını görünce boynu büküldü, gözleri doldu. Beyler ellerini kaldırıp onun için dua ettiler: \"Allah sana bir oğul versin!\"",
+      "Bay Bican Bey de ayağa kalktı: \"Allah bana da bir kız versin. Kızım olursa onu Kam Püre'nin oğluna beşik kertmesi nişanlı olarak veririm\" dedi. Beylerin duası kabul oldu: Kam Püre'nin bir oğlu, Bay Bican'ın da bir kızı oldu. Kıza Banu Çiçek adını verdiler.",
+      "Kam Püre, oğlu için bezirgânları İstanbul'a gönderdi. Bezirgânlar oğlana güzel bir at, bir yay ve bir gürz alıp dönüyorlardı. Yolda düşmanlar önlerini kesti, mallarını aldı. Bezirgânlardan biri kaçıp kurtuldu ve yolda gördüğü bir delikanlıdan yardım istedi.",
+      "Bu delikanlı, Kam Püre'nin henüz adı konmamış oğluydu. O zamanlar Oğuzlarda bir yiğitlik göstermeyen oğlana ad konmazdı. Delikanlı hiç korkmadan düşmanın üstüne yürüdü, onları dağıttı ve bezirgânların malını geri aldı.",
+      "Bezirgânlar olanları Kam Püre'ye anlattı. Dedem Korkut gelip oğlana ad koydu: \"Bu oğlanın adı Bamsı Beyrek olsun.\" Beyrek böylece adını kendi yiğitliğiyle kazanmış oldu.",
+      "Beyrek bir gün ava çıktı. Bir geyiğin peşinden giderken kırmızı bir çadırın önüne geldi. Bu çadır Banu Çiçek'indi. Banu Çiçek, kim olduğunu söylemeden Beyrek'i karşıladı ve onu sınamak istedi: \"Gel, at koşturalım, ok atalım, güreşelim. Beni yenersen Banu Çiçek'i de yenersin.\"",
+      "Önce atlarını koşturdular; Beyrek önde geldi. Sonra ok attılar; Beyrek'in oku, Banu Çiçek'in okunu ortadan ikiye yardı. En sonunda güreştiler; Beyrek yine kazandı. Banu Çiçek o zaman kim olduğunu söyledi. Beyrek parmağındaki altın yüzüğü ona verdi: \"Bu yüzük nişanımız olsun\" dedi.",
+      "Ama Banu Çiçek'in Deli Karçar adında bir ağabeyi vardı. Deli Karçar çok öfkeliydi; kız kardeşini isteyenlere kötülük ederdi. Oğuz beyleri kızı istemek için Dedem Korkut'u gönderdiler. Deli Karçar, Dedem Korkut'un üstüne yürüdü ama Dedem Korkut'un duasıyla eli havada kaldı. Karçar korkup özür diledi.",
+      "Deli Karçar kız kardeşini vermek için ağır bir başlık istedi: \"Bana bin aygır, bin erkek deve, bin koç, bin köpek ve bin pire getirin!\" Herkes bu istek karşısında şaşırdı. Hele bin pireyi kim toplayacaktı?",
+      "Oğuz beylerinin yardımıyla Dedem Korkut hepsini buldu, pireleri de getirdi. Pirelerin doldurulduğu ahıra Deli Karçar'ı soktu. Pirelerin ısırıklarından kaçacak yer bulamayan Karçar, yalvararak dışarı çıktı ve kız kardeşini Beyrek'e vermeye razı oldu. Düğün hazırlıkları başladı.",
+      "Oğuzlar düğün için toplanmışken Bayburt Hisarı'nın beyi yedi yüz askerle ansızın baskın yaptı. Beyrek'i ve kırk yiğidini tutsak alıp hisara götürdü. Düğün yarım kaldı. Banu Çiçek'in sevinci yasa döndü.",
+      "Aradan tam on altı yıl geçti. Beyrek'ten hiçbir haber gelmedi. Deli Karçar, Bayındır Han'ın divanında: \"Beyrek'in sağ olduğunu haber verene altın veririm; öldüğünü haber verene kız kardeşimi veririm\" dedi.",
+      "Yalancı oğlu Yaltacuk adında biri vardı. Beyrek bir zamanlar ona bir gömlek armağan etmişti. Yaltacuk bu gömleği kana buladı ve divana getirdi: \"Beyrek öldü, işte gömleği!\" dedi. Banu Çiçek gömleği tanıdı ve ağladı. Herkes Beyrek'in yasını tuttu. Banu Çiçek, Yaltacuk'a nişanlandı.",
+      "Beyrek'in babası ise oğlunun öldüğüne bir türlü inanamıyordu. Uzak ülkelere giden bezirgânlara oğlunu sordu. Bezirgânlar Bayburt Hisarı'nda Beyrek'i buldular; Banu Çiçek'in Yaltacuk'la evlenmek üzere olduğunu ona haber verdiler.",
+      "Bayburt beyinin kızı, Beyrek'i severdi ve tutsaklığına üzülürdü. Onun yardımıyla Beyrek gizlice hisardan kaçtı. Bir at bulup yurduna doğru yola çıktı.",
+      "Beyrek kimse onu tanımasın diye bir ozan kılığına girdi. Elinde kopuzuyla Yaltacuk'un düğününe geldi. On altı yıl geçtiği için kimse onu tanımadı.",
+      "Düğünde ona ok atması için bir yay verdiler. Beyrek yayı çekince yay kırıldı. Bunun üzerine Beyrek'in kendi yayını getirdiler: \"Bu, yiğidimiz Beyrek'in yayıdır; çekebilirsen çek!\" Beyrek kendi yayını kolayca çekti ve okunu attı. Görenler şaşırdı.",
+      "Sonra kadınların otağına gidip kopuz çaldı. Söylediği sözler herkesi şaşırttı. Sonunda ozan kim olduğunu açıkladı: O, on altı yıldır beklenen Bamsı Beyrek'ti! Yaltacuk'un yalanı ortaya çıktı.",
+      "Yaltacuk, Beyrek'ten af diledi. Beyrek onu bağışladı. Ardından \"Kırk yiğidim tutsakken ben düğün yapamam\" dedi. Oğuz beyleriyle Bayburt Hisarı'na gidip kırk yiğidini kurtardı.",
+      "Yurda dönünce Beyrek ile Banu Çiçek'in kırk gün kırk gece süren düğünü yapıldı. Dedem Korkut gelip bu hikâyeyi anlattı. Hikâye bize şunu öğretir: Sabır ve vefa sonunda kazanır; yalanın ömrü kısadır."
     ] }
   };
   const YEREL_SORU = {
@@ -478,6 +500,13 @@
       ["Oğlana \"Boğaç\" adını kim, neden verdi?", "Dede Korkut; meydanda boğayı yendiği için", ["Bayındır Han; şölende ilk o konuştuğu için", "Dirse Han; doğduğu gün boğa doğduğu için", "Anası; Hızır öyle söylediği için"]],
       ["Hızır'a göre Boğaç'ın yarasına ne merhem olacaktı?", "Dağ çiçeği ile ana sütü", ["Kara koyun yahnisi", "Pınar suyu ile bal", "Kırk kızın duası"]],
       ["Dirse Han oğlunu neden okla vurdu?", "Kırk namerdin oğlu hakkındaki yalanlarına inandığı için", ["Oğlu boğayı öldürdüğü için kızdığı için", "Avda onu geyik sandığı için", "Bayındır Han öyle emrettiği için"]]
+    ],
+    "Dede Korkut: Bamsı Beyrek": [
+      ["Kam Püre'nin oğluna neden uzun süre ad konmamıştı?", "Oğuzlarda yiğitlik göstermeyen oğlana ad konmadığı için", ["Babası ona ad vermek istemediği için", "Dedem Korkut uzak bir yerde olduğu için", "Beşik kertmesi nişanlısı henüz doğmadığı için"]],
+      ["Banu Çiçek, Beyrek'i hangi yarışlarla sınadı?", "At koşusu, ok atma ve güreş", ["Kılıç, kalkan ve mızrak", "Yüzme, koşu ve tırmanma", "Kopuz çalma, şarkı söyleme ve dans"]],
+      ["Deli Karçar'ın istediği başlıkta, toplanması en zor görüldüğü için herkesi şaşırtan şey hangisidir?", "Bin pire", ["Bin aygır", "Bin koç", "Bin erkek deve"]],
+      ["Yaltacuk, Beyrek'in öldüğüne herkesi nasıl inandırdı?", "Beyrek'in ona verdiği gömleği kana bulayıp getirerek", ["Beyrek'in yayını kırıp getirerek", "Bayburt beyinden mektup getirerek", "Beyrek'in mezarını göstererek"]],
+      ["Beyrek, Banu Çiçek ile düğün yapmadan önce neden yeniden Bayburt Hisarı'na gitti?", "Tutsak kalan kırk yiğidini kurtarmak için", ["Bayburt beyinin kızıyla evlenmek için", "Yaltacuk'u cezalandırmak için", "Kırılan yayının yerine yenisini almak için"]]
     ]
   };
   const yerelEser = (t) => (Object.prototype.hasOwnProperty.call(YEREL, t) ? YEREL[t] : null);
