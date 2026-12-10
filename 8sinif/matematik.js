@@ -45,11 +45,18 @@ DERS("matematik", "mat", { ad: "Matematik", ikon: "➗", renk: "#4f7cff" }, [
       "aⁿ: a'nın n tane çarpımı. a⁰ = 1 (a ≠ 0)",
       "Negatif üs: a⁻ⁿ = 1/aⁿ → 2⁻³ = 1/8",
       "Negatif tabanın çift kuvveti pozitif, tek kuvveti negatif: (−2)⁴ = 16, (−2)³ = −8",
-      "−2⁴ = −16 ama (−2)⁴ = 16 (parantez önemli!)"
+      "−2⁴ = −16 ama (−2)⁴ = 16 (parantez önemli!)",
+      "Neden a⁰ = 1? 2³ = 8, 2² = 4, 2¹ = 2, 2⁰ = 1, 2⁻¹ = 1/2: üs 1 azalınca sonuç tabana bölünür.",
+      "Negatif üs sonucu negatif yapmaz, tersini alır: (a/b)⁻ⁿ = (b/a)ⁿ"
     ], [
       "Bir sayının kendisiyle tekrarlı çarpımı üslü ifade ile gösterilir: 3⁴ = 3·3·3·3 = 81. Sıfırdan farklı her sayının sıfırıncı kuvveti 1'dir.",
-      "Negatif üs, sayının çarpmaya göre tersinin kuvveti demektir: 5⁻² = 1/5² = 1/25, (2/3)⁻² = (3/2)² = 9/4. Negatif bir tam sayının çift kuvvetleri pozitif, tek kuvvetleri negatiftir."
+      "Neden böyle? Bir örüntüye bakalım: 2⁴ = 16, 2³ = 8, 2² = 4, 2¹ = 2. Üs bir azaldıkça sonuç 2'ye bölünüyor. Örüntüyü sürdürürsek 2⁰ = 2 : 2 = 1, 2⁻¹ = 1 : 2 = 1/2, 2⁻² = 1/4 olur. Yani negatif üs sayıyı küçültür ama sonucu negatif yapmaz: 2⁻³ = 1/8'dir, −8 ya da −6 değildir.",
+      "Negatif üs, sayının çarpmaya göre tersinin kuvveti demektir: 5⁻² = 1/5² = 1/25, (2/3)⁻² = (3/2)² = 9/4. Negatif bir tam sayının çift kuvvetleri pozitif, tek kuvvetleri negatiftir.",
+      "İşaretin nedeni: (−3)² = (−3)·(−3) = 9, çünkü iki negatif sayının çarpımı pozitiftir; (−3)³ = 9·(−3) = −27. Her yeni çarpanda işaret değişir, bu yüzden çift kuvvette pozitif, tek kuvvette negatif çıkar. Parantez yoksa üs yalnızca sayıya etki eder: −3² = −(3·3) = −9. Hata yapmamak için önce üssün neye etki ettiğine bak."
     ], [
+      ["(−2)⁻³ ifadesinin değeri kaçtır?", "−1/8", "1/8", "−8", "6", "(−2)⁻³ = 1/(−2)³ = 1/(−8) = −1/8. Negatif üs tersini alır; taban negatif ve üs tek olduğu için sonuç negatiftir."],
+      ["Aşağıdakilerden hangisinin değeri negatiftir?", "−4²", "(−4)²", "4⁻²", "(−4)⁰", "−4² = −16. Öbürleri: (−4)² = 16, 4⁻² = 1/16, (−4)⁰ = 1."],
+      ["Bir bakteri her saat ikiye bölünüyor. Başlangıçta 1 bakteri varsa 5 saat sonra kaç bakteri olur?", "32", "10", "25", "64", "Her saat sayı 2 ile çarpılır: 2⁵ = 2·2·2·2·2 = 32."],
       ["(−3)⁴ ifadesinin değeri kaçtır?", "81", "−81", "12", "−12", "Negatif sayının çift kuvveti pozitiftir: 3⁴ = 81"],
       ["2⁻³ ifadesinin değeri kaçtır?", "1/8", "−8", "−6", "8", "2⁻³ = 1/2³ = 1/8"],
       ["−5² + (−5)² işleminin sonucu kaçtır?", "0", "50", "−50", "25", "−25 + 25 = 0"],
@@ -57,7 +64,8 @@ DERS("matematik", "mat", { ad: "Matematik", ikon: "➗", renk: "#4f7cff" }, [
       ["7⁰ + 0⁷ + 1⁷ işleminin sonucu kaçtır?", "2", "1", "3", "8", "1 + 0 + 1 = 2"]
     ], [
       ["(−2)³, −2³, (−2)⁴ ve −2⁴ ifadelerinin değerlerini bulup küçükten büyüğe sıralayınız.", "(−2)³ = −8, −2³ = −8, (−2)⁴ = 16, −2⁴ = −16 → −16 < −8 = −8 < 16"],
-      ["3⁻² + 3⁻¹ işleminin sonucunu kesir olarak bulunuz.", "1/9 + 1/3 = 1/9 + 3/9 = 4/9"]
+      ["3⁻² + 3⁻¹ işleminin sonucunu kesir olarak bulunuz.", "1/9 + 1/3 = 1/9 + 3/9 = 4/9"],
+      ["2⁴ = 16'dan başlayarak üssü birer azaltıp 2⁻² değerine kadar bir örüntü tablosu yapınız. 2⁰ = 1 olmasının nedenini bu tabloyla açıklayınız.", "16, 8, 4, 2, 1, 1/2, 1/4. Üs 1 azalınca sonuç 2'ye bölünür; 2¹ = 2 değeri 2'ye bölününce 2⁰ = 1 bulunur."]
     ]],
     ["Üslü İfadelerle İşlemler ve Bilimsel Gösterim", [
       "aᵐ · aⁿ = aᵐ⁺ⁿ · aᵐ ÷ aⁿ = aᵐ⁻ⁿ · (aᵐ)ⁿ = aᵐ·ⁿ",
@@ -159,17 +167,25 @@ DERS("matematik", "mat", { ad: "Matematik", ikon: "➗", renk: "#4f7cff" }, [
       "Bir terimle çarpma: 3x(2x − 5) = 6x² − 15x",
       "İki terimliyle çarpma: (x + 2)(x − 3) = x² − x − 6",
       "Benzer terimler toplanır: 2x² + 5x² = 7x²",
-      "Alan modeli: dikdörtgen alanı = uzun kenar · kısa kenar"
+      "Alan modeli: dikdörtgen alanı = uzun kenar · kısa kenar",
+      "x · x = x² ama x + x = 2x",
+      "Kontrol: x yerine bir sayı koy; çarpım ve sonuç aynı değeri vermeli."
     ], [
       "Bir cebirsel ifade bir sayıyla ya da bir terimle çarpılırken dağılma özelliği kullanılır: −2a(a + 4) = −2a² − 8a. İki cebirsel ifade çarpılırken birinci ifadenin her terimi ikinci ifadenin her terimiyle çarpılır, sonra benzer terimler toplanır.",
-      "Örnek: (2x + 1)(x + 3) = 2x² + 6x + x + 3 = 2x² + 7x + 3. Bu çarpım kenarları (2x + 1) ve (x + 3) olan dikdörtgenin alanı olarak modellenebilir."
+      "Örnek: (2x + 1)(x + 3) = 2x² + 6x + x + 3 = 2x² + 7x + 3. Bu çarpım kenarları (2x + 1) ve (x + 3) olan dikdörtgenin alanı olarak modellenebilir.",
+      "Neden her terim her terimle çarpılır? (x + 2)(x + 3) çarpımını kenarları (x + 2) ve (x + 3) olan bir dikdörtgen gibi düşün. Dikdörtgeni dört parçaya böl: x · x = x², x · 3 = 3x, 2 · x = 2x ve 2 · 3 = 6. Bütün alan bu dört parçanın toplamıdır: x² + 5x + 6. Bir çarpımı unutursan dikdörtgenden bir parça eksik kalır.",
+      "Sık yapılan hatalar: (x + 3)(x + 2) çarpımında yalnızca baştakileri ve sondakileri çarpıp x² + 6 bulmak (ortadaki 3x ve 2x unutulur), işaretleri dikkatsiz çarpmak (−2 · (−5) = +10 olur) ve x · x'i 2x sanmak. Sonucu kontrol etmek için x yerine bir sayı koyabilirsin: x = 1 için (1 + 3)(1 + 2) = 12 ve 1 + 5 + 6 = 12, iki taraf aynı."
     ], [
+      ["(x − 3)(x − 5) çarpımı hangisine eşittir?", "x² − 8x + 15", "x² + 15", "x² − 8x − 15", "x² − 15x + 8", "x² − 5x − 3x + 15 = x² − 8x + 15. (−3) · (−5) = +15 olur."],
+      ["(2a − 3)(a + 4) çarpımının sadeleşmiş hâli hangisidir?", "2a² + 5a − 12", "2a² − 12", "2a² + 11a − 12", "2a² − 5a − 12", "2a · a = 2a², 2a · 4 = 8a, −3 · a = −3a, −3 · 4 = −12 → 2a² + 5a − 12"],
+      ["Kenarı x cm olan bir karenin bir kenarı 3 cm uzatılıp diğer kenarı 2 cm kısaltılarak dikdörtgen yapılıyor. Dikdörtgenin alanını veren ifade hangisidir?", "x² + x − 6", "x² − 6", "x² − x − 6", "x² + 5x − 6", "(x + 3)(x − 2) = x² − 2x + 3x − 6 = x² + x − 6"],
       ["(x + 4)(x − 2) çarpımı hangisine eşittir?", "x² + 2x − 8", "x² − 8", "x² + 6x − 8", "x² − 2x − 8", "x² − 2x + 4x − 8"],
       ["−3a(2a − 1) ifadesinin eşiti hangisidir?", "−6a² + 3a", "−6a² − 3a", "6a² − 3a", "−6a − 3a", "−3a·2a = −6a², −3a·(−1) = +3a"],
       ["Kenarları (2x + 3) cm ve x cm olan dikdörtgenin alanı kaç cm²'dir?", "2x² + 3x", "3x + 3", "2x² + 3", "6x + 6", "x(2x + 3) = 2x² + 3x"],
       ["(a + 1)(a + 5) − a² ifadesinin sadeleşmiş hâli hangisidir?", "6a + 5", "2a² + 6a + 5", "5a + 5", "6a", "a² + 6a + 5 − a² = 6a + 5"]
     ], [
-      ["Kenar uzunlukları (3x − 1) m ve (x + 2) m olan bahçenin alanını veren cebirsel ifadeyi bulunuz.", "(3x − 1)(x + 2) = 3x² + 6x − x − 2 = 3x² + 5x − 2 m²"]
+      ["Kenar uzunlukları (3x − 1) m ve (x + 2) m olan bahçenin alanını veren cebirsel ifadeyi bulunuz.", "(3x − 1)(x + 2) = 3x² + 6x − x − 2 = 3x² + 5x − 2 m²"],
+      ["(x + 2)(x + 3) çarpımını alan modeliyle (dikdörtgeni dört parçaya bölerek) gösteriniz ve x = 4 için iki ifadenin aynı sonucu verdiğini kontrol ediniz.", "Parçalar: x², 3x, 2x ve 6 → x² + 5x + 6. x = 4 için (4 + 2)(4 + 3) = 42; 16 + 20 + 6 = 42."]
     ]],
     ["Özdeşlikler ve Çarpanlara Ayırma", [
       "(a + b)² = a² + 2ab + b² · (a − b)² = a² − 2ab + b²",
@@ -268,18 +284,26 @@ DERS("matematik", "mat", { ad: "Matematik", ikon: "➗", renk: "#4f7cff" }, [
     ["Pisagor Bağıntısı", [
       "Dik üçgende: a² + b² = c² (c: hipotenüs, dik açının karşısı)",
       "Pisagor üçlüleri: 3-4-5, 5-12-13, 8-15-17, 6-8-10, 7-24-25",
-      "Merdiven, gölge, köşegen problemleri Pisagor ile çözülür."
+      "Merdiven, gölge, köşegen problemleri Pisagor ile çözülür.",
+      "Dik kenar bulurken kareler çıkarılır: b² = c² − a²",
+      "Hipotenüs en uzun kenardır ama iki dik kenarın toplamından kısadır."
     ], [
       "Dik üçgende dik kenarların kareleri toplamı hipotenüsün karesine eşittir: a² + b² = c². Dik kenarları 6 cm ve 8 cm olan üçgenin hipotenüsü √(36 + 64) = √100 = 10 cm'dir.",
+      "Neden doğru? Kenarları 3, 4 ve 5 birim olan dik üçgenin her kenarına bir kare çizdiğini düşün. Dik kenarlardaki karelerin alanları 9 ve 16 birimkare, hipotenüsteki karenin alanı 25 birimkaredir: 9 + 16 = 25. Yani Pisagor bağıntısı aslında bir alan eşitliğidir: dik kenarlar üzerindeki iki karenin alanları toplamı, hipotenüs üzerindeki karenin alanına eşittir.",
+      "Hangi kenar hipotenüs? Hipotenüs dik açının karşısındaki kenardır ve dik üçgenin en uzun kenarıdır. Bir dik kenarı bulurken toplama değil çıkarma yapılır: hipotenüsü 10 cm, bir dik kenarı 6 cm olan üçgende diğer dik kenar √(100 − 36) = √64 = 8 cm'dir. Sonuç her zaman tam sayı çıkmaz: dik kenarları 1 cm ve 2 cm olan üçgenin hipotenüsü √5 cm'dir. Sık yapılan hata, kenarların karelerini almadan toplamaktır (6 + 8 = 14 sanmak).",
       "Pisagor bağıntısı günlük hayatta merdivenin duvara dayandığı yükseklik, televizyonun köşegeni, iki nokta arasındaki en kısa uzaklık gibi problemlerin çözümünde kullanılır. Kenar uzunlukları bağıntıyı sağlayan bir üçgen dik üçgendir."
     ], [
       ["Dik kenarları 5 cm ve 12 cm olan dik üçgenin hipotenüsü kaç cm'dir?", "13", "17", "√119", "7", "25 + 144 = 169 → 13"],
       ["13 m'lik merdiven duvara dayanmış, alt ucu duvardan 5 m uzakta. Merdiven duvarın kaç m yüksekliğine ulaşır?", "12", "8", "√194", "18", "169 − 25 = 144 → 12"],
       ["Kenarları 6 cm ve 8 cm olan dikdörtgenin köşegeni kaç cm'dir?", "10", "14", "12", "7", "36 + 64 = 100"],
-      ["Aşağıdakilerden hangisi bir dik üçgenin kenar uzunlukları olabilir?", "8, 15, 17", "4, 5, 6", "5, 10, 12", "3, 4, 6", "64 + 225 = 289 = 17²"]
+      ["Aşağıdakilerden hangisi bir dik üçgenin kenar uzunlukları olabilir?", "8, 15, 17", "4, 5, 6", "5, 10, 12", "3, 4, 6", "64 + 225 = 289 = 17²"],
+      ["Hipotenüsü 10 cm, bir dik kenarı 6 cm olan dik üçgenin diğer dik kenarı kaç cm'dir?", "8", "4", "√136", "16", "100 − 36 = 64 → 8. Dik kenar bulunurken kareler çıkarılır."],
+      ["Dik kenarları 1 cm ve 2 cm olan dik üçgenin hipotenüsü kaç cm'dir?", "√5", "3", "√3", "5", "1² + 2² = 1 + 4 = 5 → √5 cm. Sonuç her zaman tam sayı çıkmaz."],
+      ["Bir dik üçgenin dik kenarları üzerine çizilen karelerin alanları 36 cm² ve 64 cm²'dir. Hipotenüs üzerine çizilen karenin alanı kaç cm²'dir?", "100", "10", "28", "14", "Pisagor bağıntısı bir alan eşitliğidir: 36 + 64 = 100 cm²."]
     ], [
       ["Bir kuş 9 m yüksekliğindeki direğin tepesinden yerdeki, direğin dibinden 12 m uzaktaki bir yeme düz bir çizgi boyunca uçuyor. Kuş kaç m yol alır?", "√(9² + 12²) = √(81 + 144) = √225 = 15 m"],
-      ["Kenarları 9, 12 ve 15 cm olan üçgenin dik üçgen olup olmadığını gösteriniz.", "9² + 12² = 81 + 144 = 225 = 15² → dik üçgendir; dik açı 15 cm'lik kenarın karşısındadır."]
+      ["Kenarları 9, 12 ve 15 cm olan üçgenin dik üçgen olup olmadığını gösteriniz.", "9² + 12² = 81 + 144 = 225 = 15² → dik üçgendir; dik açı 15 cm'lik kenarın karşısındadır."],
+      ["Bir televizyon ekranı 48 cm genişliğinde ve 36 cm yüksekliğindedir. Ekranın köşegeni kaç cm'dir?", "√(48² + 36²) = √(2304 + 1296) = √3600 = 60 cm"]
     ]]
   ]],
   ["Eşlik, Benzerlik ve Dönüşüm Geometrisi", 2, [
