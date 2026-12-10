@@ -235,14 +235,16 @@ function yerelOzet(par) { // anahtar yokken: en çok tekrar eden kelimeleri taş
 async function haberOzet(m) {
   const kutu = $('#okOzet'); if (!kutu) return;
   const yaz = (maddeler, kim) => { if (!$('#okOzet')) return; kutu.innerHTML = '<b>Kısa özet' + (kim ? ' · ' + kim : '') + '</b><ul>' + maddeler.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>'; };
+  // Önce otomatik özet hemen (bekletme yok); Yaver 25 sn içinde daha iyisini yazarsa onunla değiştir
+  const y = yerelOzet(m.par); if (y.length) yaz(y, 'otomatik'); else kutu.innerHTML = '<b>Kısa özet</b><span class="note">Yaver hazırlıyor…</span>';
   if (yaverHazir() || await ollamaKontrol()) {
     try {
-      const r = await _yaverSor('Başlık: ' + m.baslik + '\n\nMetin:\n' + m.par.join('\n').slice(0, 12000), { aramasiz: true, sistem: 'Türkçe haber özetleyicisin. Verilen haberi 3-5 kısa maddeyle özetle: kim, ne dedi/ne oldu, hangi konulara değindi, önemli rakam ve kararlar. Her madde tek cümle, en fazla 20 kelime. Yorum katma, metinde olmayanı ekleme. Sadece maddeleri yaz, her satır "- " ile başlasın.' });
+      const r = await Promise.race([_yaverSor('Başlık: ' + m.baslik + '\n\nMetin:\n' + m.par.join('\n').slice(0, 12000), { aramasiz: true, sistem: 'Türkçe haber özetleyicisin. Verilen haberi 3-5 kısa maddeyle özetle: kim, ne dedi/ne oldu, hangi konulara değindi, önemli rakam ve kararlar. Her madde tek cümle, en fazla 20 kelime. Yorum katma, metinde olmayanı ekleme. Sadece maddeleri yaz, her satır "- " ile başlasın.' }), new Promise((_, red) => setTimeout(() => red(new Error('süre')), 25000))]);
       const md = r.t.split('\n').map((x) => x.replace(/^[\s•*\-–]+/, '').trim()).filter((x) => x.length > 3);
       if (md.length) { yaz(md.slice(0, 6), 'Yaver'); return; }
-    } catch (e) { /* yerel özete düş */ }
+    } catch (e) { /* otomatik özet kalır */ }
   }
-  const y = yerelOzet(m.par); if (y.length) yaz(y, 'otomatik'); else kutu.remove();
+  if (!y.length && $('#okOzet')) kutu.remove();
 }
 let okAdres = '';
 // Haber bağlantısı → RSS açıklaması ve aynı haberi veren diğer kaynaklar (okunamazsa sırayla denenir)
