@@ -51,6 +51,7 @@
       ${L.cikmis ? `<h2>📄 ${esc(L.cikmisBaslik || "Çıkmış Sorular")}</h2>
       <p class="not">${esc(L.cikmisNot || "")}</p>
       <div class="grafik-kart kaynak cikmis">${L.cikmis.map(([ad, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">📄 ${esc(ad)}</a>`).join("")}</div>` : ""}
+      <div id="kitapcikAlan"></div>
       <h2>📚 Soru Havuzu</h2>
       <button class="kart oyun-mod" id="havuz" style="border-left-color:#7c4dff;margin-bottom:12px"><span class="ikon">🗂️</span><b>Geçmiş Yıl / Ek Soru Havuzu (${hv.length} soru)</b><span class="rozet">${hv.length ? "Havuzdan çöz, yeni soru ekle, dışa/içe aktar" : "Havuz şu an boş — geçmiş yıl LGS sorularını ya da kendi sorularını ekleyerek doldur"}</span></button>
       <h2>📈 Deneme Geçmişi</h2>
@@ -67,6 +68,7 @@
     ekran.querySelectorAll("[data-o]").forEach((b) => (b.onclick = () => { const o = L.oturumlar[+b.dataset.o]; basla([o], o.ad + " Oturum"); }));
     if ($("tam")) $("tam").onclick = () => basla(TAM, "Tam LGS Provası");
     $("havuz").onclick = () => git(havuzAna, "🗂️ Soru Havuzu");
+    if (window.KITAPCIK_CIZ) KITAPCIK_CIZ($("kitapcikAlan")); // resmî kitapçıklarla ders ders setler (yalnızca kitapcik.js yüklü sınıflarda)
     const mini = $("mini"), miniVar = new Set();
     L.oturumlar.forEach((o) => o.dersler.forEach(([k, n]) => {
       if (!ICERIK[k] || miniVar.has(k)) return;
