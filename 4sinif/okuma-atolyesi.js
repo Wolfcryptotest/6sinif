@@ -511,18 +511,18 @@
   };
   const yerelEser = (t) => (Object.prototype.hasOwnProperty.call(YEREL, t) ? YEREL[t] : null);
   // Öne çıkanlar: [Vikikaynak sayfa adı, yazar, tür, önerilen en küçük sınıf]. 9 = yalnız lise (ortaokulda görünmez); 5–8 öneridir, kapalı değildir.
-  // Önerilen sınıf: çocuk kahramanlı, sade dilli eserler 5; savaş, şiddet ya da ağır konulu eserler 7–8; içeriği ayrıca gözden geçirilmemiş olanlar ihtiyatla 8. Yazar içindeki sıra, okullarda en çok okunanlardan başlar (öneri sırası).
+  // Önerilen sınıf: çocuk kahramanlı, sade dilli eserler 5; savaş, şiddet ya da ağır konulu eserler 7–8; cinsellik, yetişkin ilişkisi ya da intihar içerenler 8–9; çok ağır eski dilli olanlar da 7–8 (2026-12-12: hepsi Vikikaynak metni okunarak gözden geçirildi). Yazar içindeki sıra, okullarda en çok okunanlardan başlar (öneri sırası).
   const SECKI = [
     ["Kürk Mantolu Madonna", "Sabahattin Ali", "Roman", 9], ["Kuyucaklı Yusuf", "Sabahattin Ali", "Roman", 9], ["Birdenbire Sönen Kandilin Hikâyesi", "Sabahattin Ali", "Hikâye", 9],
-    ["Kaşağı", "Ömer Seyfettin", "Hikâye", 5], ["Pembe İncili Kaftan", "Ömer Seyfettin", "Hikâye", 6], ["Falaka", "Ömer Seyfettin", "Hikâye", 6], ["Forsa", "Ömer Seyfettin", "Hikâye", 7],
+    ["Kaşağı", "Ömer Seyfettin", "Hikâye", 5], ["Pembe İncili Kaftan", "Ömer Seyfettin", "Hikâye", 8], ["Falaka", "Ömer Seyfettin", "Hikâye", 6], ["Forsa", "Ömer Seyfettin", "Hikâye", 7],
     ["Diyet", "Ömer Seyfettin", "Hikâye", 7], ["Başını Vermeyen Şehit", "Ömer Seyfettin", "Hikâye", 7], ["Kurbağa Duası", "Ömer Seyfettin", "Hikâye", 6], ["Bomba", "Ömer Seyfettin", "Hikâye", 8],
-    ["And", "Ömer Seyfettin", "Hikâye", 8], ["Ferman", "Ömer Seyfettin", "Hikâye", 8], ["Kütük", "Ömer Seyfettin", "Hikâye", 8], ["Külah", "Ömer Seyfettin", "Hikâye", 7],
-    ["Elma", "Ömer Seyfettin", "Hikâye", 8], ["Kerâmet", "Ömer Seyfettin", "Hikâye", 7], ["Bir Temiz Havlu Uğruna", "Ömer Seyfettin", "Hikâye", 8], ["Yalnız Efe", "Ömer Seyfettin", "Hikâye", 8],
+    ["And", "Ömer Seyfettin", "Hikâye", 8], ["Ferman", "Ömer Seyfettin", "Hikâye", 8], ["Kütük", "Ömer Seyfettin", "Hikâye", 7], ["Külah", "Ömer Seyfettin", "Hikâye", 7],
+    ["Elma", "Ömer Seyfettin", "Hikâye", 9], ["Kerâmet", "Ömer Seyfettin", "Hikâye", 7], ["Bir Temiz Havlu Uğruna", "Ömer Seyfettin", "Hikâye", 7], ["Yalnız Efe", "Ömer Seyfettin", "Hikâye", 8],
     ["Primo Türk Çocuğu", "Ömer Seyfettin", "Hikâye", 8], ["Kızıl Elma Neresi?", "Ömer Seyfettin", "Hikâye", 7], ["Yüksek Ökçeler", "Ömer Seyfettin", "Hikâye", 7], ["Perili Köşk", "Ömer Seyfettin", "Hikâye", 7],
-    ["Pireler", "Ömer Seyfettin", "Hikâye", 8], ["Üç Nasihat", "Ömer Seyfettin", "Hikâye", 5], ["Zeytin Ekmek", "Ömer Seyfettin", "Hikâye", 8], ["Bahar ve Kelebekler", "Ömer Seyfettin", "Hikâye", 5],
-    ["Çakmak", "Ömer Seyfettin", "Hikâye", 8], ["Büyücü", "Ömer Seyfettin", "Hikâye", 8], ["İlk Namaz", "Ömer Seyfettin", "Hikâye", 5], ["Bir Hatıra", "Ömer Seyfettin", "Hikâye", 8],
-    ["Aleko", "Ömer Seyfettin", "Hikâye", 8], ["Kurumuş Ağaçlar", "Ömer Seyfettin", "Hikâye", 8], ["Dünyanın Düzeni", "Ömer Seyfettin", "Hikâye", 8], ["Velinimet", "Ömer Seyfettin", "Hikâye", 8],
-    ["Korkunç Bir Ceza", "Ömer Seyfettin", "Hikâye", 8], ["Yuf Borusu Seni Bekliyor", "Ömer Seyfettin", "Hikâye", 8], ["Kır Sineği", "Ömer Seyfettin", "Hikâye", 8], ["Vire", "Ömer Seyfettin", "Hikâye", 7],
+    ["Pireler", "Ömer Seyfettin", "Hikâye", 8], ["Üç Nasihat", "Ömer Seyfettin", "Hikâye", 9], ["Zeytin Ekmek", "Ömer Seyfettin", "Hikâye", 9], ["Bahar ve Kelebekler", "Ömer Seyfettin", "Hikâye", 9],
+    ["Çakmak", "Ömer Seyfettin", "Hikâye", 6], ["Büyücü", "Ömer Seyfettin", "Hikâye", 8], ["İlk Namaz", "Ömer Seyfettin", "Hikâye", 8], ["Bir Hatıra", "Ömer Seyfettin", "Hikâye", 7],
+    ["Aleko", "Ömer Seyfettin", "Hikâye", 8], ["Kurumuş Ağaçlar", "Ömer Seyfettin", "Hikâye", 7], ["Dünyanın Düzeni", "Ömer Seyfettin", "Hikâye", 9], ["Velinimet", "Ömer Seyfettin", "Hikâye", 7],
+    ["Korkunç Bir Ceza", "Ömer Seyfettin", "Hikâye", 9], ["Yuf Borusu Seni Bekliyor", "Ömer Seyfettin", "Hikâye", 7], ["Kır Sineği", "Ömer Seyfettin", "Hikâye", 8], ["Vire", "Ömer Seyfettin", "Hikâye", 7],
     ...Object.entries(YEREL).map(([t, e]) => [t, e.yazar, e.tur, e.sinif]),
     ["Parayı Veren Düdüğü Çalar", "Nasreddin Hoca", "Fıkra", 5], ["O Konuşursa Bu da Düşünür", "Nasreddin Hoca", "Fıkra", 5], ["Beni Baş Aşağı Gömün", "Nasreddin Hoca", "Fıkra", 5],
     ["Çok Gezseydi Bizim Eve de Uğrardı", "Nasreddin Hoca", "Fıkra", 5], ["Allah Versin", "Nasreddin Hoca", "Fıkra", 5],
@@ -675,6 +675,34 @@
       ["Beyaz çarşafın altından kim çıktı?", "Köşkün sahibi Hacı Niyazi Efendi", ["Bekçi", "Hizmetçi Artemisya", "Komşulardan biri"]],
       ["Hacı Niyazi Efendi'nin \"peri\" oyununun amacı neydi?", "Kiracıları kaçırıp peşin aldığı kirayı kendinde tutmak", ["Komşularını mahalleden göndermek", "Köşkte gizli bir hazine aramak", "Kiracılarla şakalaşıp eğlenmek"]],
       ["Hikâyenin sonunda Sermet Bey, Hacı Niyazi Efendi'ye ne yazdırdı?", "Altı yıllık kirayı peşin aldığını gösteren bir belge", ["Köşkü ona sattığını gösteren bir belge", "Bir daha kimseyi korkutmayacağına dair bir söz", "Komşulardan özür dileyen bir mektup"]]
+    ],
+    "Pembe İncili Kaftan": [
+      ["Dîvan, Şah İsmail'e gidecek elçide en çok hangi özelliği arıyordu?", "Ölümden korkmayıp devletin onurunu kıracak hakarete karşı durması", ["Farsçayı ve Arapçayı çok iyi bilmesi", "Zengin ve soylu bir aileden gelmesi", "Sarayda uzun yıllar görev yapmış olması"]],
+      ["Muhsin Çelebi, elçilik masraflarını ve kaftanı nasıl karşıladı?", "Malını mülkünü rehine verip tüccarlardan borç alarak", ["Hazineden birkaç bin altın alarak", "Sadrazamdan borç para isteyerek", "Kaftanı Toroğlu'ndan hediye olarak alarak"]],
+      ["Şah'ın huzurunda oturacak yer bırakılmadığını görünce Muhsin Çelebi ne yaptı?", "Kaftanını yere serip üzerine oturdu.", ["Şah'ın önünde diz çöküp bekledi.", "Ayakta durup tek söz söylemedi.", "Nâmeyi vermeden sarayı terk etti."]],
+      ["Muhsin Çelebi, kendisine getirilen kaftanı neden geri almadı?", "Bir Türk'ün yere serdiği şeyi bir daha sırtına koymayacağını söyleyerek", ["Kaftan yırtılıp inciler döküldüğü için", "Şah'ın cellatlarından korktuğu için", "Kaftanı yolda kaybetmekten çekindiği için"]],
+      ["Hikâyenin sonunda Muhsin Çelebi'nin hayatı nasıl geçti?", "Yoksul bir sebzeci oldu ama kimseye boyun eğmedi, yaptığıyla övünmedi.", ["Sadrazam olup büyük bir konağa yerleşti.", "Devletten yüklü bir ödül alıp çiftliğini kurtardı.", "Tebriz'e dönüp kaftanını geri istedi."]]
+    ],
+    "Üç Nasihat": [
+      ["Müstakim Efendi, Durmuş'a bir yıllık hizmeti için ne vereceğini söyledi?", "Bir kuruş ve bir öğüt", ["Beş on lira", "Her ay bir kuruş", "Bir at ve bir heybe"]],
+      ["\"Yolunu, izini bilmediğin yere gitme!\" öğüdü Durmuş'u neden kurtardı?", "Atını girdaplı suya sürmekten", ["Eşkıyalara soyulmaktan", "Ormanda yolunu kaybetmekten", "Yanlış köye gitmekten"]],
+      ["\"Emanete hıyanetlik etme!\" öğüdünü tutması Durmuş'a ne kazandırdı?", "Somunları yolda kırmadığı için içlerindeki altınlar eşkıyaya kaptırılmadı.", ["Hemşerilerinin parasını eşkıyadan saklayabildi.", "Eşkıyalardan dayak yemekten kurtuldu.", "Efendisinin kitaplarını korumuş oldu."]],
+      ["Efendisinin hediye diye verdiği somunların içinden ne çıktı?", "Altınlar", ["Üç öğüdün yazılı olduğu bir kâğıt", "Pembe inciler", "Efendisinin bir mektubu"]],
+      ["Durmuş, yaşadıklarından sonra hangi sonuca vardı?", "Akıl ve öğüt, paradan daha değerlidir.", ["Gurbette her zaman çok para kazanılır.", "Yolculuğa hiç çıkmamak gerekir.", "Kimsenin hediyesini kabul etmemek gerekir."]]
+    ],
+    "İlk Namaz": [
+      ["Anlatıcıyı çocukken ilk sabah namazına kim kaldırmıştı?", "Annesi", ["Babası", "Hizmetçi Pervin", "Mahallenin müezzini"]],
+      ["Anlatıcı, ilk sabah namazını kaç yıl sonra hatırlıyor?", "On beş yıl", ["Beş yıl", "Yirmi yıl", "Bir yıl"]],
+      ["Namaz sırasında annesi onu neden düzeltti?", "Tekbiri kadınlar gibi ellerini omuzlarına kaldırarak aldığı için", ["Abdest almayı unuttuğu için", "Duaları yüksek sesle okuduğu için", "Seccadeyi ters serdiği için"]],
+      ["Annesi ona dua ederken neler dilemesini öğütledi?", "Vatanın, sıkıntı çeken insanların selameti ve kendisinin iyi bir insan olması", ["Yalnızca derslerinde başarılı olması", "Zengin olması ve çok oyuncağı olması", "Okulun bir an önce tatil olması"]],
+      ["Anlatıcı, bugünkü hayatını çocukluğuyla nasıl karşılaştırıyor?", "Çocukluğunu huzurlu ve mutlu, bugününü boş ve heyecansız buluyor.", ["Bugününü çocukluğundan çok daha mutlu buluyor.", "Çocukluğunu hiç hatırlamadığını söylüyor.", "İkisini de aynı derecede mutlu buluyor."]]
+    ],
+    "Bahar ve Kelebekler": [
+      ["Genç kızın okuduğu Fransızca roman kimleri anlatıyormuş?", "Sevinçten ve mutluluktan mahrum Türk kadınlarını", ["Paris'te okuyan öğrencileri", "Eski Osmanlı padişahlarını", "Kelebek toplayan bilim insanlarını"]],
+      ["Büyük nineye göre eskiden kadınlar baharda o yılki talihlerini nasıl öğrenirdi?", "İlk gördükleri kelebeğin rengine bakarak", ["Martıların uçuşuna bakarak", "Gökteki yıldızları sayarak", "Denizin rengine bakarak"]],
+      ["Eski inanışa göre siyah kelebek neye işaret sayılırdı?", "Felakete, yasa ve ölüme", ["Mutluluğa ve talihe", "Sağlığa ve esenliğe", "Bolluğa ve zenginliğe"]],
+      ["Büyük nineye göre yeni kuşak kadınlar neden mutsuzdu?", "Yabancı kitaplar ve alafrangalık yüzünden kendi geleneklerinden uzaklaştıkları için", ["Çok çalışmak zorunda kaldıkları için", "Hiç kitap okumadıkları için", "Baharı ve doğayı sevmedikleri için"]],
+      ["Pencereden baktıklarında hangi renk kelebekler göründü?", "Siyah ve sarı", ["Beyaz ve pembe", "Kırmızı ve beyaz", "Yalnızca beyaz"]]
     ]
   };
   const KITAP_SORU = Object.assign({}, YEREL_SORU, VK_SORU, window.KITAP_SORU || {});
