@@ -514,11 +514,11 @@
   // Önerilen sınıf: çocuk kahramanlı, sade dilli eserler 5; savaş, şiddet ya da ağır konulu eserler 7–8; içeriği ayrıca gözden geçirilmemiş olanlar ihtiyatla 8. Yazar içindeki sıra, okullarda en çok okunanlardan başlar (öneri sırası).
   const SECKI = [
     ["Kürk Mantolu Madonna", "Sabahattin Ali", "Roman", 9], ["Kuyucaklı Yusuf", "Sabahattin Ali", "Roman", 9], ["Birdenbire Sönen Kandilin Hikâyesi", "Sabahattin Ali", "Hikâye", 9],
-    ["Kaşağı", "Ömer Seyfettin", "Hikâye", 5], ["Pembe İncili Kaftan", "Ömer Seyfettin", "Hikâye", 6], ["Falaka", "Ömer Seyfettin", "Hikâye", 5], ["Forsa", "Ömer Seyfettin", "Hikâye", 7],
+    ["Kaşağı", "Ömer Seyfettin", "Hikâye", 5], ["Pembe İncili Kaftan", "Ömer Seyfettin", "Hikâye", 6], ["Falaka", "Ömer Seyfettin", "Hikâye", 6], ["Forsa", "Ömer Seyfettin", "Hikâye", 7],
     ["Diyet", "Ömer Seyfettin", "Hikâye", 7], ["Başını Vermeyen Şehit", "Ömer Seyfettin", "Hikâye", 7], ["Kurbağa Duası", "Ömer Seyfettin", "Hikâye", 6], ["Bomba", "Ömer Seyfettin", "Hikâye", 8],
     ["And", "Ömer Seyfettin", "Hikâye", 8], ["Ferman", "Ömer Seyfettin", "Hikâye", 8], ["Kütük", "Ömer Seyfettin", "Hikâye", 8], ["Külah", "Ömer Seyfettin", "Hikâye", 7],
     ["Elma", "Ömer Seyfettin", "Hikâye", 8], ["Kerâmet", "Ömer Seyfettin", "Hikâye", 7], ["Bir Temiz Havlu Uğruna", "Ömer Seyfettin", "Hikâye", 8], ["Yalnız Efe", "Ömer Seyfettin", "Hikâye", 8],
-    ["Primo Türk Çocuğu", "Ömer Seyfettin", "Hikâye", 8], ["Kızıl Elma Neresi?", "Ömer Seyfettin", "Hikâye", 7], ["Yüksek Ökçeler", "Ömer Seyfettin", "Hikâye", 7], ["Perili Köşk", "Ömer Seyfettin", "Hikâye", 5],
+    ["Primo Türk Çocuğu", "Ömer Seyfettin", "Hikâye", 8], ["Kızıl Elma Neresi?", "Ömer Seyfettin", "Hikâye", 7], ["Yüksek Ökçeler", "Ömer Seyfettin", "Hikâye", 7], ["Perili Köşk", "Ömer Seyfettin", "Hikâye", 7],
     ["Pireler", "Ömer Seyfettin", "Hikâye", 8], ["Üç Nasihat", "Ömer Seyfettin", "Hikâye", 5], ["Zeytin Ekmek", "Ömer Seyfettin", "Hikâye", 8], ["Bahar ve Kelebekler", "Ömer Seyfettin", "Hikâye", 5],
     ["Çakmak", "Ömer Seyfettin", "Hikâye", 8], ["Büyücü", "Ömer Seyfettin", "Hikâye", 8], ["İlk Namaz", "Ömer Seyfettin", "Hikâye", 5], ["Bir Hatıra", "Ömer Seyfettin", "Hikâye", 8],
     ["Aleko", "Ömer Seyfettin", "Hikâye", 8], ["Kurumuş Ağaçlar", "Ömer Seyfettin", "Hikâye", 8], ["Dünyanın Düzeni", "Ömer Seyfettin", "Hikâye", 8], ["Velinimet", "Ömer Seyfettin", "Hikâye", 8],
@@ -653,7 +653,31 @@
   // KITAP_SORU: metni doğrulanmış eserler için çoktan seçmeli anlama soruları. Anahtar Vikikaynak sayfa adıdır.
   // Biçim: "Kaşağı": [[soru, doğru, [yanlış, yanlış, yanlış]], ...] (her esere 5 soru — Adem'in isteği). Soru yalnızca metin okunup doğrulandıktan sonra eklenir.
   // Sorusu olmayan her eserde öğrenci türe göre "okuma kartı"nı doldurur (kendi cümleleriyle) ve ne kadar anladığını kendisi değerlendirir.
-  const KITAP_SORU = Object.assign({}, YEREL_SORU, window.KITAP_SORU || {});
+  // Vikikaynak eserleri: sorular eserin Vikikaynak metni okunarak yazıldı (2026-12-12).
+  const VK_SORU = {
+    "Kaşağı": [
+      ["Anlatıcı, İstanbul'dan gelen güzel kaşağıyı neden kırdı?", "Atlar rahat durmayınca öfkesini kaşağıdan çıkarmak istediği için", ["Kardeşi Hasan'ı kıskanıp onu suçlamak istediği için", "Kaşağı paslanıp kullanılamaz hâle geldiği için", "Babası onu ahırda oynadığı için azarladığı için"]],
+      ["Babası kaşağıyı kimin kırdığını sorunca anlatıcı ne yaptı?", "Suçu kardeşi Hasan'ın üzerine attı.", ["Suçunu hemen itiraf etti.", "Suçu Dadaruh'a attı.", "Kaşağıyı atların ezdiğini söyledi."]],
+      ["Babası, Hasan'a nasıl bir ceza verdi?", "Ahıra girmesini yasakladı.", ["Onu İstanbul'a gönderdi.", "Ona atların bakımını verdi.", "Onunla bir hafta konuşmadı."]],
+      ["Pişman olan anlatıcı, gerçeği neden babasına söyleyemedi?", "Sabahı beklemesi söylendi; o gece Hasan öldü.", ["Babası onu dinlemek istemedi.", "Hasan onu çoktan affetmişti.", "Pervin'e kimseye söylemeyeceğine söz vermişti."]],
+      ["Bu hikâyenin vermek istediği ana düşünce hangisidir?", "İftira, insanın içinde ömür boyu silinmeyen bir vicdan azabı bırakır.", ["Atlara her gün iyi bakmak ve onları sevmek gerekir.", "Küçük çocuklar büyüklerden izinsiz ahıra girmemelidir.", "Anneden gelen hediyeler özenle saklanmalıdır."]]
+    ],
+    "Falaka": [
+      ["Hikâyedeki Abdurrahman Çelebi kimdir?", "Hoca Efendi'nin ihtiyar eşeği", ["Mektebin kalfası", "Kaymakam Bey", "Anlatıcının sınıf arkadaşı"]],
+      ["Falaka ilk kez neden ortadan kalktı?", "Mektebi ziyaret eden Kaymakam Bey yasak ettiği için", ["Çocuklar falakayı saklayıp kırdığı için", "Hoca Efendi artık dövmemeye karar verdiği için", "Kalfa falakayı camiye götürdüğü için"]],
+      ["Enfiye olayından sonra Hoca Efendi hangi davranışı en büyük kabahat saymaya başladı?", "Esnemeyi ve hapşırmayı", ["Derse geç kalmayı", "Eşeğe ot getirmemeyi", "Leblebi yemeyi"]],
+      ["Anlatıcı, eşeği nasıl hapşırttı?", "Hocanın enfiyesini kâğıt borulara doldurup burnuna üfleyerek", ["Burnuna ot sokarak", "Ona acı biber yedirerek", "Yüzüne soğuk su serperek"]],
+      ["Anlatıcı, yıllar sonra bu olayı hatırlayınca ne hisseder?", "Gülümser ama hocanın işini kaybetmesine yol açtığı için vicdan azabı duyar.", ["Yaptığı şakayla hâlâ övünür ve herkese anlatır.", "Kendisini dövdüğü için hocaya hâlâ çok kızgındır.", "Olanlar için arkadaşlarını suçlar, kendini haklı görür."]]
+    ],
+    "Perili Köşk": [
+      ["Sermet Bey'in bir şeyin var olduğuna inanması için ne gerekiyordu?", "Ona eliyle dokunup hissetmesi", ["Onu gözüyle görmesi", "Komşulardan duyması", "Bekçinin doğrulaması"]],
+      ["Hayaletin peri olmadığını Sermet Bey nasıl anladı?", "Dokunduğunda kaybolmayıp kaçmaya başlayınca", ["Hayaletin sesini tanıyınca", "Bekçi ona gerçeği söyleyince", "Hayalet gündüz ortaya çıkınca"]],
+      ["Beyaz çarşafın altından kim çıktı?", "Köşkün sahibi Hacı Niyazi Efendi", ["Bekçi", "Hizmetçi Artemisya", "Komşulardan biri"]],
+      ["Hacı Niyazi Efendi'nin \"peri\" oyununun amacı neydi?", "Kiracıları kaçırıp peşin aldığı kirayı kendinde tutmak", ["Komşularını mahalleden göndermek", "Köşkte gizli bir hazine aramak", "Kiracılarla şakalaşıp eğlenmek"]],
+      ["Hikâyenin sonunda Sermet Bey, Hacı Niyazi Efendi'ye ne yazdırdı?", "Altı yıllık kirayı peşin aldığını gösteren bir belge", ["Köşkü ona sattığını gösteren bir belge", "Bir daha kimseyi korkutmayacağına dair bir söz", "Komşulardan özür dileyen bir mektup"]]
+    ]
+  };
+  const KITAP_SORU = Object.assign({}, YEREL_SORU, VK_SORU, window.KITAP_SORU || {});
   const KART_SORU = {
     Şiir: ["Şiir neyi anlatıyor? (konusu)", "En çok beğendiğin dize hangisi? Neden?", "Şiir sende hangi duyguyu uyandırdı?"],
     Fıkra: ["Fıkrada kimler var, olay nerede geçiyor?", "Fıkrayı güldüren nokta ne?", "Bu fıkra bize hangi dersi veriyor?"],
