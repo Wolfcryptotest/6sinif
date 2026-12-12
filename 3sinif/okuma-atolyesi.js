@@ -515,10 +515,10 @@
   const SECKI = [
     ["Kürk Mantolu Madonna", "Sabahattin Ali", "Roman", 9], ["Kuyucaklı Yusuf", "Sabahattin Ali", "Roman", 9], ["Birdenbire Sönen Kandilin Hikâyesi", "Sabahattin Ali", "Hikâye", 9],
     ["Kaşağı", "Ömer Seyfettin", "Hikâye", 5], ["Pembe İncili Kaftan", "Ömer Seyfettin", "Hikâye", 8], ["Falaka", "Ömer Seyfettin", "Hikâye", 6], ["Forsa", "Ömer Seyfettin", "Hikâye", 7],
-    ["Diyet", "Ömer Seyfettin", "Hikâye", 7], ["Başını Vermeyen Şehit", "Ömer Seyfettin", "Hikâye", 7], ["Kurbağa Duası", "Ömer Seyfettin", "Hikâye", 6], ["Bomba", "Ömer Seyfettin", "Hikâye", 8],
+    ["Diyet", "Ömer Seyfettin", "Hikâye", 8], ["Başını Vermeyen Şehit", "Ömer Seyfettin", "Hikâye", 8], ["Kurbağa Duası", "Ömer Seyfettin", "Hikâye", 7], ["Bomba", "Ömer Seyfettin", "Hikâye", 8],
     ["And", "Ömer Seyfettin", "Hikâye", 8], ["Ferman", "Ömer Seyfettin", "Hikâye", 8], ["Kütük", "Ömer Seyfettin", "Hikâye", 7], ["Külah", "Ömer Seyfettin", "Hikâye", 7],
     ["Elma", "Ömer Seyfettin", "Hikâye", 9], ["Kerâmet", "Ömer Seyfettin", "Hikâye", 7], ["Bir Temiz Havlu Uğruna", "Ömer Seyfettin", "Hikâye", 7], ["Yalnız Efe", "Ömer Seyfettin", "Hikâye", 8],
-    ["Primo Türk Çocuğu", "Ömer Seyfettin", "Hikâye", 8], ["Kızıl Elma Neresi?", "Ömer Seyfettin", "Hikâye", 7], ["Yüksek Ökçeler", "Ömer Seyfettin", "Hikâye", 7], ["Perili Köşk", "Ömer Seyfettin", "Hikâye", 7],
+    ["Primo Türk Çocuğu", "Ömer Seyfettin", "Hikâye", 8], ["Kızıl Elma Neresi?", "Ömer Seyfettin", "Hikâye", 7], ["Yüksek Ökçeler", "Ömer Seyfettin", "Hikâye", 9], ["Perili Köşk", "Ömer Seyfettin", "Hikâye", 7],
     ["Pireler", "Ömer Seyfettin", "Hikâye", 8], ["Üç Nasihat", "Ömer Seyfettin", "Hikâye", 9], ["Zeytin Ekmek", "Ömer Seyfettin", "Hikâye", 9], ["Bahar ve Kelebekler", "Ömer Seyfettin", "Hikâye", 9],
     ["Çakmak", "Ömer Seyfettin", "Hikâye", 6], ["Büyücü", "Ömer Seyfettin", "Hikâye", 8], ["İlk Namaz", "Ömer Seyfettin", "Hikâye", 8], ["Bir Hatıra", "Ömer Seyfettin", "Hikâye", 7],
     ["Aleko", "Ömer Seyfettin", "Hikâye", 8], ["Kurumuş Ağaçlar", "Ömer Seyfettin", "Hikâye", 7], ["Dünyanın Düzeni", "Ömer Seyfettin", "Hikâye", 9], ["Velinimet", "Ömer Seyfettin", "Hikâye", 7],
@@ -703,6 +703,69 @@
       ["Eski inanışa göre siyah kelebek neye işaret sayılırdı?", "Felakete, yasa ve ölüme", ["Mutluluğa ve talihe", "Sağlığa ve esenliğe", "Bolluğa ve zenginliğe"]],
       ["Büyük nineye göre yeni kuşak kadınlar neden mutsuzdu?", "Yabancı kitaplar ve alafrangalık yüzünden kendi geleneklerinden uzaklaştıkları için", ["Çok çalışmak zorunda kaldıkları için", "Hiç kitap okumadıkları için", "Baharı ve doğayı sevmedikleri için"]],
       ["Pencereden baktıklarında hangi renk kelebekler göründü?", "Siyah ve sarı", ["Beyaz ve pembe", "Kırmızı ve beyaz", "Yalnızca beyaz"]]
+    ],
+    "Kurbağa Duası": [
+      ["Bâhir Hoca'nın tek kusuru olarak anlatılan alışkanlığı nedir?", "Nargileye çok düşkün olması", ["Derslere sürekli geç kalması", "Herkesle kavga etmesi", "Kitaplarını kaybetmesi"]],
+      ["Tekkedeki eğlencede herkesin keyfini kaçıran şey neydi?", "Havuzdaki kurbağaların gürültüsü", ["Birden yağmur başlaması", "Dervişlerin misafirleri kovması", "Sazların akordunun bozuk olması"]],
+      ["Bâhir Hoca kurbağaları aslında nasıl susturmuştu?", "Nargilenin marpucunu suya sarkıtıp kurbağalara yılan sandırarak", ["Okuduğu bir duayla", "Havuza taşlar atarak", "Havuzun suyunu boşaltarak"]],
+      ["Anlatıcı, hocanın sırrını öğrenmek için ne yaptı?", "Hayvanların ruhu üzerine konuşup onu köşeye sıkıştırdı.", ["Doktorla birlikte onu gizlice izledi.", "Tekkedeki dervişlere sordu.", "Havuzun başında bir gece boyunca bekledi."]],
+      ["Hikâyenin ana düşüncesi aşağıdakilerden hangisidir?", "Gerçeği bilmeyenler sıradan bir olayı bile olağanüstü sanabilir.", ["Taşrada yaşamak İstanbul'da yaşamaktan sıkıcıdır.", "Bilim, dünyadaki her olayı hemen açıklayabilir.", "Kurbağalar insanlara zarar veren hayvanlardır."]]
+    ],
+    "Forsa": [
+      ["Kara Memiş kaç yıldan fazladır esirdi?", "Kırk yıl", ["Beş yıl", "On beş yıl", "Seksen yıl"]],
+      ["Kara Memiş, gemide zincirli kürek çekerken en çok neye üzülürdü?", "Abdest alamamasına", ["Yemeğinin az olmasına", "Ailesinden mektup gelmemesine", "Güneşin altında çalışmasına"]],
+      ["Uyandığında gördüğü gemilerin rüya olmadığını anlamak için ne yaptı?", "Elini ısırdı, bir taşla alnına vurdu.", ["Denize girip yüzünü yıkadı.", "Martılara seslenip cevap bekledi.", "Kulübesine girip yeniden uyudu."]],
+      ["Bey, karşısındakinin gerçekten Kara Memiş olduğunu nasıl anladı?", "Kolundaki haç biçimli yara izinden", ["Sesini hatırlayarak", "Taşıdığı eski bir yüzükten", "Söylediği bir türküden"]],
+      ["Hikâyenin ana düşüncesi aşağıdakilerden hangisidir?", "Vatan sevgisi ve umut, yıllar geçse de sönmez.", ["İnsan yaşlandıkça vatanını unutur.", "Esirlikten kurtulan kişi bir daha savaşmak istemez.", "Denizcilik tehlikeli olduğu için yapılmamalıdır."]]
+    ],
+    "Diyet": [
+      ["Koca Ali'nin yaptığı bıçak ve kılıçların en önemli özelliği neydi?", "Bükülse bile kırılmamaları", ["Karanlıkta parlamaları", "Altınla süslenmiş olmaları", "Çok ucuza satılmaları"]],
+      ["Koca Ali gençken amcasının konağından neden kaçmıştı?", "Kimseye minnet borcu olmasın diye", ["Amcası onu evden kovduğu için", "Askere gitmek istediği için", "Kayıp bir hazineyi aramak için"]],
+      ["Koca Ali hangi nedenlerle hırsızlıkla suçlandı?", "Gece dışarıda olması ve delillerin dükkânında bulunması", ["Budak Bey'in mandırasında çalışması", "Komşularının onu ihbar etmesi", "Pazarda çalıntı parayla görülmesi"]],
+      ["Hacı Kasap, Koca Ali'nin diyetini hangi şartla ödemeyi kabul etti?", "Ölene kadar ona bedava hizmet etmesi şartıyla", ["Ona her ay kılıç yapması şartıyla", "Şehirden hemen gitmesi şartıyla", "Parayı bir yılda geri ödemesi şartıyla"]],
+      ["Hikâyenin ana düşüncesi aşağıdakilerden hangisidir?", "Onurlu biri için başa kakılan iyilik en ağır yüktür.", ["Suçsuz olan kişi mahkemede her zaman kurtulur.", "İnsan çok para kazanmak için çalışmalıdır.", "Usta bir zanaatkâr hiçbir zaman haksızlığa uğramaz."]]
+    ],
+    "Başını Vermeyen Şehit": [
+      ["Düşman saldırdığında Grijgal palangasında Kuru Kadı ile birlikte kaç kişi vardı?", "Yüz on dört kişi", ["Kırk kişi", "Beş yüz kişi", "Üç bin kişi"]],
+      ["Gaziler hemen kapının açılmasını isteyince Kuru Kadı ne önerdi?", "Önce namaz kılıp helalleşmeyi", ["Kaleyi düşmana teslim etmeyi", "Gece olunca gizlice kaçmayı", "Yardım gelene dek dışarı çıkmamayı"]],
+      ["Düşman askerleri neden şaşırıp bozguna uğradı?", "Yoldaki tozu görüp büyük bir yardım ordusu geliyor sandılar.", ["Komutanları savaşın başında kaçtı.", "Çıkan fırtına toplarını kullanılmaz hâle getirdi.", "Kalenin topları onların toplarını patlattı."]],
+      ["Deli Hüsrev'e göre Kuru Kadı gördüğü kerameti neden artık göremez oldu?", "Gördüklerini herkese anlattığı için", ["Namaz kılmayı bıraktığı için", "Mezarı ziyaret etmeyi bıraktığı için", "Palangadan uzaklaştığı için"]],
+      ["Deli Hüsrev'in sözlerine göre hikâyenin ana düşüncesi hangisidir?", "Bazı manevi sırlar saklanmazsa kaybedilir.", ["Savaşı her zaman sayıca kalabalık olan kazanır.", "Kahramanlar yalnızca ödül ve rütbe için savaşır.", "Yaşlı insanlar savaşa hiç katılmamalıdır."]]
+    ],
+    "Külah": [
+      ["Mıstık at pazarında aldığı hayvanların değerini nasıl artırırdı?", "Tırnaklarını temizleyip yelesini keserek bakım yapardı.", ["Onları aylarca besleyip semirtirdi.", "Hayvanlara pahalı eyerler takardı.", "Sahte belgelerle soylu at diye satardı."]],
+      ["Molla gece Mıstık'ın kapısını çalıp ona hangi işi haber verdi?", "Valinin çocuğu için beyaz bir eşek arandığını", ["Kayseri'de çok ucuz atlar satıldığını", "Hacı Hüseyin'in hanını satmak istediğini", "Pazarda hasta hayvanların bedava dağıtıldığını"]],
+      ["Molla'nın gündüz \"ağzıma bir damla koymam\" deyip gece sarhoş gelmesi onun hakkında neyi gösterir?", "Dindar görünüp gerçekte başka türlü davrandığını", ["Gerçekten ağır bir hastalığı olduğunu", "Mıstık'a karşı her zaman dürüst olduğunu", "Hayatında hiç yalan söylemediğini"]],
+      ["Mıstık, beyaz eşeği Molla'dan habersiz ele geçirmek için nasıl bir plan kurdu?", "Eşeği gece çalıp boyamayı ve vilayete götürmeyi", ["Hacı Hüseyin'e kırk lira verip almayı", "Eşeği Molla ile birlikte satıp kârı bölmeyi", "Eşeği alıp Bulgaristan'a kaçırmayı"]],
+      ["Hikâyenin ana düşüncesi aşağıdakilerden hangisidir?", "Başkasını kandırmaya çalışan, sonunda kendisi kandırılabilir.", ["Hayvan ticareti dünyanın en kârlı işidir.", "Yaşlı insanların sözüne asla güvenilmez.", "Sık sık göç etmek insanı zengin eder."]]
+    ],
+    "Kerâmet": [
+      ["Mahalle halkı yangının neden türbenin önünde duracağına inanıyordu?", "Orada bir evliyanın türbesi olduğu için", ["İtfaiye o sokakta daha güçlü olduğu için", "Aradaki evler önceden boşaltıldığı için", "O tarafta hiç rüzgâr esmediği için"]],
+      ["Çiroz Ahmet yanan evlerden neden bir şey çalmaya uğraşmadı?", "Fakir evlerde değerli eşya olmadığını bildiği için", ["Polisler onu tanıyıp peşine düştüğü için", "Kendi evi de o sırada yanmak üzere olduğu için", "İtfaiyecilere yardım etmeyi doğru bulduğu için"]],
+      ["Çiroz Ahmet türbeden aldığı eşyalarla nasıl dışarı çıktı?", "Sandukanın altına girip onu taşıyarak yürüdü.", ["Arka pencereden atlayıp tenha sokağa kaçtı.", "İtfaiyeci kılığına girip kalabalığa karıştı.", "Kalabalık dağılana kadar türbede saklandı."]],
+      ["Hikâyenin sonunda türbe ve mahalleli için ne değişti?", "Türbe saygınlığını korudu ama dua edenler artık kıbleye dönüyor.", ["Türbe yangında tamamen yanıp yok oldu.", "Mahalleli türbeye bir daha hiç uğramadı.", "Halk türbeyi yıkıp yerine yeni bir ev yaptı."]],
+      ["Hikâyenin ana düşüncesi aşağıdakilerden hangisidir?", "Batıl inançlar insanların kolayca kandırılmasına yol açar.", ["Çalışkan insan her zaman emeğinin karşılığını alır.", "Yangın anında itfaiyeye yardım etmek herkesin görevidir.", "Eski eşyalar her zaman yenilerinden daha değerlidir."]]
+    ],
+    "Kızıl Elma Neresi?": [
+      ["Padişah, divan dağıldıktan sonra vezirleri neden yeniden huzuruna çağırdı?", "Kızıl Elma'nın neresi olduğunu öğrenmek için", ["Sefer kararından vazgeçtiğini bildirmek için", "Ordudaki bir isyanı bastırmak için", "Yeni bir sadrazam seçmek için"]],
+      ["Vezirlerin ve kazaskerlerin Kızıl Elma hakkındaki cevapları için hangisi doğrudur?", "Her biri başka bir yer söyledi, cevaplar birbirini tutmadı.", ["Hepsi Kızıl Elma'nın Viyana olduğunda birleşti.", "Hiçbiri tek söz etmeden otağdan çıktı.", "Hepsi Kızıl Elma'nın İstanbul olduğunu söyledi."]],
+      ["Bodur ve inatçı kazasker Kızıl Elma için ne söyledi?", "Halkın uydurduğu, aslı olmayan bir efsane olduğunu", ["Yerini haritada kendisinin gösterebileceğini", "Çoktan fethedilmiş bir kalenin adı olduğunu", "Eski bir yemeğin adı olduğunu"]],
+      ["Padişah ordudan getirilen üç kişiyi dinledikten sonra ne yaptı?", "Her birine üçer yüz kese akçe bağışladı.", ["Onları cezalandırıp ordudan çıkardı.", "Üçünü de vezirliğe yükseltti.", "Onları Viyana'ya casus olarak gönderdi."]],
+      ["Hikâyeye göre Kızıl Elma nedir?", "Padişahın ve ordunun ulaşmak istediği yüce bir hedef", ["Sonunda Roma olduğu anlaşılan bir şehir", "Kitaplarda yeri yazılı olan uzak bir ada", "Askerlerin şenlikte oynadığı bir oyunun adı"]]
+    ],
+    "Yüksek Ökçeler": [
+      ["Hatice Hanım yüksek ökçeli ayakkabılarını neden çıkarıp yünden terlik giydi?", "Doktor baş dönmesinin sebebinin ökçeler olduğunu söylediği için", ["Hizmetçilerini gizlice yakalamak istediği için", "Ayakkabılarını hizmetçiler çaldığı için", "Kış gelip köşk soğuduğu için"]],
+      ["Hatice Hanım terlik giymeye başladıktan sonra ne oldu?", "Hizmetçilerinin pek çok hırsızlığını yakalamaya başladı.", ["Başının dönmesi artıp yatağa düştü.", "Hizmetçileri ondan şikâyet edip işi bıraktı.", "Köşkünü satıp başka bir semte taşındı."]],
+      ["Hizmetçiler o güne kadar neden hiç yakalanmamıştı?", "Ökçelerin takırtısından hanımın geldiğini önceden duydukları için", ["Hatice Hanım evde neredeyse hiç bulunmadığı için", "Kiler ve dolaplar her zaman kilitli olduğu için", "Hepsi köşke yeni alınmış hizmetçiler olduğu için"]],
+      ["Hatice Hanım'ın en çok önem verdiği şeyler nelerdir?", "Temizlik ve namusluluk", ["Gezmek ve misafir ağırlamak", "Ticaret yapıp para biriktirmek", "Kitap okumak ve yazı yazmak"]],
+      ["Hikâyenin sonu düşünüldüğünde ana düşünce hangisidir?", "İnsan bazen huzur için gerçeği görmemeyi seçer.", ["Doktorun sözünü dinleyen her derdinden kurtulur.", "Hizmetçi sık değişirse dürüst biri mutlaka bulunur.", "Zenginlik insanı her türlü üzüntüden korur."]]
+    ],
+    "Vire": [
+      ["Hikâyenin başında kaledeki askerleri en çok ne kaygılandırıyordu?", "Erzaklarının yalnızca birkaç ay yetecek olması", ["Cephanelerinin bitmek üzere olması", "Komutanlarının ağır hastalanması", "Kale duvarlarının yıkılmak üzere olması"]],
+      ["Barhan Bey'i en iyi anlatan özellik hangisidir?", "Çok düşünen, kolay kandırılmayan akıllı bir komutan olması", ["Üvey kardeşi gibi olağanüstü güçlü bir pehlivan olması", "Saçı sakalı ağarmış, kırk yıllık bir savaşçı olması", "Askerlerine danışmadan hep aceleyle karar vermesi"]],
+      ["Barhan Bey kuyuya ve sarnıca siyah toz döktürerek ne yapmak istedi?", "Düşmanın suyu zehirli sanıp içmekten korkmasını", ["Suyu gerçekten zehirleyip düşmanı öldürmeyi", "Kışın suyun donmasını önlemeyi", "Suyu kendi askerleri için temizlemeyi"]],
+      ["Şövalyeler kaleye girdikten hemen sonra Türk askerleri ne yaptı?", "Tümseği tutup düşmanın dışarıdaki cephanesini ele geçirdi.", ["Memleketlerine doğru hızla yola çıktı.", "Kale duvarlarına merdiven dayayıp hücum etti.", "Padişahtan yardım istemek için ulak gönderdi."]],
+      ["Hikâyenin ana düşüncesi aşağıdakilerden hangisidir?", "Akıl ve tedbir, sayıca üstün düşmanı bile yenebilir.", ["Sayıca kalabalık olan taraf her savaşı kazanır.", "Zor durumdaki komutan hemen teslim olmalıdır.", "Düşmanla konuşmak her zaman yenilgi getirir."]]
     ]
   };
   const KITAP_SORU = Object.assign({}, YEREL_SORU, VK_SORU, window.KITAP_SORU || {});
