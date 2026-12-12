@@ -1,0 +1,624 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCpi_jv70749NkAmkdugyiPQ"/>
+ <id>yt:channel:pi_jv70749NkAmkdugyiPQ</id>
+ <yt:channelId>pi_jv70749NkAmkdugyiPQ</yt:channelId>
+ <title>DW Türkçe</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ"/>
+ <author>
+  <name>DW Türkçe</name>
+  <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+ </author>
+ <published>2011-04-19T12:22:54+00:00</published>
+ <entry>
+  <id>yt:video:dT5xFm7_xss</id>
+  <yt:videoId>dT5xFm7_xss</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Şaşırtan ihale! Diyanet’e sallanan at, buzdolabı, fırın…</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/dT5xFm7_xss"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-12T09:00:19+00:00</published>
+  <updated>2026-12-12T10:18:52+00:00</updated>
+  <media:group>
+   <media:title>Şaşırtan ihale! Diyanet’e sallanan at, buzdolabı, fırın…</media:title>
+   <media:content url="https://www.youtube.com/v/dT5xFm7_xss?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/dT5xFm7_xss/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨 Son dakika haberleri! Kayyum yönetimindeki Batman Belediyesi, 174 milyar TL bütçeli Diyanet İşleri Başkanlığı için ihale düzenledi! Belediye kasasından 4-6 yaş Kur’an kursu için 2,3 milyon TL çıkacak. Kentin görevden alınan belediye başkanı, DEM Partili Gülistan Sönük tepki gösterdi. Peki, kayyum atanan belediyenin harcamasının detayları ne? 
+
+🔴 Diyanet'in bütçesi ne kadar?
+🔴 Batman Belediyesi'nin kayyum yönetiminin ihalesinin detayları ne? 
+🔴 Belediyelerin yetkileri neler? 
+
+Detaylar ve son dakika gelişmeleri DW Türkçe'nin videosunda!  #batman #diyanet #sondakika #gündem #shorts #keşfet #viral #haber #dwtürkçe2026
+
+Haber: Felat Bozarslan 
+
+📌 Türkiye gündemini takip et:
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="305" average="5.00" min="1" max="5"/>
+    <media:statistics views="5641"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:T55y345DL8g</id>
+  <yt:videoId>T55y345DL8g</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Aliyev’e karşı çıktı, 17 yıl hapis aldı! Ali Kerimli kimdir?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/T55y345DL8g"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-12T06:30:28+00:00</published>
+  <updated>2026-12-12T10:21:59+00:00</updated>
+  <media:group>
+   <media:title>Aliyev’e karşı çıktı, 17 yıl hapis aldı! Ali Kerimli kimdir?</media:title>
+   <media:content url="https://www.youtube.com/v/T55y345DL8g?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/T55y345DL8g/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨 Son dakika haberleri! Azerbaycan’da İlham Aliyev'e muhalefet etti, 17 yıl hapis aldı! Azerbaycan'ın güçlü muhalefet liderlerinden Ali Kerimli tutuklandı ve Bakü şehrinde görülen davada 17 yıl hapis cezasına çarptırıldı. AXCP’nin lideri Ali Kerimli, &quot;iktidarı zorla ele geçirmeye teşebbüs&quot;le suçlanıyordu. İlham Aliyev'e karşı aday olan ve 2001'den bu yana Azerbaycan siyasetinde yer alan Ali Kerimli, Azerbaycan seçimlerini “sirk” olarak nitelendirmişti.
+
+❓ Aliyev muhalifi Ali Kerimli kimdir?
+❓ Başörtüsü tartışmalarıyla gündeme gelen Azerbaycan’da bir siyasetçi neden tutuklandı?
+❓ Azerbaycan'da ne oluyor?
+
+Gündem haberlerinin tüm detayları DW Türkçe'nin videosunda! #azerbaycan #aliyev #sondakika #haber #gündem #viral #keşfet #siyaset #shorts #dwtürkçe2026
+
+📌 Türkiye ve Azerbaycan gündemini takip et:
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="585" average="5.00" min="1" max="5"/>
+    <media:statistics views="20886"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:sBDxlapo_CA</id>
+  <yt:videoId>sBDxlapo_CA</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Korkunç sır! Neden timsah besliyordu?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/sBDxlapo_CA"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-11T15:30:17+00:00</published>
+  <updated>2026-12-12T08:35:21+00:00</updated>
+  <media:group>
+   <media:title>Korkunç sır! Neden timsah besliyordu?</media:title>
+   <media:content url="https://www.youtube.com/v/sBDxlapo_CA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/sBDxlapo_CA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨 Son dakika haberleri! Güney Amerika ülkesi Ekvador'da bir suç örgütüne yönelik operasyonda güvenlik güçleri sıra dışı bir manzarayla karşılaştı. Örgütle bağlantılı bir adreste 10 timsah bulundu. Ekvador Savunma Bakanlığı, çetenin kurbanlarının izlerini ortadan kaldırmak için bu hayvanları kullandığını öne sürdü. 
+
+❓Suç örgütü neden timsah besliyordu?
+❓Las Águilas nasıl bir örgüt?
+❓Ekvador'da çete olayları neden arttı?
+❓Operasyonda neler ortaya çıktı?
+
+Tüm detaylar ve son dakika gelişmeleri DW Türkçe'nin videosunda!
+
+👍 Beğen | 💬 Yorum yap | 🔔 Abone ol
+📢 Bu videoyu arkadaşlarınla paylaş!
+
+#sondakika #dünyahaberleri #haber #gündem #keşfet #dwtürkçe2026 #shorts
+
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="947" average="5.00" min="1" max="5"/>
+    <media:statistics views="49311"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ikAKcO_MhuU</id>
+  <yt:videoId>ikAKcO_MhuU</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Erbakan'dan Erdoğan'a: &quot;Bir aydır biliyorum...&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/ikAKcO_MhuU"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-11T14:45:01+00:00</published>
+  <updated>2026-12-12T08:42:49+00:00</updated>
+  <media:group>
+   <media:title>Erbakan'dan Erdoğan'a: &quot;Bir aydır biliyorum...&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/ikAKcO_MhuU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/ikAKcO_MhuU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 Son dakika! Erbakan'dan flaş iddia! Bir dönem iktidarın ortağı olan Fatih Erbakan, Erdoğan iktidarının 2027'de baskın seçim hazırlığı yaptığını öne sürdü. Hazırlıkların başladığını öne sürdü. 
+
+❓ Erbakan Erdoğan iktidarı için ne dedi?
+❓ Baskın seçim nedir?
+❓ Muhalefeti nasıl etkiler?
+
+Detaylar DW Türkçe videosunda! 👇
+
+Haber: Kıvanç El
+
+📌 Türkiye gündemini takip et: 👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+#fatiherbakan  #receptayyiperdoğan #türkiye #gündem #sondakika  #sondakikahaberleri #dwtürkçe2026 #dwhaber #shorts 
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="4550" average="5.00" min="1" max="5"/>
+    <media:statistics views="354029"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:AddaNxJBw7w</id>
+  <yt:videoId>AddaNxJBw7w</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Erdoğan'ın memleketinde ne oldu? Yemek kokusu…</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/AddaNxJBw7w"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-11T13:18:14+00:00</published>
+  <updated>2026-12-12T09:37:57+00:00</updated>
+  <media:group>
+   <media:title>Erdoğan'ın memleketinde ne oldu? Yemek kokusu…</media:title>
+   <media:content url="https://www.youtube.com/v/AddaNxJBw7w?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/AddaNxJBw7w/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 Son dakika haberleri! Cumhurbaşkanı Erdoğan'ın memleketi Rize Güneysu'da büyük operasyon! 670 güvenlik personeli, 17 köy, 5 bin 183 ev... Hepsi tek bir kaçak için. Ve sonunda olayı çözen yemek kokusu oldu.
+
+❓ Güneysu'da ne oldu?
+❓ Yemek kokusu detayı ne? 
+
+Detaylar videoda! 👇
+
+📌 Türkiye gündemini takip et: 👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+#receptayyiperdoğan #rize #türkiye #sondakika #gündem #haberler #shorts #güncelhaberler #dwhaber #dwtürkçe2026 
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="722" average="5.00" min="1" max="5"/>
+    <media:statistics views="55393"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:U8H_FT6jVyc</id>
+  <yt:videoId>U8H_FT6jVyc</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Almanya'da sıra dışı olay, iş bulamadıkça milyoner oldu</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/U8H_FT6jVyc"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-11T12:15:10+00:00</published>
+  <updated>2026-12-12T09:29:06+00:00</updated>
+  <media:group>
+   <media:title>Almanya'da sıra dışı olay, iş bulamadıkça milyoner oldu</media:title>
+   <media:content url="https://www.youtube.com/v/U8H_FT6jVyc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/U8H_FT6jVyc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨 Son dakika haberleri! Almanya'da sıra dışı dolandırıcılık davası! 38 yaşındaki eski polis memuru Lucas K.'nin binlerce iş başvurusu yaparak yaklaşık 1 milyon euro tazminat elde ettiği öne sürülüyor. Engelli adayları ayrımcılıktan koruyan yasayı gelir kapısına dönüştürmekle suçlanan Lucas K., dolandırıcılık suçundan 18 ay hapis cezasına çarptırıldı. 
+
+❓İş başvurularından nasıl servet kazandı?
+❓Alman yasalarındaki hangi düzenlemeyi kullandı?
+
+Tüm detaylar ve son dakika gelişmeleri DW Türkçe'nin videosunda!
+
+👍 Beğen | 💬 Yorum yap | 🔔 Abone ol
+📢 Bu videoyu arkadaşlarınla paylaş!
+
+#sondakika #almanya #haber #gündem #keşfet #dwtürkçe2026 #shorts
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="4152" average="5.00" min="1" max="5"/>
+    <media:statistics views="305373"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:UCs9tPlm3fQ</id>
+  <yt:videoId>UCs9tPlm3fQ</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>'Rabbimiz bizi bağışla!' Fatma Betül Sayan ailesi olayı ne?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/UCs9tPlm3fQ"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-11T09:37:01+00:00</published>
+  <updated>2026-12-12T09:14:57+00:00</updated>
+  <media:group>
+   <media:title>'Rabbimiz bizi bağışla!' Fatma Betül Sayan ailesi olayı ne?</media:title>
+   <media:content url="https://www.youtube.com/v/UCs9tPlm3fQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/UCs9tPlm3fQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 Son dakika haberleri! Fatma Betül Sayan Kaya, 2 milyarı aşan fon kazancının ardından tutuklandı, tahliye edildi, şu anda ev hapsinde. Sayan ailesi sık sık gündeme gelirken kardeşi Ayşe Hilal Sayan Koytak &quot;Rabbimiz bizi bağışla&quot; paylaşımıyla gündem oldu…Paylaşımı ODA TV internet sitesi gündeme getirdi. 
+
+❓ Fatma Betül Sayan Kaya'nın kardeşi kim?
+❓ &quot;Rabbimiz bizi bağışla&quot; paylaşımı neden yapıldı?
+
+Detaylar ve son dakika gelişmeleri DW Türkçe videosunda! 👇
+
+📌 Türkiye gündemini takip et: 👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+#fatmabetülsayan #türkiye #gündem #sondakika #haberler #güncelhaberler #dwtürkçe2026 #dwhaber 
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="1907" average="5.00" min="1" max="5"/>
+    <media:statistics views="129442"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:QfEsshoRKqs</id>
+  <yt:videoId>QfEsshoRKqs</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Ünlü aileye çarpıcı suçlama, denizin altında üç gizli boru...</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/QfEsshoRKqs"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-10T16:33:26+00:00</published>
+  <updated>2026-12-11T08:01:54+00:00</updated>
+  <media:group>
+   <media:title>Ünlü aileye çarpıcı suçlama, denizin altında üç gizli boru...</media:title>
+   <media:content url="https://www.youtube.com/v/QfEsshoRKqs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/QfEsshoRKqs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨 Türkiye'de sıra dışı akaryakıt kaçakçılığı iddiası! İstanbul'un Ambarlı Limanı'nda dalgıçlar tarafından yapılan incelemelerde denizin altında üç kayıt dışı boru hattı tespit edildi. İddiaların merkezinde ise TMSF'nin el koyduğu Can Holding var.
+
+Savcılığa göre bu hatlar üzerinden getirilen kaçak akaryakıt, holdingin enerji şirketi aracılığıyla piyasaya sürüldü.
+
+❓ Dalgıçlar denizin altında ne buldu?
+❓ Kaçakçılık iddiasının boyutu ne?
+❓ Can Holding ailesine yönelik suçlamalar neler?
+
+Tüm detaylar DW Türkçe'nin videosunda!
+
+#sondakika #haber #gündem #dwtürkçe2026
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="3404" average="5.00" min="1" max="5"/>
+    <media:statistics views="249035"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:msa2ioIEm0w</id>
+  <yt:videoId>msa2ioIEm0w</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Vietnam neden Türk askerini istiyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/msa2ioIEm0w"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-10T14:00:17+00:00</published>
+  <updated>2026-12-11T07:47:59+00:00</updated>
+  <media:group>
+   <media:title>Vietnam neden Türk askerini istiyor?</media:title>
+   <media:content url="https://www.youtube.com/v/msa2ioIEm0w?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/msa2ioIEm0w/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨 Son dakika haberleri! Türk askerleri Vietnamca mı öğrenecek? Vietnam, Türk askerlerine dil ve savunma eğitimi vermeye hazır olduğunu açıkladı. İki ülke arasındaki savunma iş birliği hız kazanıyor.
+
+🔴 Vietnam neden Türk askerlerine eğitim vermek istiyor?
+🔴 Türkiye'nin Vietnam'daki savunma planı ne?
+🔴 Vietnam neden Rusya'dan vazgeçip yeni ortak arıyor?
+
+Detaylar ve son dakika gelişmeleri DW Türkçe'nin videosunda!
+
+Haber: Dora Mengüç
+
+📌 Türkiye gündemini takip et:
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+#tsk  #asker  #vietnam  #gündem #haberler #türkiye #dwhaber #dwtürkçe2026 #sondakika #sondakika #shorts 
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="2467" average="5.00" min="1" max="5"/>
+    <media:statistics views="201784"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:jkQWazAWZyw</id>
+  <yt:videoId>jkQWazAWZyw</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Levent Üzümcü'ye ne oldu? 148 gün sonra...</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/jkQWazAWZyw"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-10T13:24:42+00:00</published>
+  <updated>2026-12-11T08:38:02+00:00</updated>
+  <media:group>
+   <media:title>Levent Üzümcü'ye ne oldu? 148 gün sonra...</media:title>
+   <media:content url="https://www.youtube.com/v/jkQWazAWZyw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/jkQWazAWZyw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨 Son dakika haberleri! 148 gün evinden çıkamadı! Oyuncu Levent Üzümcü, yargı kararlarını eleştiren paylaşımları nedeniyle gözaltına alındı. Ev hapsi kararı verildi. 148 gün sonra dışarı çıktı. Peki ne oldu? Levent Üzümcü DW Türkçe'ye konuştu.
+
+🔴 Hâkim ne dedi? 
+🔴 Üzümcü 148 günü nasıl geçirdi?
+🔴 Yurt dışı yasağı ne oldu? 
+
+Detaylar DW Türkçe'nin videosunda!
+
+Haber: Dilek Şen
+
+📌 Türkiye gündemini takip et:
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+#leventüzümcü #leventuzumcu #türkiye #gündem #sondakika  #haberler #dwhaber #dwtürkçe #shorts #güncelhaberler 
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="2526" average="5.00" min="1" max="5"/>
+    <media:statistics views="105893"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:uH4zCH_Y5oM</id>
+  <yt:videoId>uH4zCH_Y5oM</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Mabel Matiz'in adı bile yetti, yeni kriz ne?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/uH4zCH_Y5oM"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-10T12:48:01+00:00</published>
+  <updated>2026-12-11T07:30:00+00:00</updated>
+  <media:group>
+   <media:title>Mabel Matiz'in adı bile yetti, yeni kriz ne?</media:title>
+   <media:content url="https://www.youtube.com/v/uH4zCH_Y5oM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/uH4zCH_Y5oM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Şarkıcı Mabel Matiz bu kez GQ Türkiye'nin ödül töreninde yaşanan mikrofon kriziyle gündemde. Moda tasarımcısı Selen Akyüz'ün teşekkür konuşmasında Mabel Matiz'in adını anmasının ardından mikrofonunun sesinin kısılması sosyal medyada tepki çekti. &quot;Ha leyim&quot;, &quot;Perperişan&quot; gibi şarkılarıyla tanınan Mabel Matiz yaşananları “son derece saygısız” olarak niteledi, dergiye sert sözlerle tepki gösterdi. Üstelik bu, Mabel Matiz ile GQ Türkiye arasındaki ilk kriz değil.
+
+❓ Ödül töreninde neler yaşandı?
+❓ Mabel Matiz, GQ Türkiye'ye neden tepki gösterdi?
+❓ 2022'deki krizin perde arkasında ne vardı?
+
+Tüm detaylar DW Türkçe'nin videosunda!
+
+#MabelMatiz #sondakika #gündem #magazin #dwtürkçe2026
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="946" average="5.00" min="1" max="5"/>
+    <media:statistics views="111955"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:No1Bx3XBCjE</id>
+  <yt:videoId>No1Bx3XBCjE</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Selçuk Bayraktar 'Gözükara' olayı ne?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/No1Bx3XBCjE"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-10T09:14:21+00:00</published>
+  <updated>2026-12-11T07:44:01+00:00</updated>
+  <media:group>
+   <media:title>Selçuk Bayraktar 'Gözükara' olayı ne?</media:title>
+   <media:content url="https://www.youtube.com/v/No1Bx3XBCjE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/No1Bx3XBCjE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨 Son dakika haberleri! Cumhurbaşkanı Erdoğan'ın damadı yeni projesiyle gündemde! Selçuk ve Haluk Bayraktar kardeşlerin şirketi Baykar'dan yeni bir İHA daha geldi: K2-Gözükara. 
+
+🔴 Gözükara'nın özellikleri neler?
+🔴 Baykar neden dünyanın 1 numaralı İHA ihracatçısı?
+🔴 Selçuk Bayraktar Cumhurbaşkanı adaylığı iddialarına ne demişti?
+
+Detaylar ve son dakika gelişmeleri DW Türkçe'nin videosunda!
+
+📌 Türkiye gündemini takip et:
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+#selçukbayraktar #baykar #gündem #haberler #türkiye #dwhaber #dwtürkçe2026 #sondakika  
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="1271" average="5.00" min="1" max="5"/>
+    <media:statistics views="104718"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:b97yqhFhSG8</id>
+  <yt:videoId>b97yqhFhSG8</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Erdoğan rolüyle tanınan oyuncu kartopu yüzünden...</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/b97yqhFhSG8"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-09T18:00:08+00:00</published>
+  <updated>2026-12-10T20:48:56+00:00</updated>
+  <media:group>
+   <media:title>Erdoğan rolüyle tanınan oyuncu kartopu yüzünden...</media:title>
+   <media:content url="https://www.youtube.com/v/b97yqhFhSG8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/b97yqhFhSG8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 Son dakika haberleri! Cumhurbaşkanı Erdoğan'ı canlandırdığı Reis filmiyle tanınan oyuncu Reha Beyoğlu'nun kartopu tartışması yüzünden 14 yaşındaki bir lise öğrencisini darbettiği görüntüler güvenlik kamerasına yansıdı. İki gözü moraran çocuğun ailesi şikayetçi olurken gözaltına alınan oyuncu Reha Beyoğlu ve oğlu, adli kontrol şartıyla serbest bırakıldı.
+
+❓ Reha Beyoğlu kimdir?
+❓ Güvenlik kamerasına neler yansıdı?
+❓ Darbedilen öğrenci ifadesinde ne söyledi?
+
+Tüm detaylar DW Türkçe'nin videosunda!
+
+#sondakika #rehabeyoğlu #reis #istanbul #beylikdüzü #gündem #haber #dwtürkçe2026
+
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="763" average="5.00" min="1" max="5"/>
+    <media:statistics views="39346"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ToxfCnLVDD0</id>
+  <yt:videoId>ToxfCnLVDD0</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Hindistan’da boykotun hedefi olan Türk devi, bir gecede 500 milyon dolar...</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/ToxfCnLVDD0"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-09T16:46:21+00:00</published>
+  <updated>2026-12-10T09:09:46+00:00</updated>
+  <media:group>
+   <media:title>Hindistan’da boykotun hedefi olan Türk devi, bir gecede 500 milyon dolar...</media:title>
+   <media:content url="https://www.youtube.com/v/ToxfCnLVDD0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/ToxfCnLVDD0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 Son dakika haberleri. Hindistan'da Türkiye karşıtı boykot çağrılarının hedefi olan Türk havacılık devi Çelebi, şimdi tazminat istiyor! Türkiye'nin Pakistan'a verdiği desteğin ardından Mayıs 2025'te Hindistan yönetimi, ulusal güvenliği gerekçe göstererek Hindistan'da 9 havalimanında faaliyet gösteren Çelebi'nin sözleşmesini iptal etmişti. Şirket, bu karar nedeniyle bir günde 400 ila 500 milyon dolarlık değer kaybına uğradığını belirtiyor. 
+
+Hindistan'daki hukuk mücadelesinden sonuç alamayan Çelebi, şimdi uluslararası tahkim süreci başlattı.
+
+❓ Hindistan neden Türk şirketini hedef aldı?
+❓ Çelebi'nin yatırımlarına ne oldu?
+❓ Türk şirketi zararını karşılayabilecek mi?
+
+Tüm detaylar DW Türkçe'nin videosunda!
+
+#sondakika #hindistan #türkiye #pakistan #çelebi #ekonomi #gündem #haber #dwtürkçe2026
+
+
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="1398" average="5.00" min="1" max="5"/>
+    <media:statistics views="116795"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:TKTYNFKOM4Q</id>
+  <yt:videoId>TKTYNFKOM4Q</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Erdoğan'ı göreceklerdi! Ama son anda…</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/TKTYNFKOM4Q"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-09T14:55:20+00:00</published>
+  <updated>2026-12-10T08:59:16+00:00</updated>
+  <media:group>
+   <media:title>Erdoğan'ı göreceklerdi! Ama son anda…</media:title>
+   <media:content url="https://www.youtube.com/v/TKTYNFKOM4Q?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/TKTYNFKOM4Q/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨 Son dakika haberleri! Erdoğan'ı bekliyorlardı ama son anda sürpriz haber geldi! 15 yıl sonra ilk kez gerçekleşecek ziyaret neden iptal oldu? Perde arkasında ne var?
+
+🔴 Erdoğan neden gitmedi?
+🔴 Ziyaret neden son anda iptal oldu?
+🔴 Perde arkasında kim var?
+
+Detaylar ve son dakika gelişmeleri DW Türkçe'nin videosunda!
+
+📌 Türkiye gündemini takip et:
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+#receptayyiperdoğan #sondakika #gündem #shorts  #haberler  #güncelhaberler #dwhaber #dwtürkçe2026 #türkiye 
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="528" average="5.00" min="1" max="5"/>
+    <media:statistics views="58832"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

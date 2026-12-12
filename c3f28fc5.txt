@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<channel>
+<title>CNN TÜRK</title>
+<link>https://www.cnnturk.com</link>
+<description><![CDATA[Son Haberler]]></description>
+<language>tr</language>
+<managingEditor>internet@cnnturk.com (Internet CNN Türk)</managingEditor>
+<category>Haber</category>
+<image>
+<title>CNN TÜRK</title>
+<link>https://www.cnnturk.com</link>
+<url>https://static.cnnturk.com/images/favicon/cnnturk-logo.png</url>
+</image>
+<item>
+<guid isPermaLink="true">6b1d2551532b1bddad5058e3</guid>
+<link>https://www.cnnturk.com/ekonomi/turkiyede-yilin-otomobili-2027-yarismasinda-yeni-donem-kazanan-nisan-ayinda-aciklanacak-3506036</link>
+<title><![CDATA[Türkiye'de Yılın Otomobili 2027 yarışmasında yeni dönem! Kazanan nisan ayında açıklanacak]]></title>
+<description><![CDATA[Otomotiv Gazetecileri Derneği (OGD) tarafından düzenlenen Türkiye'de Yılın Otomobili yarışması, 2027 yılında yeni formatı ve takvimiyle gerçekleştirilecek. Yarışmanın kazananı, gelecek yıl nisan ayında düzenlenecek ödül töreninde açıklanacak.]]></description>
+<pubDate>Sat, 12 Dec 2026 13:45:01 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/ekonomi/turkiyede-yilin-otomobili-2027-yarismasinda-yeni-donem-kazanan-nisan-ayinda-aciklanacak-3506036"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d2590532b1bddad5058e5.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d20ed532b1bddad5058db</guid>
+<link>https://www.cnnturk.com/spor/futbol/live-eyupspor-galatasaray-maci-oncesi-son-gelismeler-muhtemel-11ler-3506034</link>
+<title><![CDATA[Eyüpspor - Galatasaray maçı öncesi son gelişmeler | Muhtemel 11'ler]]></title>
+<description><![CDATA[Galatasaray, Trendyol Süper Lig'in 15. haftasında bu akşam Eyüpspor'a konuk olacak.]]></description>
+<pubDate>Sat, 12 Dec 2026 13:40:51 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/live-eyupspor-galatasaray-maci-oncesi-son-gelismeler-muhtemel-11ler-3506034"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d22c0532b1bddad5058df.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d207a532b1bddad5058d6</guid>
+<link>https://www.cnnturk.com/turkiye/artvinde-kar-kalinligi-1-metreye-yaklasti-koyluler-seferber-oldu-3506033</link>
+<title><![CDATA[Artvin'de kar kalınlığı 1 metreye yaklaştı! Köylüler seferber oldu]]></title>
+<description><![CDATA[Artvin'de etkili olan yoğun kar yağışı, kent merkezi ve ilçelerin yanı sıra yüksek rakımlı köyleri de beyaza bürüdü. Şavşat ilçesine bağlı Meşeli köyünde kar kalınlığı 1 metreye yaklaşırken, vatandaşlar günlük yaşamın aksamaması için çalışma başlattı.]]></description>
+<pubDate>Sat, 12 Dec 2026 13:23:25 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/artvinde-kar-kalinligi-1-metreye-yaklasti-koyluler-seferber-oldu-3506033"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d2098532b1bddad5058d8.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d1cef532b1bddad5058ca</guid>
+<link>https://www.cnnturk.com/video/turkiye/suc-orgutlerine-sinir-otesi-takip-3506029</link>
+<title><![CDATA[Suç örgütlerine sınır ötesi takip]]></title>
+<description><![CDATA[Türkiye, Azerbaycan ve Gürcistan'ın İçişleri Bakanları, İstanbul'da bir araya geldi. Masada yeni nesil suç örgütleri, uluslararası operasyonlar ve firari suçluların iadesi ve suçla mücadele vardı. Toplantı sonrası açıklama yapan İçişleri Bakanı Mustafa Çiftçi, üç ülke arasındaki iş birliğinin daha da güçlendirileceğini vurguladı. İade edilen suçlularla ilgili sayıları paylaştı.]]></description>
+<pubDate>Sat, 12 Dec 2026 13:19:14 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/suc-orgutlerine-sinir-otesi-takip-3506029"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d1e04532b1bddad5058d0.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d1deb9f1f3657696c3fe4</guid>
+<link>https://www.cnnturk.com/ekonomi/yeni-elektrik-tarifesinden-kimler-faydalanabilir-indirimli-elektrik-tarifesi-basvuru-sartlari-neler-epdk-yeni-sartlari-belirledi-3506032</link>
+<title><![CDATA[YENİ ELEKTRİK TARİFESİNDEN KİMLER FAYDALANABİLİR? İndirimli Elektrik Tarifesi Başvuru Şartları Neler? EPDK Yeni Şartları Belirledi]]></title>
+<description><![CDATA[İndirimli elektrik tarifesi, EPDK elektrik indirimi, şehit yakınlarına elektrik desteği ve gazilere indirimli elektrik uygulaması yeni düzenlemeyle gündeme geldi. Enerji Piyasası Düzenleme Kurumu (EPDK), şehit aileleri ve gazilerin elektrik faturalarında yararlanabileceği indirimli tarifeye ilişkin hak sahipliği koşullarını yeniden belirledi. Resmî Gazete'de yayımlanan kararla birlikte uygulamanın kapsamı ve indirimden faydalanabilecek kişilere yönelik kriterler düzenlendi. Elektrik faturalarında sağlanan avantajdan kimlerin yararlanabileceği ve yeni şartların nasıl uygulanacağı merak konusu oldu.]]></description>
+<pubDate>Sat, 12 Dec 2026 13:15:10 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/ekonomi/yeni-elektrik-tarifesinden-kimler-faydalanabilir-indirimli-elektrik-tarifesi-basvuru-sartlari-neler-epdk-yeni-sartlari-belirledi-3506032"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6ae57c7f93761243f7353855.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d1af8532b1bddad5058be</guid>
+<link>https://www.cnnturk.com/video/kultur-sanat/sahne/findikkiran-italyada-sahnelenecek-3506027</link>
+<title><![CDATA[Fındıkkıran İtalya'da sahnelenecek]]></title>
+<description><![CDATA[İstanbul Devlet Opera ve Balesi, dünyaca ünlü Fındıkkıran balesiyle İtalya’ya gidiyor. Çaykovski'nin ölümsüz eseri sahnelenecek. İstanbullu bale sanatçılarına İtalyan orkestrası ve çocuk korosu eşlik edecek. Fındıkkıran, İtalyan sanatseverlerle buluşacak.]]></description>
+<pubDate>Sat, 12 Dec 2026 13:05:08 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/kultur-sanat/sahne/findikkiran-italyada-sahnelenecek-3506027"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d1bbc532b1bddad5058c0.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d19b9532b1bddad5058b3</guid>
+<link>https://www.cnnturk.com/turkiye/ak-parti-sozcusu-omer-celikten-israile-tepki-suriyenin-toprak-butunlugunu-savunmayi-surdurecegiz-3506025</link>
+<title><![CDATA[AK Parti Sözcüsü Ömer Çelik'ten İsrail'e tepki: Suriye'nin toprak bütünlüğünü savunmayı sürdüreceğiz]]></title>
+<description><![CDATA[AK Parti Sözcüsü Ömer Çelik, İsrail'in Suriye'nin güneyindeki askeri faaliyetlerine tepki göstererek Suriye'nin toprak bütünlüğünün korunması gerektiğini vurguladı. Çelik, ABD'nin Milwaukee kentinde bir camiye düzenlenen silahlı saldırıyı da kınadı.]]></description>
+<pubDate>Sat, 12 Dec 2026 12:58:20 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/ak-parti-sozcusu-omer-celikten-israile-tepki-suriyenin-toprak-butunlugunu-savunmayi-surdurecegiz-3506025"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d1aaf532b1bddad5058ba.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d159e532b1bddad505891</guid>
+<link>https://www.cnnturk.com/turkiye/cumhurbaskani-erdogan-g20-liderler-zirvesi-icin-abdye-gidiyor-3506022</link>
+<title><![CDATA[Cumhurbaşkanı Erdoğan G20 Liderler Zirvesi için ABD'ye gidiyor]]></title>
+<description><![CDATA[Cumhurbaşkanı Recep Tayyip Erdoğan, 21'inci G20 Liderler Zirvesi'ne katılmak üzere ABD'ye ziyaret gerçekleştirecek. ]]></description>
+<pubDate>Sat, 12 Dec 2026 12:38:50 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/cumhurbaskani-erdogan-g20-liderler-zirvesi-icin-abdye-gidiyor-3506022"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6af0cd1a2c3e4eb3d583f3df.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d105e532b1bddad505868</guid>
+<link>https://www.cnnturk.com/video/turkiye/yasa-disi-kumar-oynayarak-5-milyon-lira-kaybetti-bagimliliktan-kurtulan-genc-yasadiklarini-anlatti-3506019</link>
+<title><![CDATA[Yasa dışı kumar oynayarak 5 milyon lira kaybetti! Bağımlılıktan kurtulan genç yaşadıklarını anlattı]]></title>
+<description><![CDATA[Kazanma umuduyla girdiği yasa dışı bahis sisteminden bir türlü çıkamadı ve 5 milyon liraya yakın para kaybetti. Üstelik bu siteler kazandığınızda ödeme de yapmıyor. Yeşilay'dan destek alan ve yasa dışı bahis ve kumar bağımlılığından kurtulmak isteyen bir genç, yaşadıklarını CNN TÜRK Muhabiri Enes Arol'a anlattı.]]></description>
+<pubDate>Sat, 12 Dec 2026 12:29:55 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/yasa-disi-kumar-oynayarak-5-milyon-lira-kaybetti-bagimliliktan-kurtulan-genc-yasadiklarini-anlatti-3506019"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d1233532b1bddad505880.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d111a532b1bddad505870</guid>
+<link>https://www.cnnturk.com/ekonomi/elektrikli-arac-sahiplerine-mujde-apartmanlara-sarj-istasyonu-kurulabilecek-3506020</link>
+<title><![CDATA[Elektrikli araç sahiplerine müjde! Apartmanlara şarj istasyonu kurulabilecek]]></title>
+<description><![CDATA[Elektrikli araç kullanıcılarını ilgilendiren yeni düzenleme yürürlüğe girdi. Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, yeni yönetmelikle kamu kurumları, okullar, hastaneler, üniversiteler ve konutların ortak alanlarında elektrikli araç şarj istasyonu kurulmasının önünün açıldığını açıkladı.]]></description>
+<pubDate>Sat, 12 Dec 2026 12:21:50 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/ekonomi/elektrikli-arac-sahiplerine-mujde-apartmanlara-sarj-istasyonu-kurulabilecek-3506020"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d117a532b1bddad505878.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d0f08a35955c3598c15b8</guid>
+<link>https://www.cnnturk.com/advertorial/aktif-kalemi-ve-kilifi-kutuda-casper-pad-d10-pen-3506017</link>
+<title><![CDATA[Aktif kalemi ve kılıfı kutuda: Casper PAD D10 PEN]]></title>
+<description><![CDATA[Ders notlarınızı el yazısıyla alın, fikirlerinizi çizime dönüştürün, günün sonunda sevdiğiniz diziyi izleyin. Casper PAD D10 PEN, 11 inçlik 2,3K ekranı, kutuya dâhil Casper Prestige aktif kalemi ve stant olarak kullanılabilen koruyucu kılıfıyla günlük ihtiyaçlarınıza eşlik ediyor.]]></description>
+<pubDate>Sat, 12 Dec 2026 12:19:29 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/advertorial/aktif-kalemi-ve-kilifi-kutuda-casper-pad-d10-pen-3506017"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d117ca35955c3598c15bb.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d0fec532b1bddad505863</guid>
+<link>https://www.cnnturk.com/spor/futbol/eyupspor-galatasaray-macinin-var-hakemi-belli-oldu-3506018</link>
+<title><![CDATA[Eyüpspor - Galatasaray maçının VAR hakemi belli oldu]]></title>
+<description><![CDATA[Trendyol Süper Lig’in 15. haftasında Eyüpspor - Galatasaray maçının VAR’ı Ferhan Kestanlıoğlu oldu.]]></description>
+<pubDate>Sat, 12 Dec 2026 12:14:20 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/eyupspor-galatasaray-macinin-var-hakemi-belli-oldu-3506018"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/69ad3c1ebd2b38dfcff5f891.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1ce3aa2554abd948988b8e</guid>
+<link>https://www.cnnturk.com/spor/futbol/eyupspor-galatasaray-mac-kadrosu-galatasaray-eyupspor-maci-hangi-kanalda-saat-kacta-osimhen-eyupspor-macinda-oynayacak-mi-3505924</link>
+<title><![CDATA[EYÜPSPOR -GALATASARAY MAÇ KADROSU | Galatasaray Eyüpspor maçı hangi kanalda, saat kaçta? Osimhen Eyüpspor maçında oynayacak mı? Eyüpspor-GS ilk 11’ler ve canlı yayın izleme bilgileri!]]></title>
+<description><![CDATA[Trendyol Süper Lig’in 15. haftasında lider Galatasaray, deplasmanda Eyüpspor ile karşı karşıya gelecek. Hafta içinde UEFA Şampiyonlar Ligi’nde AEK ile berabere kalarak İstanbul’a dönen sarı-kırmızılı ekip, ligde zirvedeki yerini korumak için sahaya çıkacak. Süper Lig’in son sırasında bulunan Eyüpspor ise güçlü rakibi karşısında puan arayacak. Futbolseverler, kritik mücadelenin yayın saati ve takımların sahaya çıkacağı kadroları merak ediyor. Peki, Eyüpspor-Galatasaray maçı ne zaman, saat kaçta ve hangi kanalda canlı yayınlanacak? İşte karşılaşmanın detayları ve Eyüpspor-GS maç kadrosu ve muhtemel 11’ler…]]></description>
+<pubDate>Sat, 12 Dec 2026 12:19:36 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/eyupspor-galatasaray-mac-kadrosu-galatasaray-eyupspor-maci-hangi-kanalda-saat-kacta-osimhen-eyupspor-macinda-oynayacak-mi-3505924"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1ce3c82554abd948988b90.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d0ee29f1f3657696c3fbe</guid>
+<link>https://www.cnnturk.com/turkiye/13-yargi-paketi-son-dakika-2026-yeni-yargi-paketi-ne-zaman-cikacak-13-yargi-paketi-maddeleri-neler-af-ve-infaz-duzenlemesi-gelecek-3506016</link>
+<title><![CDATA[13. YARGI PAKETİ SON DAKİKA 2026! Yeni Yargı Paketi Ne Zaman Çıkacak? 13. Yargı Paketi Maddeleri Neler? Af ve İnfaz Düzenlemesi Gelecek Mi? Yeni Yargı Paketi Meclis'e Geldi Mi? Gözler TBMM'de]]></title>
+<description><![CDATA[13. Yargı Paketi son dakika, 13. Yargı Paketi ne zaman çıkacak, yeni yargı paketi maddeleri ve 13. Yargı Paketi Meclis'e geldi mi soruları milyonlarca vatandaşın gündeminde yer alıyor. Adalet Bakanı Akın Gürlek'in açıklamalarının ardından gözler TBMM'deki bütçe görüşmelerine çevrildi. Yaklaşık 24-25 maddeden oluşması beklenen düzenlemede yargılamaların hızlandırılması, bilişim suçlarıyla mücadele, ceza adaletinin güçlendirilmesi ve nafaka uygulamalarına ilişkin değişiklikler öne çıkıyor. Paketin bütçe görüşmelerinin ardından Meclis'e sunulması planlanıyor.]]></description>
+<pubDate>Sat, 12 Dec 2026 12:10:34 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/13-yargi-paketi-son-dakika-2026-yeni-yargi-paketi-ne-zaman-cikacak-13-yargi-paketi-maddeleri-neler-af-ve-infaz-duzenlemesi-gelecek-3506016"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/69e707b96439ca6a0cc78565.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d0dcb532b1bddad50584d</guid>
+<link>https://www.cnnturk.com/ekonomi/bakan-bayraktar-acikladi-gabar-petrolu-turkiye-ekonomisine-6-3-milyar-dolar-katki-sagladi-3506014</link>
+<title><![CDATA[Bakan Bayraktar açıkladı! Gabar petrolü Türkiye ekonomisine 6,3 milyar dolar katkı sağladı]]></title>
+<description><![CDATA[Türkiye'nin Şırnak Gabar bölgesindeki petrol üretimi, ülke ekonomisine önemli miktarda gelir kazandırdı. Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle ekonomiye 6,3 milyar dolarlık katkı sağlandığını açıkladı.]]></description>
+<pubDate>Sat, 12 Dec 2026 12:05:25 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/ekonomi/bakan-bayraktar-acikladi-gabar-petrolu-turkiye-ekonomisine-6-3-milyar-dolar-katki-sagladi-3506014"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d0e41532b1bddad505856.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d0ddf532b1bddad505851</guid>
+<link>https://www.cnnturk.com/spor/futbol/trabzonspor-thomas-reis-ile-derbilerde-3te-3-pesinde-3506015</link>
+<title><![CDATA[Trabzonspor, Thomas Reis ile derbilerde 3'te 3 peşinde]]></title>
+<description><![CDATA[Trendyol Süper Lig'in 15. haftasında yarın deplasmanda Fenerbahçe ile karşılaşacak Trabzonspor, teknik direktörü Thomas Reis yönetiminde kısa sürede üç büyük takım karşısında galibiyete imza atmanın mücadelesini verecek.]]></description>
+<pubDate>Sat, 12 Dec 2026 12:04:41 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/trabzonspor-thomas-reis-ile-derbilerde-3te-3-pesinde-3506015"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b0c2e5d23710802fb067278.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d09bca35955c3598c15a7</guid>
+<link>https://www.cnnturk.com/turkiye/meclis-baskani-samda-sarayla-gorustu-bir-anlamda-cumhurbaskani-ziyaretine-hazirlikti-3506012</link>
+<title><![CDATA[Meclis Başkanı Şam'da Şara'yla görüştü! "Bir anlamda Cumhurbaşkanı ziyaretine hazırlıktı"]]></title>
+<description><![CDATA[TBMM Başkanı Numan Kurtulmuş’un Suriye’ye gerçekleştirdiği resmî ziyaret dönüşünde uçakta gazetecilerin gündeme dair sorularını yanıtladı. ]]></description>
+<pubDate>Sat, 12 Dec 2026 12:46:05 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/meclis-baskani-samda-sarayla-gorustu-bir-anlamda-cumhurbaskani-ziyaretine-hazirlikti-3506012"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d0b18a35955c3598c15ab.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d08aa9f1f3657696c3fa1</guid>
+<link>https://www.cnnturk.com/otomobil/skoda-ralli-tutkusunu-dijital-dunyaya-tasiyor-3506010</link>
+<title><![CDATA[Škoda, Ralli Tutkusunu Dijital Dünyaya Taşıyor]]></title>
+<description><![CDATA[Škoda Motorsport eRally Challenge, yedinci sezonuyla ralli tutkunlarını yeniden bir araya getiriyor.]]></description>
+<pubDate>Sat, 12 Dec 2026 11:42:04 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/otomobil/skoda-ralli-tutkusunu-dijital-dunyaya-tasiyor-3506010"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d08d39f1f3657696c3fa3.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d0812532b1bddad505827</guid>
+<link>https://www.cnnturk.com/ekonomi/avrupa-yatirim-bankasindan-turkiyeye-yeni-yatirim-mesaji-666-milyon-avroluk-kaynak-3506009</link>
+<title><![CDATA[Avrupa Yatırım Bankası'ndan Türkiye'ye yeni yatırım mesajı! 666 milyon avroluk kaynak]]></title>
+<description><![CDATA[Avrupa Yatırım Bankası (AYB), Türkiye'de özellikle özel sektörün gelişimini destekleyecek yeni yatırım projelerini değerlendirmeye hazır olduğunu açıkladı. Banka, iklim değişikliğiyle mücadele, sürdürülebilir altyapı ve çevre yatırımları başta olmak üzere farklı alanlarda finansman imkanlarını gündemine alabilecek.]]></description>
+<pubDate>Sat, 12 Dec 2026 11:40:07 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/ekonomi/avrupa-yatirim-bankasindan-turkiyeye-yeni-yatirim-mesaji-666-milyon-avroluk-kaynak-3506009"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d0862532b1bddad50582b.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d035c9f1f3657696c3f9b</guid>
+<link>https://www.cnnturk.com/teknoloji/yapay-zeka-icin-dugmeye-basilmali-3506007</link>
+<title><![CDATA[Yapay Zeka İçin Düğmeye Basılmalı]]></title>
+<description><![CDATA[Microsoft teknoloji dünyasında tehlike çanlarını çalıyor. Yazılım devinin hazırladığı yeni yol haritası, Washington’a kritik bir rol biçiyor.]]></description>
+<pubDate>Sat, 12 Dec 2026 11:19:11 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/teknoloji/yapay-zeka-icin-dugmeye-basilmali-3506007"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d03799f1f3657696c3f9d.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d03179f1f3657696c3f92</guid>
+<link>https://www.cnnturk.com/teknoloji/muthis-bir-performans-gosterdi-3506006</link>
+<title><![CDATA[Müthiş bir performans gösterdi]]></title>
+<description><![CDATA[Alibaba’nın ücretsiz yapay zeka modeli Qwen4, ChatGPT ve benzerlerine olan bağımlılığı azaltacak gibi görünüyor.]]></description>
+<pubDate>Sat, 12 Dec 2026 11:18:17 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/teknoloji/muthis-bir-performans-gosterdi-3506006"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d033a9f1f3657696c3f94.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d02889f1f3657696c3f8b</guid>
+<link>https://www.cnnturk.com/teknoloji/microsoft-exchangede-ciddi-bir-guvenlik-acigi-kesfedildi-3506005</link>
+<title><![CDATA[Microsoft Exchange’de ciddi bir güvenlik açığı keşfedildi]]></title>
+<description><![CDATA[Siber korsanlar Microsoft’un kurumsal posta hizmetine kafayı takmış durumda. Yazılım devi krizi kontrol altına almak için 5 ay önce rafa kaldırdığı bir güvenlik kalkanına sarıldı.]]></description>
+<pubDate>Sat, 12 Dec 2026 11:17:03 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/teknoloji/microsoft-exchangede-ciddi-bir-guvenlik-acigi-kesfedildi-3506005"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d02f59f1f3657696c3f8d.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d02599f1f3657696c3f82</guid>
+<link>https://www.cnnturk.com/teknoloji/jalapeno-fiyaskoya-mi-donustu-3506004</link>
+<title><![CDATA[Jalapeño fiyaskoya mı dönüştü]]></title>
+<description><![CDATA[Son zamanlarda OpenAI’ın ismini yeni yapay zeka modelleriyle değil de daha farklı konularla duyuyoruz. Ancak bu seferki durum gerçekten farklı. Şirketin üzerine titrediği Jalapeño işlemcisi hakkında söylenenler pek hayra alamet değil.]]></description>
+<pubDate>Sat, 12 Dec 2026 11:14:53 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/teknoloji/jalapeno-fiyaskoya-mi-donustu-3506004"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d02719f1f3657696c3f84.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d02199f1f3657696c3f79</guid>
+<link>https://www.cnnturk.com/teknoloji/5-watt-ile-gelen-performans-3506003</link>
+<title><![CDATA[5 Watt ile gelen performans]]></title>
+<description><![CDATA[Apple’ın M5 Pro’su bu sefer performansıyla değil, enerji verimliliğiyle dikkatleri üstüne çekti.]]></description>
+<pubDate>Sat, 12 Dec 2026 11:14:01 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/teknoloji/5-watt-ile-gelen-performans-3506003"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d02419f1f3657696c3f7b.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d01cb9f1f3657696c3f73</guid>
+<link>https://www.cnnturk.com/teknoloji/fbi-bosuna-uyarmamis-3506002</link>
+<title><![CDATA[FBI boşuna uyarmamış]]></title>
+<description><![CDATA[Siber güvenlik şirketi CrowdStrike’ın ulaştığı veriler, dijital dünyanın karşı karşıya olduğu tehlikenin boyutunu gözler önüne serdi. Uzmanlar güvenlik ekiplerinin yakın zamanda iş yükünün altında ezilebileceğini düşünüyor.]]></description>
+<pubDate>Sat, 12 Dec 2026 11:13:06 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/teknoloji/fbi-bosuna-uyarmamis-3506002"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d020b9f1f3657696c3f75.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d017d9f1f3657696c3f6b</guid>
+<link>https://www.cnnturk.com/teknoloji/yuzlerce-kisiyi-isten-cikariyor-3506001</link>
+<title><![CDATA[Yüzlerce kişiyi işten çıkarıyor]]></title>
+<description><![CDATA[Spotify yönetimi sektörün yeni bir dönemin eşiğinde olduğunu düşünüyor. Şirket bu düşünce doğrultusunda da birçok çalışanıyla yollarını ayırmaya hazırlanıyor.]]></description>
+<pubDate>Sat, 12 Dec 2026 11:11:47 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/teknoloji/yuzlerce-kisiyi-isten-cikariyor-3506001"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d01bd9f1f3657696c3f6d.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d0171a35955c3598c15a2</guid>
+<link>https://www.cnnturk.com/turkiye/20-yil-hapis-cezasiyla-aranan-hukumlu-burun-estetigi-yaptirirken-yakalandi-3506000</link>
+<title><![CDATA[20 yıl hapis cezasıyla aranan hükümlü, burun estetiği yaptırırken yakalandı]]></title>
+<description><![CDATA[İçişleri Bakanlığı, Şanlıurfa'da 20 yıl kesinleşmiş hapis cezası ile aranan H.K.'nın, burun estetiği operasyonu yaptırdığı sırada yakalandığını açıkladı.]]></description>
+<pubDate>Sat, 12 Dec 2026 11:11:05 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/20-yil-hapis-cezasiyla-aranan-hukumlu-burun-estetigi-yaptirirken-yakalandi-3506000"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d0177a35955c3598c15a4.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d00ed9f1f3657696c3f62</guid>
+<link>https://www.cnnturk.com/teknoloji/bilinmeyen-detaylar-ortaya-cikti-3505998</link>
+<title><![CDATA[Bilinmeyen detaylar ortaya çıktı]]></title>
+<description><![CDATA[SAP cephesinde bu aralar sular durulmuyor. Almanya’da yapılan kapsamlı bir araştırma dikkat çekici ayrıntıları gün yüzüne çıkardı.]]></description>
+<pubDate>Sat, 12 Dec 2026 11:10:11 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/teknoloji/bilinmeyen-detaylar-ortaya-cikti-3505998"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d015b9f1f3657696c3f64.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d00a59f1f3657696c3f57</guid>
+<link>https://www.cnnturk.com/otomobil/mg-20nci-yilina-rekorlarla-giriyor-3505996</link>
+<title><![CDATA[MG, 20’nci Yılına Rekorlarla Giriyor]]></title>
+<description><![CDATA[MG, dünyanın en büyük otomotiv üreticilerinden SAIC Motor çatısı altında 20’nci yılına rekorlarla girmeye hazırlanıyor.]]></description>
+<pubDate>Sat, 12 Dec 2026 11:07:47 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/otomobil/mg-20nci-yilina-rekorlarla-giriyor-3505996"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d00cc9f1f3657696c3f59.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1d006f9f1f3657696c3f4f</guid>
+<link>https://www.cnnturk.com/otomobil/mercedes-amg-c-53-680-beygirle-geliyor-3505995</link>
+<title><![CDATA[Mercedes-AMG C 53 680 beygirle geliyor]]></title>
+<description><![CDATA[Mercedes-AMG C 53, 680 bg seviyesine ulaşan gücüyle yüksek performans sunuyor. 0’dan 100 km/sa hıza yalnızca 3,2 saniyede ulaşarak etkileyici bir hızlanma performansı sergiliyor.]]></description>
+<pubDate>Sat, 12 Dec 2026 11:06:45 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/otomobil/mercedes-amg-c-53-680-beygirle-geliyor-3505995"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d008f9f1f3657696c3f51.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1cffd7532b1bddad505805</guid>
+<link>https://www.cnnturk.com/spor/diger-sporlar/yillarca-bekleniyordu-anthony-joshua-tyson-furyyi-maglup-etti-3505994</link>
+<title><![CDATA[Yıllarca bekleniyordu! Anthony Joshua, Tyson Fury'yi mağlup etti...]]></title>
+<description><![CDATA[İngiliz boksör Anthony Joshua, vatandaşı Tyson Fury'yi çoğunluk kararıyla yenerek WBA ağır sıklet kemerinin sahibi oldu.]]></description>
+<pubDate>Sat, 12 Dec 2026 11:06:18 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/diger-sporlar/yillarca-bekleniyordu-anthony-joshua-tyson-furyyi-maglup-etti-3505994"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d0036532b1bddad505808.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1cffca532b1bddad505803</guid>
+<link>https://www.cnnturk.com/ekonomi/dogal-gaz-destegine-yuzde-160-zam-yeni-odeme-tutarlari-aciklandi-3505993</link>
+<title><![CDATA[Doğal gaz desteğine yüzde 160 zam! Yeni ödeme tutarları açıklandı]]></title>
+<description><![CDATA[Aile ve Sosyal Hizmetler Bakanlığı, ihtiyaç sahibi hanelere yönelik Doğal Gaz Tüketim Desteği'nde artışa gitti. Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, destek tutarlarının yüzde 160 artırıldığını açıkladı. Yeni düzenlemeyle birlikte aylık doğal gaz desteği 490 TL ile 1.140 TL arasında değişecek.]]></description>
+<pubDate>Sat, 12 Dec 2026 11:06:32 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/ekonomi/dogal-gaz-destegine-yuzde-160-zam-yeni-odeme-tutarlari-aciklandi-3505993"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d002a532b1bddad505807.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1cff41532b1bddad5057f7</guid>
+<link>https://www.cnnturk.com/spor/nba/nba-kupasinda-sampiyon-belli-oldu-3505992</link>
+<title><![CDATA[NBA Kupası'nda şampiyon belli oldu]]></title>
+<description><![CDATA[Amerikan Basketbol Ligi Kupası'nı (NBA Cup), finalde San Antonio Spurs'ü 94-84 mağlup eden Boston Celtics kazandı.]]></description>
+<pubDate>Sat, 12 Dec 2026 11:02:58 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/nba/nba-kupasinda-sampiyon-belli-oldu-3505992"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1cffab532b1bddad5057fc.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1cfd87a35955c3598c159b</guid>
+<link>https://www.cnnturk.com/advertorial/casper-1-saatte-servis-ile-zamaniniz-size-kalsin-3505991</link>
+<title><![CDATA[Casper 1 Saatte Servis ile zamanınız size kalsın]]></title>
+<description><![CDATA[Bir toplantı öncesinde bilgisayarınız açılmadığında ya da sınav döneminde tabletiniz arızalandığında günlerce beklemek istemezsiniz. Casper, 8 şehirde sunduğu 1 Saatte Servis hizmetiyle uygun arızaların onarımını bir saat içinde tamamlamayı hedefleyerek işinize, eğitiminize ve günlük hayatınıza daha kısa sürede dönmenize yardımcı oluyor.]]></description>
+<pubDate>Sat, 12 Dec 2026 12:15:35 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/advertorial/casper-1-saatte-servis-ile-zamaniniz-size-kalsin-3505991"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1cffa0a35955c3598c159d.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1cfba0532b1bddad5057d6</guid>
+<link>https://www.cnnturk.com/video/kultur-sanat/bakan-ersoy-10-mini-dizi-11-4-milyar-gosterim-elde-etti-3505986</link>
+<title><![CDATA[Bakan Ersoy: 10 mini dizi 11,4 milyar gösterim elde etti]]></title>
+<description><![CDATA[Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, yılın ilk 9 ayında Türkiye'nin turizm gelirinin 51 milyar doları aştığını söyledi. Bakan Ersoy, Türk dizilerinin küresel etkisinin de altını çizdi. Yeni yapımlarla Türkiye'nin pek çok bölgesinin dünyanın dikkatine sunulduğunu işaret etti. Genel Kurul'da yapılan oylamayla Kültür ve Turizm Bakanlığı'nın 2027 yılı bütçesi kabul edildi.]]></description>
+<pubDate>Sat, 12 Dec 2026 11:01:08 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/kultur-sanat/bakan-ersoy-10-mini-dizi-11-4-milyar-gosterim-elde-etti-3505986"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1cfcc6532b1bddad5057e2.jpg</image>
+</item>
+</channel>
+</rss>

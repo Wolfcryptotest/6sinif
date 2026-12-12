@@ -1,0 +1,718 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCn6dNfiRE_Xunu7iMyvD7AA"/>
+ <id>yt:channel:n6dNfiRE_Xunu7iMyvD7AA</id>
+ <yt:channelId>n6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+ <title>Habertürk TV</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA"/>
+ <author>
+  <name>Habertürk TV</name>
+  <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+ </author>
+ <published>2012-04-05T07:48:26+00:00</published>
+ <entry>
+  <id>yt:video:uhEt_Hhs0b8</id>
+  <yt:videoId>uhEt_Hhs0b8</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Meclis Başkanı Numan Kurtulmuş'tan Kritik Suriye Ve İç Siyaset Mesajları!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=uhEt_Hhs0b8"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-12T10:30:39+00:00</published>
+  <updated>2026-12-12T10:30:39+00:00</updated>
+  <media:group>
+   <media:title>Meclis Başkanı Numan Kurtulmuş'tan Kritik Suriye Ve İç Siyaset Mesajları!</media:title>
+   <media:content url="https://www.youtube.com/v/uhEt_Hhs0b8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/uhEt_Hhs0b8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>TBMM Başkanı Numan Kurtulmuş, devrim sonrası Suriye'ye Meclis Başkanı düzeyinde ilk resmi ziyareti gerçekleştirdi. Şam'daki yoğun temaslarının ardından dönüş yolunda önemli açıklamalarda bulunan Kurtulmuş'un hem dış politikaya hem de iç siyasete dair kritik mesajlarını, ziyarete eşlik eden Habertürk muhabiri Sena Alkan canlı yayında Kübranur Uslu'ya aktardı.
+
+Ahmet Şara ile yapılan görüşmenin perde arkasını paylaşan Kurtulmuş, Cumhurbaşkanı Recep Tayyip Erdoğan'ın önümüzdeki dönemde gerçekleştirmesi planlanan Suriye ziyareti için hazırlıkların sürdüğünü belirterek Şam'daki tüm üst düzey yetkililerin bu ziyareti beklediğini ifade etti. &quot;Suriye, Suriyelilerindir&quot; vurgusu yapan TBMM Başkanı, Türkiye'nin hiçbir zaman askeri operasyon ya da fetih niyeti taşımadığını, bölgedeki tüm kesimlerin huzur içinde yaşamasını istediğini dile getirdi. Ayrıca Halep'in Şeyh Maksut Mahallesi'ndeki Şeyh Hasan Camii'nin yeniden imarı, Emevi Camii'nde kılınan cuma namazı, PYD/YPG'nin Suriye'ye entegrasyon süreci ve İsrail'in Suriye'nin güneyindeki saldırılarına ilişkin değerlendirmelerde bulundu.
+
+İç siyaset başlıklarına da değinen Numan Kurtulmuş; Ahmet Türk'ün göreve iadesini &quot;fevkalade olumlu&quot; bulduğunu, terör tehdidinin tamamen ortadan kalkmasıyla kayyum atamalarına gerek kalmayacağını söyledi. İzleme Komisyonu'na üye vermeyen partilere çağrısını yineleyen Kurtulmuş, CHP Genel Başkanı Özgür Özel hakkındaki fezleke sorusu üzerine Türkiye'nin dokunulmazlıklar meselesini baştan ele alması gerektiğini vurguladı ve Meclis'e kapsamlı bir Siyasi Etik Yasası getirilmesi çağrısında bulundu.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="46"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:sZkujllMgjI</id>
+  <yt:videoId>sZkujllMgjI</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>#CANLI - Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu konuşuyor</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=sZkujllMgjI"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-12T10:24:15+00:00</published>
+  <updated>2026-12-12T10:43:58+00:00</updated>
+  <media:group>
+   <media:title>#CANLI - Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu konuşuyor</media:title>
+   <media:content url="https://www.youtube.com/v/sZkujllMgjI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/sZkujllMgjI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Habertürk TV YouTube Kanalına Abone Ol ➤ https://hbr.tk/2mdILN</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="53"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:mwcP3qvV1p4</id>
+  <yt:videoId>mwcP3qvV1p4</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Elazığ'da Dev Yaban Domuzu Sürüsü: Vatandaşların Şaşkınlığı Kameraya Yansıdı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/mwcP3qvV1p4"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-12T10:15:36+00:00</published>
+  <updated>2026-12-12T10:15:39+00:00</updated>
+  <media:group>
+   <media:title>Elazığ'da Dev Yaban Domuzu Sürüsü: Vatandaşların Şaşkınlığı Kameraya Yansıdı</media:title>
+   <media:content url="https://www.youtube.com/v/mwcP3qvV1p4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/mwcP3qvV1p4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Elazığ'ın Keban ilçesinde yiyecek arayışına çıkan dev bir yaban domuzu sürüsü, kırsal alanda cep telefonu kamerasıyla görüntülendi. Sayıları onlarca olduğu tahmin edilen yaban domuzlarının, dağlık ve kayalık arazide toplu halde ilerlediği anlar dikkat çekti.
+
+Sürünün bir arada hareket etme ve yavruları koruma düzeni, o anları kaydeden vatandaşların da ilgisini çekti. Görüntüleri çeken kişilerin, &quot;Büyükleri önde ve arkada gidiyor, küçükleri ortada gidiyor&quot; şeklindeki şaşkınlık dolu ifadeleri kayıtlara yansıdı. Bölgede bir süre dolaşan yaban domuzu sürüsü, daha sonra gözden kayboldu.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="5" average="5.00" min="1" max="5"/>
+    <media:statistics views="1169"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:PAX3mRpDY7M</id>
+  <yt:videoId>PAX3mRpDY7M</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Dijital Dünyada Yeni Tehdit: &quot;Slopaganda&quot; Nedir? Sahte Videolara Karşı Ne Yapılmalı?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=PAX3mRpDY7M"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-12T10:00:21+00:00</published>
+  <updated>2026-12-12T10:00:21+00:00</updated>
+  <media:group>
+   <media:title>Dijital Dünyada Yeni Tehdit: &quot;Slopaganda&quot; Nedir? Sahte Videolara Karşı Ne Yapılmalı?</media:title>
+   <media:content url="https://www.youtube.com/v/PAX3mRpDY7M?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/PAX3mRpDY7M/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Habertürk TV ekranlarında yayınlanan Burası Hafta Sonu programında, dijital dünyanın yeni tehdidi &quot;Slopaganda&quot; tüm yönleriyle ele alındı. Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran'ın milli güvenlik açısından ciddi bir risk olarak tanımladığı, yapay zeka ile üretilen sahte savaş görüntüleri ve devlet görevlilerine yönelik manipülatif videoların toplum üzerindeki etkilerini Akademisyen ve Yazar Yüce Zerey değerlendirdi.
+
+İngilizce &quot;slop&quot; (yapay zeka çöpü) ve &quot;propaganda&quot; kelimelerinin birleşiminden doğan slopagandanın toplumdaki gerçeklik algısını nasıl zedelediğini anlatan Yüce Zerey, bu içeriklerin arkasındaki büyük reklam geliri motivasyonuna dikkat çekti. Sosyal medya platformlarının &quot;yapay zeka etiketi&quot; uygulamasının tek başına yeterli olmadığını vurgulayan Zerey; aşırı öfke veya korku tetikleyen videolara karşı &quot;3 saniye durma ve iki güvenilir kaynaktan doğrulama&quot; kuralını önerdi. Ayrıca ses ve görüntü klonlama yoluyla yapılan dolandırıcılıklara karşı ailelerin kendi aralarında gizli bir parola belirlemesi gerektiğinin altını çizdi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="28"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:kguN91zHROc</id>
+  <yt:videoId>kguN91zHROc</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Yolu İzinsiz İşgal Edenlere Hangi Cezalar Uygulanıyor? Esnaf Kaldırıma Duba Koyabilir Mi?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=kguN91zHROc"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-12T09:30:09+00:00</published>
+  <updated>2026-12-12T09:30:10+00:00</updated>
+  <media:group>
+   <media:title>Yolu İzinsiz İşgal Edenlere Hangi Cezalar Uygulanıyor? Esnaf Kaldırıma Duba Koyabilir Mi?</media:title>
+   <media:content url="https://www.youtube.com/v/kguN91zHROc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/kguN91zHROc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Dükkan, ev ve apartman önlerine duba, sandalye veya zincir koyarak park alanlarını izinsiz işgal etmek suç mu, hapis cezası gerektirir mi? Hatalı park ederek otopark girişini kapatan araçlara karşı sürücüler ve bina sakinleri hukuken ne yapabilir?
+
+Habertürk TV ekranlarında yayınlanan Burası Hafta Sonu programına konuk olan Hukukçu Av. Barış Demirkuş, park yeri işgalleri ve izinsiz duba kullanımıyla ilgili merak edilen tüm hukuki detayları değerlendirdi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="131"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:xPMvIj62Qn0</id>
+  <yt:videoId>xPMvIj62Qn0</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Giresun'da Yolu Kapatan Tırın Dorsesini Vatandaşlar Böyle İtti! Dayanışma Anları Kamerada #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/xPMvIj62Qn0"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-12T09:15:19+00:00</published>
+  <updated>2026-12-12T09:15:23+00:00</updated>
+  <media:group>
+   <media:title>Giresun'da Yolu Kapatan Tırın Dorsesini Vatandaşlar Böyle İtti! Dayanışma Anları Kamerada #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/xPMvIj62Qn0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/xPMvIj62Qn0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Giresun'un Şebinkarahisar ilçesinde buzlanma nedeniyle kayarak yolu tamamen kapatan tırın dorsesi, yoldan geçen vatandaşların el birliğiyle itmesi sonucu yoldan kaldırıldı.
+
+Şebinkarahisar'dan Giresun istikametine seyir halinde olan bir tır, ilçeye bağlı Pınarlar köyü mevkiinde buzlanma sebebiyle kayarak yolda kaldı. Tırın dorsesinin yolu kapatmasıyla bölgede ulaşım tamamen dururken, güzergahta uzun araç kuyrukları oluştu. Yolda bekleyen araçlardaki vatandaşlar, ulaşımın yeniden sağlanması için soğuk havaya aldırış etmeden harekete geçti. Kar ve buzla kaplı zeminde tırın dorsesini omuz omuza vererek iten vatandaşlar, yolun bir bölümünü açmayı başardı. Yapılan yardımla birlikte ulaşım tek şeritten yeniden trafiğe açıldı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="16" average="5.00" min="1" max="5"/>
+    <media:statistics views="2484"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:64jc6Qi5weQ</id>
+  <yt:videoId>64jc6Qi5weQ</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>İsrail'de 19 Yıllık Netanyahu Dönemi Bitti: Eisenkot İle Gazze'de Neler Değişecek?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=64jc6Qi5weQ"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-12T09:00:16+00:00</published>
+  <updated>2026-12-12T09:00:17+00:00</updated>
+  <media:group>
+   <media:title>İsrail'de 19 Yıllık Netanyahu Dönemi Bitti: Eisenkot İle Gazze'de Neler Değişecek?</media:title>
+   <media:content url="https://www.youtube.com/v/64jc6Qi5weQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/64jc6Qi5weQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İsrail'de 19 yıllık Binyamin Netanyahu iktidarı resmen sona erdi ve çok parçalı yeni koalisyon hükümetinin başına Gadi Eisenkot geçti. Peki, 58 milletvekiliyle güvenoyu alan bu kırılgan hükümet ayakta kalabilecek mi? Asker kökenli yeni Başbakan Eisenkot ile İsrail'in Gazze, Hamas ve Batı Şeria politikasında bir değişiklik yaşanacak mı?
+
+Habertürk TV'de yayınlanan Burası Hafta Sonu programına konuk olan Akademisyen Dr. Abdullah Erboğa, İsrail'de başlayan Eisenkot döneminin bölgeye, Filistin'e ve küresel dengelere etkilerini değerlendirdi. Erboğa; eski Genelkurmay Başkanı ve Savaş Kabinesi üyesi Eisenkot'un ulusal güvenlik yaklaşımını, Netanyahu'nun halkı sokağa çağıran popülist muhalefet stratejisini ve ABD Başkanı Donald Trump'ın üç aşamalı Gazze barış planının geleceğini masaya yatırdı. Özellikle Dahiya Doktrini'nin mimarı olarak bilinen Eisenkot'un ABD ile ilişkileri toparlama çabası ile sahadaki askeri refleksleri arasındaki dengeye dikkat çekti.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="395"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:FNYxAqx3ilc</id>
+  <yt:videoId>FNYxAqx3ilc</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>2027 Yeni Yıl Tarifeleri Netleşti! Pasaport, Ehliyet, IMEI Ve Muayene Ne Kadar Olacak?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=FNYxAqx3ilc"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-12T08:30:25+00:00</published>
+  <updated>2026-12-12T08:30:26+00:00</updated>
+  <media:group>
+   <media:title>2027 Yeni Yıl Tarifeleri Netleşti! Pasaport, Ehliyet, IMEI Ve Muayene Ne Kadar Olacak?</media:title>
+   <media:content url="https://www.youtube.com/v/FNYxAqx3ilc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/FNYxAqx3ilc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>2027 yılına girerken pasaport, ehliyet, yurt dışı telefon (IMEI) kayıt ücreti, araç muayene bedelleri ve trafik cezalarında geçerli olacak yeni tarifeler netleşti. Habertürk TV'de yayınlanan Burası Hafta Sonu programına konuk olan Sosyal Güvenlik Uzmanı Murat Göktaş, %27,83 olarak açıklanan yeniden değerleme oranı sonrası 1 Ocak 2027 itibarıyla uygulanacak zamlı tutarları ve yıl bitmeden işlem yaptırarak sağlanabilecek tasarruf kalemlerini değerlendirdi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="550"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Z1Jtiurw6PY</id>
+  <yt:videoId>Z1Jtiurw6PY</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Sırbistan'da Mühimmat Fabrikasında Şiddetli Patlama: 2,8 Büyüklüğünde Sarsıntı Kaydedildi</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Z1Jtiurw6PY"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-12T08:00:32+00:00</published>
+  <updated>2026-12-12T09:03:14+00:00</updated>
+  <media:group>
+   <media:title>Sırbistan'da Mühimmat Fabrikasında Şiddetli Patlama: 2,8 Büyüklüğünde Sarsıntı Kaydedildi</media:title>
+   <media:content url="https://www.youtube.com/v/Z1Jtiurw6PY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/Z1Jtiurw6PY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Sırbistan'ın başkenti Belgrad'ın güneybatısındaki Bariç bölgesinde bulunan Prva Iskra savunma sanayi ve mühimmat fabrikasında arka arkaya şiddetli patlamalar meydana geldi. Patlamaların ardından fabrikada büyük bir yangın çıkarken olay yerine çok sayıda itfaiye, sağlık ve kurtarma ekibi sevk edildi.
+
+İlk belirlemelere göre çok sayıda kişinin yaralandığı olayda henüz resmi bir can kaybı bildirilmedi ancak yetkililer yeni patlama riskine ve yangının fabrikanın diğer bölümlerine sıçramasına karşı bölgede tahliyeleri başlattı. Kilometrelerce öteden duyulan ve çevredeki evlerin kapı ile pencerelerinde hasara yol açan patlamalar adeta deprem etkisi yarattı. Sırbistan Sismoloji Kurumu, patlamaların ardından bölgede 2,8 büyüklüğünde bir sarsıntı kaydedildiğini açıkladı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="16" average="5.00" min="1" max="5"/>
+    <media:statistics views="3608"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:x_7qTRI1jsY</id>
+  <yt:videoId>x_7qTRI1jsY</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Zeytinyağında 600 Bin Tonluk Rekolte Kapıda! Bolluk Fiyatlara Nasıl Yansıyacak?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=x_7qTRI1jsY"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-12T07:30:36+00:00</published>
+  <updated>2026-12-12T07:30:37+00:00</updated>
+  <media:group>
+   <media:title>Zeytinyağında 600 Bin Tonluk Rekolte Kapıda! Bolluk Fiyatlara Nasıl Yansıyacak?</media:title>
+   <media:content url="https://www.youtube.com/v/x_7qTRI1jsY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/x_7qTRI1jsY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Uluslararası Zeytin Konseyi tahminlerine göre Türkiye'nin zeytinyağı üretimi bu yıl yüzde 67,7 artışla 520 bin ton seviyesine ulaşacak ve Türkiye dünya ikinciliğini koruyacak. Peki, beklenen bu rekor rekolte etiketlere nasıl yansıyacak? 2027 yılı zeytin ve zeytinyağı için bolluk senesi mi olacak?
+
+Habertürk TV ekranlarında yayınlanan Burası Hafta Sonu programına konuk olan Zeytinyağı Üreticisi Ekmel Eratan, sahadaki son durumu, 600 bin tona ulaşabilecek rekolte beklentisini ve tüketiciyi bekleyen kritik riskleri değerlendirdi.
+
+Eratan; yağlık zeytindeki bolluğun fiyatları dengede tutacağını ancak artan maliyetler ve bu yıl zeytin meyvesinin fazla su alması nedeniyle düşen yağ veriminin de hesaba katılması gerektiğini vurguladı. Sosyal medyada gerçekçi olmayan fiyatlarla satış yapan sahte üreticilere karşı uyarıda bulunan Eratan, gerçek zeytinyağını sahtesinden ayırt etmenin tek kesin yolunun güvenilir laboratuvar analizi olduğunun altını çizdi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="2215"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:qtncnihGFcY</id>
+  <yt:videoId>qtncnihGFcY</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>ABD Başkanı Trump: &quot;Eisenkot Dünya İle Daha İyi İlişkiler Kuracaktır&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=qtncnihGFcY"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-12T07:00:23+00:00</published>
+  <updated>2026-12-12T07:00:23+00:00</updated>
+  <media:group>
+   <media:title>ABD Başkanı Trump: &quot;Eisenkot Dünya İle Daha İyi İlişkiler Kuracaktır&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/qtncnihGFcY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/qtncnihGFcY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İsrail siyasetinde iktidar değişiminin ardından sıcak gelişmeler yaşanıyor. Başbakanlık koltuğuna oturan yeni İsrail Başbakanı Eisenkot, ilk kabine toplantısını gerçekleştirdi. Göreve başlamasının ardından işgal altındaki Doğu Kudüs'te bulunan Burak Duvarı'nı ziyaret eden Eisenkot, yeni dönemin ilk adımlarını attı.
+
+Muhalefete düşen eski Başbakan Netanyahu ise seçim yenilgisinin ardından destekçilerini cumartesi akşamı protesto gösterisi için sokağa çağırdı. Yeni yönetimi &quot;tehlikeli ve solcu&quot; olarak niteleyen Netanyahu, destekçilerine &quot;Ülkemizi kurtarmak için gösteriye kitleler halinde gelin&quot; çağrısında bulundu.
+
+İsrail'de Netanyahu döneminin sona ermesine ilişkin ABD Başkanı Donald Trump'tan da dikkat çeken bir değerlendirme geldi. Amerikan haber platformu Axios'a konuşan Trump, Netanyahu'nun görevi bırakması için &quot;Artık zamanı gelmişti&quot; ifadelerini kullandı. Netanyahu döneminde İsrail'in imajının zedelendiğini belirten Trump, yeni Başbakan Eisenkot'un dış dünyayla daha iyi ilişkiler kuracağını düşündüğünü söyledi. Yemin töreninin ardından telefonda görüşen ikiliden Trump'ın Eisenkot'u Beyaz Saray'a davet ettiği, görüşmenin ise gelecek ay yapılmasının beklendiği bildirildi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="3277"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:57jUXdl7jVA</id>
+  <yt:videoId>57jUXdl7jVA</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Cumhurbaşkanı Erdoğan'dan Türk Dünyasına Birlik Mesajı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=57jUXdl7jVA"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-12T06:30:59+00:00</published>
+  <updated>2026-12-12T06:30:59+00:00</updated>
+  <media:group>
+   <media:title>Cumhurbaşkanı Erdoğan'dan Türk Dünyasına Birlik Mesajı</media:title>
+   <media:content url="https://www.youtube.com/v/57jUXdl7jVA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/57jUXdl7jVA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cumhurbaşkanı Recep Tayyip Erdoğan, İstanbul'da düzenlenen Dünya Türk Dili Ailesi Günü etkinliği ve &quot;Kardeşliğe Adanmış Bir Ömür: Gündüz Oturmadan, Gece Uyumadan&quot; kitabının tanıtım programında Türk dünyasına seslendi. Türk devletleriyle gelişen kültürel, ekonomik ve stratejik iş birliğine dikkat çeken Erdoğan, &quot;Bu birliği, bu beraberliği, bu kardeşliği inşallah kimse bozamayacak&quot; ifadelerini kullandı.
+
+Konuşmasında Orta Koridor'un küresel önemine vurgu yapan Cumhurbaşkanı Erdoğan, bu hattın Avrupa'yı Asya'ya, Anadolu'yu Kafkasya'ya, Hazar'ı Orta Asya'ya bağlayan stratejik bir omurga olduğunu belirtti. Önümüzdeki dönemde demir yolu ve kara yolu bağlantılarını geliştirerek koridorun kapasitesini artırmanın temel hedefleri arasında yer aldığını kaydetti. Erdoğan ayrıca Türkiye Yüzyılı hedeflerini Türk dünyasının yükselişinden ayrı düşünmediklerini vurguladı.
+
+Programda söz alan AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Kürşad Zorlu ise Türk dünyasına yönelik yeni profesyonel ağ &quot;Kariyerim Türk&quot; uygulamasının hayata geçirildiğini duyurdu. Zorlu, yaklaşık 200 milyonluk coğrafyada 27 milyona yaklaşan genç nüfusu farklı sektörler ve ortak dillerle buluşturacak platformun gençlere yeni bir pencere açacağını açıkladı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="12" average="5.00" min="1" max="5"/>
+    <media:statistics views="1920"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:meKN9PheYz0</id>
+  <yt:videoId>meKN9PheYz0</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>ABD'de Camiye Silahlı Saldırının Perde Arkası: 21 Yaşındaki Güvenlik Görevlisi Katliamı Önledi</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=meKN9PheYz0"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-12T06:00:20+00:00</published>
+  <updated>2026-12-12T06:28:45+00:00</updated>
+  <media:group>
+   <media:title>ABD'de Camiye Silahlı Saldırının Perde Arkası: 21 Yaşındaki Güvenlik Görevlisi Katliamı Önledi</media:title>
+   <media:content url="https://www.youtube.com/v/meKN9PheYz0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/meKN9PheYz0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD'nin Wisconsin eyaletine bağlı Milwaukee kentinde bir camiye cuma vakti düzenlenen silahlı saldırının perde arkası ve ülkede artan nefret suçları Habertürk TV ekranlarında ele alındı.
+
+Burası Hafta Sonu programında Murat Güloğlu'nun sorularını yanıtlayan gazeteci Anıl Sural, Washington'dan canlı bağlantıyla saldırıya ilişkin çarpıcı detayları aktardı. Boynunda gamalı haç (Nazi) sembolü bulunan ve beyaz üstünlüğünü savunan 19 yaşındaki saldırganın, tam donanımlı silahlarla canlı yayın açarak gerçekleştirdiği saldırıda büyük bir katliamı 21 yaşındaki güvenlik görevlisi David'in (Davut) canını siper ederek önlediği bildirildi.
+
+Olay yerinde etkisiz hale getirilen saldırganın ardından ABD'de Müslümanlara yönelik artan tehditler yeniden gündeme geldi. Teksas'ta iki caminin kundaklanması, başkent Washington yakınlarındaki Türk camisine yapılan bomba ihbarı, ülke genelinde 3 bine yakın camide alınan ek polis önlemleri ve FBI'ın yürüttüğü soruşturmaya dair son gelişmeler bu videoda.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="35" average="5.00" min="1" max="5"/>
+    <media:statistics views="4412"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:7mSENXsHw_c</id>
+  <yt:videoId>7mSENXsHw_c</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Muhalefetin Cumhurbaşkanı Adayı Kim? | Enine Boyuna - 11 Aralık 2026</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=7mSENXsHw_c"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-11T23:57:48+00:00</published>
+  <updated>2026-12-12T09:43:36+00:00</updated>
+  <media:group>
+   <media:title>Muhalefetin Cumhurbaşkanı Adayı Kim? | Enine Boyuna - 11 Aralık 2026</media:title>
+   <media:content url="https://www.youtube.com/v/7mSENXsHw_c?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/7mSENXsHw_c/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Manisa Büyükşehir Yeni Parti'den ayrılıyor mu? Manisa'daki itirafçılar kimi suçladı? Yeni Parti'de Manisa Büyükşehir krizi. Özel: ''Besim Başkan AK Parti'ye geçmez.'' Dutlulu: ''Partiden ayrılmak gündemimde.'' Ferdi Zeyrek'in fotoğrafını kaldırdı mı? Yavuzyılmaz'ın istifasının perde arkası ne?
+Hakkında neden soruşturma açıldı? Seçimde hangi partiler ittifak yapar?
+
+Enine Boyuna'da Hülya Hökenek soruyor; Saadet Partisi İstanbul Milletvekili Av. Bülent Kaya, Akademisyen Prof. Dr. Yaşar Hacısalihoğlu, Hukukçu Dr. Sermet Erdem, Gazeteciler Ferhat Murat ve Nevzat Çiçek yanıtlıyor.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="24" average="5.00" min="1" max="5"/>
+    <media:statistics views="5600"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ppFisdfWwDE</id>
+  <yt:videoId>ppFisdfWwDE</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>ABD’de Müslümanlara Yönelik Saldırılarda %113 Artış! İslamofobi Ana Akım Siyasete Mi Taşındı?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=ppFisdfWwDE"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-11T23:15:09+00:00</published>
+  <updated>2026-12-12T09:10:03+00:00</updated>
+  <media:group>
+   <media:title>ABD’de Müslümanlara Yönelik Saldırılarda %113 Artış! İslamofobi Ana Akım Siyasete Mi Taşındı?</media:title>
+   <media:content url="https://www.youtube.com/v/ppFisdfWwDE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/ppFisdfWwDE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD’nin Wisconsin eyaletine bağlı Milwaukee kentindeki İslami Davet Merkezi’ne (Milwaukee Islamic Dawah Center) düzenlenen ve 1 kişinin hayatını kaybettiği, 1 kişinin yaralandığı silahlı saldırı tüm boyutlarıyla Habertürk TV ekranlarında masaya yatırıldı. Ahmet Arı’nın moderatörlüğündeki yayında Uluslararası Terör ve Güvenlik Uzmanı Bülent Atasever ile Amasya Üniversitesi Öğretim Üyesi Dr. Yusuf Bahadır Keskin, saldırının güvenlik, istihbarat, silahlanma ve sosyoloji eksenindeki perde arkasını değerlendirdi.
+
+Yayında; 2026 yılı içinde ABD’de Müslümanlara ve İslami merkezlere yönelik saldırıların geçen yıla göre %113 artarak 70’i aştığı, Amerikan-İslam İlişkileri Konseyi (CAIR) verilerine göre 2025’te 8 bin 500’ü aşan ayrımcılık şikayetlerinin son 30 yılın en yüksek seviyesine ulaştığı vurgulandı. Konuklar ayrıca; saldırganın canlı yayın ve oyun psikolojisiyle hareket etme motivasyonunu, ABD’de yarı otomatik tüfeklerin 5-10 dolarlık aparatlarla tam otomatik silaha dönüştürülmesini, kaskındaki Amerikan bayrağı detayını, 2019 Yeni Zelanda Christchurch saldırısıyla benzerlikleri ve Trump dönemindeki göçmen politikaları ile İran savaşının toplumsal kutuplaşmaya etkilerini analiz etti.
+
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="17" average="5.00" min="1" max="5"/>
+    <media:statistics views="2191"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

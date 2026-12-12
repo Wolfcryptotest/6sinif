@@ -1,0 +1,49 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://www.haber27.com/service/rss.xsl"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<atom:link href="https://www.haber27.com/service/rss.php?feed=atom" rel="self" type="text/xml"/>
+		<title><![CDATA[Haber 27]]></title>
+		<description><![CDATA[Haber27-Son Dakika Haberler, Güncel Haber, Dünya  Haber, İsarel Haber, USA NEWS ,İran News,]]></description>
+		<link>https://www.haber27.com/</link>
+		<pubDate>Sat, 12 Dec 2026 14:01:45 +0300</pubDate>
+		<lastBuildDate>Sat, 12 Dec 2026 14:01:45 +0300</lastBuildDate>
+		<language>tr-TR</language>
+		<generator>CM News 6.0</generator>
+		<!--ttl>5</ttl-->
+		<!--category>Newspaper</category-->
+					
+			<item>
+				<pubDate>Sat, 12 Dec 2026 00:05:19 +0300</pubDate>
+				<title><![CDATA[Hekim Birliği’nden Dijital Adım]]></title>
+				<link>https://www.haber27.com/saglik/hekim-birliginden-dijital-adim-13214h</link>
+				<guid isPermaLink="true">https://www.haber27.com/saglik/hekim-birliginden-dijital-adim-13214h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11232.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Hekim Birliği’nden Dijital Adım"/>
+						Hekim Birliği Yapay Zeka Asistanı, Hekim Birliği Akademi'de yayında!
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Thu, 10 Dec 2026 16:26:09 +0300</pubDate>
+				<title><![CDATA[Hekim Birliği Sendikası’ndan forma tepkisi: Şartnameye uymayan ürünler toplatılsın]]></title>
+				<link>https://www.haber27.com/saglik/hekim-birligi-sendikasindan-forma-tepkisi-sartnameye-uymayan-urunler-toplatilsin-13213h</link>
+				<guid isPermaLink="true">https://www.haber27.com/saglik/hekim-birligi-sendikasindan-forma-tepkisi-sartnameye-uymayan-urunler-toplatilsin-13213h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11231.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Hekim Birliği Sendikası’ndan forma tepkisi: Şartnameye uymayan ürünler toplatılsın"/>
+						Hekim Birliği Sendikası, üyelerine dağıtılan formaların teknik şartnameye uygunluğunun incelenmesi için TÜBİTAK’a başvurdu. Sendika, kendilerine ulaşan resmî raporda bazı parametrelerin şartnameye uygun olmadığının tespit edildiğini belirterek formaların toplatılmasını istedi
+					</p>
+					]]>
+				</description>
+			</item>
+		
+	</channel>
+</rss>

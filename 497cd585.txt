@@ -1,0 +1,688 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC9TDTjbOjFB9jADmPhSAPsw"/>
+ <id>yt:channel:9TDTjbOjFB9jADmPhSAPsw</id>
+ <yt:channelId>9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+ <title>NTV</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw"/>
+ <author>
+  <name>NTV</name>
+  <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+ </author>
+ <published>2006-03-23T06:24:02+00:00</published>
+ <entry>
+  <id>yt:video:SqpTVN2TDTU</id>
+  <yt:videoId>SqpTVN2TDTU</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: ABD'de Camidekilere Saldıran Saldırgan Ölü Ele Geçti | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=SqpTVN2TDTU"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-11T21:34:16+00:00</published>
+  <updated>2026-12-12T08:59:52+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: ABD'de Camidekilere Saldıran Saldırgan Ölü Ele Geçti | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/SqpTVN2TDTU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/SqpTVN2TDTU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD’nin Wisconsin eyaletine bağlı Milwaukee kentindeki bir İslami merkeze askeri teçhizatlı bir şahıs tarafından silahlı saldırı düzenlendi.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #ABD #Milwaukee</media:description>
+   <media:community>
+    <media:starRating count="39" average="5.00" min="1" max="5"/>
+    <media:statistics views="9018"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:79HOSGNDmR8</id>
+  <yt:videoId>79HOSGNDmR8</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: ABD'de Camidekilere Silahlı Saldırı! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=79HOSGNDmR8"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-11T21:06:14+00:00</published>
+  <updated>2026-12-12T08:30:38+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: ABD'de Camidekilere Silahlı Saldırı! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/79HOSGNDmR8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/79HOSGNDmR8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD'nin Wisconsin eyaletine bağlı Milwaukee kentindeki İslami Dava Merkezi'ne yönelik silahlı saldırıda ilk belirlemelere göre en az bir kişi hayatını kaybederken bir kişi de yaralandı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #ABD #Milwaukee</media:description>
+   <media:community>
+    <media:starRating count="10" average="5.00" min="1" max="5"/>
+    <media:statistics views="4400"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:PBguUUUKo7k</id>
+  <yt:videoId>PBguUUUKo7k</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: Trump Rusya İle Ukrayna Arasında 3 Bin 404 Esirin Takasını Duyurdu | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=PBguUUUKo7k"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-11T20:42:34+00:00</published>
+  <updated>2026-12-12T09:04:32+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: Trump Rusya İle Ukrayna Arasında 3 Bin 404 Esirin Takasını Duyurdu | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/PBguUUUKo7k?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/PBguUUUKo7k/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD Başkanı Donald Trump, önce Rusya Devlet Başkanı Vladimir Putin ile 45 dakika, ardından Ukrayna Devlet Başkanı Volodimir Zelenski ile 50 dakika süren kritik telefon görüşmeleri gerçekleştirdi.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #DonaldTrump #RusyaUkraynaSavaşı</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="3021"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:NenzEm_QuHc</id>
+  <yt:videoId>NenzEm_QuHc</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: Trump Açıkladı 'Ayzenkot'un Dünya İle İlişkileri Daha İyi Olacaktır' | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=NenzEm_QuHc"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-11T18:05:34+00:00</published>
+  <updated>2026-12-12T09:47:44+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: Trump Açıkladı 'Ayzenkot'un Dünya İle İlişkileri Daha İyi Olacaktır' | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/NenzEm_QuHc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/NenzEm_QuHc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD Başkanı Donald Trump, İsrail'de başbakanlık görevini devralan Gadi Eisenkot ile bir telefon görüşmesi gerçekleştirerek yeni lideri Beyaz Saray'a davet etti ve Binyamin Netanyahu döneminin kapanışına ilişkin dikkat çeken değerlendirmelerde bulundu.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #DonaldTrump #İsrail</media:description>
+   <media:community>
+    <media:starRating count="31" average="5.00" min="1" max="5"/>
+    <media:statistics views="10059"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:oDuvyodUTmA</id>
+  <yt:videoId>oDuvyodUTmA</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Kırmızı Işıkta Bekleyen Motosikletliye Çarpan Rus Diplomat Aracından Bile İnmedi! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=oDuvyodUTmA"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-11T15:31:07+00:00</published>
+  <updated>2026-12-12T08:31:11+00:00</updated>
+  <media:group>
+   <media:title>Kırmızı Işıkta Bekleyen Motosikletliye Çarpan Rus Diplomat Aracından Bile İnmedi! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/oDuvyodUTmA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/oDuvyodUTmA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İstanbul Şişli Piyalepaşa Bulvarı'nda kırmızı ışıkta bekleyen 36 yaşındaki motosiklet sürücüsü Özkan Şakar, bir Rus konsolosluk çalışanının kullandığı resmi aracın çarpması sonucu kaldırıldığı hastanede 3 gün süren yaşam mücadelesini kaybetti.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #İstanbul #Şişli</media:description>
+   <media:community>
+    <media:starRating count="36" average="5.00" min="1" max="5"/>
+    <media:statistics views="9681"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:sIlwLm7mXZU</id>
+  <yt:videoId>sIlwLm7mXZU</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Erdoğan Dünya Türk Dili Ailesi Günü Etkinliğinde Konuştu | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=sIlwLm7mXZU"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-11T14:44:35+00:00</published>
+  <updated>2026-12-12T08:44:43+00:00</updated>
+  <media:group>
+   <media:title>Erdoğan Dünya Türk Dili Ailesi Günü Etkinliğinde Konuştu | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/sIlwLm7mXZU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/sIlwLm7mXZU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cumhurbaşkanı Recep Tayyip Erdoğan, Dünya Türk Dili Ailesi Günü dolayısıyla düzenlenen programda Türk dünyasının küresel sistemdeki stratejik konumuna ve ortak gelecek vizyonuna ilişkin açıklamalarda bulundu.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #TürkDünyası #RecepTayyipErdoğan</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="1838"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ETxVXUCsGcE</id>
+  <yt:videoId>ETxVXUCsGcE</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Dünyada 1 Milyar İnsanı Vuran Salgın: Ölümlerin Yüzde 85'i O Yaş Grubunda! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=ETxVXUCsGcE"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-11T14:17:10+00:00</published>
+  <updated>2026-12-12T08:47:43+00:00</updated>
+  <media:group>
+   <media:title>Dünyada 1 Milyar İnsanı Vuran Salgın: Ölümlerin Yüzde 85'i O Yaş Grubunda! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/ETxVXUCsGcE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/ETxVXUCsGcE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kış koşullarıyla birlikte yaygınlaşan influenza (grip) salgını, güncel Covid-19 verileriyle karşılaştırılarak ele alındı ve soğuk algınlığı ile grip arasındaki kritik belirti farkları paylaşıldı. Risk grubundaki bireyler için aşının ve erken antiviral tedavinin önemi vurgulanırken, acil servislerde sıkça talep edilen &quot;sarı serum&quot; uygulamasının şiddetli alerjik reaksiyon riskine dikkat çekildi. Ayrıca hastalık sonrası uzayan inatçı öksürüğün nedenleri ile vitamin takviyelerinin bağışıklık sistemi üzerindeki etkisi bilimsel veriler ışığında değerlendirildi.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="106" average="5.00" min="1" max="5"/>
+    <media:statistics views="29205"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:KHA8kGLtFpA</id>
+  <yt:videoId>KHA8kGLtFpA</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>6 Gündür Aranan Firari Katili Koku Ele Verdi! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=KHA8kGLtFpA"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-11T13:55:05+00:00</published>
+  <updated>2026-12-12T08:46:45+00:00</updated>
+  <media:group>
+   <media:title>6 Gündür Aranan Firari Katili Koku Ele Verdi! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/KHA8kGLtFpA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/KHA8kGLtFpA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Rize'nin Güneysu ilçesinde cezaevinden izinli çıktıktan sonra Onur Hızır'ı bıçaklayarak öldüren ve 6 gündür aranan katil zanlısı Ali Apar, jandarma ve özel harekat ekiplerinin operasyonuyla yakalandı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #Rize #Asayiş</media:description>
+   <media:community>
+    <media:starRating count="131" average="5.00" min="1" max="5"/>
+    <media:statistics views="39592"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:_B8_bmoGEpM</id>
+  <yt:videoId>_B8_bmoGEpM</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>İsrail Meclisi'nde Gergin Oturum: Siyah Bayraklarla Protesto! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=_B8_bmoGEpM"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-11T13:14:09+00:00</published>
+  <updated>2026-12-12T08:22:50+00:00</updated>
+  <media:group>
+   <media:title>İsrail Meclisi'nde Gergin Oturum: Siyah Bayraklarla Protesto! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/_B8_bmoGEpM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/_B8_bmoGEpM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İsrail'de eski Genelkurmay Başkanı Gadi Ayzenkot liderliğinde kurulan azınlık hükümeti, parlamentodan güven oyu alarak Benyamin Netanyahu dönemini resmen sona erdirdi. Hararetli tartışmalara sahne olan meclis oturumunun ardından göreve başlayan yeni koalisyonu, mart ayındaki bütçe oylamasına kadar zorlu bir 140 günlük süreç ve ultraortodoks Yahudilerin askerlik muafiyeti şartı bekliyor.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #İsrail #Netanyahu</media:description>
+   <media:community>
+    <media:starRating count="46" average="5.00" min="1" max="5"/>
+    <media:statistics views="10083"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:JmLgt5ff5iM</id>
+  <yt:videoId>JmLgt5ff5iM</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>25 Ay Sonra Göreve Geri Dönen Ahmet Türk Başkanlık Koltuğuna Oturdu | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=JmLgt5ff5iM"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-11T12:48:01+00:00</published>
+  <updated>2026-12-12T09:28:40+00:00</updated>
+  <media:group>
+   <media:title>25 Ay Sonra Göreve Geri Dönen Ahmet Türk Başkanlık Koltuğuna Oturdu | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/JmLgt5ff5iM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/JmLgt5ff5iM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Ahmet Türk, iki yıl önce uzaklaştırıldığı Mardin Büyükşehir Belediye Başkanlığı koltuğuna bugün yeniden oturdu.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #mardin #ahmettürk</media:description>
+   <media:community>
+    <media:starRating count="25" average="5.00" min="1" max="5"/>
+    <media:statistics views="10192"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:3A8kXd6QMTc</id>
+  <yt:videoId>3A8kXd6QMTc</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>20 Yıllık İktidar Çöktü: Netanyahu Oylama Bitmeden Ofisini Boşalttı! | Yakın Plan - 10 Aralık 2026</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=3A8kXd6QMTc"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-11T09:22:12+00:00</published>
+  <updated>2026-12-11T09:22:12+00:00</updated>
+  <media:group>
+   <media:title>20 Yıllık İktidar Çöktü: Netanyahu Oylama Bitmeden Ofisini Boşalttı! | Yakın Plan - 10 Aralık 2026</media:title>
+   <media:content url="https://www.youtube.com/v/3A8kXd6QMTc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/3A8kXd6QMTc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İsrail Meclisi'nde 20 yıllık Binyamin Netanyahu iktidarını sona erdirecek Gadi Eisenkot hükümeti için yapılan güven oylaması ve bölgedeki olası dengeler değerlendiriliyor. G20 Zirvesi öncesinde Türkiye ile ABD arasındaki F-35, F-16 ve S-400 düğümüne dair Donald Trump'ın son açıklamaları ele alınıyor.
+
+Deniz Kilislioğlu moderatörlüğündeki Yakın Plan'ın konukları; NTV Siyaset Yorumcusu Kemal Öztürk, Hukukçu Prof. Dr. Selami Kuran ve Artvin Çoruh Üniversitesi Öğretim Üyesi Prof. Dr. Armağan Öztürk...
+
+0:00 Giriş
+2:33 Ahmet Türk'ün Göreve İadesinin Hukuki Boyutu
+9:50 Göreve İadelerin Terörsüz Türkiye Sürecine Etkisi
+19:46 Kayyum Mekanizması ve Sürecin Siyasi Arka Planı
+29:37 Yeni Parti'nin İzleme Komisyonu Tavrı Tartışılıyor
+37:37 Muhalefetin Çözüm Süreci Politikası ve Seçmen Tepkisi
+52:07 G20 Zirvesi Öncesi F-35 ve S-400 Düğümü
+56:11 ABD Kongresi Dengeleri ve CAATSA Yaptırımları
+1:06:46 Türk Savunma Sanayii ve Milli Uçak KAAN
+1:22:40 İsrail Meclisinde Gadi Eisenkot İçin Güven Oylaması
+1:32:45 Netanyahu Başbakanlık Ofisini Boşaltıyor, Yeni Dönem Değerlendirmesi
+1:39:00 Kapanış
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="10" average="5.00" min="1" max="5"/>
+    <media:statistics views="2024"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:JhplhtT-TnU</id>
+  <yt:videoId>JhplhtT-TnU</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Sıcaklık Bir Anda 8 Derece Çakılacak! Öğlen Lodos, Gece Kar Sürprizi! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=JhplhtT-TnU"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-11T08:44:44+00:00</published>
+  <updated>2026-12-12T08:40:51+00:00</updated>
+  <media:group>
+   <media:title>Sıcaklık Bir Anda 8 Derece Çakılacak! Öğlen Lodos, Gece Kar Sürprizi! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/JhplhtT-TnU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/JhplhtT-TnU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye genelinde etkili olan yağışlı sistemlerin ardından Ege ve Akdeniz kıyıları için şiddetli sağanak, sel ve hortum uyarısı yapılırken, İç Anadolu'nun doğusu ile Doğu ve Güneydoğu Anadolu'da yoğun kar yağışı bekleniyor.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #HavaDurumu #KarYağışı</media:description>
+   <media:community>
+    <media:starRating count="316" average="5.00" min="1" max="5"/>
+    <media:statistics views="116539"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Zvcq1qdHlRE</id>
+  <yt:videoId>Zvcq1qdHlRE</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Kar Kalınlığı 25 cm'ye Ulaşabileceği Uyarısı Yapıldı! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Zvcq1qdHlRE"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-11T08:01:32+00:00</published>
+  <updated>2026-12-12T09:39:32+00:00</updated>
+  <media:group>
+   <media:title>Kar Kalınlığı 25 cm'ye Ulaşabileceği Uyarısı Yapıldı! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/Zvcq1qdHlRE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/Zvcq1qdHlRE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Ankara'da sabah saatlerinde etkisini artıran yoğun kar yağışı nedeniyle il genelinde eğitime bir gün ara verilirken, kreş ve ilkokul çağında çocuğu bulunan kadın kamu çalışanları ile engelli, hamile, gazi ve kronik rahatsızlığı olan personel idari izinli sayıldı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="46" average="5.00" min="1" max="5"/>
+    <media:statistics views="13955"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:iwmKzOUMWMM</id>
+  <yt:videoId>iwmKzOUMWMM</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Canını Kurtarmak İçin Şehir Değiştiren Öğretmene Görev Başında Kan Donduran Pusu! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=iwmKzOUMWMM"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-11T07:46:16+00:00</published>
+  <updated>2026-12-12T09:31:05+00:00</updated>
+  <media:group>
+   <media:title>Canını Kurtarmak İçin Şehir Değiştiren Öğretmene Görev Başında Kan Donduran Pusu! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/iwmKzOUMWMM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/iwmKzOUMWMM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Boşanma aşamasında olduğu eşi hakkında uzaklaştırma kararı aldıran ve can güvenliği gerekçesiyle Mersin'den Sivas'ın Gürün ilçesine tayin isteyen öğretmen Bir Selkaya, görev yaptığı öğretmenevinde emekli öğretmen eşi Hasan Kaya'nın silahlı ve bıçaklı saldırısına uğradı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="16" average="5.00" min="1" max="5"/>
+    <media:statistics views="2687"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:sjxhCkzi0Zk</id>
+  <yt:videoId>sjxhCkzi0Zk</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Kırmızı Bültenle Aranan Özdemir Davran Sırbistan'da Kıskıvrak Yakalandı! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=sjxhCkzi0Zk"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-11T07:03:12+00:00</published>
+  <updated>2026-12-12T09:07:55+00:00</updated>
+  <media:group>
+   <media:title>Kırmızı Bültenle Aranan Özdemir Davran Sırbistan'da Kıskıvrak Yakalandı! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/sjxhCkzi0Zk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/sjxhCkzi0Zk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kasten öldürme, suç işlemek amacıyla kurulan örgüte üye olma, yağma ve silahlı tehdit suçlarından kırmızı bültenle aranan organize suç örgütü üyesi Özdemir Davran, Sırbistan'da yakalanarak Türkiye'ye iade edildi. İade işlemlerine ilişkin hukuki ve idari süreçlerin tamamlanmasının ardından Türk yetkililere teslim edilen şüpheli, uçakla Türkiye'ye getirildi.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #ÖzdemirDavran #KırmızıBülten</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="2197"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

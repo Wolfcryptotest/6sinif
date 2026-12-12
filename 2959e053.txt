@@ -1,0 +1,693 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCBgTP2LOFVPmq15W-RH-WXA"/>
+ <id>yt:channel:BgTP2LOFVPmq15W-RH-WXA</id>
+ <yt:channelId>BgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+ <title>TRT Haber</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA"/>
+ <author>
+  <name>TRT Haber</name>
+  <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+ </author>
+ <published>2011-08-13T10:58:25+00:00</published>
+ <entry>
+  <id>yt:video:qTOknKVYLcY</id>
+  <yt:videoId>qTOknKVYLcY</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>&quot;Yukarı Bak&quot; filmindeki evden ilham alarak tasarladığı evine 600'den fazla helyum balonu bağladı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/qTOknKVYLcY"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-12T10:39:00+00:00</published>
+  <updated>2026-12-12T10:40:54+00:00</updated>
+  <media:group>
+   <media:title>&quot;Yukarı Bak&quot; filmindeki evden ilham alarak tasarladığı evine 600'den fazla helyum balonu bağladı</media:title>
+   <media:content url="https://www.youtube.com/v/qTOknKVYLcY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/qTOknKVYLcY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="281"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:LsxdY5Ivwfc</id>
+  <yt:videoId>LsxdY5Ivwfc</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Uludağ'da kar kalınlığı 36 cm'e ulaştı, hafta sonu yoğunluğu yaşanıyor</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=LsxdY5Ivwfc"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-12T10:37:48+00:00</published>
+  <updated>2026-12-12T10:37:48+00:00</updated>
+  <media:group>
+   <media:title>Uludağ'da kar kalınlığı 36 cm'e ulaştı, hafta sonu yoğunluğu yaşanıyor</media:title>
+   <media:content url="https://www.youtube.com/v/LsxdY5Ivwfc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/LsxdY5Ivwfc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="41"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:vQgDbVjYsM8</id>
+  <yt:videoId>vQgDbVjYsM8</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Dünya, su krizinin eşiğinde...İklim değişikliğiyle su kaynakları azaldı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=vQgDbVjYsM8"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-12T09:54:20+00:00</published>
+  <updated>2026-12-12T09:57:39+00:00</updated>
+  <media:group>
+   <media:title>Dünya, su krizinin eşiğinde...İklim değişikliğiyle su kaynakları azaldı</media:title>
+   <media:content url="https://www.youtube.com/v/vQgDbVjYsM8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/vQgDbVjYsM8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Nehirler ve barajlar ülkeler arasındaki rekabetin yeni cephelerine dönüşüyor.
+
+Bir yanda suya erişim mücadelesi, diğer yanda giderek büyüyen güvenlik endişeleri...
+
+Peki bugün enerji kaynakları için yapılan savaşları,,, yakında su savaşları mı izleyecek?
+
+Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="34"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:kJV8ois4Fv8</id>
+  <yt:videoId>kJV8ois4Fv8</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Çüngüş kar yağışı sonrası dronla görüntülendi</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=kJV8ois4Fv8"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-12T09:45:36+00:00</published>
+  <updated>2026-12-12T09:45:37+00:00</updated>
+  <media:group>
+   <media:title>Çüngüş kar yağışı sonrası dronla görüntülendi</media:title>
+   <media:content url="https://www.youtube.com/v/kJV8ois4Fv8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/kJV8ois4Fv8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Diyarbakır'ın Çüngüş ilçesinde etkili olan yoğun kar yağışı sonrası oluşan manzara dronla görüntülendi.
+                
+Daha Fazla Bilgi için;
+https://www.trthaber.com
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="106"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:0_0HZGE6V-k</id>
+  <yt:videoId>0_0HZGE6V-k</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Filistinli çocuk, ağır yanıklar nedeniyle 45 ameliyat geçirdi</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/0_0HZGE6V-k"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-12T09:04:53+00:00</published>
+  <updated>2026-12-12T09:23:32+00:00</updated>
+  <media:group>
+   <media:title>Filistinli çocuk, ağır yanıklar nedeniyle 45 ameliyat geçirdi</media:title>
+   <media:content url="https://www.youtube.com/v/0_0HZGE6V-k?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/0_0HZGE6V-k/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="646"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:c0_F5l2Vpd8</id>
+  <yt:videoId>c0_F5l2Vpd8</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Abidin Eröz, böbrek nakliyle hayata tutundu, robotik cerrahiyle prostat kanserini yendi</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=c0_F5l2Vpd8"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-12T08:44:00+00:00</published>
+  <updated>2026-12-12T08:48:19+00:00</updated>
+  <media:group>
+   <media:title>Abidin Eröz, böbrek nakliyle hayata tutundu, robotik cerrahiyle prostat kanserini yendi</media:title>
+   <media:content url="https://www.youtube.com/v/c0_F5l2Vpd8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/c0_F5l2Vpd8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="589"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Bj4ReOd1awM</id>
+  <yt:videoId>Bj4ReOd1awM</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>İçişleri Bakanı Mustafa Çiftçi: Yüzünü değiştirsen de akıbetini değiştiremezsin</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Bj4ReOd1awM"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-12T08:28:35+00:00</published>
+  <updated>2026-12-12T08:28:59+00:00</updated>
+  <media:group>
+   <media:title>İçişleri Bakanı Mustafa Çiftçi: Yüzünü değiştirsen de akıbetini değiştiremezsin</media:title>
+   <media:content url="https://www.youtube.com/v/Bj4ReOd1awM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/Bj4ReOd1awM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Şanlıurfa'da JASAT ekiplerinin çalışmasıyla, hakkında 20 yıl 1 ay 15 gün kesinleşmiş hapis cezası bulunan firari hükümlü, kardeşinin kimlik bilgilerini kullanarak burun estetiği yaptırdığı sırada yakalandı.
+
+Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="956"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:7A17w-S9Uj8</id>
+  <yt:videoId>7A17w-S9Uj8</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Hızlı trenin kapısına paltosu sıkışan kadın, metrelerce sürüklendi📍Çin</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/7A17w-S9Uj8"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-12T08:00:29+00:00</published>
+  <updated>2026-12-12T09:03:16+00:00</updated>
+  <media:group>
+   <media:title>Hızlı trenin kapısına paltosu sıkışan kadın, metrelerce sürüklendi📍Çin</media:title>
+   <media:content url="https://www.youtube.com/v/7A17w-S9Uj8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/7A17w-S9Uj8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="3346"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:zO3wmY0sEiw</id>
+  <yt:videoId>zO3wmY0sEiw</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Belgrad'da bir savunma sanayii fabrikasında art arda şiddetli patlamalar meydana geldi</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/zO3wmY0sEiw"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-12T07:35:33+00:00</published>
+  <updated>2026-12-12T08:31:46+00:00</updated>
+  <media:group>
+   <media:title>Belgrad'da bir savunma sanayii fabrikasında art arda şiddetli patlamalar meydana geldi</media:title>
+   <media:content url="https://www.youtube.com/v/zO3wmY0sEiw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/zO3wmY0sEiw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="2122"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:TVYJ2kvjUrc</id>
+  <yt:videoId>TVYJ2kvjUrc</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>TOLUN F'den yeni yetenek: Geriye döndü, hedefi tam isabetle vurdu</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=TVYJ2kvjUrc"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-12T07:33:28+00:00</published>
+  <updated>2026-12-12T08:04:37+00:00</updated>
+  <media:group>
+   <media:title>TOLUN F'den yeni yetenek: Geriye döndü, hedefi tam isabetle vurdu</media:title>
+   <media:content url="https://www.youtube.com/v/TVYJ2kvjUrc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/TVYJ2kvjUrc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ASELSAN'ın güdümlü mühimmatı TOLUN F, F-16 savaş uçağından gerçekleştirilen atışta uçağın arkasında kalan fırsat hedefini başarıyla vurdu.
+                
+Daha Fazla Bilgi için;
+https://www.trthaber.com
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="25" average="5.00" min="1" max="5"/>
+    <media:statistics views="1477"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:_DiXcRK39vQ</id>
+  <yt:videoId>_DiXcRK39vQ</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>İstanbul Şişhane’de bir motosikletli, yanan İETT otobüsünün üzerine çıkarak yangına müdahale etti</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/_DiXcRK39vQ"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-11T21:18:15+00:00</published>
+  <updated>2026-12-12T08:45:30+00:00</updated>
+  <media:group>
+   <media:title>İstanbul Şişhane’de bir motosikletli, yanan İETT otobüsünün üzerine çıkarak yangına müdahale etti</media:title>
+   <media:content url="https://www.youtube.com/v/_DiXcRK39vQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/_DiXcRK39vQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="2225"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:_TPC3FHMdbA</id>
+  <yt:videoId>_TPC3FHMdbA</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Soykırımcı İsrail'in evlerini yok ettiği Filistinliler, evlerinin anahtarlarını saklıyor</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/_TPC3FHMdbA"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-11T20:56:59+00:00</published>
+  <updated>2026-12-12T09:11:52+00:00</updated>
+  <media:group>
+   <media:title>Soykırımcı İsrail'in evlerini yok ettiği Filistinliler, evlerinin anahtarlarını saklıyor</media:title>
+   <media:content url="https://www.youtube.com/v/_TPC3FHMdbA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/_TPC3FHMdbA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Soykırımcı İsrail'in yuvalarını yok ettiği Filistinli aileler, geri dönüş umuduna tutunarak evlerinin anahtarlarını saklıyor.
+
+📌&quot;Her gün anahtarlara bakıyorum ve içim burkuluyor. Tüm hayatımdan geriye kalanlar bunlar. Yanımdalar ama evime ulaşamıyorum.&quot;
+
+Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="2232"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:hVlhdUhLNmg</id>
+  <yt:videoId>hVlhdUhLNmg</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>The Game Awards'ta ödül alan oyun geliştiricisinden 'Filistin'e özgürlük' mesajı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/hVlhdUhLNmg"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-11T20:50:04+00:00</published>
+  <updated>2026-12-12T08:27:47+00:00</updated>
+  <media:group>
+   <media:title>The Game Awards'ta ödül alan oyun geliştiricisinden 'Filistin'e özgürlük' mesajı</media:title>
+   <media:content url="https://www.youtube.com/v/hVlhdUhLNmg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/hVlhdUhLNmg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>The Game Awards'ta ödül alan oyun geliştiricisi Jake Strasser, 'Filistin'e özgürlük' mesajı vererek Microsoft servislerini boykot etme çağrısı yaptı:
+
+📌&quot;Soykırımı sona erdirmek için yapabileceğimiz şeyler var. Game Pass aboneliğinizi iptal edin, Xbox oyunlarını boykot edin.&quot;
+
+Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="3517"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:XZnYHJrrFxA</id>
+  <yt:videoId>XZnYHJrrFxA</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Soykırımcı İsrail, Gazze'de engelli bir Filistinliyi hedef aldı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/XZnYHJrrFxA"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-11T18:21:15+00:00</published>
+  <updated>2026-12-12T09:51:38+00:00</updated>
+  <media:group>
+   <media:title>Soykırımcı İsrail, Gazze'de engelli bir Filistinliyi hedef aldı</media:title>
+   <media:content url="https://www.youtube.com/v/XZnYHJrrFxA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/XZnYHJrrFxA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="7562"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:yt6wqe1iocc</id>
+  <yt:videoId>yt6wqe1iocc</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Karabük’te sahibinin diğer iki koyunu sevip kendisini görmezden geldiği koyun dönüp uzaklaştı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/yt6wqe1iocc"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2026-12-11T17:47:55+00:00</published>
+  <updated>2026-12-12T09:41:37+00:00</updated>
+  <media:group>
+   <media:title>Karabük’te sahibinin diğer iki koyunu sevip kendisini görmezden geldiği koyun dönüp uzaklaştı</media:title>
+   <media:content url="https://www.youtube.com/v/yt6wqe1iocc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/yt6wqe1iocc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="7756"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

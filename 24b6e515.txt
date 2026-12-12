@@ -1,0 +1,619 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCOulx_rep5O4i9y6AyDqVvw"/>
+ <id>yt:channel:Oulx_rep5O4i9y6AyDqVvw</id>
+ <yt:channelId>Oulx_rep5O4i9y6AyDqVvw</yt:channelId>
+ <title>SÖZCÜ Televizyonu</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw"/>
+ <author>
+  <name>SÖZCÜ Televizyonu</name>
+  <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+ </author>
+ <published>2016-08-19T09:01:38+00:00</published>
+ <entry>
+  <id>yt:video:w6cencV3BqM</id>
+  <yt:videoId>w6cencV3BqM</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>#CANLI Gülinay Selçuk ile Haber Bülteni</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=w6cencV3BqM"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-12T10:38:25+00:00</published>
+  <updated>2026-12-12T10:49:32+00:00</updated>
+  <media:group>
+   <media:title>#CANLI Gülinay Selçuk ile Haber Bülteni</media:title>
+   <media:content url="https://www.youtube.com/v/w6cencV3BqM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/w6cencV3BqM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Gülinay Selçuk ile Haber Bülteni | 12 Aralık
+
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#canlı #sözcütv #canlıyayın</media:description>
+   <media:community>
+    <media:starRating count="13" average="5.00" min="1" max="5"/>
+    <media:statistics views="425"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Q7xYze-lcG0</id>
+  <yt:videoId>Q7xYze-lcG0</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Gülinay Selçuk ile Haber Bülteni | 12 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Q7xYze-lcG0"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-12T10:46:39+00:00</published>
+  <updated>2026-12-12T10:56:13+00:00</updated>
+  <media:group>
+   <media:title>Gülinay Selçuk ile Haber Bülteni | 12 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/Q7xYze-lcG0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/Q7xYze-lcG0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Gülinay Selçuk ile Haber Bülteni | 12 Aralık
+
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#canlı #sözcütv #canlıyayın</media:description>
+   <media:community>
+    <media:starRating count="20" average="5.00" min="1" max="5"/>
+    <media:statistics views="2547"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:z6mqRgthw2Y</id>
+  <yt:videoId>z6mqRgthw2Y</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Fabrika Patladı Belgrad Cehenneme Döndü! Sırbistan'da Acil Tahliye Çağrısı! En Az 700 Yaralı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=z6mqRgthw2Y"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-12T10:30:33+00:00</published>
+  <updated>2026-12-12T10:34:45+00:00</updated>
+  <media:group>
+   <media:title>Fabrika Patladı Belgrad Cehenneme Döndü! Sırbistan'da Acil Tahliye Çağrısı! En Az 700 Yaralı</media:title>
+   <media:content url="https://www.youtube.com/v/z6mqRgthw2Y?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/z6mqRgthw2Y/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Sırbistan’ın başkenti Belgrad yakınlarındaki Obrenovac (Bariç) bölgesinde bulunan kimyasal sanayi kompleksinde ve patlayıcı madde fabrikasında sabaha karşı peş peşe şiddetli patlamalar meydana geldi. İlk belirlemelere göre en az 700 kişinin yaralandığı faciada can kayıplarının da olduğu ifade ediliyor. İkinci bir patlama ihtimaline karşı bölgede tahliye çağrıları yinelenirken, zehirli duman nedeniyle halka &quot;pencereleri kapatın ve dışarı çıkmayın&quot; uyarısı yapıldı. İşte Belgrad'daki patlama anları ve bölgeden gelen canlı görüntüler...
+
+00:00 - Belgrad Yakınlarındaki Patlamadan İlk Bilgiler
+
+00:33 - Bariç Sanayi Bölgesinden Canlı Yayın Görüntüleri
+
+00:52 - Gece Yaşanan Dev Patlama Anı Amatör Kamerada
+
+01:27 - Görgü Tanıkları Anlattı: &quot;4 Büyük Patlama Oldu&quot;
+
+03:04 - Yetkililerden İlk Açıklama: &quot;Hasar Görmemiş Ev Kalmadı&quot;
+
+04:45 - İkinci Patlama Endişesi ve Tahliye Çağrıları
+
+05:30 - Zehirli Duman Tehlikesi: &quot;Pencereleri Kapalı Tutun&quot; Uyarısı
+
+07:07 - Patlamanın Yaşandığı Bariç Kasabasının Stratejik Önemi
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#belgrad #sırbistan #sondakika</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="295"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:bbH2xGxIMXs</id>
+  <yt:videoId>bbH2xGxIMXs</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Trump Küba'ya Türkiye'yi İşaret Etti! Beyaz Saray'ın Gizli Sürgün Planı Ortaya Çıktı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=bbH2xGxIMXs"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-12T09:30:33+00:00</published>
+  <updated>2026-12-12T09:30:34+00:00</updated>
+  <media:group>
+   <media:title>Trump Küba'ya Türkiye'yi İşaret Etti! Beyaz Saray'ın Gizli Sürgün Planı Ortaya Çıktı</media:title>
+   <media:content url="https://www.youtube.com/v/bbH2xGxIMXs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/bbH2xGxIMXs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD Başkanı Donald Trump'ın Küba yönetimine yönelik &quot;Türkiye'ye sürgüne gidin, yoksa askeri operasyon başlar&quot; tehdidi dünya gündemini sarstı. New York Times'ın ortaya çıkardığı Beyaz Saray'ın gizli planına göre Trump, aralarında Devlet Başkanı Diaz-Canel'in de bulunduğu üst düzey Kübalı yetkililere Türkiye şartı koştu. Haberde yer alan en çarpıcı detay ise daha önce Venezuela Devlet Başkanı Nicolas Maduro'ya da benzer bir Türkiye sürgünü teklif edildiği ve reddetmesinin ardından yaşananların hatırlatılması oldu. İşte ABD'nin Küba planı ve Trump'ın o tehditlerinin perde arkası...
+
+00:00 Trump'tan Küba'ya &quot;Türkiye'ye Sürgün&quot; Tehdidi
+
+00:59 Beyaz Saray'ın Gizli Küba Planı ve Maduro Hatırlatması
+
+02:11 İsrail'de Netanyahu Dönemi Sona Erdi: Yeni Başbakan Gadi Eisenkot
+
+04:15 Trump, AB ve Fransa'dan İsrail'deki Yeni Hükümete Tebrik ve Davet
+
+05:44 İran'dan Netanyahu'nun Gidişine İlk Yorum
+
+06:12 Cumhurbaşkanı Erdoğan'dan Türk Dünyası ve Orta Koridor Mesajı
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="286"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:A2XH4cRS2Vs</id>
+  <yt:videoId>A2XH4cRS2Vs</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>İstanbullular Dikkat! AKOM'dan Sağanak ve Sel Uyarısı: Metrekareye 35 Kilo Yağış Düşecek!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=A2XH4cRS2Vs"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-12T08:30:13+00:00</published>
+  <updated>2026-12-12T10:06:10+00:00</updated>
+  <media:group>
+   <media:title>İstanbullular Dikkat! AKOM'dan Sağanak ve Sel Uyarısı: Metrekareye 35 Kilo Yağış Düşecek!</media:title>
+   <media:content url="https://www.youtube.com/v/A2XH4cRS2Vs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/A2XH4cRS2Vs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Sözcü Televizyonu Haber Bülteni'nde Gülinay Selçuk'un sunumuyla günün en sıcak gelişmeleri ekrana geliyor. CHP Genel Başkanı Özgür Özel, Manisa Büyükşehir Belediye Başkanı Besim Dutlulu'nun AK Parti'ye geçeceği iddialarına sert tepki göstererek Cumhurbaşkanı Erdoğan'a seslendi. İstanbul Büyükşehir Belediyesi'ne (İBB) yönelik yürütülen soruşturmada Ekrem İmamoğlu'nun kuzeni Mevlüt İmamoğlu'nun da aralarında bulunduğu 11 kişi tutuklandı. Öte yandan AKOM İstanbul için kuvvetli sağanak ve ani sıcaklık düşüşü uyarısı yaparken, yurt genelinde yoğun kar yağışı nedeniyle yüzlerce köy yolu ulaşıma kapandı. Cumhurbaşkanı Erdoğan ise Türk Devletleri Teşkilatı ile artan ticaret hacmine dikkat çekti.
+
+00:00 Giriş ve AKOM'dan İstanbul İçin Kritik Hava Durumu Uyarısı
+
+01:02 Yurt Genelinde Kar Esareti: Yüzlerce Köy Yolu Ulaşıma Kapandı
+
+03:04 Cumhurbaşkanı Erdoğan'dan Türk Dünyası ve &quot;Orta Koridor&quot; Mesajı
+
+05:03 İBB Soruşturmasında Yeni Dalga: Mevlüt İmamoğlu Dahil 11 Tutuklama
+
+06:47 Özgür Özel'den Erdoğan'a Sert Tepki: &quot;Buna Tenezzül Etmesin, Ayıptır!&quot;
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="24" average="5.00" min="1" max="5"/>
+    <media:statistics views="1968"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:QZ_r6o0R0n0</id>
+  <yt:videoId>QZ_r6o0R0n0</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Gülinay Selçuk ile Haber Bülteni | 12 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=QZ_r6o0R0n0"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-12T07:48:18+00:00</published>
+  <updated>2026-12-12T10:55:13+00:00</updated>
+  <media:group>
+   <media:title>Gülinay Selçuk ile Haber Bülteni | 12 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/QZ_r6o0R0n0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/QZ_r6o0R0n0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Gülinay Selçuk ile Haber Bülteni | 12 Aralık
+
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#canlı #sözcütv #canlıyayın</media:description>
+   <media:community>
+    <media:starRating count="14" average="5.00" min="1" max="5"/>
+    <media:statistics views="3673"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:OheP_gNTVgg</id>
+  <yt:videoId>OheP_gNTVgg</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Sırbistan'da Art Arda Patlama! Belgrad Alevlere Teslim Oldu! Çok Sayıda Yaralı Var!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=OheP_gNTVgg"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-12T07:30:28+00:00</published>
+  <updated>2026-12-12T09:19:38+00:00</updated>
+  <media:group>
+   <media:title>Sırbistan'da Art Arda Patlama! Belgrad Alevlere Teslim Oldu! Çok Sayıda Yaralı Var!</media:title>
+   <media:content url="https://www.youtube.com/v/OheP_gNTVgg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/OheP_gNTVgg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Sırbistan'ın başkenti Belgrad yakınlarındaki Obrenovac bölgesinde bulunan kimyasal sanayi ve patlayıcı madde fabrikasında sabaha karşı üst üste şiddetli patlamalar meydana geldi. Nükleer patlamayı andıran dev alev toplarının yükseldiği olayda çok sayıda kişi yaralanırken, bölgede tahliye çağrısı yapıldı. Karadan ve denizden müdahalenin sürdüğü Sırbistan'daki dev patlamanın tüm detayları ve sıcak görüntüleri Sözcü Televizyonu yayınında.
+
+00:00 Sırbistan'ın başkenti Belgrad yakınlarında şiddetli patlamalar meydana geldi
+
+00:26 Patlama anına ilişkin ilk görüntüler ekrana geldi
+
+01:14 Patlamanın şiddetiyle çevre evlerde büyük hasar oluştu
+
+02:35 İtfaiye ekipleri yangına hem karadan hem denizden müdahale ediyor
+
+04:34 Facianın gece yarısı yaşanması büyük bir can kaybını önledi
+
+05:48 Güneşin doğuşuyla sahil şeridindeki yangının boyutu ortaya çıktı
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#belgrad #sırbistan #sondakika</media:description>
+   <media:community>
+    <media:starRating count="43" average="5.00" min="1" max="5"/>
+    <media:statistics views="4519"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:05QbaPCI0jY</id>
+  <yt:videoId>05QbaPCI0jY</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>ABD'nin Milwaukee Eyaletinde Camiye Silahlı Saldırı! Ölü ve Yaralılar Var</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=05QbaPCI0jY"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-12T06:59:52+00:00</published>
+  <updated>2026-12-12T07:45:03+00:00</updated>
+  <media:group>
+   <media:title>ABD'nin Milwaukee Eyaletinde Camiye Silahlı Saldırı! Ölü ve Yaralılar Var</media:title>
+   <media:content url="https://www.youtube.com/v/05QbaPCI0jY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/05QbaPCI0jY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Amerika Birleşik Devletleri'nin Milwaukee eyaletinde camidekilere yönelik silahlı saldırı düzenlendi. Amerikan basınına yansıyan ilk bilgilere ve belediye başkanlığından yapılan açıklamaya göre, polis ekiplerinin müdahale ettiği saldırıda 1 kişi hayatını kaybetti, 1 kişi yaralandı, saldırgan ise ölü olarak ele geçirildi.
+
+ABD'deki cami saldırısının tüm ayrıntıları ve hemen ardından dünya siyasetinde dengeleri değiştirecek sıcak gelişmeler (Erdoğan - Trump zirvesi öncesi F-35 ve S-400 açıklamaları, İsrail'de Netanyahu döneminin sona ermesi ve Putin'in yıl sonu basın toplantısındaki nükleer mesajları) Sözcü Televizyonu ekranlarında!
+
+00:00 ABD'nin Milwaukee Eyaletinde Camidekilere Silahlı Saldırı
+
+00:42 Erdoğan ve Trump Miami'de Görüşecek: Gündem F-35 ve S-400
+
+02:55 İsrail'de Netanyahu Dönemi Sona Erdi: Yeni Başbakan Gadi Eisenkot
+
+05:31 Putin'den 4 Saatlik Yıl Sonu Basın Toplantısı: Batı'ya Nükleer Uyarı ve Akkuyu Mesajı
+
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="17" average="5.00" min="1" max="5"/>
+    <media:statistics views="2060"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:FwLwjUrRIz4</id>
+  <yt:videoId>FwLwjUrRIz4</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>New York'ta Kıbrıs Zirvesi! Tufan Erhürman, Guterres ve Hristodulidis'ten Çarpıcı Görüşme!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=FwLwjUrRIz4"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-11T22:00:16+00:00</published>
+  <updated>2026-12-12T09:07:37+00:00</updated>
+  <media:group>
+   <media:title>New York'ta Kıbrıs Zirvesi! Tufan Erhürman, Guterres ve Hristodulidis'ten Çarpıcı Görüşme!</media:title>
+   <media:content url="https://www.youtube.com/v/FwLwjUrRIz4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/FwLwjUrRIz4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>New York, kritik Kıbrıs zirvesine ev sahipliği yaptı. KKTC Cumhurbaşkanı Tufan Erhürman, Birleşmiş Milletler (BM) Genel Sekreteri Antonio Guterres ve Güney Kıbrıs Rum Yönetimi (GKRY) Lideri Nikos Hristodulidis üçlü görüşmede bir araya geldi.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="3304"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:t4YeWAZjx_U</id>
+  <yt:videoId>t4YeWAZjx_U</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Pınar Erbaş ile Haber Bülteni 11 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=t4YeWAZjx_U"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-11T21:14:16+00:00</published>
+  <updated>2026-12-12T08:30:40+00:00</updated>
+  <media:group>
+   <media:title>Pınar Erbaş ile Haber Bülteni 11 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/t4YeWAZjx_U?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/t4YeWAZjx_U/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Pınar Erbaş ile Haber Bülteni 11 Aralık
+
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#canlı #sözcütv #canlıyayın</media:description>
+   <media:community>
+    <media:starRating count="35" average="5.00" min="1" max="5"/>
+    <media:statistics views="9121"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:sVXooKPGnVo</id>
+  <yt:videoId>sVXooKPGnVo</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>İsrail'de Yeni Dönemin Şifreleri! Orta Doğu'da Yeni Dönem! Eisenkot'tan Netanyahu Hamlesi!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=sVXooKPGnVo"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-11T21:00:11+00:00</published>
+  <updated>2026-12-12T09:13:09+00:00</updated>
+  <media:group>
+   <media:title>İsrail'de Yeni Dönemin Şifreleri! Orta Doğu'da Yeni Dönem! Eisenkot'tan Netanyahu Hamlesi!</media:title>
+   <media:content url="https://www.youtube.com/v/sVXooKPGnVo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/sVXooKPGnVo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Sözcü Televizyonu'nda Burak Tatari'nin sunduğu Dünyanın Sesi programında, Gazeteci İpek Yezdani ile birlikte İsrail'de Binyamin Netanyahu döneminin sona ermesi ve Gadi Eisenkot liderliğinde kurulan yeni hükümetin Orta Doğu'ya etkileri masaya yatırılıyor.
+
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="13" average="5.00" min="1" max="5"/>
+    <media:statistics views="4158"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:EL_cL4BO2cU</id>
+  <yt:videoId>EL_cL4BO2cU</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Yerli Yapay Zeka &quot;Bilge&quot; Kullanıma Açıldı! TÜBİTAK'TAN Tarihi Başarı! İşte En Dikkat Çeken Özelliği</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=EL_cL4BO2cU"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-11T20:00:12+00:00</published>
+  <updated>2026-12-12T08:56:58+00:00</updated>
+  <media:group>
+   <media:title>Yerli Yapay Zeka &quot;Bilge&quot; Kullanıma Açıldı! TÜBİTAK'TAN Tarihi Başarı! İşte En Dikkat Çeken Özelliği</media:title>
+   <media:content url="https://www.youtube.com/v/EL_cL4BO2cU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/EL_cL4BO2cU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye küresel yapay zeka yarışına TÜBİTAK tarafından geliştirilen yerli dil modeli &quot;Bilge&quot; ile katıldı! Erişime açılan yerli yapay zeka Bilge, diğer yapay zeka modellerinden farklı olarak Türkçeye ve Türk kültürüne olan hakimiyetiyle öne çıkıyor.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="4317"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:vo_qr3DSAYI</id>
+  <yt:videoId>vo_qr3DSAYI</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Meteoroloji Uzmanından Vatandaşa Uyarı! Kar Yağışı İstanbul'u Nasıl Etkileyecek?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=vo_qr3DSAYI"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-11T19:00:35+00:00</published>
+  <updated>2026-12-12T08:20:44+00:00</updated>
+  <media:group>
+   <media:title>Meteoroloji Uzmanından Vatandaşa Uyarı! Kar Yağışı İstanbul'u Nasıl Etkileyecek?</media:title>
+   <media:content url="https://www.youtube.com/v/vo_qr3DSAYI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/vo_qr3DSAYI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye genelinde kış koşulları etkisini giderek artırıyor! Pınar Erbaş’ın sunduğu Sözcü Televizyonu (SZC) Haber Bülteni’ne konuk olan Meteoroloji Uzmanı Ahmet Köse, hafta sonu ve önümüzdeki günlerde bizi bekleyen hava durumuna dair çok kritik uyarılarda bulundu.
+
+Balkanlar üzerinden gelen Sibirya kökenli soğuk hava dalgası ile sıcaklıklar hızla düşerken; batıda kuvvetli sağanak yağmur, doğuda ve iç kesimlerde ise yoğun kar yağışı etkili olacak. Peki, İstanbul'a ne zaman ve ne kadar kar yağacak? Kış mevsimi Nisan ayına kadar uzayacak mı? &quot;Mega El Nino&quot; ve Kuzey Kutbu'ndaki &quot;Vortex&quot; bölünmesi Türkiye'yi nasıl etkileyecek?
+
+Öte yandan İSKİ verilerine göre İstanbul baraj havzalarında son yılların yağış rekoru kırıldı ve 4 büyük baraj şimdiden %100 doluluk oranına ulaştı. Çığ tehlikesi, gizli buzlanma (siyah buz), zirai don riski ve ısı adası etkisine dair tüm bilimsel veriler ve merak edilenler bu videoda!
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="156" average="5.00" min="1" max="5"/>
+    <media:statistics views="39413"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:j36srnoevhA</id>
+  <yt:videoId>j36srnoevhA</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Nedim Bayhan ile Haber Bülteni</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=j36srnoevhA"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-11T18:22:44+00:00</published>
+  <updated>2026-12-12T08:48:18+00:00</updated>
+  <media:group>
+   <media:title>Nedim Bayhan ile Haber Bülteni</media:title>
+   <media:content url="https://www.youtube.com/v/j36srnoevhA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/j36srnoevhA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Nedim Bayhan ile Haber Bülteni | 12 Aralık
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#canlı #sözcütv #canlıyayın</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="0"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:2z9RA3hpCPc</id>
+  <yt:videoId>2z9RA3hpCPc</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Nagihan Turhan ile Haber Bülteni</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=2z9RA3hpCPc"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-11T18:20:47+00:00</published>
+  <updated>2026-12-12T08:26:43+00:00</updated>
+  <media:group>
+   <media:title>Nagihan Turhan ile Haber Bülteni</media:title>
+   <media:content url="https://www.youtube.com/v/2z9RA3hpCPc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/2z9RA3hpCPc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Nagihan Turhan ile Haber Bülteni  | 12 Aralık
+
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#canlı #sözcütv #canlıyayın</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="0"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCXjEo88xEwWlx9BdoYWeEgQ"/>
+ <id>yt:channel:XjEo88xEwWlx9BdoYWeEgQ</id>
+ <yt:channelId>XjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+ <title>Gün Özeti</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ"/>
+ <author>
+  <name>Gün Özeti</name>
+  <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+ </author>
+ <published>2026-10-06T19:09:57+00:00</published>
+ <entry>
+  <id>yt:video:TeVE1le-b44</id>
+  <yt:videoId>TeVE1le-b44</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Ahmet Türk görevine dönünce ne dedi?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/TeVE1le-b44"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-11T14:27:08+00:00</published>
+  <updated>2026-12-11T21:37:07+00:00</updated>
+  <media:group>
+   <media:title>Ahmet Türk görevine dönünce ne dedi?</media:title>
+   <media:content url="https://www.youtube.com/v/TeVE1le-b44?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/TeVE1le-b44/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İçişleri Bakanlığı Ahmet Türk ve Sofya Alağaş'ı görevlerine iade etti; Türk 11 Aralık'ta Mardin'de göreve başladı. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="5" average="5.00" min="1" max="5"/>
+    <media:statistics views="1009"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:MiU_C2eC1aQ</id>
+  <yt:videoId>MiU_C2eC1aQ</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Gram altın bugün ne oldu?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/MiU_C2eC1aQ"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-11T14:26:44+00:00</published>
+  <updated>2026-12-11T20:35:50+00:00</updated>
+  <media:group>
+   <media:title>Gram altın bugün ne oldu?</media:title>
+   <media:content url="https://www.youtube.com/v/MiU_C2eC1aQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/MiU_C2eC1aQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Gram altın 11 Aralık 2026 sabahı düşüşle açıldı, dolar 51,21 lira civarında seyretti. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="1170"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:d_hKfk8K43k</id>
+  <yt:videoId>d_hKfk8K43k</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Asgari ücret ne zaman belli olacak?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/d_hKfk8K43k"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-11T14:26:24+00:00</published>
+  <updated>2026-12-11T14:26:30+00:00</updated>
+  <media:group>
+   <media:title>Asgari ücret ne zaman belli olacak?</media:title>
+   <media:content url="https://www.youtube.com/v/d_hKfk8K43k?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/d_hKfk8K43k/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Asgari Ücret Tespit Komisyonu ikinci toplantısını 15 Aralık 2026'da yapacak; yeni ücret 1 Ocak'ta yürürlüğe girecek. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="988"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:GS_ubBJFuhA</id>
+  <yt:videoId>GS_ubBJFuhA</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Kayyum kalkıyor mu, Ahmet Türk ne dedi? | 11 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=GS_ubBJFuhA"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-11T14:26:00+00:00</published>
+  <updated>2026-12-11T14:26:00+00:00</updated>
+  <media:group>
+   <media:title>Kayyum kalkıyor mu, Ahmet Türk ne dedi? | 11 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/GS_ubBJFuhA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/GS_ubBJFuhA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Ahmet Türk görevine döndü; kayyum atanan diğer belediyeler için henüz karar yok. Asgari ücrette ikinci toplantı 15 Aralık'ta, gram altın güne düşüşle başladı.
+
+BÖLÜMLER
+00:00 GÜNDEM: Ahmet Türk görevine döndü, Erdoğan'dan kardeşlik mesajı
+01:23 EKONOMİ: Asgari ücrette ikinci toplantı 15 Aralık'ta, Turkuaz Kartlar teslim edildi
+02:08 ASAYİŞ: Sultangazi merkezli operasyon
+02:28 HAVA: Ankara'da okullar kar nedeniyle tatil
+02:51 SPOR: Beşiktaş Almanya'da kayıp
+03:13 Kapanış
+
+Piyasa verileri 11 Aralık 2026 gün içi verileridir.
+Videodaki bilgiler en az iki bağımsız kaynaktan teyit edilmiştir.
+Seslendirme yapay zekâ ile üretilmiştir.
+
+#GünÖzeti #AhmetTürk #AsgariÜcret</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="0"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:6KxCJntkX3w</id>
+  <yt:videoId>6KxCJntkX3w</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Fenerbahçe Linz'de ne yaptı?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/6KxCJntkX3w"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-10T14:12:29+00:00</published>
+  <updated>2026-12-10T14:12:30+00:00</updated>
+  <media:group>
+   <media:title>Fenerbahçe Linz'de ne yaptı?</media:title>
+   <media:content url="https://www.youtube.com/v/6KxCJntkX3w?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/6KxCJntkX3w/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Fenerbahçe, 9 Aralık 2026'da Şampiyonlar Ligi'nde LASK ile 2-2 berabere kaldı. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="851"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:I5ggFrPj4h0</id>
+  <yt:videoId>I5ggFrPj4h0</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Merkez Bankası faiz kararı ne oldu?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/I5ggFrPj4h0"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-10T14:12:05+00:00</published>
+  <updated>2026-12-10T14:12:08+00:00</updated>
+  <media:group>
+   <media:title>Merkez Bankası faiz kararı ne oldu?</media:title>
+   <media:content url="https://www.youtube.com/v/I5ggFrPj4h0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/I5ggFrPj4h0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Merkez Bankası 10 Aralık 2026'da yılın son toplantısında politika faizini %36'da sabit tuttu. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="1022"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:9RTKmhY2bsI</id>
+  <yt:videoId>9RTKmhY2bsI</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>GSS borcun silindi mi?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/9RTKmhY2bsI"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-10T14:11:32+00:00</published>
+  <updated>2026-12-10T14:11:36+00:00</updated>
+  <media:group>
+   <media:title>GSS borcun silindi mi?</media:title>
+   <media:content url="https://www.youtube.com/v/9RTKmhY2bsI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/9RTKmhY2bsI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>2017 öncesine ait bazı GSS prim borçları 10 Aralık 2026'da Resmi Gazete'de yayımlanan kanunla silindi. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="1014"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:8ozzZJX50Lw</id>
+  <yt:videoId>8ozzZJX50Lw</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Faiz kararı belli oldu, kredin ne olacak? | 10 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=8ozzZJX50Lw"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-10T14:06:52+00:00</published>
+  <updated>2026-12-10T14:07:29+00:00</updated>
+  <media:group>
+   <media:title>Faiz kararı belli oldu, kredin ne olacak? | 10 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/8ozzZJX50Lw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/8ozzZJX50Lw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Merkez Bankası yılın son toplantısında faiz kararını açıkladı ve politika faizini %36'da sabit tuttu. 1 Ocak 2017 öncesine ait bazı GSS prim borçları da bugün Resmi Gazete'de yayımlanan kanunla silindi; yaklaşık 2,2 milyon kişi yararlanacak. Ayrıca Fed'in dün akşamki faiz artırımı, İmamoğlu İnşaat soruşturması, Ege'ye sağanak ve Ankara'ya kar uyarısı, Regaip Kandili ve Fenerbahçe'nin LASK maçı.
+
+BÖLÜMLER
+00:00 EKONOMİ: Yılın son faiz kararı açıklandı, GSS borçları silindi
+01:27 GÜNDEM: İmamoğlu İnşaat'a soruşturma
+01:45 DÜNYA: Fed faizi artırdı, Gazze'de çadırlar sular altında
+02:15 HAVA: Ege'ye sağanak, Ankara'ya kar
+02:39 POPÜLER: Regaip Kandili bu akşam
+02:51 SPOR: Fenerbahçe Linz'de 2-2
+03:10 Kapanış
+
+Piyasa verileri 10 Aralık 2026 öğleden sonra itibarıyladır.
+Videodaki bilgiler en az iki bağımsız kaynakla teyit edilmiştir.
+Seslendirme yapay zekâ ile üretilmiştir.
+
+#GünÖzeti #FaizKararı #GSS</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="13"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:NRuQJ5TMRB4</id>
+  <yt:videoId>NRuQJ5TMRB4</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Okan Buruk AEK maçından sonra ne dedi?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/NRuQJ5TMRB4"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-09T14:17:35+00:00</published>
+  <updated>2026-12-09T14:17:39+00:00</updated>
+  <media:group>
+   <media:title>Okan Buruk AEK maçından sonra ne dedi?</media:title>
+   <media:content url="https://www.youtube.com/v/NRuQJ5TMRB4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/NRuQJ5TMRB4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Galatasaray, 8 Aralık 2026'da Atina'da AEK ile 3-3 berabere kaldı; Okan Buruk hakemi eleştirdi. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="1012"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:P2nqlyvpOXM</id>
+  <yt:videoId>P2nqlyvpOXM</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Emekli zammı ocakta ne kadar olacak?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/P2nqlyvpOXM"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-09T14:17:09+00:00</published>
+  <updated>2026-12-09T15:47:07+00:00</updated>
+  <media:group>
+   <media:title>Emekli zammı ocakta ne kadar olacak?</media:title>
+   <media:content url="https://www.youtube.com/v/P2nqlyvpOXM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/P2nqlyvpOXM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>SSK ve Bağ-Kur emeklisinin 5 aylık enflasyon farkı %9,49; kesin oran ocak başında belli olacak. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="1666"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:mk6XeXHf4SE</id>
+  <yt:videoId>mk6XeXHf4SE</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Asgari ücret masasında ilk gün ne oldu?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/mk6XeXHf4SE"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-09T14:15:24+00:00</published>
+  <updated>2026-12-09T14:15:26+00:00</updated>
+  <media:group>
+   <media:title>Asgari ücret masasında ilk gün ne oldu?</media:title>
+   <media:content url="https://www.youtube.com/v/mk6XeXHf4SE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/mk6XeXHf4SE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Asgari Ücret Tespit Komisyonu 9 Aralık 2026'da ilk kez toplandı; Türk-İş katılmadı, ikinci toplantı 15 Aralık'ta. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="1133"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ndd6NR1leeg</id>
+  <yt:videoId>ndd6NR1leeg</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Asgari ücret masasında ilk gün ne oldu? | 9 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=ndd6NR1leeg"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-09T14:09:41+00:00</published>
+  <updated>2026-12-09T14:10:26+00:00</updated>
+  <media:group>
+   <media:title>Asgari ücret masasında ilk gün ne oldu? | 9 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/ndd6NR1leeg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/ndd6NR1leeg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Asgari ücret masası bugün ilk kez kuruldu ama Türk-İş toplantıya katılmadı; Bakan Işıkhan &quot;rakam yok&quot; dedi. Emeklinin ocak zammında 5 aylık oran, Anayasa Mahkemesi'nin yeni başkanı ve Galatasaray'ın Atina'daki olaylı maçı da bu akşamki özette.
+
+BÖLÜMLER
+00:00 EKONOMİ: Asgari ücret masasında ilk gün, Emeklinin cebindeki oran
+01:31 GÜNDEM: AYM'nin yeni başkanı belli oldu
+02:01 ASAYİŞ: Suç örgütüne iki ilde operasyon
+02:17 DÜNYA: Gözler Fed'in faiz kararında
+02:34 POPÜLER: Regaip Kandili yarın
+02:48 SPOR: Galatasaray Atina'da 3-3
+03:22 Kapanış
+
+Piyasa verileri 9 Aralık 2026 gün içi verileridir.
+Bilgiler en az iki bağımsız kaynaktan teyit edilmiştir.
+Seslendirme yapay zekâ ile üretilmiştir.
+
+#GünÖzeti #AsgariÜcret #EmekliZammı</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="6"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:aNI1kAZL_EU</id>
+  <yt:videoId>aNI1kAZL_EU</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Galatasaray AEK maçında tarih yazar mı?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/aNI1kAZL_EU"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-08T14:06:19+00:00</published>
+  <updated>2026-12-08T14:06:55+00:00</updated>
+  <media:group>
+   <media:title>Galatasaray AEK maçında tarih yazar mı?</media:title>
+   <media:content url="https://www.youtube.com/v/aNI1kAZL_EU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/aNI1kAZL_EU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Galatasaray 8 Aralık 2026'da Şampiyonlar Ligi'nde AEK deplasmanında; kazanırsa üst üste 4. galibiyeti alacak. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="1302"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:BKVsBRTGRQA</id>
+  <yt:videoId>BKVsBRTGRQA</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Bekir Bozdağ hayatını kaybetti</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/BKVsBRTGRQA"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-08T14:05:39+00:00</published>
+  <updated>2026-12-08T15:22:36+00:00</updated>
+  <media:group>
+   <media:title>Bekir Bozdağ hayatını kaybetti</media:title>
+   <media:content url="https://www.youtube.com/v/BKVsBRTGRQA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/BKVsBRTGRQA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Eski Adalet Bakanı Bekir Bozdağ 8 Aralık 2026'da 61 yaşında hayatını kaybetti. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="1762"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:adgvhYgQogc</id>
+  <yt:videoId>adgvhYgQogc</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Emekli zammı ne oldu, Erdoğan ne dedi?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/adgvhYgQogc"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-08T14:04:55+00:00</published>
+  <updated>2026-12-08T14:04:59+00:00</updated>
+  <media:group>
+   <media:title>Emekli zammı ne oldu, Erdoğan ne dedi?</media:title>
+   <media:content url="https://www.youtube.com/v/adgvhYgQogc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/adgvhYgQogc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Erdoğan 7 Aralık 2026 Kabine toplantısı sonrası emekli aylıklarına ilişkin karar açıklamadı. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="14" average="5.00" min="1" max="5"/>
+    <media:statistics views="1585"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

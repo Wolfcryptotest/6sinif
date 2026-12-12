@@ -1,0 +1,534 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCtTiOaItUMyfD2G3PA5eXDg"/>
+ <id>yt:channel:tTiOaItUMyfD2G3PA5eXDg</id>
+ <yt:channelId>tTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+ <title>Habertürk Shorts</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg"/>
+ <author>
+  <name>Habertürk Shorts</name>
+  <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+ </author>
+ <published>2023-10-03T12:33:56+00:00</published>
+ <entry>
+  <id>yt:video:IOFvqYmYkxc</id>
+  <yt:videoId>IOFvqYmYkxc</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Balıkesir Burhaniye'de flamingolar sulak alanlara yerleşti</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/IOFvqYmYkxc"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-12T06:00:28+00:00</published>
+  <updated>2026-12-12T08:37:27+00:00</updated>
+  <media:group>
+   <media:title>Balıkesir Burhaniye'de flamingolar sulak alanlara yerleşti</media:title>
+   <media:content url="https://www.youtube.com/v/IOFvqYmYkxc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/IOFvqYmYkxc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Balıkesir'in Burhaniye ilçesine bağlı Ali Çetinkaya Mahallesi sahilindeki Haberkent ve Dalyan bölgelerinde yer alan sulak alanlara flamingolar yerleşti. Kıyıdan yaklaşık 50 metre açıkta beslenen flamingo sürüsü, özellikle sabah ve akşam saatlerinde bölgede bulunuyor. Kışı Burhaniye'de geçiren flamingoları izleyen ilçe sakinleri, sulak alanların korunmasını ve kuşlara sahip çıkılarak yem atılmasını talep ediyor. Bölgede yaşayan 78 yaşındaki Bedri Alkan, flamingoların her sene bölgeye geldiğini, tabiatın dengesini sağladığını ve kış mevsimini bu bölgede geçirdiklerini ifade ederek kuşların korunması ve yem atılması gerektiğini söyledi. Ali Çetinkaya Mahallesi sahilinde beslenmeyi sürdüren flamingo sürüsü, Haberkent ve Dalyan sulak alanlarında varlığını devam ettiriyor.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+➤ YouTube http://youtube.com/HaberturkTV DAHA FAZLASI İÇİN ABONE OL
+➤ Web Site https://www.haberturk.com
+➤ X http://twitter.com/HaberturkTV
+➤ Facebook http://facebook.com/HaberturkTV
+➤ Instagram http://instagram.com/HaberturkTV
+➤ TikTok http://www.tiktok.com/@haberturktv
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="1038"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:15MVPyJp8dk</id>
+  <yt:videoId>15MVPyJp8dk</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Cübbeli Ahmet'ten siyaset yorumu! #cübbeliahmethoca</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/15MVPyJp8dk"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-11T20:15:10+00:00</published>
+  <updated>2026-12-11T22:34:53+00:00</updated>
+  <media:group>
+   <media:title>Cübbeli Ahmet'ten siyaset yorumu! #cübbeliahmethoca</media:title>
+   <media:content url="https://www.youtube.com/v/15MVPyJp8dk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/15MVPyJp8dk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cübbeli Ahmet, siyasi yorumlarına ilişkin sohbet sırasında “Siyasi yorumlar parayla artık” diyerek espri yapıyor. Sözü ve stüdyodaki karşılığıyla birlikte izleyebileceğiniz bu kısa kesit, Doğu Batı’nın gülümseten anlarından biri.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="16" average="5.00" min="1" max="5"/>
+    <media:statistics views="2389"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:euAd4yuZsrc</id>
+  <yt:videoId>euAd4yuZsrc</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Kur’an reenkarnasyona karşı mı? Yaşar Nuri Öztürk’ün yorumu</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=euAd4yuZsrc"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-11T17:30:11+00:00</published>
+  <updated>2026-12-11T17:30:11+00:00</updated>
+  <media:group>
+   <media:title>Kur’an reenkarnasyona karşı mı? Yaşar Nuri Öztürk’ün yorumu</media:title>
+   <media:content url="https://www.youtube.com/v/euAd4yuZsrc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/euAd4yuZsrc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Evrende yalnız mıyız? Yaşar Nuri Öztürk Kur’an üzerinden yorumluyor
+Kur’an reenkarnasyona karşı mı? Yaşar Nuri Öztürk’ün yorumluyor
+
+İnsan, evrendeki bütün varlıklardan üstün müdür? Prof. Dr. Yaşar Nuri Öztürk, başka şuurlu varlıkların bulunması sorusuna Kur’an üzerinden verdiği yanıtı açıklıyor. Ardından reenkarnasyon hakkındaki görüşlerini anlatıyor ve bu düşünce ile Hint tenasüh anlayışı arasında yaptığı ayrımı ortaya koyuyor.
+
+Söyleşi, dinin kaynakları ile sonradan oluşan kabullerin birbirinden ayrılmasına, türbe ziyaretlerine ve İslam düşünce mirasının yeniden okunmasına uzanıyor. Bu bölüm, Öztürk’ün dini yorumlarını sunucuların sorularıyla birlikte içeriyor.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="105"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:BGKa48DOk6A</id>
+  <yt:videoId>BGKa48DOk6A</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Kayseri Hürmetçi Sazlığı'nda yılkı atlarının kar üstündeki koşusu dronla görüntülendi</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/BGKa48DOk6A"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-11T12:00:12+00:00</published>
+  <updated>2026-12-12T09:35:35+00:00</updated>
+  <media:group>
+   <media:title>Kayseri Hürmetçi Sazlığı'nda yılkı atlarının kar üstündeki koşusu dronla görüntülendi</media:title>
+   <media:content url="https://www.youtube.com/v/BGKa48DOk6A?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/BGKa48DOk6A/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kayseri'nin İncesu ve Hacılar ilçeleri sınırında bulunan Hürmetçi Sazlığı'nda yılkı atlarının karla kaplı alandaki hareketi dron kamerasıyla kaydedildi. Erciyes Dağı'nın eteklerinde yer alan ve kent merkezine 5 kilometre uzaklıkta bulunan Hürmetçi Sazlığı, kış mevsiminin etkisini göstermesiyle birlikte tamamen beyaz örtüyle kaplandı. Türkiye'nin dört bir yanından gelen fotoğraf tutkunları tarafından ziyaret edilen bu doğal alan, yıl boyunca yılkı atlarına, mandalara, flamingolara ve çok sayıda farklı göçmen kuş türüne ev sahipliği yapıyor. Kış şartlarının hakim olduğu bölgede sürü halinde bir arada hareket eden yılkı atları, karlı zeminde dörtnala koştu. Hürmetçi Sazlığı'ndaki atların kar üzerindeki bu toplu hareketi havadan çekilen görüntülere yansıdı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+➤ YouTube http://youtube.com/HaberturkTV DAHA FAZLASI İÇİN ABONE OL
+➤ Web Site https://www.haberturk.com
+➤ X http://twitter.com/HaberturkTV
+➤ Facebook http://facebook.com/HaberturkTV
+➤ Instagram http://instagram.com/HaberturkTV
+➤ TikTok http://www.tiktok.com/@haberturktv
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="15" average="5.00" min="1" max="5"/>
+    <media:statistics views="2124"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:5lM3LB3Pq3U</id>
+  <yt:videoId>5lM3LB3Pq3U</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Erzincan'da tarihi Kemah Kalesi'nden ilçe merkezine snowboard ile indi!</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/5lM3LB3Pq3U"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-11T08:53:25+00:00</published>
+  <updated>2026-12-12T09:21:58+00:00</updated>
+  <media:group>
+   <media:title>Erzincan'da tarihi Kemah Kalesi'nden ilçe merkezine snowboard ile indi!</media:title>
+   <media:content url="https://www.youtube.com/v/5lM3LB3Pq3U?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/5lM3LB3Pq3U/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Erzincan'ın Kemah ilçesinde kar yağışının ardından Sefa Tanrıkulu isimli kayaksever, tarihi Kemah Kalesi'nden ilçe merkezine snowboard ile indi. Bölgede etkili olan kar yağışıyla birlikte ilçeye hakim bir tepede yer alan tarihi Kemah Kalesi'ne çıkan Tanrıkulu, karla kaplanan yamaçlardan snowboard ile kaymaya başladı. Karlarla kaplı yamaçlardan ilçe merkezine doğru ilerleyen Tanrıkulu, cadde ve sokaklardan geçerek yaklaşık 2 kilometrelik parkuru tamamladı. Tanrıkulu, kayışını ilçe merkezinde yer alan tarihi Gülabibey Camisi'nin önünde sonlandırdı. Tanrıkulu'nun ilçe merkezindeki sokaklardan snowboardla geçtiği anlar çevredeki vatandaşlar tarafından izlenirken, Kemah Kalesi'nden başlayıp Gülabibey Camisi önünde sona eren 2 kilometrelik yolculuk dron kamerasıyla görüntülendi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+➤ YouTube http://youtube.com/HaberturkTV DAHA FAZLASI İÇİN ABONE OL
+➤ Web Site https://www.haberturk.com
+➤ X http://twitter.com/HaberturkTV
+➤ Facebook http://facebook.com/HaberturkTV
+➤ Instagram http://instagram.com/HaberturkTV
+➤ TikTok http://www.tiktok.com/@haberturktv
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="11" average="5.00" min="1" max="5"/>
+    <media:statistics views="1910"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:IUJ79uJRU7Y</id>
+  <yt:videoId>IUJ79uJRU7Y</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>İslam’da reenkarnasyon var mı? Yaşar Nuri Öztürk’ün dikkat çeken yorumu</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/IUJ79uJRU7Y"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-10T20:00:02+00:00</published>
+  <updated>2026-12-10T20:47:38+00:00</updated>
+  <media:group>
+   <media:title>İslam’da reenkarnasyon var mı? Yaşar Nuri Öztürk’ün dikkat çeken yorumu</media:title>
+   <media:content url="https://www.youtube.com/v/IUJ79uJRU7Y?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/IUJ79uJRU7Y/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İnsan dünyaya birden fazla kez gelebilir mi? Prof. Dr. Yaşar Nuri Öztürk, reenkarnasyon konusunu kendi Kur’an yorumuyla değerlendiriyor. Geleneksel kabullerle Kur’an’a ilişkin yaklaşımını ayırırken, yeniden dünyaya gelmek ile Hint düşüncesindeki tenasuh anlayışı arasındaki farkı anlatıyor.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="15" average="5.00" min="1" max="5"/>
+    <media:statistics views="1124"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:z-9lJCB3wmE</id>
+  <yt:videoId>z-9lJCB3wmE</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Cübbeli Ahmet, FETÖ hakkındaki eski sözlerine cevap verdi!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=z-9lJCB3wmE"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-10T18:15:23+00:00</published>
+  <updated>2026-12-10T18:15:23+00:00</updated>
+  <media:group>
+   <media:title>Cübbeli Ahmet, FETÖ hakkındaki eski sözlerine cevap verdi!</media:title>
+   <media:content url="https://www.youtube.com/v/z-9lJCB3wmE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/z-9lJCB3wmE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cübbeli Ahmet, FETÖ’ye karşı geçmişteki tutumunu anlatıyor. Gülen hakkındaki farklı konuşmaları sorulduğunda, o dönemde izlediğini söylediği yöntemi açıklıyor.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="521"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:V8tIwX1RyP4</id>
+  <yt:videoId>V8tIwX1RyP4</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Dünyanın en uzun adamı 44 yaşında #sultankosen #uzun</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/V8tIwX1RyP4"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-10T12:00:07+00:00</published>
+  <updated>2026-12-11T07:42:12+00:00</updated>
+  <media:group>
+   <media:title>Dünyanın en uzun adamı 44 yaşında #sultankosen #uzun</media:title>
+   <media:content url="https://www.youtube.com/v/V8tIwX1RyP4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/V8tIwX1RyP4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Mardin'de yaşayan, 2 metre 51 santimetre boyu ile &quot;dünyanın en uzun adamı&quot; ünvanını 17 yıldır koruyan Sultan Kösen, 44'üncü yaşını pasta keserek kutladı.
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="12" average="5.00" min="1" max="5"/>
+    <media:statistics views="6831"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:nOJkhmifLic</id>
+  <yt:videoId>nOJkhmifLic</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Yaylada ayı ile karşı karşıya kaldılar #ayıvideoları #doğa #hayvanlar</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/nOJkhmifLic"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-10T07:45:04+00:00</published>
+  <updated>2026-12-11T08:09:21+00:00</updated>
+  <media:group>
+   <media:title>Yaylada ayı ile karşı karşıya kaldılar #ayıvideoları #doğa #hayvanlar</media:title>
+   <media:content url="https://www.youtube.com/v/nOJkhmifLic?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/nOJkhmifLic/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Trabzon'da yaylada gezen çift karşılaştıkları ayıyı cep telefonuyla görüntüledi
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="304" average="5.00" min="1" max="5"/>
+    <media:statistics views="41930"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Mpn1spcccbI</id>
+  <yt:videoId>Mpn1spcccbI</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Güvenlik kamerasına yansıdı: Köyün ortasında kurt sürüsü! #doğa #vahşiyaşam #kurtlar</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Mpn1spcccbI"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-10T06:30:25+00:00</published>
+  <updated>2026-12-11T08:25:14+00:00</updated>
+  <media:group>
+   <media:title>Güvenlik kamerasına yansıdı: Köyün ortasında kurt sürüsü! #doğa #vahşiyaşam #kurtlar</media:title>
+   <media:content url="https://www.youtube.com/v/Mpn1spcccbI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/Mpn1spcccbI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kars'ta köye inen kurtlar güvenlik kamerasında
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="8" average="5.00" min="1" max="5"/>
+    <media:statistics views="2873"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:vdKTjHPtOZM</id>
+  <yt:videoId>vdKTjHPtOZM</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Edirne'de soğuk hava uyarısı: Düşen sıcaklıklar kalp krizi riskini artırıyor</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/vdKTjHPtOZM"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-10T05:45:12+00:00</published>
+  <updated>2026-12-10T10:10:07+00:00</updated>
+  <media:group>
+   <media:title>Edirne'de soğuk hava uyarısı: Düşen sıcaklıklar kalp krizi riskini artırıyor</media:title>
+   <media:content url="https://www.youtube.com/v/vdKTjHPtOZM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/vdKTjHPtOZM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Edirne'de Trakya Üniversitesi Tıp Fakültesi Kardiyoloji Anabilim Dalı Öğretim Üyesi Doç. Dr. Murat Gök, soğuk havanın kalp krizi riskini artırdığını ve ev içi oda sıcaklığının 18-19 derecenin altına düşürülmemesi gerektiğini bildirdi. Trakya Üniversitesi Tıp Fakültesi Dekanlığında &quot;Soğuk Havanın Kalp Sağlığına Etkileri&quot; konulu bir basın bilgilendirme toplantısı düzenleyen Doç. Dr. Murat Gök, kalp krizi vakalarının mevsim geçişlerinde ve kış aylarında yükseldiğini ifade etti. Uluslararası çalışmalara değinen Gök, İngiltere'deki araştırmada hava sıcaklığındaki her 1 derecelik düşüşün kalp krizi riskini yüzde 2 artırdığının, İsveç'te 280 bin hastayı kapsayan araştırmada ise her 7 derecelik düşüşün riski yüzde 1,5 ile 2 oranında yükselttiğinin tespit edildiğini aktardı. Edirne'de kendi kliniklerinde de bu mevsimde kalp krizi vakalarının arttığını aktaran Gök, geçmişte 40 yaş üzerinde görülen damar tıkanıklığı riskinin günümüzde daha genç yaşlarda ortaya çıktığını söyledi. Soğuk havanın tüm toplum için risk oluşturduğunu belirten Gök; kat kat giyinmek, el, ayak, boyun ile baş bölgelerini korumak ve ev sıcaklığını 18-19 derecenin üstünde tutmak gibi bireysel önlemlerin alınması gerektiğini kaydetti.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+➤ YouTube http://youtube.com/HaberturkTV DAHA FAZLASI İÇİN ABONE OL
+➤ Web Site https://www.haberturk.com
+➤ X http://twitter.com/HaberturkTV
+➤ Facebook http://facebook.com/HaberturkTV
+➤ Instagram http://instagram.com/HaberturkTV
+➤ TikTok http://www.tiktok.com/@haberturktv
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="1019"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:RulYZX2mdVI</id>
+  <yt:videoId>RulYZX2mdVI</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Kibir sadece kendini beğenmek mi? | Agah Aydın</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/RulYZX2mdVI"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-09T20:00:38+00:00</published>
+  <updated>2026-12-09T20:00:43+00:00</updated>
+  <media:group>
+   <media:title>Kibir sadece kendini beğenmek mi? | Agah Aydın</media:title>
+   <media:content url="https://www.youtube.com/v/RulYZX2mdVI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/RulYZX2mdVI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Başkalarını sürekli kötülemek ne anlatıyor? Agah Aydın, kibrin farklı görünümlerini günlük hayattan bir örnekle açıklıyor.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="12" average="5.00" min="1" max="5"/>
+    <media:statistics views="1338"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ZqwfvU91OjE</id>
+  <yt:videoId>ZqwfvU91OjE</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Platon mu Aristoteles mi? Bilime ve hayata iki farklı bakış</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=ZqwfvU91OjE"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-09T18:00:17+00:00</published>
+  <updated>2026-12-09T18:00:17+00:00</updated>
+  <media:group>
+   <media:title>Platon mu Aristoteles mi? Bilime ve hayata iki farklı bakış</media:title>
+   <media:content url="https://www.youtube.com/v/ZqwfvU91OjE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/ZqwfvU91OjE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bilginin kaynağı akıl mı, deneyim mi? Ahmet Arslan; Platon ve Aristoteles’i bilgi, siyaset ve haz anlayışları üzerinden karşılaştırıyor. Celal Şengör de bilim tarihi açısından katkıda bulunuyor.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="656"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:IuXMJWEINgA</id>
+  <yt:videoId>IuXMJWEINgA</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Yerdeki telefonu böyle çaldı #telefon #hırsızlık #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/IuXMJWEINgA"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-09T15:00:21+00:00</published>
+  <updated>2026-12-10T10:29:20+00:00</updated>
+  <media:group>
+   <media:title>Yerdeki telefonu böyle çaldı #telefon #hırsızlık #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/IuXMJWEINgA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/IuXMJWEINgA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Fatih'te bir binadan düşen cep telefonunun çalınması kamerada
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="8" average="5.00" min="1" max="5"/>
+    <media:statistics views="1912"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:2kTVGiBwTDA</id>
+  <yt:videoId>2kTVGiBwTDA</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Kars ve çevre illerde kar nedeniyle 3 bin 629 yerleşim yerine ulaşım sağlanamıyor</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/2kTVGiBwTDA"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-09T14:00:21+00:00</published>
+  <updated>2026-12-10T10:32:26+00:00</updated>
+  <media:group>
+   <media:title>Kars ve çevre illerde kar nedeniyle 3 bin 629 yerleşim yerine ulaşım sağlanamıyor</media:title>
+   <media:content url="https://www.youtube.com/v/2kTVGiBwTDA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/2kTVGiBwTDA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Doğu Anadolu Bölgesi'nde kar ve tipi nedeniyle Kars, Erzurum, Ağrı, Ardahan ve Tunceli'de 3 bin 629 yerleşim yeri ulaşıma kapanırken Erzurum Büyükşehir Belediyesi ve İl Özel İdaresi ekipleri çalışma başlattı. Bölgede etkili olan olumsuz hava koşulları ulaşımda aksamalara neden oldu. Erzurum'da kar ve tipi sebebiyle 3 bin 224 kırsal mahalle yolu ulaşıma kapalı bulunuyor. Diğer illerde ise Kars'ta 184, Ağrı'da 122, Ardahan'da 25 ve Tunceli'de 74 yerleşim yerine ulaşım sağlanamıyor. Erzurum Büyükşehir Belediyesi ekipleri kentte kapalı durumda bulunan mahalle yollarını açmak için sahadaki faaliyetlerini yürütüyor. Kars, Ağrı, Ardahan ve Tunceli illerinde de İl Özel İdaresi ekipleri kapalı yolların ulaşıma açılması için çalışmalarını sürdürüyor.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+➤ YouTube http://youtube.com/HaberturkTV DAHA FAZLASI İÇİN ABONE OL
+➤ Web Site https://www.haberturk.com
+➤ X http://twitter.com/HaberturkTV
+➤ Facebook http://facebook.com/HaberturkTV
+➤ Instagram http://instagram.com/HaberturkTV
+➤ TikTok http://www.tiktok.com/@haberturktv
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="11" average="5.00" min="1" max="5"/>
+    <media:statistics views="2022"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

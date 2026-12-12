@@ -1,0 +1,531 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCeMQiXmFNTtN3OHlNJxnnUw"/>
+ <id>yt:channel:eMQiXmFNTtN3OHlNJxnnUw</id>
+ <yt:channelId>eMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+ <title>BBC News Türkçe</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw"/>
+ <author>
+  <name>BBC News Türkçe</name>
+  <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+ </author>
+ <published>2009-10-22T11:19:37+00:00</published>
+ <entry>
+  <id>yt:video:v3Xlzohfr7M</id>
+  <yt:videoId>v3Xlzohfr7M</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Mahsun Kırmızıgül'den Lvbel C5'e: Türkiye bu ritmi neden seviyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/v3Xlzohfr7M"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-11T15:00:08+00:00</published>
+  <updated>2026-12-11T15:00:08+00:00</updated>
+  <media:group>
+   <media:title>Mahsun Kırmızıgül'den Lvbel C5'e: Türkiye bu ritmi neden seviyor?</media:title>
+   <media:content url="https://www.youtube.com/v/v3Xlzohfr7M?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/v3Xlzohfr7M/hqdefault.jpg" width="480" height="360"/>
+   <media:description>2024 yılından beri Türkiye’yi kasıp kavuran bir ritim var. Bu, 2/4 ölçüsüyle yapılmış synth baslar ve alkış seslerinden oluşan Jamaika menşeili bir ritim. Adı Coolie Dance Riddim. Çeyrek asırlık bir geçmişe sahip ve aslında dünyanın en popüler ritimlerinden biri. 
+
+2024 yılının Türkiye'de Spotify’da en çok dinlenen 10 şarkısının 5’inde bu ritim var, üstelik başarısı sonraki yıllarda da devam etti. Lvbel C5, Batuflex gibi yeni nesil rapçilerin şarkılarında karşımıza çıkıyor.
+
+Peki nasıl oldu da 2000’lerin başında dünyanın dinlediği bu ritim 20 yıl sonra Türkiye’de en popüler şarkıların çimentosu oldu?
+
+Videonun tamamı BBC Türkçe YouTube kanalında.
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="162" average="5.00" min="1" max="5"/>
+    <media:statistics views="9766"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ZFE3DAyzMGQ</id>
+  <yt:videoId>ZFE3DAyzMGQ</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>1 milyon dolarlık soru çözüldü mü? | Levent Alpöge ve Claude</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=ZFE3DAyzMGQ"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-11T15:00:01+00:00</published>
+  <updated>2026-12-12T08:27:48+00:00</updated>
+  <media:group>
+   <media:title>1 milyon dolarlık soru çözüldü mü? | Levent Alpöge ve Claude</media:title>
+   <media:content url="https://www.youtube.com/v/ZFE3DAyzMGQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/ZFE3DAyzMGQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Yapay zeka, matematiğin 160 yıldır çözülemeyen en büyük problemlerinden birini çözmüş olabilir. 
+
+Üstelik bu iddianın merkezinde, yapay zeka şirketi Anthropic'te çalışan Türk asıllı Amerikalı matematikçi Levent Alpöge var. 
+
+Alpöge, henüz yayımlanmamış Claude modeliyle birlikte Riemann Hipotezi'ni çözdüğünü açıkladı. Ancak şimdi yeni bir tartışma başladı: Eğer çözüm matematik dünyası tarafından kabul edilirse, 1 milyon dolarlık ödül kime verilecek? 
+
+Bu problem için ödül vadeden Clay Matematik Enstitüsü, BBC'ye yaptığı açıklamada yapay zekanın büyük rol oynadığı bir çözümün ödüle uygun olup olmadığına ve ödülün kime verileceğine henüz karar vermediklerini söyledi.
+
+Haber: BBC Siber Güvenlik Muhabiri Joe Tidy
+
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="479" average="5.00" min="1" max="5"/>
+    <media:statistics views="80470"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:tGOh4BkFbUo</id>
+  <yt:videoId>tGOh4BkFbUo</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Yeni Parti Genel Başkan Yardımcısı Yavuzyılmaz neden istifa etti? #denizyavuzyılmaz #yeniparti</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/tGOh4BkFbUo"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-11T14:00:18+00:00</published>
+  <updated>2026-12-12T09:02:43+00:00</updated>
+  <media:group>
+   <media:title>Yeni Parti Genel Başkan Yardımcısı Yavuzyılmaz neden istifa etti? #denizyavuzyılmaz #yeniparti</media:title>
+   <media:content url="https://www.youtube.com/v/tGOh4BkFbUo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/tGOh4BkFbUo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Yeni Parti Genel Başkan Yardımcısı Deniz Yavuzyılmaz partisinden istifa etti.
+ 
+Partinin Kurucular Kurulu'nda da yer alan Yavuzyılmaz, istifa kararına gerekçe olarak ailesine yönelik &quot;siyasi saldırıları&quot; gösterdi.
+ 
+Yeni Parti Grup Başkanvekili Gökhan Günaydın, &quot;Deniz Yavuzyılmaz'ın ne Yeni Parti'yle ne Yeni Parti'nin genel başkanı ya da herhangi bir yöneticisiyle ya da arkadaşlarıyla bir sorunu yoktur&quot; dedi.
+ 
+#yeniparti #denizyavuzyılmaz</media:description>
+   <media:community>
+    <media:starRating count="163" average="5.00" min="1" max="5"/>
+    <media:statistics views="12503"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:FF7ZiMzJZ7o</id>
+  <yt:videoId>FF7ZiMzJZ7o</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Peluş oyuncağından ayrılmayan yavru maymun Punch öldü</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/FF7ZiMzJZ7o"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-11T12:51:51+00:00</published>
+  <updated>2026-12-12T08:40:11+00:00</updated>
+  <media:group>
+   <media:title>Peluş oyuncağından ayrılmayan yavru maymun Punch öldü</media:title>
+   <media:content url="https://www.youtube.com/v/FF7ZiMzJZ7o?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/FF7ZiMzJZ7o/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Japonya’daki Ichikawa hayvanat bahçesi yavru maymun Punch’ın öldüğünü duyurdu. Annesi tarafından bebekken terk edilen maymuna görevliler tarafından peluş bir orangutan verilmişti. Her yere oyuncağıyla giden yavru hayvan tüm dünyada bir sosyal medya fenomenine dönüşmüştü.
+
+
+
+
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="2145" average="5.00" min="1" max="5"/>
+    <media:statistics views="157435"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:D03rnRjfpd0</id>
+  <yt:videoId>D03rnRjfpd0</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Trabzonspor ve Drogheda United: Osmanlı’dan futbola uzanan dostluk</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=D03rnRjfpd0"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-10T17:06:50+00:00</published>
+  <updated>2026-12-11T07:40:36+00:00</updated>
+  <media:group>
+   <media:title>Trabzonspor ve Drogheda United: Osmanlı’dan futbola uzanan dostluk</media:title>
+   <media:content url="https://www.youtube.com/v/D03rnRjfpd0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/D03rnRjfpd0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Trabzonspor ile İrlanda ekibi Drogheda United… 
+
+Her iki kulübün renkleri bordo-mavi ve Drogheda United’ın armasında ay yıldız var. 
+
+Peki bu bir tesadüf mü? 
+
+BBC Türkçe, 1 Kasım 2026’da Trabzon’daki tarihi maçta biraraya gelen iki takımın sınırları aşan dostluğunu anlatıyor.
+
+Maç için İrlanda’dan gelen Drogheda United kulübünün yöneticileri, futbolcuları ve taraftarlarıyla yaptığımız özel röportajlar, organizasyonda rol alan Trabzonluların anlatısı ve arşiv görüntüleriyle, Osmanlı dönemine uzanan bu sıradışı hikayenin izini sürdük.
+
+#trabzonspor #drogheda #osmanlı 
+
+Video, haber: Ege Tatlıcı, Esra Yalçınalp
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="633" average="5.00" min="1" max="5"/>
+    <media:statistics views="28624"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:IIwEj-ftBz0</id>
+  <yt:videoId>IIwEj-ftBz0</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>İçişleri Bakanı Çiftçi'den valilerin makam araçlarına yönelik yeni açıklama</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/IIwEj-ftBz0"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-10T14:18:16+00:00</published>
+  <updated>2026-12-11T08:02:22+00:00</updated>
+  <media:group>
+   <media:title>İçişleri Bakanı Çiftçi'den valilerin makam araçlarına yönelik yeni açıklama</media:title>
+   <media:content url="https://www.youtube.com/v/IIwEj-ftBz0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/IIwEj-ftBz0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İçişleri Bakanı Mustafa Çiftçi, TBMM Genel Kurulunda bakanlığının 2027 yılı bütçe görüşmeleri kapsamında yaptığı konuşmada makam araçları tartışmasına da değindi. 
+
+“Bakanlığımızın kamu kaynaklarının kullanımına ilişkin temel yaklaşımı tasarruf, verimlilik ve kamu yararı esaslarına dayanmaktadır” dedi.
+Bakan valilerin kullandığı makam araçlarının yaş ortalamasının 8.6 yıl olduğunu açıkladı. 
+
+Çiftçi konuşmasında abartılı bulunan bazı karşılama ve uğurlama törenlerine de değindi. Uygulamaların devlet geleneğimiz olan sadelik ve tevazu ile bağdaşmadığı yönündeki eleştirileri önemsiyoruz, dedi. 
+
+
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="657" average="5.00" min="1" max="5"/>
+    <media:statistics views="68406"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:BM5sQdGmqWk</id>
+  <yt:videoId>BM5sQdGmqWk</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Azerbaycan'da muhalefet lideri Kerimli'ye 17 yıl hapis cezası</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/BM5sQdGmqWk"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-09T17:00:21+00:00</published>
+  <updated>2026-12-10T09:03:45+00:00</updated>
+  <media:group>
+   <media:title>Azerbaycan'da muhalefet lideri Kerimli'ye 17 yıl hapis cezası</media:title>
+   <media:content url="https://www.youtube.com/v/BM5sQdGmqWk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/BM5sQdGmqWk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Azerbaycan'da muhalefetteki Azerbaycan Halk Cephesi Partisi'nin lideri Ali Kerimli 17 yıl hapis cezasına çarptırıldı. Kerimli, 29 Kasım 2025'te &quot;iktidarı zorla ele geçirmeye teşebbüs&quot; suçlamasıyla tutuklanmıştı.
+Parti, Kerimli'nin siyasi saiklerle tutuklandığı savunuyor ve iddianamedeki suçlamaları reddediyor.
+
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="657" average="5.00" min="1" max="5"/>
+    <media:statistics views="24218"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:NglbS-qfrAE</id>
+  <yt:videoId>NglbS-qfrAE</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Bartın, Amasra'da bir kez daha maden kazası</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/NglbS-qfrAE"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-09T15:00:15+00:00</published>
+  <updated>2026-12-10T10:16:17+00:00</updated>
+  <media:group>
+   <media:title>Bartın, Amasra'da bir kez daha maden kazası</media:title>
+   <media:content url="https://www.youtube.com/v/NglbS-qfrAE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/NglbS-qfrAE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bartın’ın Amasra ilçesinde Hattat Holding’e ait maden ocağında meydana gelen kazada 16 işçi yaralandı, 27 yaşındaki bir işçi hayatını kaybetti. Madende mahsur kalan işçiler tahliye edildi. 
+
+Madende çalışan işçiler Kasım ayında ücretlerini alamadıkları gerekçesiyle eylem yapmışlardı. 
+
+2022 yılında yine Amasra’da Türkiye’nin en ölümcül maden kazalarından biri meydana gelmiş, 43 işçi hayatını kaybetmişti. 
+
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="145" average="5.00" min="1" max="5"/>
+    <media:statistics views="7730"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:LxgfH-zjSuo</id>
+  <yt:videoId>LxgfH-zjSuo</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Fon krizi AK Parti tabanında nasıl karşılanıyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/LxgfH-zjSuo"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-09T13:00:10+00:00</published>
+  <updated>2026-12-09T13:00:11+00:00</updated>
+  <media:group>
+   <media:title>Fon krizi AK Parti tabanında nasıl karşılanıyor?</media:title>
+   <media:content url="https://www.youtube.com/v/LxgfH-zjSuo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/LxgfH-zjSuo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>AK Parti'ye yönelik fon soruşturması, partinin seçmen tabanında nasıl karşılık buluyor? Soruşturma, AK Parti'nin seçmenle kurduğu ilişkiyi ve partinin geleceğini nasıl etkileyecek? 
+ 
+BBC Türkçe, İstanbul'un Fatih ilçesinde AK Parti seçmenlerine fon krizini nasıl değerlendirdiklerini, partiden beklentilerini ve soruşturmanın siyasi sonuçlarına ilişkin görüşlerini sordu. 
+ 
+AK Parti'nin kuruluşundan bu yana geçirdiği dönüşümü yakından takip eden gazeteci-yazar Nihal Bengisu Karaca ve kamuoyu araştırmacısı İhsan Aktaş da fon krizinin partiye ve seçmen tabanına olası yansımalarını değerlendirdi. 
+ 
+Adalet Bakanı Akın Gürlek'in 26 Kasım 2026'da yaptığı açıklamaya göre, İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen fon soruşturmasında 638 şüpheli bulunuyor. Şüphelilerden 138'i tutuklandı, 300 kişiye ise adli kontrol tedbirleri uygulanıyor. Soruşturma kapsamında 550 gerçek ve 184 tüzel kişinin mal varlığına el konuldu. Gönüllü iade ve geri kazanım yoluyla 95 kişiden toplam 45,36 milyar TL tahsil edilirken yurt dışına çıkarıldığı belirlenen yaklaşık 13 milyar TL değerindeki varlık donduruldu.
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="252" average="5.00" min="1" max="5"/>
+    <media:statistics views="10980"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:SEu4vnMdP3g</id>
+  <yt:videoId>SEu4vnMdP3g</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Esad’ın devrilmesinin ikinci yılında yıkım ve yoksullukla mücadele sürüyor. #suriye</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/SEu4vnMdP3g"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-08T16:52:21+00:00</published>
+  <updated>2026-12-09T10:28:21+00:00</updated>
+  <media:group>
+   <media:title>Esad’ın devrilmesinin ikinci yılında yıkım ve yoksullukla mücadele sürüyor. #suriye</media:title>
+   <media:content url="https://www.youtube.com/v/SEu4vnMdP3g?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/SEu4vnMdP3g/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bundan tam iki yıl önce 8 Aralık 2024'te Beşar Esad Suriye’yi terk etti.
+ 
+13 sene süren iç savaşın ardından Suriye'de geçiş döneminin Devlet Başkanı Ahmed Şara siyasi ve ekonomik istikrarı sağlamaya çalışıyor.
+ 
+Ancak ülkede yoksulluk nüfusun %90'ına yayılmış durumda.
+ 
+Evlerini yıkılmış halde bulan çoğu Suriyeli onları kendi imkanlarıyla tekrar inşa etmeye çalışıyor.</media:description>
+   <media:community>
+    <media:starRating count="370" average="5.00" min="1" max="5"/>
+    <media:statistics views="26497"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:5I6f6wsOMS8</id>
+  <yt:videoId>5I6f6wsOMS8</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>AK Parti’nin kurucularından Bekir Bozdağ hayatını kaybetti</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/5I6f6wsOMS8"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-08T09:39:43+00:00</published>
+  <updated>2026-12-09T09:54:28+00:00</updated>
+  <media:group>
+   <media:title>AK Parti’nin kurucularından Bekir Bozdağ hayatını kaybetti</media:title>
+   <media:content url="https://www.youtube.com/v/5I6f6wsOMS8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/5I6f6wsOMS8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ, 61 yaşında hayatını kaybetti. Bozdağ, siyasi kariyeri boyunca milletvekilliği, Adalet Bakanlığı ve TBMM Başkanvekilliği gibi görevlerde bulundu.
+
+
+
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="768" average="5.00" min="1" max="5"/>
+    <media:statistics views="211063"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:m2OsssRO5Qw</id>
+  <yt:videoId>m2OsssRO5Qw</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>İsrail’in yeni Başbakanı Gadi Eisenkot kimdir?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/m2OsssRO5Qw"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-07T19:00:21+00:00</published>
+  <updated>2026-12-11T01:39:36+00:00</updated>
+  <media:group>
+   <media:title>İsrail’in yeni Başbakanı Gadi Eisenkot kimdir?</media:title>
+   <media:content url="https://www.youtube.com/v/m2OsssRO5Qw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/m2OsssRO5Qw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>27 Ekim'deki seçimlerde Gadi Eisenkot'un ittifakı da Başbakan Binyamin Netanyahu'nun bloku da İsrail parlamentosunda çoğunluğu sağlayamadı.
+ 
+Cumhurbaşkanı Herzog, muhalefet lideri Eisenkot'u 6 Kasım'da yeni bir koalisyon hükümeti kurmakla görevlendirdi.
+ 
+Verilen süre 6 Aralık geceyarısında doluyordu. Eisenkot bu sürenin dolmasına saatler kala, X hesabından üç kelimelik bir paylaşım yaptı: &quot;Başardım.&quot;
+ 
+Eisenkot'un başbakanlık görevine başlayabilmesi için, kuracağı hükümetin parlamnetoda güvenoyu alması gerekiyor.
+ 
+Peki İsrail'de hükümeti kurmaya hazır olduğunu açıklayan Gadi Eisenkot kimdir?</media:description>
+   <media:community>
+    <media:starRating count="272" average="5.00" min="1" max="5"/>
+    <media:statistics views="21363"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:4ZmZ7uTchZs</id>
+  <yt:videoId>4ZmZ7uTchZs</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Valilerin makam araçları neden tartışılıyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/4ZmZ7uTchZs"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-07T17:30:02+00:00</published>
+  <updated>2026-12-11T01:40:10+00:00</updated>
+  <media:group>
+   <media:title>Valilerin makam araçları neden tartışılıyor?</media:title>
+   <media:content url="https://www.youtube.com/v/4ZmZ7uTchZs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/4ZmZ7uTchZs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Valilerin makam araçları neden tartışılıyor? Kasım ayında 50'den fazla valinin görev yeri değişti. Görev yaptığı kentten ayrılan veya yeni görev yerine gelen valiler için törenler düzenlendi. Ancak bu törenlerden bazıları, özellikle de kamu görevlilerin kullandığı lüks makam araçları tartışma yarattı. Tepkilerin üzerine İçişleri Bakanlığı 7 Aralık'ta bir
+genelge yayımladı. Genelgede &quot;karşılama, uğurlama ve görev devirlerinde sadelik ve ölçülülüğün esas alınması, kamu kaynaklarının tasarruf anlayışıyla kullanılması ve kişisel tanıtım niteliğindeki organizasyon ve paylaşımlardan kaçınılması&quot; öneriliyor.
+
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="2214" average="5.00" min="1" max="5"/>
+    <media:statistics views="165378"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:_XAboPg7lWA</id>
+  <yt:videoId>_XAboPg7lWA</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Fon krizi AK Parti seçmeni tarafından nasıl karşılanıyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=_XAboPg7lWA"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-07T16:04:06+00:00</published>
+  <updated>2026-12-11T01:37:30+00:00</updated>
+  <media:group>
+   <media:title>Fon krizi AK Parti seçmeni tarafından nasıl karşılanıyor?</media:title>
+   <media:content url="https://www.youtube.com/v/_XAboPg7lWA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/_XAboPg7lWA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Fon soruşturması, AK Parti'nin seçmen tabanında nasıl karşılık buluyor? Soruşturma, AK Parti'nin seçmenle kurduğu ilişkiyi ve partinin geleceğini nasıl etkileyecek?
+
+BBC Türkçe, İstanbul sokaklarında AK Parti seçmenlerine fon krizini nasıl değerlendirdiklerini, partiden beklentilerini ve soruşturmanın siyasi sonuçlarına ilişkin görüşlerini sordu.
+
+AK Parti'nin kuruluşundan bu yana geçirdiği dönüşümü yakından takip eden gazeteci-yazar Nihal Bengisu Karaca ve kamuoyu araştırmacısı İhsan Aktaş da soruşturmanın partiye ve seçmen tabanına olası yansımalarını değerlendirdi.
+
+Adalet Bakanı Akın Gürlek'in 26 Kasım 2026'da yaptığı açıklamaya göre, İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen fon soruşturmasında 638 şüpheli bulunuyor. Şüphelilerden 138'i tutuklandı, 300 kişiye ise adli kontrol tedbirleri uygulanıyor. 
+
+Soruşturma kapsamında 550 gerçek ve 184 tüzel kişinin mal varlığına el konuldu. Gönüllü iade ve geri kazanım yoluyla 95 kişiden toplam 45,36 milyar TL tahsil edilirken yurt dışına çıkarıldığı belirlenen yaklaşık 13 milyar TL değerindeki varlık donduruldu.
+
+Video haber: Aynur Tekin
+Katkıda bulunan: Azra Maryem Tosuner
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="5293" average="5.00" min="1" max="5"/>
+    <media:statistics views="462652"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:WL79RssFGuA</id>
+  <yt:videoId>WL79RssFGuA</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>LinkedIn’de 'başarısızlık' paylaşma trendi</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/WL79RssFGuA"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-06T16:00:24+00:00</published>
+  <updated>2026-12-10T10:25:39+00:00</updated>
+  <media:group>
+   <media:title>LinkedIn’de 'başarısızlık' paylaşma trendi</media:title>
+   <media:content url="https://www.youtube.com/v/WL79RssFGuA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/WL79RssFGuA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>LinkedIn, uzun zamandır kullanıcıların kariyer başarılarını sergiledikleri bir platformdu. Ancak giderek daha fazla insan burayı tükenmişlik, reddedilme ve diğer kişisel zorluklar hakkında açıkça konuşmak için kullanıyor.
+
+#linkedin #kariyer #sosyalmedya #işhayatı
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="163" average="5.00" min="1" max="5"/>
+    <media:statistics views="9724"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

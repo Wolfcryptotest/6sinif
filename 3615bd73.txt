@@ -1,0 +1,375 @@
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title type="text">ntv.com.tr</title>
+  <subtitle type="text">NTV Haber - Türkiye ve Dünya Gündemi Güncel Son Dakika Haberleri - Editörün Seçimi</subtitle>
+  <id>https://www.ntv.com.tr</id>
+  <rights type="text">Telif Hakkı 2026 https://www.ntv.com.tr</rights>
+  <updated>2026-12-12T13:58:09+03:00</updated>
+  <link rel="alternate">https://www.ntv.com.tr/rss</link>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/indirimli-elektrik-tarifesinde-yeni-sartlar-neler-kimler-yararlanabilecek-1755168</id>
+    <title type="text">İndirimli elektrik tarifesinde yeni şartlar neler, kimler yararlanabilecek?</title>
+    <summary type="text">EPDK, şehit aileleri ve gazilere yönelik indirimli elektrik tarifesinin şartlarını yeniden belirledi. İndirim hakkı, sürekli ikamet edilen tek bir konut için geçerli olacak.</summary>
+    <published>2026-12-12T13:56:52+03:00</published>
+    <updated>2026-12-12T13:54:13+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/indirimli-elektrik-tarifesinde-yeni-sartlar-neler-kimler-yararlanabilecek-1755168" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/thumbs_b_c_30f8d98cc3a33dac10646da37bdeb4a2-666913.webp?width=930&format=webp" class="type:primaryImage" alt="İndirimli elektrik tarifesinde yeni şartlar neler, kimler yararlanabilecek?" />
+<p>EPDK, şehit aileleri ve gazilere yönelik indirimli elektrik tarifesinin şartlarını yeniden belirledi. İndirim hakkı, sürekli ikamet edilen tek bir konut için geçerli olacak.</p>
+<p>Enerji Piyasası Düzenleme Kurumu (EPDK), şehit aileleri ve gazilerin elektrik faturalarında yararlanabileceği indirimli tarifeye ilişkin hak sahipliği koşullarını yeniden belirledi.</p><p>&nbsp;</p><p>Resmi Gazete'de yayımlanan kurul kararlarıyla indirimli elektrik tarifesinin kapsamı, kimlerin uygulamadan yararlanabileceği ve başvuru sırasında sunulması gereken belgeler düzenlendi.</p><p>&nbsp;</p><p><strong>İNDİRİMLİ ELEKTRİK TARİFESİNDEN KİMLER YARARLANABİLECEK?</strong></p><p>&nbsp;</p><p>EPDK'nin yeni düzenlemesine göre şehitlerin eşleri, çocukları, anne ve babaları ile muharip ve malul gaziler indirimli elektrik tarifesinden yararlanabilecek.</p><p>&nbsp;</p><p>Ayrıca ilgili mevzuat kapsamında kendilerine dul veya yetim aylığı bağlanan kişiler de şehit aileleri ve muharip/malul gaziler mesken alt abone grubu kapsamında değerlendirilecek.</p><p>&nbsp;</p><p><strong>İNDİRİMLİ ELEKTRİK TARİFESİ BAŞVURU ŞARTLARI NELER?</strong></p><p>&nbsp;</p><p>İndirimli elektrik tarifesinden yararlanmak isteyen hak sahiplerinin, Sosyal Güvenlik Kurumu (SGK) tarafından düzenlenen hak sahipliği durum bildirim belgesini ilgili kuruma sunması gerekecek.</p><p>&nbsp;</p><p>Yeni düzenleme kapsamında indirimli elektrik aboneliği hakkı, kişinin sürekli ikamet ettiği yalnızca bir konut için geçerli olacak.</p><p>&nbsp;</p><p>Belirlenen başvuru koşullarını karşılayan hak sahipleri, sürekli ikamet ettikleri konutun elektrik faturalarında indirimli tarifeden yararlanabilecek.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/thumbs_b_c_30f8d98cc3a33dac10646da37bdeb4a2-666913.webp" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/otomobil-calan-hirsizlar-yolda-kaldi-1755159</id>
+    <title type="text">Otomobil çalan hırsızlar yolda kaldı</title>
+    <summary type="text">Manisa'da otomobil çalan iki hırsız, yakıt bitince yolda kaldı. Yaya olarak kaçan hırsızlardan biri yakalandı, diğeri aranıyor.</summary>
+    <published>2026-12-12T13:25:37+03:00</published>
+    <updated>2026-12-12T12:57:08+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/otomobil-calan-hirsizlar-yolda-kaldi-1755159" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/AW852903_01-390070.jpg?width=930&format=webp" class="type:primaryImage" alt="Otomobil çalan hırsızlar yolda kaldı" />
+<p>Manisa'da otomobil çalan iki hırsız, yakıt bitince yolda kaldı. Yaya olarak kaçan hırsızlardan biri yakalandı, diğeri aranıyor.</p>
+<p>Manisa'nın Turgutlu ilçesinde bir iş yerinin önündeki aracı çalan şüpheliler otomobilin yakıtı bitince yolda kaldı. Yapılan araştırmada kimliği tespit edilen iki şüpheliden biri tutuklandı, diğeri aranıyor.</p><p>&nbsp;</p><p>Manisa'nın Turgutlu ilçesinde 22 Kasım'da saat 00.40 sıralarında Derbent Mahallesi’nde bulunan bir iş yerinin önünde park halinde olan otomobil çalındı. Otomobilin sahibi durumu jandarmaya bildirince ekipler harekete geçti. Turgutlu İlçe Jandarma Komutanlığı JASAT ve Asayiş Timleri, yaptıkları saha araştırması sonucunda çalınan aracı aynı gün Ayvacık Mahallesi yolunda terk edilmiş halde buldu. Araç, işlemlerin ardından sahibine teslim edildi.</p><p>&nbsp;</p><p><strong>YAKIT BİTİNCE YÜRÜYEREK KAÇMIŞLAR</strong></p><p>&nbsp;</p><p>Hırsızlık olayının meydana geldiği konumun çevresi ve güzergahı araştırıldı, 20 kameraya ait toplam 40 saatlik görüntü incelendi. Yapılan incelemede iki şüphelinin Turgutlu Otogarı yönünden yürüyerek Derbent Mahallesi’ne geldiği, araca binerek bölgeden uzaklaştığı belirlendi. Şüphelilerin, aracın yakıtının bitmesi üzerine otomobili terk ederek Hacıisalar, Kuşlar ve Karaköy mahalleleri üzerinden İzmir’in Ödemiş ilçesi istikametine yürüyerek gittikleri tespit edildi.</p><p>&nbsp;</p><p><strong>BİR ŞÜPHELİ TUTUKLANDI</strong></p><p>&nbsp;</p><p>Jandarma ekiplerinin yürüttüğü çalışmalar sonucunda olayı gerçekleştirdiği belirlenen şüphelilerin O.K. (32) ve S.G. (45) olduğu tespit edildi. Şüphelilerden O.K. yakalanarak aynı gün Turgutlu Cumhuriyet Başsavcılığına sevk edildi. Mahkemeye çıkarılan şüpheli tutuklanarak Manisa E Tipi Kapalı Ceza İnfaz Kurumuna teslim edildi.</p><p>Diğer şüpheli S.G.’nin yakalanması için çalışmaların sürdüğü bildirildi.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/AW852903_01-390070.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/25-yasindaki-genc-tren-garinda-olu-bulundu-1755164</id>
+    <title type="text">25 yaşındaki genç, tren garında ölü bulundu</title>
+    <summary type="text">Manisa'da sabah saatlerinde Turgutlu Tren Garı'nın yükleme alanında bir kişinin cansız bedeni bulundu.</summary>
+    <published>2026-12-12T13:25:34+03:00</published>
+    <updated>2026-12-12T13:06:57+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/25-yasindaki-genc-tren-garinda-olu-bulundu-1755164" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/GARDA-CESEDI-BULUNDU_1655627_492469-141606.jpg?width=930&format=webp" class="type:primaryImage" alt="25 yaşındaki genç, tren garında ölü bulundu" />
+<p>Manisa'da sabah saatlerinde Turgutlu Tren Garı'nın yükleme alanında bir kişinin cansız bedeni bulundu.</p>
+<p>Manisa'da Turgutlu Tren Garı'nın yükleme alanında 25 yaşındaki Volkan Kaplan'ın cansız bedeni bulundu. Gencin kesin ölüm nedeni Adli Tıp Kurumu'nda belirlenecek.</p><p>&nbsp;</p><p>Manisa'da Yıldırım Mahallesi Simge Sokak'ta bulunan Turgutlu Tren Garı'nın yükleme alanında bir kişinin hareketsiz yattığı yönünde ekiplere ihbar yapıldı. Bunun üzerine bölgeye sağlık ve polis ekipleri sevk edildi. Sağlık ekiplerinin yaptığı kontrolde, kişinin Volkan Kaplan olduğu ve hayatını kaybettiği öğrenildi.</p><p>&nbsp;</p><p>Polis ekipleri ve Cumhuriyet savcısının olay yerindeki incelemelerinin ardından Kaplan'ın cenazesi, kesin ölüm nedeninin belirlenmesi için Adli Tıp Kurumu'na gönderildi.</p><p>&nbsp;</p><p>Olayla ilgili soruşturma sürüyor.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/GARDA-CESEDI-BULUNDU_1655627_492469-141606.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/balik-tutmaya-cikmisti-uc-gundur-haber-alinamiyor-1755162</id>
+    <title type="text">Balık tutmaya çıkmıştı, üç gündür haber alınamıyor</title>
+    <summary type="text">Hatay'da balık tutmak için evden ayrılan Eyüp Uçar'dan üç gündür haber alınamıyor. Ekiplerin denizde ve sahil hattındaki arama çalışmaları devam ediyor.</summary>
+    <published>2026-12-12T13:25:28+03:00</published>
+    <updated>2026-12-12T12:56:01+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/balik-tutmaya-cikmisti-uc-gundur-haber-alinamiyor-1755162" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/AW852902_01-434952.jpg?width=930&format=webp" class="type:primaryImage" alt="Balık tutmaya çıkmıştı, üç gündür haber alınamıyor" />
+<p>Hatay'da balık tutmak için evden ayrılan Eyüp Uçar'dan üç gündür haber alınamıyor. Ekiplerin denizde ve sahil hattındaki arama çalışmaları devam ediyor.</p>
+<p>Hatay'da balık tutmak için evden ayrılan 42 yaşındaki Eyip Uçar'dan üç gündür haber alınamıyor. Ekiplerin üç gün boyunca sürdürdüğü aramalardan henüz sonuç çıkmadı.</p><p>&nbsp;</p><p>Hatay'ın İskenderun ilçesinde yaşayan Eyüp Uçar, geçen çarşamba günü &nbsp;akşam saatlerinde ailesine balık tutmaya gideceğini söyleyerek evinden ayrıldı. Sarıseki Mahallesi NATO Limanı mevkiinde balık tutmaya gittiği düşünülen Uçar'dan haber alamayan yakınları, durumu 112 Çağrı Merkezi'ne bildirdi.</p><figure class="image"><img style="aspect-ratio:1200/750;" src="https://images.ntv.com.tr/images/45-847011.jpg" width="1200" height="750" data-id="6b1d197c2a5c0ab42817eef5"><figcaption>Kaybolan 42 yaşındaki Eyüp Uçar.</figcaption></figure><p>İhbar üzerine karada ve denizde arama çalışması başlatıldı. Afet ve Acil Durum Yönetimi Başkanlığı (AFAD), jandarma ve Sahil Güvenlik Komutanlığı ekiplerince üçüncü günde çalışmalar denizde devam ediyor. Jandarma ekipleriyse timler halinde sahil boyunca arama çalışması sürdürüyor.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/AW852902_01-434952.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-fatih-terimin-patentini-aldigi-sozler-sadece-what-can-i-do-sometimes-degilmis-1755157</id>
+    <title type="text">Fatih Terim'in patentini aldığı sözler: Sadece "What can I do sometimes" değilmiş</title>
+    <summary type="text">Fatih Terim'in "What can I do sometimes?" ifadesini 2023 yılında patentini alarak tescillediği ortaya çıktı. Terim'in başvuruları ise bununla sınırlı değil, işte patentini aldığı diğer sözler...</summary>
+    <published>2026-12-12T13:33:19+03:00</published>
+    <updated>2026-12-12T13:33:19+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-fatih-terimin-patentini-aldigi-sozler-sadece-what-can-i-do-sometimes-degilmis-1755157" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/fatih-terim-patenr-595604.jpg?width=930&format=webp" class="type:primaryImage" alt="Fatih Terim'in patentini aldığı sözler: Sadece "What can I do sometimes" değilmiş" />
+<p>Fatih Terim'in "What can I do sometimes?" ifadesini 2023 yılında patentini alarak tescillediği ortaya çıktı. Terim'in başvuruları ise bununla sınırlı değil, işte patentini aldığı diğer sözler...</p>
+<p>Türk futbolunun deneyimli teknik direktörü Fatih Terim'in 2007 yılında düzenlediği bir basın toplantısında kullandığı "What can I do sometimes?" sözünün patentini aldığı ortaya çıktı.</p><p>&nbsp;</p><p>Terim'in o dönemde gündem olan ve günümüzde de kullanılan "What can I do sometimes?" ifadesi için 9 Eylül 2022'de Türk Patent ve Marka Kurumu'na başvurduğu belirlendi.</p><p>&nbsp;</p><p>Türk Patent ve Marka Kurumu tarafından incelenen başvuru 4 Ocak 2023 tarihinde ise onayladı ve Terim'in ünlü sözü resmen marka oldu.</p><p>&nbsp;</p><p>Terim'in patentini aldığı sözler bununla da sınırlı değil.&nbsp;</p><p>&nbsp;</p><p>İşte ünlü teknik adamın başvuruları...</p>
+<span>12 KERE BAŞVURMUŞ</span>
+<p>Terim'in 2022 yılından bu yana toplamda 12 başvurusu bulunuyor.</p><p>&nbsp;</p><p>"What can I do sometimes" sözünün yanı sıra Terim'in, "Yenilmek kolay, yenmek olay" ifadesinin de patentini aldığı ortaya çıktı.</p><p>&nbsp;</p><p>İşte Terim'in patentini aldığı sözler:</p><p>&nbsp;</p><p>"-Ben çok kalabalık bir yalnızım.</p><p>-Look at the tabela.</p><p>-En iyi vuruş vuruş gol olan vuruştur.</p><p>-Benim rüyalarım dünyadan daha büyük.</p><p>-Nerede kalmıştık.</p><p>-Finito giocare resultante importante."</p><p>&nbsp;</p><p>Ayrıca, Terim'in Türk Patent ve Marka Kurumu'na "Bam bam bam" için de başvuru yaptığı ancak onay alamadığı da belirlendi.</p>
+<span>FATİH TERİM'İN KARİYERİ</span>
+<p>Teknik direktörlük kariyerine 20 Eylül 1987'de Ankaragücü'nde başlayan Fatih Terim, 1 Temmuz 1989'da Göztepe'nin başına geçti.</p><p>&nbsp;</p><p>1 yıl sonra A Milli Takım'da Sepp Piontek'in yardımcısı olarak görev yapan Terim, U21 Milli Takım'ın da teknik direktörlüğünü üstlendi.</p><p>&nbsp;</p><p>27 Ekim 1993'te A Milli Takım'ın başına geçen Terim, 1 Temmuz 1996'da kupalarla dolu bir yolculuğunun olacağı Galatasaray'a imza attı.</p><p>&nbsp;</p><p>Sarı-kırmızılılarda geçirdiği 4 sezonun ardından Avrupa'ya açılan ve İtalya Ligi Serie A ekibi Fiorentina'ya imza atan deneyimli çalıştırıcı, burada geçirdiği 28 maçlık maceranın ardından 1 Temmuz 2021'de Milan'ın başına getirildi.</p><p>&nbsp;</p><p>İtalyan devindeki 13 maçlık kısa serüveninin ardından yeniden 31 Temmuz 2002'de yeniden Galatasaray'a imza atan Fatih Terim, 24 Mart 2004'te görevinden ayrılmıştı.</p><p>&nbsp;</p><p>Kısa bir aranın ardından 17 Ağustos 2005'ten 19 Ocak 2006'ya kadar A Milli Takım'ı çalıştıran Terim, 1 Şubat 2006'da yeniden ay-yıldızlılarla görevine başladı ve 20 Ekim 2009'a kadar devam etti.</p><p>&nbsp;</p><p>14 Temmuz 2011'de bir kez daha Galatasaray'ın başına geçen Fatih Terim, 25 Eylül 2013'te sarı-kırmızılılardan ayrıldı ve yine kısa bir ara sonrası 22 Ağustos 2013'te A Milli Takım'ın başına geçti.</p><p>&nbsp;</p><p>Teknik direktörlüğünün yanı sıra Türkiye Futbol Direktörlüğü görevini de üstlenen Terim, 26 Temmuz 2017'ye kadar görevini sürdürdü.</p><p>&nbsp;</p><p>Kırmızı-beyazlılardan ayrılığı sonrası 22 Aralık 2017'de yeniden Galatasaray'la anlaşan Terim, 10 Ocak 2022'ye kadar takımın başında kaldı.</p><p>&nbsp;</p><p>Yaklaşık 1 sene herhangi bir takımla anlaşmayan Fatih Terim, bir kez daha Avrupa'ya açıldı ve 26 Aralık 2023'te Panathinaikos'un yolunu tuttu. Yunan ekibinde 26 maçlık bir macera yaşayan Terim, son olarak Suudi Arabistan ekibi Al-Shabab ile 27 Aralık 2024'te anlaştı ve 23 maçlık yolculuğunun ardından 30 Haziran 2025'te görevinden ayrıldı.</p><p>&nbsp;</p><p>Fatih Terim'in kariyerinde 1 UEFA Kupası, 8 Süper Lig, 3 Türkiye Kupası ve 5 Türkiye Süper Kupa şampiyonluğu bulunuyor.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/fatih-terim-patenr-595604.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/meclis-baskani-numan-kurtulmustan-yeni-partiye-cagri-1755160</id>
+    <title type="text">Meclis Başkanı Numan Kurtulmuş'tan Yeni Parti'ye çağrı</title>
+    <summary type="text">Türkiye Büyük Millet Meclisi Başkanı Numan Kurtulmuş, Meclis'teki İzleme Komisyonu'na üye vermeyen partiler için teklifin ikinci toplantıya kadar geçerli olduğunu söyledi.</summary>
+    <published>2026-12-12T12:48:01+03:00</published>
+    <updated>2026-12-12T12:48:01+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/meclis-baskani-numan-kurtulmustan-yeni-partiye-cagri-1755160" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/AA-20261210-43321649-43321646-TURKISH_AND_SOMALI_PARLIAMENTARY_SPEAKERS_HOLD_JOINT_PRESS_CONFERENCE_IN_ANKARA-681324(2).jpg?width=930&format=webp" class="type:primaryImage" alt="Meclis Başkanı Numan Kurtulmuş'tan Yeni Parti'ye çağrı" />
+<p>Türkiye Büyük Millet Meclisi Başkanı Numan Kurtulmuş, Meclis'teki İzleme Komisyonu'na üye vermeyen partiler için teklifin ikinci toplantıya kadar geçerli olduğunu söyledi.</p>
+<p>Türkiye Büyük Millet Meclisi Başkanı Numan Kurtulmuş, Suriye'nin başkenti Şam dönüşünde gazetecilerin sorularını yanıtladı. Kurtulmuş, başta Terörsüz Türkiye Süreci olmak üzere gündemdeki başlıklara ilişkin önemli açıklamalarda bulundu.</p><p>&nbsp;</p><p>Kurtulmuş, Terörsüz Türkiye Süreci'nin istikametinde ilerlediğini söyledi. Kimsenin süreci geciktirmemesi gerektiğini belirten Kurtulmuş, raporda yer alan demokratikleşme adımları atılmadığı için Meclis'teki İzleme Komsiyonu'na üye vermeyen Yeni Parti'ye de son bir çağrı yaptı.</p><p>&nbsp;</p><p><strong>“İKİNCİ TOPLANTIYA KADAR ÜYE VERMELERİNİ TALEP EDERİZ”</strong></p><p>&nbsp;</p><p>Meclis'te kabul edilen rapordaki konuların Türkiye siyasetinin üzerinde uzlaştığı demokratikleşme adımları olduğunu söyleyen Kurtulmuş, "Bunların süratle yerine getirilmesini bekleriz." diye konuştu. Demokratikleşmeyle ilgili talepleri Türkiye gündemine getireceğini ifade eden Kurtulmuş, "Bu yıl bitmeden bir toplantı daha yapalım istiyoruz. O güne kadar komisyona üye vermeyen partilerin üye vermesini talep ederiz, teklif ederiz." ifadesini kullandı.</p><p>&nbsp;</p><p>Kurtulmuş, komisyona katılmayanların yerine yeni üyeler geleceğini de söyledi.</p><p>&nbsp;</p><p><strong>AHMET TÜRK'ÜN GÖREVE İADESİ VE DOKUNULMAZLIK DOSYALARI</strong></p><p>&nbsp;</p><p>Meclis Başkanı Kurtulmuş, "Ahmet Türk'ün görevi iadesini fevkalade olumlu buluyorum. Terör ortadan kalkınca kayyumlara da gerek kalmaz." dedi</p><p>&nbsp;</p><p>Kurtulmuş'a Meclis'teki dokunulmazlık fezlekeleri de soruldu.</p><p>&nbsp;</p><p>Numan Kurtulmuş şunları kaydetti:</p><p>&nbsp;</p><p>"- Milletvekillerinin işledikleri iddia edilen adi suçlar ya da ahlaki bazı zafiyetler dolayısıyla ortaya çıkan iddialarla ilgili kişiler niye korunsunlar?</p><p>&nbsp;</p><p>- Bu meselenin mutlaka yeniden ele alınması, dokunulmazlıkların sadece siyasi söz ve eylemle sınırlı kalarak yeniden gözden geçirilmesi gerektiği ni düşünüyorum."</p><p>&nbsp;</p><p><strong>SİYASİ ETİK YASASI ÇIKARILMALI</strong></p><p>&nbsp;</p><p>Meclis Başkanı, siyasi etik yasası çıkarılması gerektiğini de belirtti.</p><p>&nbsp;</p><p>Kurtulmuş şunları söyledi:</p><p>&nbsp;</p><p>"- Çok iyi hazırlanmış bir siyasi etik yasasının Türkiye Büyük Millet Meclisi'ne gelmesinin doğru olduğu kanaatindeyim. Siyasi etik yasası siyasetin arınmasına katkı sağlayacaktır.</p><p>&nbsp;</p><p>- Ben Meclis Başkanı olarak inisiyatif alırım ama parti gruplarının bu konularla ilgili teklifte bulunması ve meseleyi gündeme getirmeleri gerekir."</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/AA-20261210-43321649-43321646-TURKISH_AND_SOMALI_PARLIAMENTARY_SPEAKERS_HOLD_JOINT_PRESS_CONFERENCE_IN_ANKARA-681324(2).jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-diyarbakirda-tarihi-yapilar-beyaza-burundu-1755154</id>
+    <title type="text">Diyarbakır'da tarihi yapılar beyaza büründü</title>
+    <summary type="text">Diyarbakır'da etkili olan kar yağışı nedeniyle tarihi yapılar beyaza büründü. Kentin yüksek kesimlerinde kar yağışının yoğun seyredeceği belirtildi.</summary>
+    <published>2026-12-12T12:46:07+03:00</published>
+    <updated>2026-12-12T12:41:30+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-diyarbakirda-tarihi-yapilar-beyaza-burundu-1755154" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/diyarbakır2-822771.jpg?width=930&format=webp" class="type:primaryImage" alt="Diyarbakır'da tarihi yapılar beyaza büründü" />
+<p>Diyarbakır'da etkili olan kar yağışı nedeniyle tarihi yapılar beyaza büründü. Kentin yüksek kesimlerinde kar yağışının yoğun seyredeceği belirtildi.</p>
+<p>Diyarbakır'da etkili olan kar yağışı kentin tarihi dokusunu süsledi. Kar altında kalan yapılar beyaza bürünürken şehir merkezinde sessizlik hakim oldu. Meteoroloji Genel Müdürlüğü (MGM) verilerine bölge genelinde hava çok bulutlu aralıklı yağmur ve karla karışık yağmurlu olmaya devam edecek. Diyarbakır'ın yüksek kesimlerinde ise kar yağışının etkisini artırması bekleniyor.</p><p>&nbsp;</p><p>Kar yağışlarının; Diyarbakır'ın kuzeyinde (Lice, Kulp, Hani, Hazro), Şanlıurfa'nın kuzeyinde (Karacadağ çevreleri), Batman'ın kuzeyinde (Sason, Kozluk), Siirt ve Şırnak çevrelerinde akşam saatlerine kadar aralıklı olarak devam edeceği tahmin ediliyor.</p>
+<span>METEOROLOJİ'DEN UYARI</span>
+<p>Yapılan son değerlendirmelere göre gerçekleşen kar yağışlarının, Diyarbakır'ın kuzeyinde özellikle Hani, Lice, Kulp, Batman’ın Sason ilçesinde, Şırnak'ta Beytüşşebap ve Uludere'de, Siirt'in Eruh ve Pervari ilçelerinde kuvvetli, yer yer yoğun kar şeklinde olması beklendiğinden ulaşımda aksamaların meydana gelebileceği belirtildi.</p><p>&nbsp;</p><p>MGM, ulaşımda aksamalar, buzlanma ve don, yüksek kar örtüsüne sahip eğimli bölgelerde çığ gibi olumsuzluklara karşı dikkatli ve tedbirli olunmasını istedi.</p>
+<p>Hava sıcaklığının ise mevsim normallerinin yaklaşık 5 derece altında seyredeceği tahmin ediliyor. Diyarbakır'da en düşük sıcaklığın 3 dereceyle Kocaköy, Hazro, Ergani, Kayapınar ilçelerinde olması bekleniyor. En yüksek sıcaklığın ise 10 dereceyle Bismil'de yaşanacağı belirtildi. Diğer ilçelerde hava sıcaklığının 4 - 5 derece civarında seyretmesi bekleniyor.</p><p>&nbsp;</p><p>Mardin, Şırnak, Batman, Siirt ve Şanlıurfa'da ise sıcaklığın 3 derecenin altına inmeyeceği belirtildi.</p><p>&nbsp;</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/diyarbakır2-822771.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/yolun-karsisina-gecen-uc-kisiye-otomobil-carpti-1-kisi-yasamini-yitirdi-1755149</id>
+    <title type="text">Yolun karşısına geçen üç kişiye otomobil çarptı. 1 kişi yaşamını yitirdi</title>
+    <summary type="text">İstanbul Arnavutköy'de üç yayaya otomobil çarptı. Kazada bir kişi hayatını kaybederken iki kişi de ağır yaralandı.</summary>
+    <published>2026-12-12T12:26:21+03:00</published>
+    <updated>2026-12-12T12:13:31+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/yolun-karsisina-gecen-uc-kisiye-otomobil-carpti-1-kisi-yasamini-yitirdi-1755149" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/SULTANGAZIDE-YOLUN-KARSISINA-GECMEYE-CA_1655520_492438-564801(2).jpg?width=930&format=webp" class="type:primaryImage" alt="Yolun karşısına geçen üç kişiye otomobil çarptı. 1 kişi yaşamını yitirdi" />
+<p>İstanbul Arnavutköy'de üç yayaya otomobil çarptı. Kazada bir kişi hayatını kaybederken iki kişi de ağır yaralandı.</p>
+<p>İstanbul'daki Arnavutköy Yolu'nda, kaza meydana geldi. Kazada bir kişi hayatını kaybederken iki kişi de ağır yaralandı.</p><figure class="image"><img style="aspect-ratio:1280/960;" src="https://images.ntv.com.tr/images/SULTANGAZIDE-YOLUN-KARSISINA-GECMEYE-CA_1655521_492438-304576.jpg" width="1280" height="960" data-id="6b1d0f8a2a5c0ab42817ee95"><figcaption>İstanbul'da üç yayaya otomobil çarptı. Kazada bir kişi hayatını kaybetti.</figcaption></figure><p>İstanbul'da Arnavutköy Yolu'nda üç kişi yolun karşısına geçmek istedi. Bu sırada bir araç yolun tam ortasındaki üç yayaya çarptı. Kazada yayalardan biri olay yerinde yaşamını yitirdi.</p><p>&nbsp;</p><p>Ağır yaralanan iki kişi ise ambulansla hastaneye kaldırıldı ve tedavi altına alındı.</p><p>&nbsp;</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/SULTANGAZIDE-YOLUN-KARSISINA-GECMEYE-CA_1655520_492438-564801(2).jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-20-arac-birbirine-girdi-karayolu-ulasima-kapandi-1755140</id>
+    <title type="text">20 araç birbirine girdi, karayolu ulaşıma kapandı</title>
+    <summary type="text">Erzincan-Erzurum karayolunda yoğun sis nedeniyle 20 aracın karıştığı zincirleme trafik kazası meydana geldi.</summary>
+    <published>2026-12-12T11:23:15+03:00</published>
+    <updated>2026-12-12T11:23:14+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-20-arac-birbirine-girdi-karayolu-ulasima-kapandi-1755140" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/erzincan-kaza-1-124203.jpg?width=930&format=webp" class="type:primaryImage" alt="20 araç birbirine girdi, karayolu ulaşıma kapandı" />
+<p>Erzincan-Erzurum karayolunda yoğun sis nedeniyle 20 aracın karıştığı zincirleme trafik kazası meydana geldi.</p>
+<p>Erzincan-Erzurum karayolunda yoğun sis nedeniyle trafik kazası meydana geldi.</p><p>&nbsp;</p><p>&nbsp;</p><p>Kaza, sabah saatlerinde Akyazı Kavşağı’nda meydana geldi.</p><p>&nbsp;</p><p>Yoğun sis nedeniyle görüş mesafesinin düştüğü bölgede aralarında TIR, otomobil, hafif ticari araç ve kamyonetin bulunduğu 20 araç kazaya karıştı.</p>
+<span>KARAYOLUNDA TRAFİK DURDU</span>
+<p>Dört kişinin hafif yaralanırken, yol ulaşıma kapandı.</p><p>&nbsp;</p><p>İhbar üzerine bölgeye trafik ve sağlık ekiplerinin sevk edilmesiyle güvenlik önlemleri alındı.</p><p>&nbsp;</p><p>Kazaya karışan araçların yoldan kaldırılması ve ulaşımın normale dönmesi için çalışma başlatıldı.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/erzincan-kaza-1-124203.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/tbmmde-sandalye-dagilimi-degisti-partilerin-milletvekil-sayisinda-son-durum-1755134</id>
+    <title type="text">TBMM'de sandalye dağılımı değişti: Partilerin milletvekil sayısında son durum</title>
+    <summary type="text">Eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ'ın vefatı ve Zonguldak Milletvekili Deniz Yavuzyılmaz'ın Yeni Parti'den istifası sonrası Meclis'teki sandalye dağılımı değişti.</summary>
+    <published>2026-12-12T11:22:17+03:00</published>
+    <updated>2026-12-12T11:22:17+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/tbmmde-sandalye-dagilimi-degisti-partilerin-milletvekil-sayisinda-son-durum-1755134" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/meclis-217021-401684.jpg?width=930&format=webp" class="type:primaryImage" alt="TBMM'de sandalye dağılımı değişti: Partilerin milletvekil sayısında son durum" />
+<p>Eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ'ın vefatı ve Zonguldak Milletvekili Deniz Yavuzyılmaz'ın Yeni Parti'den istifası sonrası Meclis'teki sandalye dağılımı değişti.</p>
+<p>Geçen günlerde eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili <a href="https://www.ntv.com.tr/gundem/genel-baskan-yardimcisi-yavuzyilmaz-yeni-partiden-istifa-etti-1754926">Bekir Bozdağ</a> vefat etmesi ve dün Zonguldak Milletvekili Deniz Yavuzyılmaz'ın Yeni Parti'den <a href="https://www.ntv.com.tr/gundem/genel-baskan-yardimcisi-yavuzyilmaz-yeni-partiden-istifa-etti-1754926">istifası </a>sonrası TBMM'deki dengeler değişti.&nbsp;</p><p>&nbsp;</p><p>Meclis'te sandalye dağılımında da değişiklikler yaşandı. TBMM'nin internet sitesinde yer alan "28. Dönem Milletvekilleri Sandalye Dağılımı" bölümü güncellendi.</p><p>&nbsp;</p><p><strong>TOPLAM MİLLETVEKİLİ SAYISI 591'E DÜŞTÜ</strong></p><p>&nbsp;</p><p>Güncellemenin ardından AK Parti'nin milletvekili sayısı 280'e, Yeni Parti'nin milletvekili sayısı 89'a düşerken, bağımsız milletvekili sayısı 14'e yükseldi.</p><p>&nbsp;</p><p>Saadet Partisi Kocaeli Milletvekili Hasan Bitmez ile DEM Parti İstanbul Milletvekili Sırrı Süreyya Önder'in vefatı, Türkiye İşçi Partisi Hatay Milletvekili Şerafettin Can Atalay'ın milletvekilliğinin düşmesi, AK Parti İstanbul Milletvekili Murat Kurum'un Çevre, Şehircilik ve İklim Değişikliği Bakanı olarak atanması, seçim bölgelerinden belediye başkanı seçilen CHP milletvekilleri Burcu Köksal, Abdurrahman Tutdere, Hasan Baltacı ve Ahmet Önal'ın istifaları nedeniyle TBMM'de toplam milletvekili sayısı 600'den 592'ye inmişti.&nbsp;</p><p>&nbsp;</p><p>Son olarak AK Parti Şanlıurfa Milletvekili Bekir Bozdağ'ın vefatı sonrası milletvekili sayısı 591'e düştü.</p><p>&nbsp;</p><p><strong>TBMM'de partilere göre yeni sandalye dağılımı şöyle:</strong></p><p>&nbsp;</p><p>Adalet ve Kalkınma Partisi (AK Parti): 280</p><p>Yeni Parti: 89</p><p>Halkların Eşitlik ve Demokrasi Partisi: 56</p><p>Milliyetçi Hareket Partisi: 46</p><p>Cumhuriyet Halk Partisi: 43</p><p>İYİ Parti: 26</p><p>Yeni Yol Partisi: 20</p><p>Bağımsız: 14</p><p>Hür Dava Partisi: 4</p><p>Yeniden Refah Partisi: 3</p><p>Türkiye İşçi Partisi: 3</p><p>Demokratik Bölgeler Partisi: 2</p><p>Emek Partisi: 2</p><p>Saadet Partisi: 1</p><p>Demokratik Sol Parti: 1</p><p>Demokrat Parti: 1</p><p>&nbsp;</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/meclis-217021-401684.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-baba-fotograftan-suphelendi-mezar-acilinca-gercek-ortaya-cikti-1755133</id>
+    <title type="text">Baba fotoğraftan şüphelendi, mezar açılınca gerçek ortaya çıktı</title>
+    <summary type="text">Girne'de yaşanan feribot kazasında yaşamını yitiren Özgür Gönül ile Mahmut Demir'in cenazeleri karıştırıldı. Olay, baba Gökmen Gönül'e oğlunu teşhis için fotoğraf gösterilmesiyle ortaya çıktı.</summary>
+    <published>2026-12-12T11:10:22+03:00</published>
+    <updated>2026-12-12T11:10:22+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-baba-fotograftan-suphelendi-mezar-acilinca-gercek-ortaya-cikti-1755133" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/cenazeler-karıştı-298011.jpg?width=930&format=webp" class="type:primaryImage" alt="Baba fotoğraftan şüphelendi, mezar açılınca gerçek ortaya çıktı" />
+<p>Girne'de yaşanan feribot kazasında yaşamını yitiren Özgür Gönül ile Mahmut Demir'in cenazeleri karıştırıldı. Olay, baba Gökmen Gönül'e oğlunu teşhis için fotoğraf gösterilmesiyle ortaya çıktı.</p>
+<p>Kuzey Kıbrıs Türk Cumhuriyeti'nin Girne kenti açıklarında 30 Ağustos günü yaşanan feribot faciasında yaşamını yitiren iki gencin cenazeleri karıştı.</p><p>&nbsp;</p><p>Olay gençlerden birinin babasının, teşhis için gösterilen fotoğraftan şüphelenmesiyle yapılan başvuru üzerine ortaya çıktı.</p>
+<p>Türk yolcu gemisinin alabora olması sonucu yaşamını yitiren Özgür Gönül'ün cenazesi, 7 Ekim'de Mersin'in Tarsus ilçesinde, Mahmut Demir'in cenazesi ise aynı gün Hatay'ın Reyhanlı ilçesinde toprağa verildi.</p><p>&nbsp;</p><p>Defin işlemlerinin ardından Gönül'ün ailesi, cenazelerin karıştırılmış olabileceği şüphesiyle avukatları aracılığıyla başvuruda bulundu.</p><p>&nbsp;</p><p>Bunun üzerine Demir ile Gönül'ün mezarları açıldı.</p><p>&nbsp;</p><p>Kimlik tespiti amacıyla alınan DNA örneklerinde yapılan incelemede, cenazelerin karıştığı belirlendi. Tespitin ardından Gönül ile Demir'in cenazeleri, bu kez memleketlerinde yeniden toprağa verildi.</p>
+<span>BABA FOTOĞRAFTAN ŞÜPHELENDİ</span>
+<p>Gönül ailesinin avukatı Berkan Aydoğan, karışıklığın KKTC’deki işlemler esnasında meydana geldiğini belirterek, "KKTC’deki adli tıp kurumunun, cesetler bulunduktan sonra memleketlerine gönderirken karıştığı ortaya çıktı. Özgür’ün babası Gökmen Gönül’ün haklı ve makul şüpheleri vardı. Oğlunu ilk teşhis ettiğindeki haliyle, kendisine gösterilen naaşın fotoğrafının farklı olduğunu fark etti." dedi.</p><p>&nbsp;</p><p>Buradan yola çıkılarak feth-i kabir işlemi yapıldığını anlatan avukat, "İstinabe yoluyla Tarsus Cumhuriyet Başsavcılığına yazı yazılarak işlem gerçekleştirildi." diye konuştu.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/cenazeler-karıştı-298011.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/tek-basina-tatile-giden-esler-dikkat-yargitay-bosanma-sebebi-saydi-1755132</id>
+    <title type="text">Tek başına tatile giden eşler dikkat, Yargıtay boşanma sebebi saydı</title>
+    <summary type="text">Yargıtay, boşanma davasında tek başına tatile giden kocayı ağır kusurlu buldu. Erkeğin, eşiyle vakit geçirmemesini kadının kişilik haklarına saldırı olarak değerlendirildi. </summary>
+    <published>2026-12-12T11:06:28+03:00</published>
+    <updated>2026-12-12T11:06:28+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/tek-basina-tatile-giden-esler-dikkat-yargitay-bosanma-sebebi-saydi-1755132" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/boşanma-998249(2).jpg?width=930&format=webp" class="type:primaryImage" alt="Tek başına tatile giden eşler dikkat, Yargıtay boşanma sebebi saydı" />
+<p>Yargıtay, boşanma davasında tek başına tatile giden kocayı ağır kusurlu buldu. Erkeğin, eşiyle vakit geçirmemesini kadının kişilik haklarına saldırı olarak değerlendirildi. </p>
+<p>Yargıtay, boşanma davalarına ilişkin emsal bir karar verdi.</p><p>&nbsp;</p><p>Bursa'da bir süredir geçimsizlik yaşayan çift, Aile Mahkemesi'nde karşılıklı boşanma davası açtı.</p><p>&nbsp;</p><p>Davacı olan erkek, eşinin eve misafir davet etmediğini öne sürüp kendisine de sürekli hakaret ettiğini iddia etti. Karşı davacı kadın ise kendisiyle vakit geçirmeyen kocasının yalnız başına tatile gitmesinden şikayet etti.</p><p>&nbsp;</p><p><strong>ERKEK TARAFI AĞIR KUSURLU BULUNDU</strong></p><p>&nbsp;</p><p>Aile Mahkemesi, gelinen noktada aile birlikteliğinin sağlanmasının mümkün olmadığı gerekçesiyle tarafların boşanmasına hükmetti. Davada, erkek ise ağır kusurlu bulundu ve karar istinafa taşındı.</p><p>&nbsp;</p><p>Bölge Adliye Mahkemesi de (BAM), tarafların eşit kusurlu olduğuna dikkat çekerek yeniden hüküm kurdu.</p><p>&nbsp;</p><p>Karar kadın avukatı tarafından temyiz edildi ve devreye Yargıtay 2. Hukuk Dairesi girdi.</p><p>&nbsp;</p><p><strong>TEK BAŞINA TATİLE GİTMEK DAHA FAZLA KUSUR GÖSTERGESİ</strong></p><p>&nbsp;</p><p>Oy birliği ile alınan kararda; kadına, "eve misafir kabul etmemek, eşinin ailesi ve akrabaları ile görüşmemek, ev işlerine gereken özeni göstermemek" kusurlarının yüklendiği hatırlatıldı.</p><p>&nbsp;</p><p>Kadının, kocasına sürekli "salak, manyak" diyerek hakaret ettiğine dikkat çekilen kararda "Erkeğin ise bayramlarda kendi başına tatile gittiği, eşi ile birlikte vakit geçirmediği, fiili ayrılık döneminde eş ve çocuklarının ihtiyaçlarını karşılamadığı, hakaret ettiği (salak, manyak şeklinde sözler söylediği) anlaşılmıştır." ifadeleri yer aldı.</p><p>&nbsp;</p><p>Kararda; tarafların evlilik birliğinin sarsılmasında eşit kusurlu olduğu kabul edilmiş ise de yapılan yargılama ve toplanan delillere göre, erkeğin ayrıca eşi ve çocukları ile ilgilenmediği ve ailesini yalnız bırakması da kusur olarak kabul edildi.</p><p>&nbsp;</p><p><strong>KİŞİLİK HAKLARINA SALDIRI</strong></p><p>&nbsp;</p><p>Yüksek Mahkeme; erkeğin, eşiyle vakit geçirmeyerek kadının kişilik haklarına saldırdığı gerekçesiyle tazminata mahkum edilmesine hükmetti.</p><p>&nbsp;</p><p>Kararın devamında şu ifadeler yer aldı:</p><p>&nbsp;</p><p>"-Tarafların gerçekleşen ve kabul edilen bu kusurlu davranışlarına göre, boşanmaya sebebiyet veren olaylarda erkeğin ağır, kadın az kusurlu olduğunun kabulü gerekir. Bu husus gözetilmeden hatalı değerlendirme sonucu tarafların boşanmaya sebebiyet veren olaylarda eşit kusurlu olduğunun kabulü doğru görülmemiş, bozmayı gerektirmiştir. Temyiz olunan Bölge Adliye Mahkemesi kararının kusur belirlemesi ile kadının reddedilen maddî ve manevi tazminat talepleri yönlerinden kadın yararına bozulmasına oy birliği ile karar verilmiştir.''</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/boşanma-998249(2).jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-6-saatte-pisiyor-yiyen-kuzu-eti-saniyor-1755128</id>
+    <title type="text">6 saatte pişiyor, yiyen kuzu eti sanıyor</title>
+    <summary type="text">Konya'da bir fırıncı hindi boynundan yaptığı kebapla sofralara yeni bir lezzet kazandırdı. Geceden hazırlanmaya başlanan hindi boynu kebabı, 6 saat piştikten sonra yemeye hazır oluyor.</summary>
+    <published>2026-12-12T10:56:36+03:00</published>
+    <updated>2026-12-12T10:46:13+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-6-saatte-pisiyor-yiyen-kuzu-eti-saniyor-1755128" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/AW852725_02-692386.jpg?width=930&format=webp" class="type:primaryImage" alt="6 saatte pişiyor, yiyen kuzu eti sanıyor" />
+<p>Konya'da bir fırıncı hindi boynundan yaptığı kebapla sofralara yeni bir lezzet kazandırdı. Geceden hazırlanmaya başlanan hindi boynu kebabı, 6 saat piştikten sonra yemeye hazır oluyor.</p>
+<p>Konya'da bir fırıncı geleneksel lezzetlere farklı bir soluk getirdi. Hindi boynunu meşe odununda altı saat pişiren fırıncı kebap lezzeti elde ediyor. Kemiğinden ayrılarak pilav ve közlenmiş biber eşliğinde servis edilen hindi boynu kebabı, kuzu etini anımsatıyor. Sadece haftada bir gün yapılan lezzete en çok ilgi gösteren ise şoförler ve öğrenciler oluyor. Uzun ve zahmetli pişirme süreciyle büyük emek sarfedilen yemeğin hazırlığına ise geceden başlıyorlar. Bu nedenle her gün sofraya konulamayan kebap, farklı lezzetleri sevenlerin de listesinde yerini aldı.&nbsp;</p>
+<span>LEZZET SIRRI PİŞİRME YÖNTEMİNDE</span>
+<p>Hindi boynu kebabının lezzet sırrının pişirme yönteminde olduğunu belirten fırıncı Mustafa Abacı, "Hindi boynunu haftada bir, cuma günleri özel olarak hazırlıyoruz. Hazırlık aşamasına geceden başlıyoruz. Öncelikle etleri güzelce yıkıyoruz. Ardından leğenimizi hazırlayıp kaya tuzumuzu ekliyoruz. Hindi boyunlarını, sönük meşe odunu ateşinde tam 5,5 - 6 saat boyunca pişiriyoruz. Pişirme işleminin ardından tepsilerimizi süzüyor, etleri tekrar fırında ısıtarak müşterilerimize sunuyoruz. Biz aynı zamanda etli ekmek ve börek hizmeti de verdiğimiz için bu konuda bir avantajımız var. Meşe odununun kalorisi yüksek. Etin meşe odununun ateşinde, kendi halinde ve uzun süre dinlenerek pişmesi lezzetini farklılaştırıyor. Doğal gazlı fırında 5-6 saatte pişirilen etin tadıyla bizim hazırladığımız etin tadı aynı değil" dedi.</p>
+<span>"HİNDİ ETİ OLDUĞUNU ANLAMIYORLAR"</span>
+<p>Hindi boynu kebabının müşteriler tarafından çoğu zaman kuzu etiyle karıştırıldığını anlatan Abacı, "Kolesterolünün sıfır olduğunu söylüyoruz. Son zamanlarda şeker hastalarının sayısı da arttığı için hindi boynu kebaba talep biraz daha fazla. Eti kemiğinden ayırıp pilav, çeri domates ve yeşil biberle ikram ediyoruz. Hatta müşterilerimize söylemediğimizde çoğu hindi eti olduğunu anlamıyor, kuzu eti zannediyor. Biz de bazı müşterilerimize bunu espriyle söylüyoruz. Onların da çok hoşuna gidiyor. Hindi etinin kendi yağıyla kebap yağını birleştiriyoruz. İkisi birleşince ortaya çok güzel bir aroma çıkıyor. Müşterilerimizden aldığımız en fazla talep ise etin sulu olması yönünde. Özellikle gençlerin ilgisi daha fazla. Çocuklar da ince, kemiklerin arasındaki iliği çıkarmak için hindi boynunu çok seviyor ve aile olarak gelen müşterilerimiz de var" ifadelerini kullandı.</p>
+<span>"FARKLI SUNUM DENEDİK, TUTTU"</span>
+<p>Abacı "Sanayi bölgesinde hizmet vermeye başladığımızda özellikle cuma günleri yoğun bir kalabalık oluyor. Müşterilerimizin yüzde 99'u şoför. Bir, bir buçuk ay evlerinden uzakta kalan müşterilerimize farklı bir lezzet ve farklı bir sunum yapmak istedik, denedik çok şükür tuttu, devam ediyoruz" diye konuştu.</p><p>&nbsp;</p><p>Hindi boynu etini tüketen vatandaşlar ise lezzetten oldukça memnun olduklarını, yemeğin hazırlandığı günleri sabırsızlıkla beklediklerini söylüyor.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/AW852725_02-692386.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-kesis-dagi-olarak-da-aniliyor-bulut-denizi-icin-simdiden-gitmeye-basladilar-1755123</id>
+    <title type="text">"Keşiş Dağı" olarak da anılıyor. "Bulut denizi" için şimdiden gitmeye başladılar</title>
+    <summary type="text">Kış aylarının simgelerinden biri olan Uludağ'da kayak sezonunun 18 Aralık'ta açılması bekleniyor. Yerli ve yabancı turistler ise kayak keyfinden önce bulut denizi için yolculuğa çıkmaya başladı.</summary>
+    <published>2026-12-12T10:27:48+03:00</published>
+    <updated>2026-12-12T10:27:47+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-kesis-dagi-olarak-da-aniliyor-bulut-denizi-icin-simdiden-gitmeye-basladilar-1755123" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/kayaklar-852830.jpg?width=930&format=webp" class="type:primaryImage" alt=""Keşiş Dağı" olarak da anılıyor. "Bulut denizi" için şimdiden gitmeye başladılar" />
+<p>Kış aylarının simgelerinden biri olan Uludağ'da kayak sezonunun 18 Aralık'ta açılması bekleniyor. Yerli ve yabancı turistler ise kayak keyfinden önce bulut denizi için yolculuğa çıkmaya başladı.</p>
+<p>Bursa'da Uludağ kış sporlarının ilgi odağı olmasınnın yanı sıra manzarasıyla da ziyaretçilerini büyülüyor. &nbsp;"Keşiş Dağı" olarak da bilinen Uludağ'ın beyaz örtüyle kaplanan zirvesi yerli ve yabancı ziyaretçilerin akınına uğruyor. Bulutların üzerinde gerçekleşen telesiyej yolculuğu da yine ziyaretçilerin merakla beklediği aktiviteler arasında bulunuyor.&nbsp;</p><p>&nbsp;</p><p>Kar kalınlığının bazı bölgelerde 50 santimetreye ulaştığı zirvede, bulutlarla birlikte yolculuk yapılıyor. Deniz seviyesinden yaklaşık 2 bin 500 metre yüksekliğe ulaşan zirvede gün batımı saatleri ise özellikle bekleniyor.</p>
+<span>ZİYARETÇİLER GÜN BATIMINI BEKLİYOR</span>
+<p>Yüzyıllardır "Keşiş Dağı" olarak da anılan Uludağ, son günlerde etkili olan kar yağışının ardından doğanın soğuk güzelliğini gözler önüne serdi. Bursa Ovası'nı kaplayan yoğun bulut tabakasının üzerine çıkan ziyaretçiler, telesiyej yolculuğu boyunca bulut denizinde yüzüyor.&nbsp;</p><p>&nbsp;</p><p>Özellikle gün batımında gökyüzünün turuncu, kızıl ve mor tonlara bürünmesiyle birlikte zirvede kartpostallık görüntüler oluşuyor. Bulutların üzerinden süzülen güneş ışıkları ve karla kaplı ormanların oluşturduğu manzara, fotoğraf tutkunları ile turistlerin ilgi odağı oluyor.</p>
+<span>KAYAK SEZONU 18 ARALIK'TA BAŞLIYOR</span>
+<p>Uludağ'a gelen ziyaretçiler, seyir noktalarında uzun süre vakit geçirirken, ortaya çıkan manzarayı cep telefonları ve fotoğraf makineleriyle kaydediyor. Yerli turistlerin yanı sıra Arap ülkelerinden gelen ziyaretçiler de bulut denizinin üzerinde oluşan eşsiz görüntülere hayran kaldıklarını belirterek, Türkiye'nin doğal güzelliklerinden etkilendiklerini ifade ediyor.</p><p>&nbsp;</p><p>Kar yağışının ardından Uludağ'da turizm hareketliliği giderek artarken, Oteller Bölgesi ve telesiyej hatlarında da yoğunluk yaşanıyor. Son verilerde kar kalınlığının bazı bölgelerde 50 santimetreye ulaştığı belirtilirken, kayak sezonunun 18 Aralık'ta başlamasının planlandığı bildirildi. Bölgede işletmeler yeni sezon hazırlıklarını sürdürürken bu sezon yaklaşık 2 milyon ziyaretçinin ağırlanmasının beklendiği ifade ediliyor.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/kayaklar-852830.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-yarin-abd-yolcusu-1755124</id>
+    <title type="text">Cumhurbaşkanı Erdoğan yarın ABD yolcusu</title>
+    <summary type="text">Cumhurbaşkanı Recep Tayyip Erdoğan, ABD'de de 14-15 Aralık'ta gerçekleşecek G20 Zirvesi'ne katılacak. Erdoğan, ABD Başkanı Donald Trump ile de görüşme gerçekleştirecek.</summary>
+    <published>2026-12-12T10:23:17+03:00</published>
+    <updated>2026-12-12T10:23:01+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-yarin-abd-yolcusu-1755124" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/erdoğan-trump-858215.jpg?width=930&format=webp" class="type:primaryImage" alt="Cumhurbaşkanı Erdoğan yarın ABD yolcusu" />
+<p>Cumhurbaşkanı Recep Tayyip Erdoğan, ABD'de de 14-15 Aralık'ta gerçekleşecek G20 Zirvesi'ne katılacak. Erdoğan, ABD Başkanı Donald Trump ile de görüşme gerçekleştirecek.</p>
+<p>Amerika Birleşik Devletleri (ABD) Başkanı Donald Trump, G20 zirvesinde yaklaşık 35 ülkenin liderini ağırlayacak.</p><p>&nbsp;</p><p>Zirveye Cumhurbaşkanı Recep Tayyip Erdoğan da katılacak. Erdoğan'ın yarın yola çıkacağı öğrenildi.</p><p>&nbsp;</p><p><strong>NATO ZİRVESİ'NDEN SONRA İLK KEZ GÖRÜŞECEKLER</strong></p><p>&nbsp;</p><p>Cumhurbaşkanı Erdoğan, Trump ile Temmuz'da Ankara'daki <a href="https://www.ntv.com.tr/turkiye/galeri-donald-trumpi-ankarada-cumhurbaskani-erdogan-karsiladi-1731832">NATO Zirvesi'nden</a> bu yana ilk kez bir araya gelecek.</p><p>&nbsp;</p><p>Zirvenin Ankara açısından en önemli randevusu, Erdoğan ile Trump arasındaki muhtemel ikili görüşme.</p>
+<p>Cumhurbaşkanı Erdoğan'ın gündeminde ikili ilişkiler dışında Ukrayna, İran ve Gazze de Türkiye'nin hassas olduğu konular da var.</p><p>&nbsp;</p><p>Görüşmenin en önemli gündem maddesi Türkiye'nin F-35 programına alınması ya da parasını ödediği F35'lerin verilebilmesi için CAATSA yaptırımlarının kaldırılması olacak.</p><p>&nbsp;</p><p>Ankara, Washington ile uzun süredir devam eden görüşmelerin somut takvime bağlanmasını istiyor.</p><p>&nbsp;</p><p><strong>G20 ZİRVESİ HAKKINDA BİLİNENLER</strong></p><p>&nbsp;</p><p>G20, dünya nüfusunun üçte ikisini temsil ediyor.</p><p>&nbsp;</p><p>Toplam ekonomik büyüklüğü küresel Gayrisafi Yurtiçi Hasıla'nın yaklaşık yüzde 85'ine denk geliyor.</p><p>&nbsp;</p><p>Zirvenin gündemi ise 4 ana başlıkta; "ekonomik büyüme ve piyasa düzenlemelerinin azaltılması", "enerji bolluğu ve arz güvenliği", "yapay zeka ve yeni teknolojilerde inovasyon", "küresel ticaret ve tedarik zincirleri" olacak.</p><p>&nbsp;</p><p>Liderlerin konuşmaları ise ekonomi ile sınırlı olmayacak. Ukrayna savaşı, İran savaşı ve Gazze de iki gün boyunca ele alınacak konular arasında. Türkiye'nin gündemi ise savunma sanayii olacak.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/erdoğan-trump-858215.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-bakimevinde-korkunc-iddialar-sonrasi-olum-iple-bagladilar-yemek-vermediler-1755119</id>
+    <title type="text">Bakımevinde korkunç iddialar sonrası ölüm: "İple bağladılar, yemek vermediler"</title>
+    <summary type="text">Samsun'da bir bakımevinde kalan Yusuf Muhan, enfeksiyon nedeniyle yaşamını yitirdi. Muhan'ın ailesi aynı merkezde başka engellilerin de aç bırakılıp iple bağlandığını ileri sürdü. (Haber: Serdar İpek)</summary>
+    <published>2026-12-12T10:09:34+03:00</published>
+    <updated>2026-12-12T10:09:34+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-bakimevinde-korkunc-iddialar-sonrasi-olum-iple-bagladilar-yemek-vermediler-1755119" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/samsun-bakımevi-skandalı-735149.jpg?width=930&format=webp" class="type:primaryImage" alt="Bakımevinde korkunç iddialar sonrası ölüm: "İple bağladılar, yemek vermediler"" />
+<p>Samsun'da bir bakımevinde kalan Yusuf Muhan, enfeksiyon nedeniyle yaşamını yitirdi. Muhan'ın ailesi aynı merkezde başka engellilerin de aç bırakılıp iple bağlandığını ileri sürdü. (Haber: Serdar İpek)</p>
+<p>Samsun'da özel bir bakımevi, eski çalışanlarının ve hasta yakınlarının iddialarıyla gündeme geldi. İddiaya göre olay 2023 yılında yaşandı. Yusuf Muhan isimli adamı merkeze yerleştiren ailesi, burada şiddet, yetersiz beslenme ve kötü muamele yaşandığını ileri sürdü.</p><p>&nbsp;</p><p>Ailesinin anlattıklarına göre yalnızca epilepsi hastalığı bulunan ve yürüyebilen Yusuf Muhan, merkeze 65 kilo ağırlığında girdi. Ancak kaldığı süre içinde hızla kilo kaybetti.</p><p>&nbsp;</p><p>Muhan geçen süre içinde 50 kiloya kadar düştü. Aile, Muhan'ın koltuk altlarından iple bağlandığını, yalnız bırakıldığını ve yeterli yemek verilmediğini öğrendiklerini belirtti.</p><p>&nbsp;</p><p>İddialara göre bakım merkezinde enfeksiyon kapan Muhan, kaldırıldığı hastanede yoğun bakıma alındı. Yaklaşık bir yıl tedavi gören 44 yaşındaki adam, tüm müdahalelere rağmen kurtarılamadı.</p>
+<span>KARDEŞİ SUÇ DUYURUSUNDA BULUNDU</span>
+<p>Muhan'ın kardeşi polis memuru Nuh Muhan, ağabeyinin başına gelenleri anlatarak sorumluların cezalandırılmasını istedi.</p><p>&nbsp;</p><p>Suç duyurusunda bulunduklarını ifade eden Nuh Muhan, başvurularına rağmen henüz sonuç alamadıklarını belirtti, yalnızca adalet aramadıklarını, aynı merkezde kalan diğer engellilerin de oradan kurtarılmasını istediklerini ifade etti.</p>
+<span>İKİNCİ BİR ENGELLİ İÇİN DE BENZER İDDİALAR</span>
+<p>Ailenin anlatımına göre aynı merkezde benzer muameleye kalan tek kişi Yusuf Muhan değildi. Yusuf Muhan'ın ağabeyinin eşinin bakıma muhtaç 23 yaşındaki kardeşi de aynı dönemde bu merkezde kalıyordu.</p><p>&nbsp;</p><p>Genci merkeze yerleştirdiklerinde 80 kilo olduğunu belirten aile, kısa süre içinde hızla kilo vermeye başladığını, bunun nedenini sorduklarında ise yetkililerin açıklayıcı bir yanıt vermediğini ileri sürdü.</p>
+<span>"GELİN KARDEŞİNİZİ KURTARIN"</span>
+<p>23 yaşındaki gencin ablası Gülseren Muhan, merkezde çalışan bir hemşireden gelen telefonla yaşadıklarından haberdar olduğunu anlattı.</p><p>&nbsp;</p><p>İddiaya göre hemşire, gencin yaklaşık bir aydır bir odada kilitli olduğunu, kendi dışkısını yemeye başladığını ve merkezden çıkabilmek için kafasını duvarlara vurduğunu söyledi.</p><p>&nbsp;</p><p>Hemşirenin aileye "Gelin kardeşinizi kurtarın." dediği belirtildi. Abla Muhan, bu telefon üzerine kardeşini buradan aldıklarını anlattı.</p>
+<span>ESKİ BAŞHEMŞİRENİN ANLATTIKLARI İDDİALARI DOĞRULADI</span>
+<p>Bakım merkezindeki korkunç iddiaları yalnızca hasta yakınları değil, eski çalışanlardan biri de gündeme taşıdı.</p><p>&nbsp;</p><p>Olayların yaşandığı merkezin söz konusu dönemdeki başhemşiresi Neslihan Okumuş, hastalara eziyet edildiğine ilişkin olaylara tanık olduğunu ve bunları yönetime bildirdiğini ancak beklediği karşılığı alamadığını anlattı.</p>
+<span>TEPKİ GÖSTERİNCE İŞTEN ATILDI</span>
+<p>"Birçok şeye şahit olduk. Birçok engellinin bağlandığı ortam oldu." iyen Okumuş, çalıştığı süre içerisinde bakım evinde ölümler olduğunu söyledi.</p><p>&nbsp;</p><p>Bu ölümlerin bir bölümünün doğal nedenlerle, bir bölümünün ise başka sebeplerle olduğunu ifade eden Okumuş, yaşananları bildirdiklerinde kendilerine tepki gösterildiğini sonrasında ise işten atıldığını anlattı.</p><p>&nbsp;</p><p>Bakımevindeki korkunç iddialara ilişkin şikayet dosyası savcılıkta bulunuyor.</p><p>&nbsp;</p><p>Yusuf Muhan'ın ailesi sorumluların cezalandırılmasını beklerken, bakımevi merkezine yöneltilen iddialarla ilgili sorulara kurum tarafından yanıt verilmedi.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/samsun-bakımevi-skandalı-735149.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-acilisa-sayili-gun-kaldi-istanbula-yeni-metro-hatti-geliyor-iki-durak-kapali-olacak-1755114</id>
+    <title type="text">Açılışa sayılı gün kaldı, İstanbul'a yeni metro hattı geliyor. İki durak kapalı olacak</title>
+    <summary type="text">İstanbul'da M12 Ümraniye-Ataşehir-Göztepe Metro Hattı 19 Aralık'ta açılıyor. 11 istasyonlu metro ile Ümraniye-Göztepe arasındaki ulaşım 21 dakikaya inecek. Hattaki iki durak ise 2027'de açılacak.</summary>
+    <published>2026-12-12T09:46:15+03:00</published>
+    <updated>2026-12-12T09:45:06+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-acilisa-sayili-gun-kaldi-istanbula-yeni-metro-hatti-geliyor-iki-durak-kapali-olacak-1755114" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/metro-261594-264432-817281.png?width=930&format=webp" class="type:primaryImage" alt="Açılışa sayılı gün kaldı, İstanbul'a yeni metro hattı geliyor. İki durak kapalı olacak" />
+<p>İstanbul'da M12 Ümraniye-Ataşehir-Göztepe Metro Hattı 19 Aralık'ta açılıyor. 11 istasyonlu metro ile Ümraniye-Göztepe arasındaki ulaşım 21 dakikaya inecek. Hattaki iki durak ise 2027'de açılacak.</p>
+<span>YOLCULUK SÜRESİ 21 DAKİKAYA İNECEK</span>
+<p>M12 Ümraniye-Ataşehir-Göztepe Metro Hattı açılıyor.</p><p>&nbsp;</p><p>19 Aralık'ta açılacak yeni metro hattına ilişkin İstanbul Büyükşehir Belediyesi (İBB) bilgilendirmelerde bulundu.</p><p>&nbsp;</p><p>İBB'den yapılan açıklamada, M12 Ümraniye–Ataşehir–Göztepe Metro Hattı'nın 13 kilometrelik bir hat olduğu kaydedildi.</p><p>&nbsp;</p><p>Hattın 11 istasyonuyla yolculuk süresini 21 dakikaya indireceği aktarılan açıklamada, hattın tek yönde saatte 44 bin yolcu taşıma kapasitesine sahip olduğu belirtildi.</p>
+<p>11 istasyonlu hat ile 3 ilçe birbirine bağlanacak.</p><p>&nbsp;</p><p>Hattaki 11 istasyon ise şu şekilde:</p><p>&nbsp;</p><p>“60. Yıl Parkı, Tütüncü Mehmet Efendi (Marmaray aktarması), Sahrayıcedit, Yenisahra (M4 Kadıköy–Sabiha Gökçen Havalimanı Metro Hattı aktarması), Ataşehir, Finans Merkezi (Planlanan HIZRAY ve Söğütlüçeşme-Yenidoğan Metro Hattı aktarması), Site, Atakent (2027 yılının ilk yarısında açılacak), Çarşı (M5 Üsküdar-Sultanbeyli Metro Hattı aktarması), SBÜ Hastanesi (2027 yılının ilk yarısında açılacak), Kazım Karabekir.”</p><p>&nbsp;</p><p><strong>İKİ DURAK KAPALI</strong></p><p>&nbsp;</p><p>İBB'den yapılan açıklamaya göre 11 duraktan iki durak ise 2027'nin ilk yarısında açılacak.</p>
+<p>Anadolu Yakası'nın doğu-batı aksındaki raylı sistem hatlarını kuzey-güney doğrultusunda birbirine bağlayacağı vurgulanan açıklamada, “Hat, açılışla birlikte üç ana raylı sistem hattıyla doğrudan entegre olacak. Yolcular, Tütüncü Mehmet Efendi İstasyonu'ndan Marmaray'a, Yenisahra İstasyonu'ndan Kadıköy–Sabiha Gökçen Havalimanı Metro Hattı'na, Çarşı İstasyonu'ndan ise Üsküdar–Sultanbeyli Metro Hattı'na aktarma yapabilecek." denildi.&nbsp;</p><p>&nbsp;</p><p>Finans Merkezi İstasyonu'nun, gelecekte hayata geçirilecek yeni nesil ekspres metro projesi HIZRAY ile Söğütlüçeşme–Yenidoğan Metro Hattı’nın aktarma merkezi olarak hizmet vereceğinin vurgulandığı açıklamanın devamında şu ifadeler yer aldı:</p><p>&nbsp;</p><p>"Kazım Karabekir İstasyonu'nda, Ulaştırma ve Altyapı Bakanlığı tarafından yapımı devam eden Altunizade-Bosna Bulvarı-Ümraniye Spor Köyü Metro hattı ile de entegre olacaktır." ifadelerine yer verildi.</p><p>&nbsp;</p><p>Hatta hizmet verecek 4'lü 10 setten oluşan 40 metro aracının tamamının tesliminin yapıldığı ve sinyalizasyon, sürücülü ve sürücüsüz işletme testlerinin başarıyla tamamlandığı anlatılan açıklamada, Ümraniye-Ataşehir-Göztepe Metro Hattı'nın 19 Aralık'ta hizmet vereceği duyuruldu.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/metro-261594-264432-817281.png" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-istanbulda-hafta-sonu-plani-yapanlar-dikkat-hava-bir-anda-degisecek-1755107</id>
+    <title type="text">İstanbul'da hafta sonu planı yapanlar dikkat: Hava bir anda değişecek</title>
+    <summary type="text">Balkanlar üzerinden gelen yeni soğuk ve yağışlı hava yurdu etkisi altına alacak. İstanbul'da rüzgarın yön değiştirmesiyle hava sıcaklığı aniden düşecek.</summary>
+    <published>2026-12-12T12:03:24+03:00</published>
+    <updated>2026-12-12T12:03:24+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-istanbulda-hafta-sonu-plani-yapanlar-dikkat-hava-bir-anda-degisecek-1755107" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/AA-20261118-43117379-43117375-ISTANBULDA_LODOS_VE_YAGISLI_HAVA-399850.jpg?width=930&format=webp" class="type:primaryImage" alt="İstanbul'da hafta sonu planı yapanlar dikkat: Hava bir anda değişecek" />
+<p>Balkanlar üzerinden gelen yeni soğuk ve yağışlı hava yurdu etkisi altına alacak. İstanbul'da rüzgarın yön değiştirmesiyle hava sıcaklığı aniden düşecek.</p>
+<p>Türkiye bugünden itibaren yeni bir soğuk ve yağışlı hava sisteminin etkisi altına girecek.</p><p>&nbsp;</p><p>Balkanlar üzerinden yurda giriş yapması beklenen yeni sistem birçok şehirde kuvvetli yağışlara neden olacak.</p><p>&nbsp;</p><p>Hafta ortasından bu yana lodosun etkisiyle ılık bir havanın hakim olduğu İstanbul'da ise akşam saatlerine doğru havanın aniden soğuması bekleniyor.</p><p>&nbsp;</p><p>İşte bugün beklenen hava durumuna ilişkin son tahminler...</p>
+<span>BUGÜN HANGİ BÖLGELERDE YAĞMUR VAR?</span>
+<p>Meteoroloji Genel Müdürlüğü tarafından yapılan son değerlendirmelere göre; bugün yurt genelinin parçalı ve çok bulutlu bir gün geçirmesi bekleniyor.</p><p>&nbsp;</p><p>Samsun, Doğu Karadeniz'in doğusu ile Doğu Anadolu'nun kuzeydoğusu dışında kalan yerlerin yağışlı geçeceği, yağışların yurdun batı kesimleri ile Güneydoğu Anadolu'da yağmur ve sağanak, yükseklerinde karla karışık yağmur, Ege ve Akdeniz kıyılarında yer yer gök gürültülü sağanak olarak gerçekleşmesi bekleniyor.</p>
+<span>MARMARA'NIN GÜNEYİNDE KUVVETLİ YAĞIŞLARA DİKKAT</span>
+<p>İç Anadolu'nun doğusu, Orta ve Doğu Karadeniz'in iç kesimleri, Doğu Anadolu'da ise karla karışık yağmur ve kar görüleceği tahmin ediliyor.</p><p>&nbsp;</p><p>Marmara'nın güneyi, Trakya'nın doğusu, İstanbul, Kocaeli, Sakarya, Ege Kıyıları, Orta Akdeniz, Antalya'nın doğu ve batısı ile Adana çevrelerinde yağışların kuvvetli olması bekleniyor.</p><p>&nbsp;</p><p>Sabah saatlerinde iç ve doğu kesimlerde pus ve yer yer sis ile birlikte buzlanma ve don olayı bekleniyor. Doğu Anadolu'nun kuzey ve doğusunda dik ve eğimli yamaçlarda çığ tehlikesi bulunmaktadır.</p>
+<span>23 ŞEHİR İÇİN SARI KODLU UYARI</span>
+<p>Beklenen yağışlı hava nedeniyle İstanbul ve İzmir'in de aralarında bulunduğu 23 şehir için sarı kodlu uyarı yapıldı.</p><p>&nbsp;</p><p>Sarı kodlu uyarı yapılan şehirler şöyle: Antalya, Aydın, Balıkesir, Bitlis, Burdur, Bursa, Çanakkale, Denizli, Diyarbakır, Edirne, Isparta, İstanbul, İzmir, Kırklareli, Kocaeli, Manisa, Muğla, Muş, Sakarya, Tekirdağ, Batman, Şırnak, Yalova.</p>
+<span>İSTANBUL ANİDEN SOĞUYACAK</span>
+<p>Hafta başındaki soğuk ve karlı havanın ardından lodosun etkisiyle hava sıcaklığının 10 derecelere yükseldiği İstanbul'da ise hava yeniden soğuyacak.</p><p>&nbsp;</p><p>İstanbul Büyükşehir Belediyesi (İBB) Afet Koordinasyon Merkezi'nin (AKOM) tahminlerine göre Balkanlardan gelen soğuk hava bugün öğle saatlerinde megakente ulaşacak.</p><p>&nbsp;</p><p>Yeni sistemle birlikte güneyli yönlerden esen rüzgar kuzeye dönerek şiddetini artıracak.</p><p>&nbsp;</p><p>Rüzgarın yön değiştirmesiyle birlikte hava sıcaklığı 12 dereceden 5 dereye gerileyecek.</p>
+<span>AKŞAM SAATLERİNDE KUVVETLİ YAĞMUR VAR
+</span>
+<p>Havanın bir anda soğuyacağı İstanbul'da akşam saatlerinde ise kuvvetli yağmur bekleniyor.</p><p>&nbsp;</p><p>AKOM'dan yapılan açıklamada, il genelinde etkili olması beklenen yağmurun gece saatlerine kadar süreceği belirtiliyor.</p><p>&nbsp;</p><p>Beklenen kuvvetli sağanak nedeniyle İstanbul Valiliği de bir açıklama yaptı. Açıklamada sel, su baskını ve yağış anında kuvvetli rüzgara karşı dikkatli olunması istendi.</p><p>&nbsp;</p><p>Pazar günü de etkili olması beklenen yağmurun pazartesi günü yerini parçalı bulutlu bir havaya bırakacağı tahmin ediliyor.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/AA-20261118-43117379-43117375-ISTANBULDA_LODOS_VE_YAGISLI_HAVA-399850.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-bedas-tek-tek-acikladi-istanbulun-20-ilcesinde-8-saatlik-elektrik-kesintisi-1755103</id>
+    <title type="text">BEDAŞ tek tek açıkladı. İstanbul'un 20 ilçesinde 8 saatlik elektrik kesintisi</title>
+    <summary type="text">Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ) tarafından 12 Aralık tarihli planlı kesinti programı yayınlandı. İstanbul Avrupa Yakası'nda bulunan 20 ilçede 8 saatlik elektrik kesintisi yaşanacak. Peki, hangi ilçelerde elektrik kesintisi yaşanacak?</summary>
+    <published>2026-12-12T11:50:46+03:00</published>
+    <updated>2026-12-12T11:50:35+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-bedas-tek-tek-acikladi-istanbulun-20-ilcesinde-8-saatlik-elektrik-kesintisi-1755103" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/iStock-1380269691-651760.jpg?width=930&format=webp" class="type:primaryImage" alt="BEDAŞ tek tek açıkladı. İstanbul'un 20 ilçesinde 8 saatlik elektrik kesintisi" />
+<p>Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ) tarafından bugün 20 ilçede planlı elektrik kesinti uygulanıyor. İstanbul Avrupa Yakası'nda bulunan bazı ilçelerde 8 saatlik elektrik kesintisi yaşanacak.</p>
+<p>İstanbul'un Avrupa Yakası'ndaki 20 ilçede bugün planlı elektrik kesintisi yaşanıyor.</p><p>&nbsp;</p><p>Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ) bazı ilçelerde kesintisinin saat 09.00'da başlayıp akşam 17.00'ye kadar süreceğini duyurdu.</p><p>&nbsp;</p><p>İşte 12 Aralık tarihli elektrik kesintisi programı…</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/iStock-1380269691-651760.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/minibus-soforune-ates-acip-kacti-1755094</id>
+    <title type="text">Minibüs şoförüne ateş açıp kaçtı</title>
+    <summary type="text">İstanbul Bahçelievler'de bir minibüs şoförüne durakta yolcu aldığı sırada silahlı saldırı düzenlendi. Şoför yaralanırken saldırgan yaya olarak kaçtı.</summary>
+    <published>2026-12-12T08:21:34+03:00</published>
+    <updated>2026-12-12T08:16:40+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/minibus-soforune-ates-acip-kacti-1755094" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/BAHCELIEVLERDE-SILAHLI-SALDIRIYA-UGRAYA_1654945_492264-809001.jpg?width=930&format=webp" class="type:primaryImage" alt="Minibüs şoförüne ateş açıp kaçtı" />
+<p>İstanbul Bahçelievler'de bir minibüs şoförüne durakta yolcu aldığı sırada silahlı saldırı düzenlendi. Şoför yaralanırken saldırgan yaya olarak kaçtı.</p>
+<p>İstanbul Bahçelievler'de saat 19.50 sıralarında minibüs şoförü Taylan K.'ya duraktan yolcu aldığı sırada silahlı saldırı düzenlendi.</p><p>&nbsp;</p><p>İstanbul'da Bağcılar-Bakırköy hattında çalışan minibüs şoförü Taylan K., dün akşam Bahçelievler Merkez Mahallesi İzzettin Çalışlar Caddesi'nde yolcu almak için durağa yanaştı. Bu sırada durağa yaklaşan kimliği belirsiz bir şüpheli, Taylan K.'ya silahla ateş açtı. Saldırgan olay yerinden yaya olarak kaçarken, sağ dizine kurşun isabet eden şoför yaralandı.</p><p>&nbsp;</p><p><strong>SALDIRGAN ARANIYOR</strong></p><p>&nbsp;</p><p>Çevredekilerin ihbarı üzerine olay yerine polis ve acil sağlık ekipleri sevk edildi. Sağlık ekiplerinin kontrollerinde saldırıda yaralandığı belirlenen Taylan K., olay yerindeki ilk müdahalenin ardından ambulansla hastaneye kaldırıldı. Tedavi altına alınan sürücünün hayati tehlikesinin bulunmadığı öğrenildi. Bahçelievler Asayiş Büro Amirliği ekipleri, çevredeki güvenlik kameralarını incelemeye alarak kaçan saldırganı yakalamak için çalışma başlattı.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/BAHCELIEVLERDE-SILAHLI-SALDIRIYA-UGRAYA_1654945_492264-809001.jpg" />
+  </entry>
+</feed>

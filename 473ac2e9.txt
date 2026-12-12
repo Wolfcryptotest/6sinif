@@ -1,0 +1,693 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCV6zcRug6Hqp1UX_FdyUeBg"/>
+ <id>yt:channel:V6zcRug6Hqp1UX_FdyUeBg</id>
+ <yt:channelId>V6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+ <title>CNN TÜRK</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg"/>
+ <author>
+  <name>CNN TÜRK</name>
+  <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+ </author>
+ <published>2006-07-14T23:54:41+00:00</published>
+ <entry>
+  <id>yt:video:Wr_h8gKT1HM</id>
+  <yt:videoId>Wr_h8gKT1HM</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>ABD'de Cami Saldırısının Perde Arkası! | CANLI HABER</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Wr_h8gKT1HM"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-12T08:52:14+00:00</published>
+  <updated>2026-12-12T09:37:12+00:00</updated>
+  <media:group>
+   <media:title>ABD'de Cami Saldırısının Perde Arkası! | CANLI HABER</media:title>
+   <media:content url="https://www.youtube.com/v/Wr_h8gKT1HM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/Wr_h8gKT1HM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#CANLI</media:description>
+   <media:community>
+    <media:starRating count="18" average="5.00" min="1" max="5"/>
+    <media:statistics views="2319"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:EBjVhq9OVUs</id>
+  <yt:videoId>EBjVhq9OVUs</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>🚨Numan Kurtulmuş Suriye Dönüşü Merak Edilenleri Cevapladı: Neler Söyledi? İşte O Açıklamalar...</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=EBjVhq9OVUs"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-12T10:30:01+00:00</published>
+  <updated>2026-12-12T10:52:05+00:00</updated>
+  <media:group>
+   <media:title>🚨Numan Kurtulmuş Suriye Dönüşü Merak Edilenleri Cevapladı: Neler Söyledi? İşte O Açıklamalar...</media:title>
+   <media:content url="https://www.youtube.com/v/EBjVhq9OVUs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/EBjVhq9OVUs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+🚨Numan Kurtulmuş Suriye Dönüşü Merak Edilenleri Cevapladı: Neler Söyledi? İşte O Açıklamalar...
+
+SON DAKİKA SURİYE HABERLERİ
+SON DAKİKA HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#Suriye 
+#NumanKurtulmuş</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="86"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:tM0RQ1E2f-o</id>
+  <yt:videoId>tM0RQ1E2f-o</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>ABD Polisi Açıkladı: Saldırganın Üstünde Nazi Sembolü! ABD'de İslamofobiyi Kim Yaymaya Çalışıyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=tM0RQ1E2f-o"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-12T10:00:33+00:00</published>
+  <updated>2026-12-12T10:00:34+00:00</updated>
+  <media:group>
+   <media:title>ABD Polisi Açıkladı: Saldırganın Üstünde Nazi Sembolü! ABD'de İslamofobiyi Kim Yaymaya Çalışıyor?</media:title>
+   <media:content url="https://www.youtube.com/v/tM0RQ1E2f-o?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/tM0RQ1E2f-o/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+ABD Polisi Açıkladı: Saldırganın Üstünde Nazi Sembolü! ABD'de İslamofobiyi Kim Yaymaya Çalışıyor? 
+
+SON DAKİKA ABD HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#ABD</media:description>
+   <media:community>
+    <media:starRating count="14" average="5.00" min="1" max="5"/>
+    <media:statistics views="445"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:cUB8i6k9OEQ</id>
+  <yt:videoId>cUB8i6k9OEQ</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Orhan Şen'den Plan Yapanlara Hava Uyarısı: Hafta Sonu Şemsiye ve Mont Şart, Sağanak Var!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=cUB8i6k9OEQ"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-12T09:30:39+00:00</published>
+  <updated>2026-12-12T09:30:40+00:00</updated>
+  <media:group>
+   <media:title>Orhan Şen'den Plan Yapanlara Hava Uyarısı: Hafta Sonu Şemsiye ve Mont Şart, Sağanak Var!</media:title>
+   <media:content url="https://www.youtube.com/v/cUB8i6k9OEQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/cUB8i6k9OEQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Orhan Şen'den Plan Yapanlara Hava Uyarısı: Hafta Sonu Şemsiye ve Mont Şart, Sağanak Var!
+
+SON DAKİKA HAVA DURUMU HABERLERİ
+KAR SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#Yağmur</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="478"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:KU12E_AZUHM</id>
+  <yt:videoId>KU12E_AZUHM</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Belgrad'da Savunma Fabrikasında Büyük Patlama: 700 Yaralı! O Patlamaya Ne Sebep Oldu?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=KU12E_AZUHM"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-12T09:00:02+00:00</published>
+  <updated>2026-12-12T09:49:05+00:00</updated>
+  <media:group>
+   <media:title>Belgrad'da Savunma Fabrikasında Büyük Patlama: 700 Yaralı! O Patlamaya Ne Sebep Oldu?</media:title>
+   <media:content url="https://www.youtube.com/v/KU12E_AZUHM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/KU12E_AZUHM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Belgrad'da Savunma Fabrikasında Büyük Patlama: 700 Yaralı! O Patlamaya Ne Sebep Oldu? 
+
+SON DAKİKA SIRBİSTAN HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#Sırbistan</media:description>
+   <media:community>
+    <media:starRating count="33" average="5.00" min="1" max="5"/>
+    <media:statistics views="2430"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:AA3KCqX8sZk</id>
+  <yt:videoId>AA3KCqX8sZk</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>KKTC'den Rumlara Liman Teklifi! Rum Lider Reddetti, Maraş'ın İadesini İstedi</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/AA3KCqX8sZk"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-12T08:47:26+00:00</published>
+  <updated>2026-12-12T10:18:43+00:00</updated>
+  <media:group>
+   <media:title>KKTC'den Rumlara Liman Teklifi! Rum Lider Reddetti, Maraş'ın İadesini İstedi</media:title>
+   <media:content url="https://www.youtube.com/v/AA3KCqX8sZk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/AA3KCqX8sZk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+KKTC'den Rumlara Liman Teklifi! Rum Lider Reddetti, Maraş'ın İadesini İstedi
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#KKTC</media:description>
+   <media:community>
+    <media:starRating count="26" average="5.00" min="1" max="5"/>
+    <media:statistics views="1445"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:VfgXvvv09oc</id>
+  <yt:videoId>VfgXvvv09oc</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Sırbistan'da Çok Şiddetli Patlama! Belgrad'da Patlayıcı Fabrikasındaki Patlamalar Deprem Yarattı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=VfgXvvv09oc"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-12T08:30:31+00:00</published>
+  <updated>2026-12-12T08:30:32+00:00</updated>
+  <media:group>
+   <media:title>Sırbistan'da Çok Şiddetli Patlama! Belgrad'da Patlayıcı Fabrikasındaki Patlamalar Deprem Yarattı</media:title>
+   <media:content url="https://www.youtube.com/v/VfgXvvv09oc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/VfgXvvv09oc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Sırbistan'da Çok Şiddetli Patlama! Belgrad'da Patlayıcı Fabrikasındaki Patlamalar Deprem Yarattı
+
+SON DAKİKA SIRBİSTAN HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#Sırbistan</media:description>
+   <media:community>
+    <media:starRating count="18" average="5.00" min="1" max="5"/>
+    <media:statistics views="2076"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:QCHIpNeK1gs</id>
+  <yt:videoId>QCHIpNeK1gs</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>&quot;Cips Patlatmıyoruz, Çip Üretiyoruz&quot; Fatih Kacır Tedavilerde Kullanılacak Yerli Çipi Gösterdi!</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/QCHIpNeK1gs"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-12T08:11:31+00:00</published>
+  <updated>2026-12-12T10:19:07+00:00</updated>
+  <media:group>
+   <media:title>&quot;Cips Patlatmıyoruz, Çip Üretiyoruz&quot; Fatih Kacır Tedavilerde Kullanılacak Yerli Çipi Gösterdi!</media:title>
+   <media:content url="https://www.youtube.com/v/QCHIpNeK1gs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/QCHIpNeK1gs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+&quot;Cips Patlatmıyoruz, Çip Üretiyoruz&quot; Fatih Kacır Tedavilerde Kullanılacak Yerli Çipi Gösterdi!
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#YerliÇip</media:description>
+   <media:community>
+    <media:starRating count="132" average="5.00" min="1" max="5"/>
+    <media:statistics views="2274"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:JoTzZvvxAVc</id>
+  <yt:videoId>JoTzZvvxAVc</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>İsrail'de Netanyahu Dönemi Kapandı! Tel Aviv'de Yeni Başbakan Eisenkot'un Zorlu Sınavı: Ne Yapacak?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=JoTzZvvxAVc"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-12T08:00:14+00:00</published>
+  <updated>2026-12-12T08:15:40+00:00</updated>
+  <media:group>
+   <media:title>İsrail'de Netanyahu Dönemi Kapandı! Tel Aviv'de Yeni Başbakan Eisenkot'un Zorlu Sınavı: Ne Yapacak?</media:title>
+   <media:content url="https://www.youtube.com/v/JoTzZvvxAVc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/JoTzZvvxAVc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+İsrail'de Netanyahu Dönemi Kapandı! Tel Aviv'de Yeni Başbakan Eisenkot'un Zorlu Sınavı: Ne Yapacak?
+
+SON DAKİKA İSRAİL HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#Trump 
+#Eisenkot</media:description>
+   <media:community>
+    <media:starRating count="22" average="5.00" min="1" max="5"/>
+    <media:statistics views="2465"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:7CkiGw111pU</id>
+  <yt:videoId>7CkiGw111pU</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Camiye Saldırıda İstihbarat İzi Mi? ABD'de Camileri Kim Hedef Gösteriyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=7CkiGw111pU"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-12T07:30:25+00:00</published>
+  <updated>2026-12-12T09:04:45+00:00</updated>
+  <media:group>
+   <media:title>Camiye Saldırıda İstihbarat İzi Mi? ABD'de Camileri Kim Hedef Gösteriyor?</media:title>
+   <media:content url="https://www.youtube.com/v/7CkiGw111pU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/7CkiGw111pU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Camiye Saldırıda İstihbarat İzi Mi? ABD'de Camileri Kim Hedef Gösteriyor?
+
+SON DAKİKA ABD HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#ABD</media:description>
+   <media:community>
+    <media:starRating count="10" average="5.00" min="1" max="5"/>
+    <media:statistics views="1793"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:3c4dBR32zgA</id>
+  <yt:videoId>3c4dBR32zgA</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Sırbistan'da Deprem Yaratan Patlama! Belgrad’da Savunma Fabrikasında Peş Peşe Patlamalar Yaşandı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/3c4dBR32zgA"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-12T07:04:46+00:00</published>
+  <updated>2026-12-12T07:17:12+00:00</updated>
+  <media:group>
+   <media:title>Sırbistan'da Deprem Yaratan Patlama! Belgrad’da Savunma Fabrikasında Peş Peşe Patlamalar Yaşandı</media:title>
+   <media:content url="https://www.youtube.com/v/3c4dBR32zgA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/3c4dBR32zgA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Sırbistan'da Deprem Yaratan Patlama! Belgrad’da Savunma Fabrikasında Peş Peşe Patlamalar Yaşandı
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#Belgrad</media:description>
+   <media:community>
+    <media:starRating count="87" average="5.00" min="1" max="5"/>
+    <media:statistics views="8894"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:neI8xkjPt_U</id>
+  <yt:videoId>neI8xkjPt_U</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Trump'ın Vekilleri Demokratlarla Birleşti! Beyaz Saray'da Çifte Kriz: Trump Kuşatma Altında Mı?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=neI8xkjPt_U"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-12T07:00:32+00:00</published>
+  <updated>2026-12-12T08:09:21+00:00</updated>
+  <media:group>
+   <media:title>Trump'ın Vekilleri Demokratlarla Birleşti! Beyaz Saray'da Çifte Kriz: Trump Kuşatma Altında Mı?</media:title>
+   <media:content url="https://www.youtube.com/v/neI8xkjPt_U?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/neI8xkjPt_U/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Trump'ın Vekilleri Demokratlarla Birleşti! Beyaz Saray'da Çifte Kriz: Trump Kuşatma Altında Mı? 
+
+SON DAKİKA ABD HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#ABD</media:description>
+   <media:community>
+    <media:starRating count="17" average="5.00" min="1" max="5"/>
+    <media:statistics views="5387"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:xwxdzSf8Cp4</id>
+  <yt:videoId>xwxdzSf8Cp4</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>CHP'li Vekil Hüseyin Yıldız Kalp Krizi Geçirdi!</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/xwxdzSf8Cp4"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-12T06:39:47+00:00</published>
+  <updated>2026-12-12T07:01:43+00:00</updated>
+  <media:group>
+   <media:title>CHP'li Vekil Hüseyin Yıldız Kalp Krizi Geçirdi!</media:title>
+   <media:content url="https://www.youtube.com/v/xwxdzSf8Cp4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/xwxdzSf8Cp4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+CHP'li Vekil Hüseyin Yıldız Kalp Krizi Geçirdi!
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#HüseyinYıldız</media:description>
+   <media:community>
+    <media:starRating count="17" average="5.00" min="1" max="5"/>
+    <media:statistics views="2854"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:nxt4hqNgLc0</id>
+  <yt:videoId>nxt4hqNgLc0</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>ABD'de Cuma Namazı Sırasında Camiye Silahlı Saldırı! Yunus Paksoy Detayları ABD'den Aktardı!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=nxt4hqNgLc0"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-12T06:30:28+00:00</published>
+  <updated>2026-12-12T08:05:01+00:00</updated>
+  <media:group>
+   <media:title>ABD'de Cuma Namazı Sırasında Camiye Silahlı Saldırı! Yunus Paksoy Detayları ABD'den Aktardı!</media:title>
+   <media:content url="https://www.youtube.com/v/nxt4hqNgLc0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/nxt4hqNgLc0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+ABD'de Cuma Namazı Sırasında Camiye Silahlı Saldırı! Yunus Paksoy Detayları ABD'den Aktardı!
+
+SON DAKİKA ABD HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#ABD</media:description>
+   <media:community>
+    <media:starRating count="96" average="5.00" min="1" max="5"/>
+    <media:statistics views="7358"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:BPopG90iH-0</id>
+  <yt:videoId>BPopG90iH-0</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Maymun Punch'tan Acı Haber: 1 Yaşındaki Viral Maymun Hayatını Kaybetti!</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/BPopG90iH-0"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-12T06:27:37+00:00</published>
+  <updated>2026-12-12T06:48:13+00:00</updated>
+  <media:group>
+   <media:title>Maymun Punch'tan Acı Haber: 1 Yaşındaki Viral Maymun Hayatını Kaybetti!</media:title>
+   <media:content url="https://www.youtube.com/v/BPopG90iH-0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/BPopG90iH-0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Maymun Punch'tan Acı Haber: 1 Yaşındaki Viral Maymun Hayatını Kaybetti!
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#Punch</media:description>
+   <media:community>
+    <media:starRating count="247" average="5.00" min="1" max="5"/>
+    <media:statistics views="3812"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

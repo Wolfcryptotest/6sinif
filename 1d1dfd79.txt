@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Gaziantep Haber</title>
+	<atom:link href="https://gaziantephaber.net/feed/" rel="self" type="application/rss+xml" />
+	<link>https://gaziantephaber.net</link>
+	<description>Gaziantep son dakika haberlerini GaziantepHaber.net ile anlık öğrenin.</description>
+	<lastBuildDate>Sat, 12 Dec 2026 10:03:58 +0000</lastBuildDate>
+	<language>tr</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+
+<image>
+	<url>https://gaziantephaber.net/wp-content/uploads/2025/09/cropped-512-fav-32x32.webp</url>
+	<title>Gaziantep Haber</title>
+	<link>https://gaziantephaber.net</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Gaziantep Makine Halısı Tasarım Yarışmasında Genç Yetenekler Ödüllendirildi</title>
+		<link>https://gaziantephaber.net/gaziantep-makine-halisi-tasarim-yarismasinda-genc-yetenekler-odullendirildi/</link>
+					<comments>https://gaziantephaber.net/gaziantep-makine-halisi-tasarim-yarismasinda-genc-yetenekler-odullendirildi/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 10:03:58 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[gaziantep]]></category>
+		<category><![CDATA[Halı Tasarımı]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/gaziantep-makine-halisi-tasarim-yarismasinda-genc-yetenekler-odullendirildi/</guid>
+
+					<description><![CDATA[Gaziantep'te düzenlenen 12. Makine Halısı Tasarım Yarışması'nda dereceye giren 192 tasarımcı arasından belirlenen isimler ödüllerini aldı.]]></description>
+										<content:encoded><![CDATA[<p>Gaziantep&#8217;te düzenlenen <strong>12. Makine Halısı Tasarım Yarışması</strong>, Türkiye genelinden 192 genç tasarımcının katılımıyla gerçekleşti. Ticaret Bakanlığı destekleri ve Güneydoğu Anadolu Halı İhracatçıları Birliği (GAHİB) iş birliğiyle organize edilen etkinlikte, finale kalan 20 özgün tasarım sponsor firmalar aracılığıyla üretilerek halıya dönüştürüldü.</p>
+<h2>Sektörde Tasarım ve Markalaşma Vizyonu</h2>
+<p>GAHİB Başkanı Zeynal Abidin Kaplan, kentin küresel rekabette kalıcı olması için özgün tasarım ve modaya yön veren çalışmaların kritik öneme sahip olduğunu vurguladı. TİM Halı Sektör Kurulu Başkanı İskender Kaplan ise Gaziantep&#8217;in Ar-Ge ve inovasyon odaklı bir yaklaşımla dünya halı modasını belirleyen bir merkez haline gelmesi gerektiğini belirtti.</p>
+<h2>Fason Üretimden Markalı Üretime Geçiş Çağrısı</h2>
+<p>Gaziantep Büyükşehir Belediye Başkanı Fatma Şahin, kentin güçlü üretim altyapısının markalaşma ile desteklenmesi gerektiğini ifade etti. Şahin, fason üretim yerine kendi markalarıyla katma değerli ürünler sunmanın sektörün temel hedefi olması gerektiğini kaydetti.</p>
+<h2>Dereceye Giren İsimler</h2>
+<p>Yarışmada Gaziantep Üniversitesi kategorisinde <strong>Betül Dinç</strong> birinciliği elde ederken, diğer üniversiteler kategorisinde ise birincilik ödülü <strong>Mustafa Emir Yılancı</strong>&#8216;nın oldu. Dereceye giren tasarımcıların eserleri ve finalist çalışmalar yıl sonuna kadar GAİB hizmet binasında sergilenecek.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/gaziantep-makine-halisi-tasarim-yarismasinda-genc-yetenekler-odullendirildi/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Alanyaspor Konyaspor maçı ne zaman hangi kanalda yayınlanacak</title>
+		<link>https://gaziantephaber.net/alanyaspor-konyaspor-maci-ne-zaman-hangi-kanalda-yayinlanacak/</link>
+					<comments>https://gaziantephaber.net/alanyaspor-konyaspor-maci-ne-zaman-hangi-kanalda-yayinlanacak/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 00:33:55 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[#Konyaspor]]></category>
+		<category><![CDATA[Alanyaspor]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/alanyaspor-konyaspor-maci-ne-zaman-hangi-kanalda-yayinlanacak/</guid>
+
+					<description><![CDATA[Süper Lig'in 13. haftasında Alanyaspor ve Konyaspor kozlarını paylaşıyor. Mücadelenin yayın kanalı, saati ve tüm detayları haberimizde.]]></description>
+										<content:encoded><![CDATA[<p>Trendyol Süper Lig&#8217;in 13. haftasında <strong>Corendon Alanyaspor</strong>, sahasında <strong>Tümosan Konyaspor</strong> ile karşı karşıya gelecek. 27 Kasım 2026 Cuma günü oynanacak mücadele, saat 20.00&#8217;de başlayacak ve Alanya Oba Stadyumu&#8217;nda gerçekleşecek.</p>
+<h2>Yayın bilgileri ve hakem ataması</h2>
+<p>Müsabakayı hakem Alpaslan Şen yönetecek. Karşılaşma <strong>beIN SPORTS 2</strong> ekranlarından futbolseverlerle buluşacak.</p>
+<h2>Puan durumu ve son durum</h2>
+<p>Ligde 12 puanla 14. sırada yer alan Alanyaspor, son beş maçından mağlubiyetle ayrıldı. İlhan Palut yönetimindeki 8 puanlı Konyaspor ise 15. sırada bulunuyor ve deplasmanda galibiyet arayacak. İki takım arasında oynanan son beş lig mücadelesinin tamamını Alanyaspor kazandı.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/alanyaspor-konyaspor-maci-ne-zaman-hangi-kanalda-yayinlanacak/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Alanyaspor Konyaspor maçı ne zaman hangi kanalda</title>
+		<link>https://gaziantephaber.net/alanyaspor-konyaspor-maci-ne-zaman-hangi-kanalda/</link>
+					<comments>https://gaziantephaber.net/alanyaspor-konyaspor-maci-ne-zaman-hangi-kanalda/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 23:44:13 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[#Konyaspor]]></category>
+		<category><![CDATA[Alanyaspor]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/alanyaspor-konyaspor-maci-ne-zaman-hangi-kanalda/</guid>
+
+					<description><![CDATA[Trendyol Süper Lig 13. hafta karşılaşmasında Alanyaspor ve Konyaspor karşı karşıya geliyor. Maçın yayın saati ve detayları belli oldu.]]></description>
+										<content:encoded><![CDATA[<p>Trendyol Süper Lig 13. hafta mücadelesinde <strong>Corendon Alanyaspor</strong> ile <strong>Tümosan Konyaspor</strong>, 27 Kasım 2026 Cuma günü Alanya Oba Stadyumu&#8217;nda kozlarını paylaşacak. Saat 20.00&#8217;de başlayacak olan kritik karşılaşmayı hakem Alpaslan Şen yönetecek.</p>
+<h2>Yayın bilgileri ve takım form durumları</h2>
+<p>Mücadele, beIN SPORTS 2 ekranlarından futbolseverlerle buluşacak. Ligde son beş maçından mağlubiyetle ayrılan Uğur Uçar yönetimindeki Alanyaspor, 12 puanla 14. sırada bulunuyor. Geçen hafta Kasımpaşa&#8217;ya 2-1 kaybeden Akdeniz ekibi, sahasında çıkış arıyor.</p>
+<h2>Konyaspor&#8217;da hedef galibiyet</h2>
+<p>İlhan Palut&#8217;un çalıştırdığı 8 puanlı Konyaspor ise 15. sırada yer alıyor. Beşiktaş mağlubiyeti sonrası deplasmanda puan alarak alt sıralardan uzaklaşmayı hedefleyen yeşil-beyazlılar, Alanya deplasmanında zorlu bir sınav verecek. İki ekip arasında oynanan son beş lig maçının tamamında Alanyaspor galip gelirken, bu müsabakaların her birinde rakip filelere ikişer gol bıraktı.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/alanyaspor-konyaspor-maci-ne-zaman-hangi-kanalda/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Aile ve Sosyal Hizmetler Bakanlığı Doğum Yardımı Şartları ve Ödeme Detayları</title>
+		<link>https://gaziantephaber.net/aile-ve-sosyal-hizmetler-bakanligi-dogum-yardimi-sartlari-ve-odeme-detaylari/</link>
+					<comments>https://gaziantephaber.net/aile-ve-sosyal-hizmetler-bakanligi-dogum-yardimi-sartlari-ve-odeme-detaylari/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 23:03:59 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[#aile ve sosyal hizmetler bakanlığı]]></category>
+		<category><![CDATA[Doğum Yardımı]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/aile-ve-sosyal-hizmetler-bakanligi-dogum-yardimi-sartlari-ve-odeme-detaylari/</guid>
+
+					<description><![CDATA[Aile ve Sosyal Hizmetler Bakanlığı doğum yardımı şartları neler? Gelir kriteri olmadan yapılan ödemeler hakkında tüm detaylar haberimizde.]]></description>
+										<content:encoded><![CDATA[<p>Aile ve Sosyal Hizmetler Bakanlığı tarafından 1 Ocak 2025 tarihinde başlatılan doğum yardımı programı, ailelere çocuk sayısına göre finansal destek sağlıyor. Uygulama kapsamında, <strong>gelir düzeyi şartı aranmaksızın</strong> başvuru koşullarını karşılayan tüm aileler devlet desteğinden yararlanabiliyor.</p>
+<h2>Güncel Doğum Yardımı Ödemeleri</h2>
+<p>Mevcut düzenlemeye göre, ilk çocuk için tek seferlik 5 bin TL ödeme yapılırken, ikinci çocuk için 5 yaşına kadar aylık 1.500 TL destek sağlanıyor. Üçüncü ve sonraki her çocuk için ise 5 yaşına kadar <strong>aylık 5 bin TL</strong> ödeme yapılıyor. İkiz veya üçüz doğumlarda her çocuk, ailedeki doğum sırasına göre ayrı ayrı hesaplanarak ödeme planına dahil ediliyor.</p>
+<h2>Başvuru Süreci ve 2027 Beklentisi</h2>
+<p>26 Kasım 2026 itibarıyla 2027 yılına yönelik yeni bir zam kararı açıklanmadı. Başvurular e-Devlet kapısı üzerinden veya Aile ve Sosyal Hizmetler İl Müdürlükleri ile Sosyal Hizmet Merkezleri aracılığıyla gerçekleştiriliyor. Birinci çocuk için 12 aya kadar, ikinci ve sonraki çocuklar için ise 60 aya kadar başvuru süresi bulunuyor. Ödemeler, hak sahiplerine <strong>Halkbank</strong> üzerinden ulaştırılıyor.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/aile-ve-sosyal-hizmetler-bakanligi-dogum-yardimi-sartlari-ve-odeme-detaylari/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Gaziantep FK ile Amedspor Süper Lig tarihinde ilk kez karşılaşıyor</title>
+		<link>https://gaziantephaber.net/gaziantep-fk-ile-amedspor-super-lig-tarihinde-ilk-kez-karsilasiyor/</link>
+					<comments>https://gaziantephaber.net/gaziantep-fk-ile-amedspor-super-lig-tarihinde-ilk-kez-karsilasiyor/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 22:29:08 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[#Gaziantep FK]]></category>
+		<category><![CDATA[Amedspor]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/gaziantep-fk-ile-amedspor-super-lig-tarihinde-ilk-kez-karsilasiyor/</guid>
+
+					<description><![CDATA[Süper Lig'in yeni temsilcisi Amedspor, yarın akşam saat 19.00'da Gaziantep FK'ya konuk olacak. İki ekip profesyonel liglerde ilk kez karşılaşıyor.]]></description>
+										<content:encoded><![CDATA[<p>Süper Lig&#8217;in yeni ekiplerinden <strong>Amedspor</strong>, lig tarihindeki ilk sınavlarından birini Gaziantep deplasmanında verecek. Diyarbakır temsilcisi, yarın akşam saat 19.00&#8217;da başlayacak olan kritik mücadelede Gaziantep Futbol Kulübü&#8217;ne konuk oluyor.</p>
+<h2>Profesyonel liglerde tarihi randevu</h2>
+<p>İki takımın profesyonel liglerdeki rekabeti bu karşılaşma ile başlıyor. Gaziantep FK ve Amedspor, yaklaşık 30 yıl önce iki kez karşı karşıya gelmiş olsalar da Süper Lig çatısı altında ilk kez kozlarını paylaşacaklar.</p>
+<p>Ligde zorlu bir süreçten geçen <strong>Gaziantep Futbol Kulübü</strong>, bu müsabakayı galibiyet hasretini dindirmek için bir fırsat olarak görüyor. Kırmızı-siyahlı ekip, rakibi karşısında sahadan üç puanla ayrılarak moral bulmayı amaçlıyor.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/gaziantep-fk-ile-amedspor-super-lig-tarihinde-ilk-kez-karsilasiyor/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>2027 Kıdem Tazminatı Tavanı İçin Gözler Enflasyon Verilerinde</title>
+		<link>https://gaziantephaber.net/2027-kidem-tazminati-tavani-icin-gozler-enflasyon-verilerinde/</link>
+					<comments>https://gaziantephaber.net/2027-kidem-tazminati-tavani-icin-gozler-enflasyon-verilerinde/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 22:00:05 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[2027 Ekonomi]]></category>
+		<category><![CDATA[Kıdem Tazminatı]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/2027-kidem-tazminati-tavani-icin-gozler-enflasyon-verilerinde/</guid>
+
+					<description><![CDATA[2027 yılı kıdem tazminatı tavanı ocak ayında netleşecek. Peki, tazminat hesaplamaları nasıl yapılıyor ve tavan tutarı ne kadar olacak?]]></description>
+										<content:encoded><![CDATA[<p>Emeklilik planı yapan veya işten ayrılma hazırlığında olan çalışanlar için <strong>2027 yılı kıdem tazminatı tavanı</strong> merak konusu oldu. Ocak ayında memur maaş katsayılarının yeniden belirlenmesiyle kesinleşecek olan tavan tutar, aralık ayı enflasyon verilerinin ardından netlik kazanacak.</p>
+<h2>Tazminat Hesaplamalarında Yeni Dönem</h2>
+<p>Kıdem tazminatı tavanı, en yüksek devlet memuruna bir hizmet yılı için ödenen azami ikramiye esas alınarak hesaplanıyor. 2026 yılının ikinci yarısında uygulanan tavan tutarı <strong>73.729,87 TL</strong> olarak belirlenmişti. 2027 yılı için henüz resmi bir rakam açıklanmamış olsa da, farklı zam senaryolarına göre tavanın 81 bin TL ile 95 bin TL arasında değişebileceği öngörülüyor.</p>
+<h2>Ödeme Şartları ve Hesaplama Yöntemi</h2>
+<p>1475 sayılı İş Kanunu’nun 14’üncü maddesi uyarınca, en az bir yıl çalışan işçilere her tam hizmet yılı için 30 günlük brüt ücret tutarında tazminat ödeniyor. Hesaplamaya brüt maaşın yanı sıra düzenli olarak alınan yan haklar da dahil ediliyor. Ancak toplam tutar, iş sözleşmesinin feshedildiği tarihteki yasal tavanı geçemiyor.</p>
+<p>Kendi isteğiyle istifa eden çalışanlar genel kural olarak tazminat hakkı kazanamazken; emeklilik, askerlik, evlilik veya haklı fesih gibi yasal istisnalarda tazminat ödemesi yapılıyor. Giydirilmiş brüt ücreti mevcut tavanın üzerinde olan çalışanlar için ocak ayındaki katsayı artışı, alacakları tazminat miktarını doğrudan etkileyecek.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/2027-kidem-tazminati-tavani-icin-gozler-enflasyon-verilerinde/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Gaziantep Basketbol Fenerbahçe Gelişim karşısında seriyi korumayı hedefliyor</title>
+		<link>https://gaziantephaber.net/gaziantep-basketbol-fenerbahce-gelisim-karsisinda-seriyi-korumayi-hedefliyor/</link>
+					<comments>https://gaziantephaber.net/gaziantep-basketbol-fenerbahce-gelisim-karsisinda-seriyi-korumayi-hedefliyor/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 21:33:56 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[Gaziantep Basketbol]]></category>
+		<category><![CDATA[Türkiye Sigorta Türkiye Basketbol Ligi]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/gaziantep-basketbol-fenerbahce-gelisim-karsisinda-seriyi-korumayi-hedefliyor/</guid>
+
+					<description><![CDATA[Gaziantep Basketbol, Türkiye Sigorta Türkiye Basketbol Ligi'nin 13. haftasında Fenerbahçe Gelişim'i konuk ederek galibiyet serisini korumayı amaçlıyor.]]></description>
+										<content:encoded><![CDATA[<p>Türkiye Sigorta Türkiye Basketbol Ligi 13. hafta mücadelesinde <strong>Gaziantep Basketbol</strong>, bugün saat 16.30&#8217;da Kamil Ocak Spor Salonu&#8217;nda Fenerbahçe Gelişim&#8217;i ağırlıyor. Ligde oynadığı son dört karşılaşmadan galibiyetle ayrılan ev sahibi ekip, bu seriyi beş maça çıkarmayı hedefliyor.</p>
+<h2>Zirve takibi sürüyor</h2>
+<p>Şampiyonluk iddiasını koruyan kırmızı-siyahlılar, puan tablosunun alt sıralarında bulunan rakibi karşısında hata yapmak istemiyor. Hazırlık sürecini tamamlayan takım yönetimi ve oyuncular, müsabakadan mutlak galibiyetle ayrılmayı planlıyor.</p>
+<p>Gaziantep temsilcisi, kritik mücadele öncesinde taraftarlarını tribünlere davet etti. Şehirdeki basketbolseverlerin yoğun desteğini bekleyen oyuncular, saha avantajını kullanarak galibiyet serisini sürdürmek için sahaya çıkacak.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/gaziantep-basketbol-fenerbahce-gelisim-karsisinda-seriyi-korumayi-hedefliyor/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Gaziantep Aile Sağlığı Merkezleri Randevu ve İşleyiş Rehberi</title>
+		<link>https://gaziantephaber.net/gaziantep-aile-sagligi-merkezleri-randevu-ve-isleyis-rehberi/</link>
+					<comments>https://gaziantephaber.net/gaziantep-aile-sagligi-merkezleri-randevu-ve-isleyis-rehberi/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 21:08:56 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[Aile Hekimi]]></category>
+		<category><![CDATA[MHRS]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/gaziantep-aile-sagligi-merkezleri-randevu-ve-isleyis-rehberi/</guid>
+
+					<description><![CDATA[Gaziantep'te aile sağlığı merkezlerinden hizmet alacak vatandaşlar için randevu zorunluluğu, hekim değiştirme ve acil durum prosedürleri.]]></description>
+										<content:encoded><![CDATA[<p>Gaziantep dahil olmak üzere Türkiye genelindeki aile sağlığı merkezlerinde sunulan sağlık hizmetleri için vatandaşların <strong>MHRS üzerinden randevu alma</strong> zorunluluğu bulunmuyor. Kayıtlı oldukları aile hekimlerine doğrudan başvuru yapabilen hastalar, randevu almaları durumunda ise hizmete daha planlı bir şekilde erişebiliyor.</p>
+<h2>Randevu İşlemleri ve Hizmet Kanalları</h2>
+<p>Aile hekiminden randevu oluşturmak isteyen vatandaşlar, <strong>www.mhrs.gov.tr</strong> internet adresi, MHRS mobil uygulaması veya ALO 182 çağrı merkezi üzerinden işlemlerini gerçekleştirebiliyor. Randevu sistemi, merkezlerdeki hasta yoğunluğunu yönetmek ve bekleme sürelerini kısaltmak amacıyla tercih ediliyor.</p>
+<h2>Aile Hekimi Sorgulama ve Değişiklik</h2>
+<p>Vatandaşlar, kayıtlı oldukları aile hekimini veya aile sağlığı merkezini e-Devlet ve e-Nabız platformları üzerinden sorgulayabiliyor. Mevcut hekim değişikliği talepleri de yine bu dijital sistemler üzerinden iletilebiliyor; ancak işlem sırasında hekimin güncel hasta kotası gibi Sağlık Bakanlığı kriterleri göz önünde bulunduruluyor.</p>
+<h2>Sağlık Hizmetleri ve Acil Durumlar</h2>
+<p>Aile hekimleri muayene ve reçete düzenleme dışında aşı, kronik hastalık takibi, bebek-çocuk izlemi ve sağlık raporu gibi koruyucu hizmetleri yürütüyor. Hekimin izinli olduğu durumlarda vekil hekimler görev alırken, göğüs ağrısı veya bilinç kaybı gibi <strong>acil müdahale gerektiren hallerde</strong> ise randevu beklenmeksizin 112 Acil Çağrı Merkezi&#8217;ne başvurulması gerekiyor.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/gaziantep-aile-sagligi-merkezleri-randevu-ve-isleyis-rehberi/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Kredi Kartı Aidatı İadesi İçin İzlenmesi Gereken Yasal Süreç</title>
+		<link>https://gaziantephaber.net/kredi-karti-aidati-iadesi-icin-izlenmesi-gereken-yasal-surec/</link>
+					<comments>https://gaziantephaber.net/kredi-karti-aidati-iadesi-icin-izlenmesi-gereken-yasal-surec/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 20:09:07 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[#kredi kartı]]></category>
+		<category><![CDATA[tüketici hakları]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/kredi-karti-aidati-iadesi-icin-izlenmesi-gereken-yasal-surec/</guid>
+
+					<description><![CDATA[Kredi kartı aidatını geri almak isteyenler için yasal süreç ve 180 gün kuralı hakkında bilmeniz gerekenler.]]></description>
+										<content:encoded><![CDATA[<p>Bankaların kredi kartı kullanıcılarından tahsil ettiği yıllık üyelik ücretleri, <strong>6502 sayılı Tüketicinin Korunması Hakkında Kanun</strong> çerçevesinde yasal bir zemine sahip olsa da tüketicilerin bazı hakları bulunuyor. Bankalar, müşterilerine aidatsız kredi kartı seçeneği sunmakla yükümlü tutuluyor.</p>
+<h2>Hareketsiz Kartlarda Aidat Yasağı</h2>
+<p>Bankacılık Düzenleme ve Denetleme Kurumu düzenlemelerine göre, kesintisiz olarak <strong>180 gün boyunca hareket görmeyen</strong> kredi kartlarından yıllık üyelik ücreti alınması yasaklanmıştır. Kullanıcılar, aidat iadesi taleplerini öncelikle bankanın müşteri hizmetleri veya dijital kanalları üzerinden gerçekleştirmelidir.</p>
+<h2>Tüketici Hakem Heyetine Başvuru</h2>
+<p>Bankanın iade talebini reddetmesi durumunda, tüketiciler e-Devlet üzerinden <strong>Tüketici Hakem Heyetlerine</strong> başvuru yapabiliyor. 2026 yılı itibarıyla 186 bin TL altındaki uyuşmazlıklara bakan bu kurullara başvururken, kredi kartı ekstresi ve bankaya yapılan yazılı başvuru kaydının sunulması gerekiyor. İade süreçleri kartın sözleşme koşulları ve kullanım detaylarına göre bireysel olarak değerlendiriliyor.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/kredi-karti-aidati-iadesi-icin-izlenmesi-gereken-yasal-surec/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Gaziantep spor camiasında kritik hafta sonu</title>
+		<link>https://gaziantephaber.net/gaziantep-spor-camiasinda-kritik-hafta-sonu/</link>
+					<comments>https://gaziantephaber.net/gaziantep-spor-camiasinda-kritik-hafta-sonu/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 19:29:14 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[#Gaziantep FK]]></category>
+		<category><![CDATA[Gaziantep Basketbol]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/gaziantep-spor-camiasinda-kritik-hafta-sonu/</guid>
+
+					<description><![CDATA[Gaziantep'te hafta sonu Merinos Voleybol, Gaziantep Basketbol ve Gaziantep FK'nın sahaya çıkacağı yoğun bir spor trafiği yaşanacak.]]></description>
+										<content:encoded><![CDATA[<p>Gaziantep, hafta sonu voleybol, basketbol ve futbolda gerçekleşecek üç önemli müsabakaya ev sahipliği yapmaya hazırlanıyor. <strong>Merinos Voleybol</strong>, Sultanlar Ligi&#8217;ne yükselme hedefi doğrultusunda saat 13.00&#8217;te Sakarya ile karşı karşıya gelecek.</p>
+<h2>Basketbol ve futbolda kritik randevular</h2>
+<p>Gaziantep Basketbol, Süper Lig&#8217;e yükselme yolundaki mücadelesini 16.30&#8217;da Kamil Ocak Spor Salonu&#8217;nda oynayacağı <strong>Fenerbahçe Gelişim</strong> maçıyla sürdürecek. Günün son karşılaşmasında ise Gaziantep FK, yarın saat 19.00&#8217;da Büyükşehir Stadyumu&#8217;nda Amedspor&#8217;u ağırlayacak.</p>
+<p>Kırmızı-siyahlı ekip, bu kritik karşılaşmada hem galibiyet arayacak hem de ligdeki <strong>8 maçlık galibiyet hasretine</strong> son vermeyi hedefliyor. Kentteki spor otoriteleri, taraftarların tribünleri doldurarak takımlara destek vermesi beklentisini dile getiriyor.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/gaziantep-spor-camiasinda-kritik-hafta-sonu/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>

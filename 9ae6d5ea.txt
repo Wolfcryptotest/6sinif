@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel xmlns:atom="http://www.w3.org/2005/Atom">
+    <title>Anadolu Ajansı Güncel Haberler</title>
+    <link>https://www.aa.com.tr/</link>
+    <description>Türkiye'den ve Dünya'dan Güncel Haberler</description>
+    <language>tr</language>
+    <image>
+      <url>https://www.aa.com.tr/images/meta-photo.png</url>
+      <title>Anadolu Ajansı Güncel Haberler</title>
+      <link>https://www.aa.com.tr/</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">4156696</guid>
+      <link>https://www.aa.com.tr/tr/dunya/abdde-camiye-duzenlenen-teror-saldirisi-ulkede-muslumanlara-yonelik-cok-sayida-saldiriyi-hatirlatti/4156696</link>
+      <title>ABD'de camiye düzenlenen terör saldırısı, ülkede Müslümanlara yönelik çok sayıda saldırıyı hatırlattı</title>
+      <description>ABD'nin Wisconsin eyaletinin Milwaukee kentinde "İslami Dava Merkezi" adlı camiye düzenlenen terör saldırısı, ülkede camilere ve Müslümanlara karşı son yıllarda düzenlenen çok sayıda saldırının sonuncusu oldu.</description>
+      <pubDate>Sat, 12 Dec 2026 13:45:50 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_477bcdadb3668ba6596b24d6ee59c693.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156703</guid>
+      <link>https://www.aa.com.tr/tr/dunya/israilin-yikima-ugrattigi-gazzede-yeni-yagisli-hava-dalgasi-nedeniyle-insani-felaket-uyarisi/4156703</link>
+      <title>İsrail'in yıkıma uğrattığı Gazze'de yeni yağışlı hava dalgası nedeniyle insani felaket uyarısı</title>
+      <description>Gazze Şeridi'ndeki Kış Acil Durum Komitesi, yaklaşan yeni yağışlı hava dalgası nedeniyle insani felaketin kapıda olduğu uyarısında bulundu.</description>
+      <pubDate>Sat, 12 Dec 2026 13:51:02 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_69b27c091066327c850d4339c7e44c00.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156706</guid>
+      <link>https://www.aa.com.tr/tr/gundem/ak-parti-genel-merkez-kadin-kollarinca-yerli-uretimin-kadin-liderleri-programi-duzenlendi/4156706</link>
+      <title>AK Parti Genel Merkez Kadın Kollarınca "Yerli Üretimin Kadın Liderleri" programı düzenlendi</title>
+      <description> AK Parti Genel Merkez Kadın Kolları Başkanlığınca, kadınların yerli üretim ve ticaret hayatındaki konumlarının güçlendirilmesi amacıyla "Yerli Üretimin Kadın Liderleri" programı düzenlendi.</description>
+      <pubDate>Sat, 12 Dec 2026 13:52:35 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_f5ee8073951c8d893078d57c7add7893.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156694</guid>
+      <link>https://www.aa.com.tr/tr/gundem/her-gebeye-ebe-uygulamasiyla-65-bin-547-anne-adayina-ulasildi-/4156694</link>
+      <title>"Her Gebeye Ebe" uygulamasıyla 65 bin 547 anne adayına ulaşıldı </title>
+      <description>Sağlık Bakanı Kemal Memişoğlu, "Her Gebeye Ebe" uygulaması kapsamında 2026 yılının 11 ayında 65 bin 547 anne adayına ulaşıldığını belirterek, 35 bin 470 yüksek riskli gebe ve lohusaya ev ziyareti gerçekleştirildiğini bildirdi.</description>
+      <pubDate>Sat, 12 Dec 2026 13:43:35 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_7a31be49b2905cc7510ed0eaca6d1043.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156690</guid>
+      <link>https://www.aa.com.tr/tr/gundem/istanbul-bolgesel-guvenlik-forumu-sona-erdi/4156690</link>
+      <title>İstanbul Bölgesel Güvenlik Forumu sona erdi</title>
+      <description>Cumhurbaşkanlığı İletişim Başkanlığı ve Siyaset, Ekonomi ve Toplum Araştırmaları Vakfı (SETA) tarafından düzenlenen İstanbul Bölgesel Güvenlik Forumu, iki gün süren oturumların ardından tamamlandı.</description>
+      <pubDate>Sat, 12 Dec 2026 13:36:06 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_3600719ba92802e109c3295f4b6216e1.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156687</guid>
+      <link>https://www.aa.com.tr/tr/dunya/uluslararasi-af-orgutunden-yunanistandaki-dinleme-skandalinin-yeniden-sorusturulmasi-cagrisi/4156687</link>
+      <title>Uluslararası Af Örgütünden Yunanistan'daki dinleme skandalının yeniden soruşturulması çağrısı</title>
+      <description>Uluslararası Af Örgütü (Amnesty International), Yunanistan'daki telefon dinleme skandalına ilişkin yeni iddiaların ardından Yunan hükümetinin skandaldaki rolünün araştırılması ve kapatılan soruşturmaların yeniden açılması çağrısında bulundu.</description>
+      <pubDate>Sat, 12 Dec 2026 13:32:54 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_f6ded8c93134f58743e7899688f58404.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156683</guid>
+      <link>https://www.aa.com.tr/tr/dunya/husilerin-hedefindeki-suudi-arabistanin-feresan-vilayetinde-erken-uyari-sistemi-devreye-girdi/4156683</link>
+      <title>Husilerin hedefindeki Suudi Arabistan'ın Feresan vilayetinde erken uyarı sistemi devreye girdi</title>
+      <description>Yemen'deki İran destekli Husilerin hedefindeki Suudi Arabistan'ın El-Feresan vilayetinde saldırı tehdidine karşı erken uyarı sistemi devreye girdi.</description>
+      <pubDate>Sat, 12 Dec 2026 13:25:30 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_80cc53cc681acb99c072b51e858e834f.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156666</guid>
+      <link>https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinin-guneyinde-bir-super-tanker-deniz-mayinina-carparak-patladi/4156666</link>
+      <title>İran: Hürmüz Boğazı'nın güneyinde bir süper tanker deniz mayınına çarparak patladı</title>
+      <description>İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın güneyinde 2 milyon varilden fazla ham petrol taşıyan bir süper tankerin deniz mayınına çarparak patladığını duyurdu.</description>
+      <pubDate>Sat, 12 Dec 2026 13:13:53 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_51290e48be758944896f589fa4a531e9.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156665</guid>
+      <link>https://www.aa.com.tr/tr/gundem/izmirde-gencler-sabah-namazinda-bulustu/4156665</link>
+      <title>İzmir'de gençler sabah namazında buluştu</title>
+      <description>Türkiye Gençlik Vakfı (TÜGVA) İzmir İl Temsilciliği tarafından düzenlenen "Seherde Bir Şehir" programında gençler ve aileler sabah namazında bir araya geldi.</description>
+      <pubDate>Sat, 12 Dec 2026 13:13:49 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_0eeeb124782fd4ff0291345c83d0801a.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156645</guid>
+      <link>https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celikten-israilin-suriyenin-guneyine-yonelik-ihlallerine-tepki/4156645</link>
+      <title>AK Parti Sözcüsü Çelik'ten, İsrail'in Suriye'nin güneyine yönelik ihlallerine tepki</title>
+      <description>AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, İsrail'in Suriye'nin güneyine yönelik saldırılarına tepki gösterdi.</description>
+      <pubDate>Sat, 12 Dec 2026 12:57:08 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_4cc060d16fa6ad38fc7bee3064a8a99c.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156639</guid>
+      <link>https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-turkiyedeki-terorsuz-turkiye-surec-ne-kadar-hizli-olursa-suriyede-de-onun-etkisi-olacak/4156639</link>
+      <title>TBMM Başkanı Kurtulmuş: Türkiye'deki (Terörsüz Türkiye) süreç ne kadar hızlı olursa, Suriye'de de onun etkisi olacak</title>
+      <description>Kurtulmuş, Terörsüz Türkiye sürecine ilişkin "Türkiye'deki süreç ne kadar hızlı olursa Suriye'de de onun etkisi olacak. Irak'ta milis güçlerin silahlarını meşru otoriteye devretmeleriyle terörün yerinin olmadığı siyasal diyalog zemini oluşacak" dedi.</description>
+      <pubDate>Sat, 12 Dec 2026 12:43:04 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_233a8822bdef3e930586a185f487ccd4.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156526</guid>
+      <link>https://www.aa.com.tr/tr/dunya/medinedeki-tarihi-gars-kuyusu-umrecilerin-ugrak-noktasi-oldu/4156526</link>
+      <title>Medine'deki tarihi Gars Kuyusu umrecilerin uğrak noktası oldu</title>
+      <description>Suudi Arabistan'ın Medine kentinde bulunan, Hazreti Muhammed'in suyundan içtiği ve abdest aldığı rivayet edilen tarihi Gars Kuyusu, son yıllarda hac ve umre ibadeti için kutsal topraklara gelen Müslümanların uğrak noktalarından biri haline geldi.</description>
+      <pubDate>Sat, 12 Dec 2026 11:06:07 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_446b4e96c4160562d36817f7512131b3.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156636</guid>
+      <link>https://www.aa.com.tr/tr/gundem/diyarbakirda-6-yil-sonra-aydinlatilan-cinayete-iliskin-19-sanik-yargilanacak/4156636</link>
+      <title>Diyarbakır'da 6 yıl sonra aydınlatılan cinayete ilişkin 19 sanık yargılanacak</title>
+      <description>Diyarbakır'ın Dicle ilçesinde 6 yıl sonra aydınlatılan Askeri Balta cinayetine ilişkin 7'si tutuklu 19 sanık hakkında ağırlaştırılmış müebbet ile 6 aydan 13 yıla kadar değişen sürelerde hapis cezası istemiyle dava açıldı.</description>
+      <pubDate>Sat, 12 Dec 2026 12:41:29 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_f5a27018d9946d4fa75aa64b0283ece8.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156634</guid>
+      <link>https://www.aa.com.tr/tr/dunya/sirbistanda-27-aralikta-yapilacak-cumhurbaskani-seciminde-3-aday-yarisacak/4156634</link>
+      <title>Sırbistan'da 27 Aralık'ta yapılacak cumhurbaşkanı seçiminde 3 aday yarışacak</title>
+      <description>Sırbistan'da 27 Aralık'ta düzenlenecek cumhurbaşkanı seçiminde Bogoljub Karic, Ivica Dacic ve Radomir Saicic yarışacak.</description>
+      <pubDate>Sat, 12 Dec 2026 12:39:27 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_28dc99f4a1c86d7e92ea63a61db1b8f6.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156629</guid>
+      <link>https://www.aa.com.tr/tr/gundem/uzmanlar-kis-aylarinda-influenza-riskine-karsi-uyariyor/4156629</link>
+      <title>Uzmanlar, kış aylarında influenza riskine karşı uyarıyor</title>
+      <description>Uzmanlar, kış aylarında yaygınlaşan influenza enfeksiyonunun ani ateş, kas ve eklem ağrıları, halsizlik ve öksürük gibi belirtilerle kendini gösterdiğini,  risk grubundaki kişilerin belirtiler ortaya çıktığında hekime başvurması gerektiğini bildirdi.</description>
+      <pubDate>Sat, 12 Dec 2026 12:34:05 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_4c5363c87c5367e001764c0e406f4046.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156632</guid>
+      <link>https://www.aa.com.tr/tr/gundem/turkiye-abdde-camiye-duzenlenen-silahli-saldiriyi-siddetle-kinadi/4156632</link>
+      <title>Türkiye, ABD'de camiye düzenlenen silahlı saldırıyı şiddetle kınadı</title>
+      <description>Dışişleri Bakanlığı, ABD'nin Wisconsin eyaletindeki Milwaukee kentinde "İslami Dava Merkezi" adlı camiye düzenlenen silahlı saldırıyı şiddetle kınadı.</description>
+      <pubDate>Sat, 12 Dec 2026 12:38:06 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_dfab58395cce649c237fce8d5ee6591d.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156627</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/yilin-10-ayinda-turkiyeye-9-4-milyar-dolar-uluslararasi-dogrudan-yatirim-geldi/4156627</link>
+      <title>Yılın 10 ayında Türkiye'ye 9,4 milyar dolar uluslararası doğrudan yatırım geldi</title>
+      <description>Türkiye'ye uluslararası doğrudan yatırım (UDY) girişi, yılın 10 ayında 2025'in aynı dönemine göre yüzde 17 azalışla 9,4 milyar dolara geriledi.</description>
+      <pubDate>Sat, 12 Dec 2026 12:30:42 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_c882db482147fccffdd9a8b86df539dd.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156626</guid>
+      <link>https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesi-icin-abdye-gidecek/4156626</link>
+      <title>Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi için ABD'ye gidecek</title>
+      <description>Cumhurbaşkanı Recep Tayyip Erdoğan, 14-15 Aralık'ta Miami'de düzenlenecek 21. G20 Liderler Zirvesi'ne katılmak üzere ABD'yi ziyaret edecek.</description>
+      <pubDate>Sat, 12 Dec 2026 12:29:24 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_047c6eda74f53f74323323f0f18c9679.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156619</guid>
+      <link>https://www.aa.com.tr/tr/gundem/istanbul-valiliginden-saganak-uyarisi/4156619</link>
+      <title>İstanbul Valiliğinden sağanak uyarısı</title>
+      <description>İstanbul Valiliği, kentte öğle saatlerinden itibaren sağanak beklendiğini ve olumsuzluklara karşı dikkatli olunması gerektiğini bildirdi.</description>
+      <pubDate>Sat, 12 Dec 2026 12:24:11 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_6da5711a29ace5cf73a1e27e7955ed31.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156614</guid>
+      <link>https://www.aa.com.tr/tr/gundem/yok-universitelerde-haftanin-one-cikan-calismalarini-paylasti/4156614</link>
+      <title>YÖK, üniversitelerde haftanın öne çıkan çalışmalarını paylaştı</title>
+      <description>Yükseköğretim Kurulu (YÖK), üniversitelerde enerji depolama, gıda teknolojileri, tarım ve astronomi alanlarında haftanın öne çıkan çalışmalarını paylaştı.</description>
+      <pubDate>Sat, 12 Dec 2026 12:22:01 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_3bcf09118e6eb8ebbb6802faa22f282b.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156515</guid>
+      <link>https://www.aa.com.tr/tr/spor/joshua-yillardir-beklenen-macta-furyyi-puanla-yendi/4156515</link>
+      <title>Joshua, yıllardır beklenen maçta Fury'yi puanla yendi</title>
+      <description>İngiliz boksör Anthony Joshua, vatandaşı Tyson Fury'yi çoğunluk kararıyla yenerek WBA ağır sıklet kemerinin sahibi oldu.</description>
+      <pubDate>Sat, 12 Dec 2026 11:01:16 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_cb854ecd980a613e4152f65f0e0f5460.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156594</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/bakan-kurumdan-elektrikli-arac-sarj-istasyonlarinin-kurulum-alanlarinin-genisletilmesine-iliskin-paylasim/4156594</link>
+      <title>Bakan Kurum'dan elektrikli araç şarj istasyonlarının kurulum alanlarının genişletilmesine ilişkin paylaşım</title>
+      <description>Kurum "Elektrikli araç kullanıcılarına güzel bir haberimiz var. Yeni yönetmeliğimizle, kamu kurumları, okul, hastane, üniversite ve konutların ortak alanlarında şarj istasyonu kurulabilmesinin önünü açıyor, ruhsat alabilmesine imkan sağlıyoruz" dedi.</description>
+      <pubDate>Sat, 12 Dec 2026 12:02:54 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_05f4322980a946ee058a109306924a25.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156558</guid>
+      <link>https://www.aa.com.tr/tr/spor/avrupa-ligi-ceosu-bueno-franchise-sistemini-kulupler-icin-buyuk-firsat-olarak-goruyor/4156558</link>
+      <title>Avrupa Ligi CEO'su Bueno, franchise sistemini kulüpler için büyük fırsat olarak görüyor</title>
+      <description>Basketbol Avrupa Ligi (EuroLeague) CEO'su Chus Bueno, kalıcı üyelik (franchise) sistemine dahil olmak isteyen kulüplerden toplam 1,2 milyar avroluk teklif aldıklarını ve elde edilecek gelirin yüzde 94'ünün mevcut takımlara aktarılacağını söyledi.</description>
+      <pubDate>Sat, 12 Dec 2026 11:33:03 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_8167186240072e03d0a9aba505225255.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156589</guid>
+      <link>https://www.aa.com.tr/tr/dunya/israil-ordusu-isgal-altindaki-bati-seria-ve-dogu-kuduste-47-filistinliyi-gozaltina-aldi/4156589</link>
+      <title>İsrail ordusu, işgal altındaki Batı Şeria ve Doğu Kudüs'te 47 Filistinliyi gözaltına aldı</title>
+      <description>İsrail ordusu, işgal altındaki Batı Şeria ve Doğu Kudüs'te düzenlediği baskınlarda aralarında bir kız çocuğu, bir kadın ve eski tutukluların da bulunduğu en az 47 Filistinliyi gözaltına aldı.</description>
+      <pubDate>Sat, 12 Dec 2026 11:59:03 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_b93b1fe68e60189c4cde55c09a17f496.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156538</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/avrupada-odeme-sistemlerinde-kesintilere-karsi-tedbirler-yogunlasti/4156538</link>
+      <title>Avrupa'da ödeme sistemlerinde kesintilere karşı tedbirler yoğunlaştı</title>
+      <description>Avrupa'da merkez bankaları ve ülkelerin kriz yönetimi kurumları, siber saldırı veya teknik arıza nedeniyle elektronik ödemelerin aksaması halinde vatandaşların temel ihtiyaçlarını karşılayabilmesi için çeşitli tavsiyelerini son dönemde artırdı.</description>
+      <pubDate>Sat, 12 Dec 2026 11:14:37 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_27d2e233d0a0cc6f7a4f1beb9b591a05.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156519</guid>
+      <link>https://www.aa.com.tr/tr/kultur/selimiye-yazma-eser-kutuphanesinin-450-yillik-zengin-mirasi-30-yazma-eserle-ziyaretcilerle-bulusuyor/4156519</link>
+      <title>Selimiye Yazma Eser Kütüphanesi'nin 450 yıllık zengin mirası 30 yazma eserle ziyaretçilerle buluşuyor</title>
+      <description>Türkiye Yazma Eserler Kurumu Başkanlığına bağlı Selimiye Yazma Eser Kütüphanesi'nin koleksiyonundaki 450 yıllık 30 yazma eser ziyaretçilerin ilgisine sunuldu.</description>
+      <pubDate>Sat, 12 Dec 2026 11:02:55 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_9af2df1c42eff6794dcdad7b389f6c6e.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156583</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabardaki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi/4156583</link>
+      <title>Bakan Bayraktar, Gabar'daki petrol üretiminin ekonomiye 6,3 milyar dolarlık katkı sağladığını bildirdi</title>
+      <description>Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi.</description>
+      <pubDate>Sat, 12 Dec 2026 11:55:09 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_3383a355b73942ba24bc954db0bc3024.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156577</guid>
+      <link>https://www.aa.com.tr/tr/kultur/hermesin-2-bin-500-yillik-liri-klarosta-yeniden-ses-verdi/4156577</link>
+      <title>Hermes'in 2 bin 500 yıllık liri Klaros'ta yeniden ses verdi</title>
+      <description>Klaros Kutsal Alanı'nda yaklaşık 2 bin 500 yıl önce Apollon adına düzenlenen dini törenlerde ilahilere eşlik ettiği değerlendirilen Hermes'in liri (telli çalgı), akademisyen Prof. Dr. Serkan Çelik'in çalışmasıyla yeniden ses buldu.</description>
+      <pubDate>Sat, 12 Dec 2026 11:46:12 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_a0d20f24ec6bfc887524dcaf219a3ffb.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156529</guid>
+      <link>https://www.aa.com.tr/tr/gundem/depremleri-atlatan-hatayda-acilan-saglikli-yasam-merkezi-yediden-yetmise-hizmet-veriyor/4156529</link>
+      <title>Depremleri atlatan Hatay'da açılan Sağlıklı Yaşam Merkezi yediden yetmişe hizmet veriyor</title>
+      <description>Hatay'da 6 Şubat 2023'teki depremlerin ardından kurulan Sağlıklı Yaşam Merkezinde, her yaş grubundan ziyaretçiye ücretsiz fizik tedavi, psikososyal destek, su içi egzersiz, beslenme ve diyet danışmanlığı ile kişisel bakım gibi hizmetler sunuluyor.</description>
+      <pubDate>Sat, 12 Dec 2026 11:12:22 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_9b99709ca7d7ac78a02167b69dc53c06.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4156531</guid>
+      <link>https://www.aa.com.tr/tr/bilim-teknoloji/havacilikta-yapay-zeka-uygulamalarinin-2027-ve-2028de-hiz-kazanmasi-bekleniyor/4156531</link>
+      <title>Havacılıkta yapay zeka uygulamalarının 2027 ve 2028'de hız kazanması bekleniyor</title>
+      <description>Uluslararası Hava Taşımacılığı Birliği (IATA) Bilgi ve Veri Yönetiminden Sorumlu Kıdemli Başkan Yardımcısı Kim Macaulay, havacılık sektöründe yapay zeka uygulamalarının 2027 ve 2028'de hız kazanmasını beklediklerini bildirdi.</description>
+      <pubDate>Sat, 12 Dec 2026 11:12:56 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_e463371aab163e132dcbc9663c372402.jpg</image>
+    </item>
+  </channel>
+</rss>

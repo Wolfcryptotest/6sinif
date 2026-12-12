@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCJCYKGZ4ZyjjshYa6fhRgRw"/>
+ <id>yt:channel:JCYKGZ4ZyjjshYa6fhRgRw</id>
+ <yt:channelId>JCYKGZ4ZyjjshYa6fhRgRw</yt:channelId>
+ <title>CNN TÜRK - ARŞİV</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCJCYKGZ4ZyjjshYa6fhRgRw"/>
+ <author>
+  <name>CNN TÜRK - ARŞİV</name>
+  <uri>https://www.youtube.com/channel/UCJCYKGZ4ZyjjshYa6fhRgRw</uri>
+ </author>
+ <published>2020-10-13T17:46:56+00:00</published>
+ <entry>
+  <id>yt:video:oSAyZ_IDHng</id>
+  <yt:videoId>oSAyZ_IDHng</yt:videoId>
+  <yt:channelId>UCJCYKGZ4ZyjjshYa6fhRgRw</yt:channelId>
+  <title>Bekir Bozdağ, 15 Temmuz’da TBMM'de Yaşanılanları Böyle Anlatmıştı: &quot;Patlamaya Rağmen Susmadım...&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=oSAyZ_IDHng"/>
+  <author>
+   <name>CNN TÜRK - ARŞİV</name>
+   <uri>https://www.youtube.com/channel/UCJCYKGZ4ZyjjshYa6fhRgRw</uri>
+  </author>
+  <published>2026-12-08T16:00:24+00:00</published>
+  <updated>2026-12-08T16:00:25+00:00</updated>
+  <media:group>
+   <media:title>Bekir Bozdağ, 15 Temmuz’da TBMM'de Yaşanılanları Böyle Anlatmıştı: &quot;Patlamaya Rağmen Susmadım...&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/oSAyZ_IDHng?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/oSAyZ_IDHng/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kanalımıza abone olmak için tıklayın:https://bit.ly/2TcdKtL
+
+Bekir Bozdağ, 15 Temmuz’da TBMM'de Yaşanılanları Böyle Anlatmıştı: &quot;Milletin İradesini Susturduk Demesinler Diye Susmadım&quot; | 15.07.2024
+
+Burada Laf Çok, oynatma listesini izlemek için tıklayın: https://bit.ly/2JyQdC4
+Suç Ve Delil, oynatma listesini izlemek için tıklayın: https://bit.ly/35ADXck
+5N1K, oynatma listesini izlemek için tıklayın: https://bit.ly/3438w9S
+Tarafsız Bölge, oynatma listesini izlemek için tıklayın: https://bit.ly/3lRjhBZ
+
+Türk televizyon tarihine damga vurmuş programlar ve canlı yayınlar CNN TÜRK Arşiv YouTube kanalı ile yeniden gün yüzüne çıkıyor. Unutulmaz TV anları, büyük gaflar, nostalji dolu sohbetler... Hepsi ve daha fazlası CNN TÜRK Arşiv kanalında! Kanalımıza abone olun eski programları ve televizyon tarihine damga vurmuş olayları kaçırmayın.
+
+#CNNTÜRK</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="166"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:N9qvIJbiwzU</id>
+  <yt:videoId>N9qvIJbiwzU</yt:videoId>
+  <yt:channelId>UCJCYKGZ4ZyjjshYa6fhRgRw</yt:channelId>
+  <title>Özge Ulusoy'dan Samimi Açıklama: Bazen Ben De Kendimi Eleştirebiliyorum</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=N9qvIJbiwzU"/>
+  <author>
+   <name>CNN TÜRK - ARŞİV</name>
+   <uri>https://www.youtube.com/channel/UCJCYKGZ4ZyjjshYa6fhRgRw</uri>
+  </author>
+  <published>2026-12-08T13:30:36+00:00</published>
+  <updated>2026-12-08T13:30:37+00:00</updated>
+  <media:group>
+   <media:title>Özge Ulusoy'dan Samimi Açıklama: Bazen Ben De Kendimi Eleştirebiliyorum</media:title>
+   <media:content url="https://www.youtube.com/v/N9qvIJbiwzU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/N9qvIJbiwzU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Özge Ulusoy'dan Samimi Açıklama: Bazen Ben De Kendimi Eleştirebiliyorum
+
+Kanalımıza abone olmak için tıklayın:https://bit.ly/2TcdKtL
+
+Burada Laf Çok, oynatma listesini izlemek için tıklayın: https://bit.ly/2JyQdC4
+Suç Ve Delil, oynatma listesini izlemek için tıklayın: https://bit.ly/35ADXck
+5N1K, oynatma listesini izlemek için tıklayın: https://bit.ly/3438w9S
+Tarafsız Bölge, oynatma listesini izlemek için tıklayın: https://bit.ly/3lRjhBZ
+
+Türk televizyon tarihine damga vurmuş programlar ve canlı yayınlar CNN TÜRK Arşiv YouTube kanalı ile yeniden gün yüzüne çıkıyor. Unutulmaz TV anları, büyük gaflar, nostalji dolu sohbetler... Hepsi ve daha fazlası CNN TÜRK Arşiv kanalında! Kanalımıza abone olun eski programları ve televizyon tarihine damga vurmuş olayları kaçırmayın.
+
+#CNNTÜRK</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="251"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:9KkjoTbnios</id>
+  <yt:videoId>9KkjoTbnios</yt:videoId>
+  <yt:channelId>UCJCYKGZ4ZyjjshYa6fhRgRw</yt:channelId>
+  <title>Wilma Elles'ten &quot;Aşk&quot; Tanımı: &quot;Aşk Her Şeyin Kaynağı&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=9KkjoTbnios"/>
+  <author>
+   <name>CNN TÜRK - ARŞİV</name>
+   <uri>https://www.youtube.com/channel/UCJCYKGZ4ZyjjshYa6fhRgRw</uri>
+  </author>
+  <published>2026-11-27T13:00:29+00:00</published>
+  <updated>2026-11-30T23:34:57+00:00</updated>
+  <media:group>
+   <media:title>Wilma Elles'ten &quot;Aşk&quot; Tanımı: &quot;Aşk Her Şeyin Kaynağı&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/9KkjoTbnios?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/9KkjoTbnios/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kanalımıza abone olmak için tıklayın:https://bit.ly/2TcdKtL
+
+Wilma Elles'ten &quot;Aşk&quot; Tanımı: &quot;Aşk Her Şeyin Kaynağı&quot;
+
+Burada Laf Çok, oynatma listesini izlemek için tıklayın: https://bit.ly/2JyQdC4
+Suç Ve Delil, oynatma listesini izlemek için tıklayın: https://bit.ly/35ADXck
+5N1K, oynatma listesini izlemek için tıklayın: https://bit.ly/3438w9S
+Tarafsız Bölge, oynatma listesini izlemek için tıklayın: https://bit.ly/3lRjhBZ
+
+Türk televizyon tarihine damga vurmuş programlar ve canlı yayınlar CNN TÜRK Arşiv YouTube kanalı ile yeniden gün yüzüne çıkıyor. Unutulmaz TV anları, büyük gaflar, nostalji dolu sohbetler... Hepsi ve daha fazlası CNN TÜRK Arşiv kanalında! Kanalımıza abone olun eski programları ve televizyon tarihine damga vurmuş olayları kaçırmayın.
+
+#CNNTÜRK</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="616"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:netnmtxy0Xg</id>
+  <yt:videoId>netnmtxy0Xg</yt:videoId>
+  <yt:channelId>UCJCYKGZ4ZyjjshYa6fhRgRw</yt:channelId>
+  <title>Burak Kut'un &quot;Bebeto&quot; Lakabı Nereden Geliyor? &quot;Duayen Abilerimizin Bana Yakıştırdığı Lakap&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/netnmtxy0Xg"/>
+  <author>
+   <name>CNN TÜRK - ARŞİV</name>
+   <uri>https://www.youtube.com/channel/UCJCYKGZ4ZyjjshYa6fhRgRw</uri>
+  </author>
+  <published>2026-11-27T11:00:19+00:00</published>
+  <updated>2026-11-30T23:35:21+00:00</updated>
+  <media:group>
+   <media:title>Burak Kut'un &quot;Bebeto&quot; Lakabı Nereden Geliyor? &quot;Duayen Abilerimizin Bana Yakıştırdığı Lakap&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/netnmtxy0Xg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/netnmtxy0Xg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kanalımıza abone olmak için tıklayın:https://bit.ly/2TcdKtL
+
+Burak Kut'un &quot;Bebeto&quot; Lakabı Nereden Geliyor? &quot;Duayen Abilerimizin Bana Yakıştırdığı Lakap&quot;
+
+Burada Laf Çok, oynatma listesini izlemek için tıklayın: https://bit.ly/2JyQdC4
+Suç Ve Delil, oynatma listesini izlemek için tıklayın: https://bit.ly/35ADXck
+5N1K, oynatma listesini izlemek için tıklayın: https://bit.ly/3438w9S
+Tarafsız Bölge, oynatma listesini izlemek için tıklayın: https://bit.ly/3lRjhBZ
+
+Türk televizyon tarihine damga vurmuş programlar ve canlı yayınlar CNN TÜRK Arşiv YouTube kanalı ile yeniden gün yüzüne çıkıyor. Unutulmaz TV anları, büyük gaflar, nostalji dolu sohbetler... Hepsi ve daha fazlası CNN TÜRK Arşiv kanalında! Kanalımıza abone olun eski programları ve televizyon tarihine damga vurmuş olayları kaçırmayın.
+
+#CNNTÜRK</media:description>
+   <media:community>
+    <media:starRating count="18" average="5.00" min="1" max="5"/>
+    <media:statistics views="1553"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:WnWxS1Tc_F8</id>
+  <yt:videoId>WnWxS1Tc_F8</yt:videoId>
+  <yt:channelId>UCJCYKGZ4ZyjjshYa6fhRgRw</yt:channelId>
+  <title>Burak Kut'un &quot;Bebeto&quot; Lakabı Nereden Geliyor? &quot;Duayen Abilerimizin Bana Yakıştırdığı Lakap&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=WnWxS1Tc_F8"/>
+  <author>
+   <name>CNN TÜRK - ARŞİV</name>
+   <uri>https://www.youtube.com/channel/UCJCYKGZ4ZyjjshYa6fhRgRw</uri>
+  </author>
+  <published>2026-11-26T14:00:01+00:00</published>
+  <updated>2026-11-29T21:05:15+00:00</updated>
+  <media:group>
+   <media:title>Burak Kut'un &quot;Bebeto&quot; Lakabı Nereden Geliyor? &quot;Duayen Abilerimizin Bana Yakıştırdığı Lakap&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/WnWxS1Tc_F8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/WnWxS1Tc_F8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kanalımıza abone olmak için tıklayın:https://bit.ly/2TcdKtL
+
+Burak Kut'un &quot;Bebeto&quot; Lakabı Nereden Geliyor? &quot;Duayen Abilerimizin Bana Yakıştırdığı Lakap&quot;
+
+Burada Laf Çok, oynatma listesini izlemek için tıklayın: https://bit.ly/2JyQdC4
+Suç Ve Delil, oynatma listesini izlemek için tıklayın: https://bit.ly/35ADXck
+5N1K, oynatma listesini izlemek için tıklayın: https://bit.ly/3438w9S
+Tarafsız Bölge, oynatma listesini izlemek için tıklayın: https://bit.ly/3lRjhBZ
+
+Türk televizyon tarihine damga vurmuş programlar ve canlı yayınlar CNN TÜRK Arşiv YouTube kanalı ile yeniden gün yüzüne çıkıyor. Unutulmaz TV anları, büyük gaflar, nostalji dolu sohbetler... Hepsi ve daha fazlası CNN TÜRK Arşiv kanalında! Kanalımıza abone olun eski programları ve televizyon tarihine damga vurmuş olayları kaçırmayın.
+
+#CNNTÜRK</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="565"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:l7VVyg5lnZA</id>
+  <yt:videoId>l7VVyg5lnZA</yt:videoId>
+  <yt:channelId>UCJCYKGZ4ZyjjshYa6fhRgRw</yt:channelId>
+  <title>Onur Büyüktopçu'dan &quot;Koriş&quot; Tanımı! &quot;Kendine Has Bir Rencide Etme Tarzı Var&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/l7VVyg5lnZA"/>
+  <author>
+   <name>CNN TÜRK - ARŞİV</name>
+   <uri>https://www.youtube.com/channel/UCJCYKGZ4ZyjjshYa6fhRgRw</uri>
+  </author>
+  <published>2026-11-26T08:00:34+00:00</published>
+  <updated>2026-11-30T04:45:48+00:00</updated>
+  <media:group>
+   <media:title>Onur Büyüktopçu'dan &quot;Koriş&quot; Tanımı! &quot;Kendine Has Bir Rencide Etme Tarzı Var&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/l7VVyg5lnZA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/l7VVyg5lnZA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kanalımıza abone olmak için tıklayın:https://bit.ly/2TcdKtL
+
+Onur Büyüktopçu'dan &quot;Koriş&quot; Tanımı! &quot;Kendine Has Bir Rencide Etme Tarzı Var&quot;
+
+Burada Laf Çok, oynatma listesini izlemek için tıklayın: https://bit.ly/2JyQdC4
+Suç Ve Delil, oynatma listesini izlemek için tıklayın: https://bit.ly/35ADXck
+5N1K, oynatma listesini izlemek için tıklayın: https://bit.ly/3438w9S
+Tarafsız Bölge, oynatma listesini izlemek için tıklayın: https://bit.ly/3lRjhBZ
+
+Türk televizyon tarihine damga vurmuş programlar ve canlı yayınlar CNN TÜRK Arşiv YouTube kanalı ile yeniden gün yüzüne çıkıyor. Unutulmaz TV anları, büyük gaflar, nostalji dolu sohbetler... Hepsi ve daha fazlası CNN TÜRK Arşiv kanalında! Kanalımıza abone olun eski programları ve televizyon tarihine damga vurmuş olayları kaçırmayın.
+
+#CNNTÜRK</media:description>
+   <media:community>
+    <media:starRating count="19" average="5.00" min="1" max="5"/>
+    <media:statistics views="1531"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:BzPBTZEw4O8</id>
+  <yt:videoId>BzPBTZEw4O8</yt:videoId>
+  <yt:channelId>UCJCYKGZ4ZyjjshYa6fhRgRw</yt:channelId>
+  <title>Nergis Kumbasar ve Onur Büyüktopçu'dan Güldüren Set Anıları: &quot;İkimizi de Arı Soktu&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/BzPBTZEw4O8"/>
+  <author>
+   <name>CNN TÜRK - ARŞİV</name>
+   <uri>https://www.youtube.com/channel/UCJCYKGZ4ZyjjshYa6fhRgRw</uri>
+  </author>
+  <published>2026-11-25T08:00:08+00:00</published>
+  <updated>2026-11-30T03:17:28+00:00</updated>
+  <media:group>
+   <media:title>Nergis Kumbasar ve Onur Büyüktopçu'dan Güldüren Set Anıları: &quot;İkimizi de Arı Soktu&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/BzPBTZEw4O8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/BzPBTZEw4O8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kanalımıza abone olmak için tıklayın:https://bit.ly/2TcdKtL
+
+Nergis Kumbasar ve Onur Büyüktopçu'dan Güldüren Set Anıları: &quot;İkimizi de Arı Soktu&quot;
+
+Burada Laf Çok, oynatma listesini izlemek için tıklayın: https://bit.ly/2JyQdC4
+Suç Ve Delil, oynatma listesini izlemek için tıklayın: https://bit.ly/35ADXck
+5N1K, oynatma listesini izlemek için tıklayın: https://bit.ly/3438w9S
+Tarafsız Bölge, oynatma listesini izlemek için tıklayın: https://bit.ly/3lRjhBZ
+
+Türk televizyon tarihine damga vurmuş programlar ve canlı yayınlar CNN TÜRK Arşiv YouTube kanalı ile yeniden gün yüzüne çıkıyor. Unutulmaz TV anları, büyük gaflar, nostalji dolu sohbetler... Hepsi ve daha fazlası CNN TÜRK Arşiv kanalında! Kanalımıza abone olun eski programları ve televizyon tarihine damga vurmuş olayları kaçırmayın.
+
+#CNNTÜRK</media:description>
+   <media:community>
+    <media:starRating count="25" average="5.00" min="1" max="5"/>
+    <media:statistics views="3019"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:olmQnHocFFI</id>
+  <yt:videoId>olmQnHocFFI</yt:videoId>
+  <yt:channelId>UCJCYKGZ4ZyjjshYa6fhRgRw</yt:channelId>
+  <title>Hüsnü Şenlendirici'den, Hakan Altun'a Sosyal Medya Sitemi!</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/olmQnHocFFI"/>
+  <author>
+   <name>CNN TÜRK - ARŞİV</name>
+   <uri>https://www.youtube.com/channel/UCJCYKGZ4ZyjjshYa6fhRgRw</uri>
+  </author>
+  <published>2026-11-24T08:00:27+00:00</published>
+  <updated>2026-12-01T02:10:23+00:00</updated>
+  <media:group>
+   <media:title>Hüsnü Şenlendirici'den, Hakan Altun'a Sosyal Medya Sitemi!</media:title>
+   <media:content url="https://www.youtube.com/v/olmQnHocFFI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/olmQnHocFFI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kanalımıza abone olmak için tıklayın:https://bit.ly/2TcdKtL
+
+Burada Laf Çok, oynatma listesini izlemek için tıklayın: https://bit.ly/2JyQdC4
+Suç Ve Delil, oynatma listesini izlemek için tıklayın: https://bit.ly/35ADXck
+5N1K, oynatma listesini izlemek için tıklayın: https://bit.ly/3438w9S
+Tarafsız Bölge, oynatma listesini izlemek için tıklayın: https://bit.ly/3lRjhBZ
+
+Türk televizyon tarihine damga vurmuş programlar ve canlı yayınlar CNN TÜRK Arşiv YouTube kanalı ile yeniden gün yüzüne çıkıyor. Unutulmaz TV anları, büyük gaflar, nostalji dolu sohbetler... Hepsi ve daha fazlası CNN TÜRK Arşiv kanalında! Kanalımıza abone olun eski programları ve televizyon tarihine damga vurmuş olayları kaçırmayın.
+
+#CNNTÜRK</media:description>
+   <media:community>
+    <media:starRating count="25" average="5.00" min="1" max="5"/>
+    <media:statistics views="2044"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:C0dPLQfC9as</id>
+  <yt:videoId>C0dPLQfC9as</yt:videoId>
+  <yt:channelId>UCJCYKGZ4ZyjjshYa6fhRgRw</yt:channelId>
+  <title>Onur Büyüktopçu'dan &quot;Koriş&quot; Tanımı! &quot;Kendine Has Bir Rencide Etme Tarzı Var&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=C0dPLQfC9as"/>
+  <author>
+   <name>CNN TÜRK - ARŞİV</name>
+   <uri>https://www.youtube.com/channel/UCJCYKGZ4ZyjjshYa6fhRgRw</uri>
+  </author>
+  <published>2026-11-23T13:30:15+00:00</published>
+  <updated>2026-11-26T22:11:25+00:00</updated>
+  <media:group>
+   <media:title>Onur Büyüktopçu'dan &quot;Koriş&quot; Tanımı! &quot;Kendine Has Bir Rencide Etme Tarzı Var&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/C0dPLQfC9as?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/C0dPLQfC9as/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kanalımıza abone olmak için tıklayın:https://bit.ly/2TcdKtL
+
+Onur Büyüktopçu'dan &quot;Koriş&quot; Tanımı! &quot;Kendine Has Bir Rencide Etme Tarzı Var&quot;
+
+Burada Laf Çok, oynatma listesini izlemek için tıklayın: https://bit.ly/2JyQdC4
+Suç Ve Delil, oynatma listesini izlemek için tıklayın: https://bit.ly/35ADXck
+5N1K, oynatma listesini izlemek için tıklayın: https://bit.ly/3438w9S
+Tarafsız Bölge, oynatma listesini izlemek için tıklayın: https://bit.ly/3lRjhBZ
+
+Türk televizyon tarihine damga vurmuş programlar ve canlı yayınlar CNN TÜRK Arşiv YouTube kanalı ile yeniden gün yüzüne çıkıyor. Unutulmaz TV anları, büyük gaflar, nostalji dolu sohbetler... Hepsi ve daha fazlası CNN TÜRK Arşiv kanalında! Kanalımıza abone olun eski programları ve televizyon tarihine damga vurmuş olayları kaçırmayın.
+
+#CNNTÜRK</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="807"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:tN3ziXm6BgQ</id>
+  <yt:videoId>tN3ziXm6BgQ</yt:videoId>
+  <yt:channelId>UCJCYKGZ4ZyjjshYa6fhRgRw</yt:channelId>
+  <title>Hakan Altun’dan “Telefonun Başında Çaresiz Bekliyorum” İtirafı: O Telefon Gelseydi Şarkı Olmayacaktı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/tN3ziXm6BgQ"/>
+  <author>
+   <name>CNN TÜRK - ARŞİV</name>
+   <uri>https://www.youtube.com/channel/UCJCYKGZ4ZyjjshYa6fhRgRw</uri>
+  </author>
+  <published>2026-11-23T08:00:01+00:00</published>
+  <updated>2026-11-30T20:09:51+00:00</updated>
+  <media:group>
+   <media:title>Hakan Altun’dan “Telefonun Başında Çaresiz Bekliyorum” İtirafı: O Telefon Gelseydi Şarkı Olmayacaktı</media:title>
+   <media:content url="https://www.youtube.com/v/tN3ziXm6BgQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/tN3ziXm6BgQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kanalımıza abone olmak için tıklayın:https://bit.ly/2TcdKtL
+
+Burada Laf Çok, oynatma listesini izlemek için tıklayın: https://bit.ly/2JyQdC4
+Suç Ve Delil, oynatma listesini izlemek için tıklayın: https://bit.ly/35ADXck
+5N1K, oynatma listesini izlemek için tıklayın: https://bit.ly/3438w9S
+Tarafsız Bölge, oynatma listesini izlemek için tıklayın: https://bit.ly/3lRjhBZ
+
+Türk televizyon tarihine damga vurmuş programlar ve canlı yayınlar CNN TÜRK Arşiv YouTube kanalı ile yeniden gün yüzüne çıkıyor. Unutulmaz TV anları, büyük gaflar, nostalji dolu sohbetler... Hepsi ve daha fazlası CNN TÜRK Arşiv kanalında! Kanalımıza abone olun eski programları ve televizyon tarihine damga vurmuş olayları kaçırmayın.
+
+#CNNTÜRK</media:description>
+   <media:community>
+    <media:starRating count="23" average="5.00" min="1" max="5"/>
+    <media:statistics views="3783"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:lNm37JY_y4s</id>
+  <yt:videoId>lNm37JY_y4s</yt:videoId>
+  <yt:channelId>UCJCYKGZ4ZyjjshYa6fhRgRw</yt:channelId>
+  <title>Nergis Kumbasar ve Onur Büyüktopçu'dan Güldüren Set Anıları: &quot;İkimizi de Arı Soktu&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=lNm37JY_y4s"/>
+  <author>
+   <name>CNN TÜRK - ARŞİV</name>
+   <uri>https://www.youtube.com/channel/UCJCYKGZ4ZyjjshYa6fhRgRw</uri>
+  </author>
+  <published>2026-11-22T13:30:00+00:00</published>
+  <updated>2026-11-25T22:06:23+00:00</updated>
+  <media:group>
+   <media:title>Nergis Kumbasar ve Onur Büyüktopçu'dan Güldüren Set Anıları: &quot;İkimizi de Arı Soktu&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/lNm37JY_y4s?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/lNm37JY_y4s/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kanalımıza abone olmak için tıklayın:https://bit.ly/2TcdKtL
+
+Nergis Kumbasar ve Onur Büyüktopçu'dan Güldüren Set Anıları: &quot;İkimizi de Arı Soktu&quot;
+
+Burada Laf Çok, oynatma listesini izlemek için tıklayın: https://bit.ly/2JyQdC4
+Suç Ve Delil, oynatma listesini izlemek için tıklayın: https://bit.ly/35ADXck
+5N1K, oynatma listesini izlemek için tıklayın: https://bit.ly/3438w9S
+Tarafsız Bölge, oynatma listesini izlemek için tıklayın: https://bit.ly/3lRjhBZ
+
+Türk televizyon tarihine damga vurmuş programlar ve canlı yayınlar CNN TÜRK Arşiv YouTube kanalı ile yeniden gün yüzüne çıkıyor. Unutulmaz TV anları, büyük gaflar, nostalji dolu sohbetler... Hepsi ve daha fazlası CNN TÜRK Arşiv kanalında! Kanalımıza abone olun eski programları ve televizyon tarihine damga vurmuş olayları kaçırmayın.
+
+#CNNTÜRK</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="2439"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:WCYCtxvkAH0</id>
+  <yt:videoId>WCYCtxvkAH0</yt:videoId>
+  <yt:channelId>UCJCYKGZ4ZyjjshYa6fhRgRw</yt:channelId>
+  <title>Kayhan Yıldızoğlu Anlattı: &quot;Evime Gece 3'te Davul Zurnayla Ayı Soktular! Nişantaşı Ayağa Kalktı&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/WCYCtxvkAH0"/>
+  <author>
+   <name>CNN TÜRK - ARŞİV</name>
+   <uri>https://www.youtube.com/channel/UCJCYKGZ4ZyjjshYa6fhRgRw</uri>
+  </author>
+  <published>2026-11-22T08:00:28+00:00</published>
+  <updated>2026-11-30T12:57:21+00:00</updated>
+  <media:group>
+   <media:title>Kayhan Yıldızoğlu Anlattı: &quot;Evime Gece 3'te Davul Zurnayla Ayı Soktular! Nişantaşı Ayağa Kalktı&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/WCYCtxvkAH0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/WCYCtxvkAH0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kayhan Yıldızoğlu Anlattı: &quot;Evime Gece 3'te Davul Zurnayla Ayı Soktular! Nişantaşı Ayağa Kalktı&quot;
+
+Kanalımıza abone olmak için tıklayın:https://bit.ly/2TcdKtL
+
+Burada Laf Çok, oynatma listesini izlemek için tıklayın: https://bit.ly/2JyQdC4
+Suç Ve Delil, oynatma listesini izlemek için tıklayın: https://bit.ly/35ADXck
+5N1K, oynatma listesini izlemek için tıklayın: https://bit.ly/3438w9S
+Tarafsız Bölge, oynatma listesini izlemek için tıklayın: https://bit.ly/3lRjhBZ
+
+Türk televizyon tarihine damga vurmuş programlar ve canlı yayınlar CNN TÜRK Arşiv YouTube kanalı ile yeniden gün yüzüne çıkıyor. Unutulmaz TV anları, büyük gaflar, nostalji dolu sohbetler... Hepsi ve daha fazlası CNN TÜRK Arşiv kanalında! Kanalımıza abone olun eski programları ve televizyon tarihine damga vurmuş olayları kaçırmayın.
+
+#CNNTÜRK</media:description>
+   <media:community>
+    <media:starRating count="37" average="5.00" min="1" max="5"/>
+    <media:statistics views="4590"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:jyQ2PqBm05o</id>
+  <yt:videoId>jyQ2PqBm05o</yt:videoId>
+  <yt:channelId>UCJCYKGZ4ZyjjshYa6fhRgRw</yt:channelId>
+  <title>Hüsnü Şenlendirici'den Samimi İtiraf: &quot;Sahneye Çıkmadan Sınava Girer Gibi Heyecanlanıyorum&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=jyQ2PqBm05o"/>
+  <author>
+   <name>CNN TÜRK - ARŞİV</name>
+   <uri>https://www.youtube.com/channel/UCJCYKGZ4ZyjjshYa6fhRgRw</uri>
+  </author>
+  <published>2026-11-21T13:30:28+00:00</published>
+  <updated>2026-11-25T04:20:23+00:00</updated>
+  <media:group>
+   <media:title>Hüsnü Şenlendirici'den Samimi İtiraf: &quot;Sahneye Çıkmadan Sınava Girer Gibi Heyecanlanıyorum&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/jyQ2PqBm05o?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/jyQ2PqBm05o/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kanalımıza abone olmak için tıklayın:https://bit.ly/2TcdKtL
+
+Hüsnü Şenlendirici'den Samimi İtiraf: &quot;Sahneye Çıkmadan Sınava Girer Gibi Heyecanlanıyorum&quot; | 07.12.2015 
+
+Burada Laf Çok, oynatma listesini izlemek için tıklayın: https://bit.ly/2JyQdC4
+Suç Ve Delil, oynatma listesini izlemek için tıklayın: https://bit.ly/35ADXck
+5N1K, oynatma listesini izlemek için tıklayın: https://bit.ly/3438w9S
+Tarafsız Bölge, oynatma listesini izlemek için tıklayın: https://bit.ly/3lRjhBZ
+
+Türk televizyon tarihine damga vurmuş programlar ve canlı yayınlar CNN TÜRK Arşiv YouTube kanalı ile yeniden gün yüzüne çıkıyor. Unutulmaz TV anları, büyük gaflar, nostalji dolu sohbetler... Hepsi ve daha fazlası CNN TÜRK Arşiv kanalında! Kanalımıza abone olun eski programları ve televizyon tarihine damga vurmuş olayları kaçırmayın.
+
+#CNNTÜRK</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="680"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Zz3tXFpRRrg</id>
+  <yt:videoId>Zz3tXFpRRrg</yt:videoId>
+  <yt:channelId>UCJCYKGZ4ZyjjshYa6fhRgRw</yt:channelId>
+  <title>&quot;Bu Mesleği Yapmam Demiştim&quot; Caner Cindoruk Beynelmilel'de Nasıl Rol Aldı? O Hikayeyi Anlattı!</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Zz3tXFpRRrg"/>
+  <author>
+   <name>CNN TÜRK - ARŞİV</name>
+   <uri>https://www.youtube.com/channel/UCJCYKGZ4ZyjjshYa6fhRgRw</uri>
+  </author>
+  <published>2026-11-21T08:00:21+00:00</published>
+  <updated>2026-11-30T21:57:17+00:00</updated>
+  <media:group>
+   <media:title>&quot;Bu Mesleği Yapmam Demiştim&quot; Caner Cindoruk Beynelmilel'de Nasıl Rol Aldı? O Hikayeyi Anlattı!</media:title>
+   <media:content url="https://www.youtube.com/v/Zz3tXFpRRrg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/Zz3tXFpRRrg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>&quot;Bu Mesleği Yapmam Demiştim&quot; Caner Cindoruk Beynelmilel'de Nasıl Rol Aldı? O Hikayeyi Anlattı!
+
+Kanalımıza abone olmak için tıklayın:https://bit.ly/2TcdKtL
+
+Burada Laf Çok, oynatma listesini izlemek için tıklayın: https://bit.ly/2JyQdC4
+Suç Ve Delil, oynatma listesini izlemek için tıklayın: https://bit.ly/35ADXck
+5N1K, oynatma listesini izlemek için tıklayın: https://bit.ly/3438w9S
+Tarafsız Bölge, oynatma listesini izlemek için tıklayın: https://bit.ly/3lRjhBZ
+
+Türk televizyon tarihine damga vurmuş programlar ve canlı yayınlar CNN TÜRK Arşiv YouTube kanalı ile yeniden gün yüzüne çıkıyor. Unutulmaz TV anları, büyük gaflar, nostalji dolu sohbetler... Hepsi ve daha fazlası CNN TÜRK Arşiv kanalında! Kanalımıza abone olun eski programları ve televizyon tarihine damga vurmuş olayları kaçırmayın.
+
+#CNNTÜRK</media:description>
+   <media:community>
+    <media:starRating count="37" average="5.00" min="1" max="5"/>
+    <media:statistics views="5321"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:i6zjvupXT6Y</id>
+  <yt:videoId>i6zjvupXT6Y</yt:videoId>
+  <yt:channelId>UCJCYKGZ4ZyjjshYa6fhRgRw</yt:channelId>
+  <title>Hakan Altun Felsefesini Açıkladı &quot;Hayatımı Kimseyi Kırmamak Üzerine Kurdum&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=i6zjvupXT6Y"/>
+  <author>
+   <name>CNN TÜRK - ARŞİV</name>
+   <uri>https://www.youtube.com/channel/UCJCYKGZ4ZyjjshYa6fhRgRw</uri>
+  </author>
+  <published>2026-11-20T13:30:04+00:00</published>
+  <updated>2026-11-24T00:19:41+00:00</updated>
+  <media:group>
+   <media:title>Hakan Altun Felsefesini Açıkladı &quot;Hayatımı Kimseyi Kırmamak Üzerine Kurdum&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/i6zjvupXT6Y?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/i6zjvupXT6Y/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kanalımıza abone olmak için tıklayın:https://bit.ly/2TcdKtL
+
+Hakan Altun Felsefesini Açıkladı &quot;Hayatımı Kimseyi Kırmamak Üzerine Kurdum&quot; | 07.12.2015
+
+Burada Laf Çok, oynatma listesini izlemek için tıklayın: https://bit.ly/2JyQdC4
+Suç Ve Delil, oynatma listesini izlemek için tıklayın: https://bit.ly/35ADXck
+5N1K, oynatma listesini izlemek için tıklayın: https://bit.ly/3438w9S
+Tarafsız Bölge, oynatma listesini izlemek için tıklayın: https://bit.ly/3lRjhBZ
+
+Türk televizyon tarihine damga vurmuş programlar ve canlı yayınlar CNN TÜRK Arşiv YouTube kanalı ile yeniden gün yüzüne çıkıyor. Unutulmaz TV anları, büyük gaflar, nostalji dolu sohbetler... Hepsi ve daha fazlası CNN TÜRK Arşiv kanalında! Kanalımıza abone olun eski programları ve televizyon tarihine damga vurmuş olayları kaçırmayın.
+
+#CNNTÜRK</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="1063"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

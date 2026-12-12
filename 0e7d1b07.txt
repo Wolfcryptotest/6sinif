@@ -1,0 +1,616 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+<lastBuildDate>Sat, 12 Dec 2026 13:56:01 +0300</lastBuildDate>
+<title>TRT Haber Manşet Haberleri</title>
+<description>Haber ve son dakika güncel gelişmeler, spor ve ekonomi haberleri, dünyadan haberler ile hava durumu Türkiye’nin güvenilir haber kaynağı TRT Haber`de.</description>
+<link>https://www.trthaber.com/</link>
+<language>tr-TR</language>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-abdye-gidecek-966327.html</guid>
+<pubDate>Sat, 12 Dec 2026 12:11:00 +0300</pubDate>
+<title>Cumhurbaşkanı Erdoğan ABD'ye gidecek</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/recep-tayyip-erdoganaa-2495199.jpg"/>Cumhurbaşkanı Recep Tayyip Erdoğan, 21'inci G20 Liderler Zirvesi'ne katılmak üzere pazartesi günü Amerika Birleşik Devletleri'ne (ABD) gidecek.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/recep-tayyip-erdoganaa-2495199.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/recep-tayyip-erdoganaa-2495199.jpg" length="60308" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-abdye-gidecek-966327.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/recep-tayyip-erdoganaa-2495199.jpg" class="type:primaryImage"/><h2>Cumhurbaşkanı Recep Tayyip Erdoğan, 21'inci G20 Liderler Zirvesi'ne katılmak üzere pazartesi günü Amerika Birleşik Devletleri'ne (ABD) gidecek.</h2><time class="op-published" dateTime="Sat, 12 Dec 2026 12:11:00 +0300">12/12/2026 12:11</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/savunma/tolun-fden-yeni-yetenek-geriye-dondu-hedefi-tam-isabetle-vurdu-966313.html</guid>
+<pubDate>Sat, 12 Dec 2026 10:20:00 +0300</pubDate>
+<title>TOLUN F'den yeni yetenek: Geriye döndü, hedefi tam isabetle vurdu</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/tolun-2510511.jpg"/>ASELSAN'ın güdümlü mühimmatı TOLUN F, F-16 savaş uçağından gerçekleştirilen atışta uçağın arkasında kalan fırsat hedefini başarıyla vurdu.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/tolun-2510511.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/tolun-2510511.jpg" length="108174" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/savunma/tolun-fden-yeni-yetenek-geriye-dondu-hedefi-tam-isabetle-vurdu-966313.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/tolun-2510511.jpg" class="type:primaryImage"/><h2>ASELSAN'ın güdümlü mühimmatı TOLUN F, F-16 savaş uçağından gerçekleştirilen atışta uçağın arkasında kalan fırsat hedefini başarıyla vurdu.</h2><time class="op-published" dateTime="Sat, 12 Dec 2026 10:20:00 +0300">12/12/2026 10:20</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/numan-kurtulmus-terorsuz-turkiye-sadece-bir-slogan-degil-966328.html</guid>
+<pubDate>Sat, 12 Dec 2026 12:02:00 +0300</pubDate>
+<title>Numan Kurtulmuş: Terörsüz Türkiye sadece bir slogan değil</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2486000/numan-kurtulmus-aa-2487472.jpg"/>TBMM Başkanı Numan Kurtulmuş, "Bizim Terörsüz Türkiye, terörsüz bölge dediğimiz sadece bir slogan değil, fiilen sahada da sonuçlarını alacağımız bir hedef" dedi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2486000/numan-kurtulmus-aa-2487472.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2486000/numan-kurtulmus-aa-2487472.jpg" length="66482" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/numan-kurtulmus-terorsuz-turkiye-sadece-bir-slogan-degil-966328.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2486000/numan-kurtulmus-aa-2487472.jpg" class="type:primaryImage"/><h2>TBMM Başkanı Numan Kurtulmuş, "Bizim Terörsüz Türkiye, terörsüz bölge dediğimiz sadece bir slogan değil, fiilen sahada da sonuçlarını alacağımız bir hedef" dedi.</h2><time class="op-published" dateTime="Sat, 12 Dec 2026 12:02:00 +0300">12/12/2026 12:02</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/20-yil-hapis-cezasi-bulunan-firari-estetik-operasyon-yaptirirken-yakalandi-966316.html</guid>
+<pubDate>Sat, 12 Dec 2026 10:34:00 +0300</pubDate>
+<title>20 yıl hapis cezası bulunan firari, estetik operasyon yaptırırken yakalandı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/sanliurfa-operasyon-2510523.jpg"/>Şanlıurfa'da, hakkında 20 yıl 1 ay 15 gün kesinleşmiş hapis cezası bulunan firari hükümlü, kardeşinin kimlik bilgisiyle burun estetiği yaptırdığı esnada yakalandı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/sanliurfa-operasyon-2510523.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/sanliurfa-operasyon-2510523.jpg" length="49396" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/20-yil-hapis-cezasi-bulunan-firari-estetik-operasyon-yaptirirken-yakalandi-966316.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/sanliurfa-operasyon-2510523.jpg" class="type:primaryImage"/><h2>Şanlıurfa'da, hakkında 20 yıl 1 ay 15 gün kesinleşmiş hapis cezası bulunan firari hükümlü, kardeşinin kimlik bilgisiyle burun estetiği yaptırdığı esnada yakalandı.</h2><time class="op-published" dateTime="Sat, 12 Dec 2026 10:34:00 +0300">12/12/2026 10:34</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/sirbistanda-savunma-sanayi-tesisinde-siddetli-patlama-1-kisi-oldu-en-az-700-kisi-yaralandi-966311.html</guid>
+<pubDate>Sat, 12 Dec 2026 10:11:00 +0300</pubDate>
+<title>Sırbistan'da savunma sanayi tesisinde şiddetli patlama: 1 kişi öldü, en az 700 kişi yaralandı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/sirbistan-2510509.jpg"/>Sırbistan'ın başkenti Belgrad yakınlarındaki Baric'te faaliyet gösteren savunma sanayi tesisinde meydana gelen patlamada 1 itfaiye erinin hayatını kaybettiği, 700 kişinin yaralandığı bildirildi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/sirbistan-2510509.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/sirbistan-2510509.jpg" length="42768" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/sirbistanda-savunma-sanayi-tesisinde-siddetli-patlama-1-kisi-oldu-en-az-700-kisi-yaralandi-966311.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/sirbistan-2510509.jpg" class="type:primaryImage"/><h2>Sırbistan'ın başkenti Belgrad yakınlarındaki Baric'te faaliyet gösteren savunma sanayi tesisinde meydana gelen patlamada 1 itfaiye erinin hayatını kaybettiği, 700 kişinin yaralandığı bildirildi.</h2><time class="op-published" dateTime="Sat, 12 Dec 2026 10:11:00 +0300">12/12/2026 10:11</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/abdde-islami-merkeze-silahli-saldiri-966291.html</guid>
+<pubDate>Fri, 11 Dec 2026 23:17:00 +0300</pubDate>
+<title>ABD'de İslami merkeze silahlı saldırı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/milwaukee-2510505.jpg"/>ABD'nin Wisconsin eyaletinin Milwaukee kentinde "İslami Dava Merkezi" adlı camiye düzenlenen silahlı saldırıda ilk belirlemelere göre 1 kişinin hayatını kaybettiği, 1 kişinin yaralandığı bildirildi. Polis, saldırganın da hayatını kaybettiğini belirtti. Polis Şefi Norman, saldırının "Müslüman topluma yönelik hedefli bir saldırı olduğunu" söyledi]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/milwaukee-2510505.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/milwaukee-2510505.jpg" length="160421" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/abdde-islami-merkeze-silahli-saldiri-966291.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/milwaukee-2510505.jpg" class="type:primaryImage"/><h2>ABD'nin Wisconsin eyaletinin Milwaukee kentinde "İslami Dava Merkezi" adlı camiye düzenlenen silahlı saldırıda ilk belirlemelere göre 1 kişinin hayatını kaybettiği, 1 kişinin yaralandığı bildirildi. Polis, saldırganın da hayatını kaybettiğini belirtti. Polis Şefi Norman, saldırının "Müslüman topluma yönelik hedefli bir saldırı olduğunu" söyledi</h2><time class="op-published" dateTime="Fri, 11 Dec 2026 23:17:00 +0300">11/12/2026 23:17</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/18-il-icin-sari-uyari-saganak-ve-kar-yagisina-dikkat-966304.html</guid>
+<pubDate>Sat, 12 Dec 2026 08:50:00 +0300</pubDate>
+<title>18 il için sarı uyarı: Sağanak ve kar yağışına dikkat</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2194000/kar-yagisi-karla-karisik-yagmur-2195518.jpg"/>Marmara, Batı Akdeniz ile  Kıyı Ege'de beklenen sağanak ve kuvvetli kar yağışı nedeniyle 18 il için "sarı" kodlu uyarıda bulunuldu.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2194000/kar-yagisi-karla-karisik-yagmur-2195518.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2194000/kar-yagisi-karla-karisik-yagmur-2195518.jpg" length="109313" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/18-il-icin-sari-uyari-saganak-ve-kar-yagisina-dikkat-966304.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2194000/kar-yagisi-karla-karisik-yagmur-2195518.jpg" class="type:primaryImage"/><h2>Marmara, Batı Akdeniz ile  Kıyı Ege'de beklenen sağanak ve kuvvetli kar yağışı nedeniyle 18 il için "sarı" kodlu uyarıda bulunuldu.</h2><time class="op-published" dateTime="Sat, 12 Dec 2026 08:50:00 +0300">12/12/2026 08:50</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/turkiyenin-turkce-buyuk-dil-modeli-bilge-kullanima-sunuldu-966236.html</guid>
+<pubDate>Fri, 11 Dec 2026 12:22:00 +0300</pubDate>
+<title>Türkiye'nin Türkçe büyük dil modeli Bilge kullanıma sunuldu</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/turk-yapay-zekasi-bilge-2509859.jpg"/>Türk yapay zekası BİLGE bugün kullanıma sunulurken ChatGPT, Claude gibi modellerden farklı olarak kullanıcıların kendi sisteminde çalışacak modellerle kişisel verilerin güçlü şekilde korunması hedefleniyor.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/turk-yapay-zekasi-bilge-2509859.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/turk-yapay-zekasi-bilge-2509859.jpg" length="100882" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/turkiyenin-turkce-buyuk-dil-modeli-bilge-kullanima-sunuldu-966236.html</link>
+<author>TRT Haber, AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/turk-yapay-zekasi-bilge-2509859.jpg" class="type:primaryImage"/><h2>Türk yapay zekası BİLGE bugün kullanıma sunulurken ChatGPT, Claude gibi modellerden farklı olarak kullanıcıların kendi sisteminde çalışacak modellerle kişisel verilerin güçlü şekilde korunması hedefleniyor.</h2><time class="op-published" dateTime="Fri, 11 Dec 2026 12:22:00 +0300">11/12/2026 12:22</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/soykirimci-israil-okul-bahcesini-vurdu-966295.html</guid>
+<pubDate>Sat, 12 Dec 2026 00:07:00 +0300</pubDate>
+<title>Soykırımcı İsrail okul bahçesini vurdu</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2500000/gazze-a-2500604.jpg"/>Katil İsrail ordusu Gazze'de yerinden edilenlerin sığındığı okul bahçesindeki çadıra saldırı düzenledi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2500000/gazze-a-2500604.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2500000/gazze-a-2500604.jpg" length="66476" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/soykirimci-israil-okul-bahcesini-vurdu-966295.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2500000/gazze-a-2500604.jpg" class="type:primaryImage"/><h2>Katil İsrail ordusu Gazze'de yerinden edilenlerin sığındığı okul bahçesindeki çadıra saldırı düzenledi.</h2><time class="op-published" dateTime="Sat, 12 Dec 2026 00:07:00 +0300">12/12/2026 00:07</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/tbmm-baskani-kurtulmus-suriye-cumhurbaskani-sara-ile-gorustu-966288.html</guid>
+<pubDate>Fri, 11 Dec 2026 22:06:00 +0300</pubDate>
+<title>TBMM Başkanı Kurtulmuş, Suriye Cumhurbaşkanı Şara ile görüştü</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/numan-kurtulmus-ahmed-sara-2510501.jpg"/>Türkiye Büyük Millet Meclisi (TBMM) Başkanı Numan Kurtulmuş, resmi ziyaret dolayısıyla bulunduğu Şam’da, Suriye Cumhurbaşkanı Ahmed Şara tarafından kabul edildi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/numan-kurtulmus-ahmed-sara-2510501.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/numan-kurtulmus-ahmed-sara-2510501.jpg" length="112943" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/tbmm-baskani-kurtulmus-suriye-cumhurbaskani-sara-ile-gorustu-966288.html</link>
+<author>TRT Haber/AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/numan-kurtulmus-ahmed-sara-2510501.jpg" class="type:primaryImage"/><h2>Türkiye Büyük Millet Meclisi (TBMM) Başkanı Numan Kurtulmuş, resmi ziyaret dolayısıyla bulunduğu Şam’da, Suriye Cumhurbaşkanı Ahmed Şara tarafından kabul edildi.</h2><time class="op-published" dateTime="Fri, 11 Dec 2026 22:06:00 +0300">11/12/2026 22:06</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/kis-sartlarina-karsi-10-maddelik-tedbir-plani-devrede-966252.html</guid>
+<pubDate>Fri, 11 Dec 2026 14:35:00 +0300</pubDate>
+<title>Kış şartlarına karşı 10 maddelik tedbir planı devrede</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2428000/kar-yagisi-2428307.jpg"/>İçişleri Bakanı Mustafa Çiftçi, vatandaşların can ve mal güvenliğini korumak ve olumsuz hava koşullarının hayatı aksatmasını önlemek amacıyla hazırlanan Kış Tedbirleri Genelgesi'nin 81 ile gönderildiğini açıkladı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2428000/kar-yagisi-2428307.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2428000/kar-yagisi-2428307.jpg" length="122713" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/kis-sartlarina-karsi-10-maddelik-tedbir-plani-devrede-966252.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2428000/kar-yagisi-2428307.jpg" class="type:primaryImage"/><h2>İçişleri Bakanı Mustafa Çiftçi, vatandaşların can ve mal güvenliğini korumak ve olumsuz hava koşullarının hayatı aksatmasını önlemek amacıyla hazırlanan Kış Tedbirleri Genelgesi'nin 81 ile gönderildiğini açıkladı.</h2><time class="op-published" dateTime="Fri, 11 Dec 2026 14:35:00 +0300">11/12/2026 14:35</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/katil-netanyahunun-uluslararasi-mahkemelerdeki-davalari-surecek-966234.html</guid>
+<pubDate>Fri, 11 Dec 2026 12:20:00 +0300</pubDate>
+<title>Katil Netanyahu'nun uluslararası mahkemelerdeki davaları sürecek</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/netanyahu-2495398.jpg"/>Soykırımcı İsrail'de katil Binyamin Netanyahu'nun başbakanlık dönemi, Yashar Partisi lideri Gadi Eisenkot'un hükümeti kurmasıyla sona erse de Gazze'de müsebbibi olduğu soykırım nedeniyle uluslararası mahkemelerdeki davaları devam edecek.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/netanyahu-2495398.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/netanyahu-2495398.jpg" length="178134" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/katil-netanyahunun-uluslararasi-mahkemelerdeki-davalari-surecek-966234.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/netanyahu-2495398.jpg" class="type:primaryImage"/><h2>Soykırımcı İsrail'de katil Binyamin Netanyahu'nun başbakanlık dönemi, Yashar Partisi lideri Gadi Eisenkot'un hükümeti kurmasıyla sona erse de Gazze'de müsebbibi olduğu soykırım nedeniyle uluslararası mahkemelerdeki davaları devam edecek.</h2><time class="op-published" dateTime="Fri, 11 Dec 2026 12:20:00 +0300">11/12/2026 12:20</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-ortak-bir-gelecek-insa-ediyoruz-966254.html</guid>
+<pubDate>Fri, 11 Dec 2026 14:44:00 +0300</pubDate>
+<title>Cumhurbaşkanı Erdoğan: Ortak bir gelecek inşa ediyoruz</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/erdogan-2510489.jpg"/>Cumhurbaşkanı Recep Tayyip Erdoğan, "Türk devletleri teşkilatlarıyla iş birliğimizi daha kurumsal bir zemine oturttuk. Eğitimden kültüre, altyapıdan lojistiğe, savunmadan ticarete kadar pek çok alanda ilişkilerimizde yeni sayfalar açtık. Kısacası ortak tarihimizin üzerine ortak bir gelecek inşa etmeye başladık" dedi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/erdogan-2510489.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/erdogan-2510489.jpg" length="66782" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-ortak-bir-gelecek-insa-ediyoruz-966254.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/erdogan-2510489.jpg" class="type:primaryImage"/><h2>Cumhurbaşkanı Recep Tayyip Erdoğan, "Türk devletleri teşkilatlarıyla iş birliğimizi daha kurumsal bir zemine oturttuk. Eğitimden kültüre, altyapıdan lojistiğe, savunmadan ticarete kadar pek çok alanda ilişkilerimizde yeni sayfalar açtık. Kısacası ortak tarihimizin üzerine ortak bir gelecek inşa etmeye başladık" dedi.</h2><time class="op-published" dateTime="Fri, 11 Dec 2026 14:44:00 +0300">11/12/2026 14:44</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/oto-servisleri-arac-ici-kamerayi-kapatabilir-mi-966197.html</guid>
+<pubDate>Fri, 11 Dec 2026 10:30:00 +0300</pubDate>
+<title>Oto servisleri araç içi kamerayı kapatabilir mi?</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/arac-tamir-arac-ici-kamera-yapay-zeka-2510383.jpg"/>Son dönemlerde özellikle oto servislerinde araç içi kameraya yansıyan usulsüzlükler ‘benim de başıma benzeri gelir mi?’ tedirginliğine yol açıyor. Öte yandan kimi oto servisleri tamir için gelen araçta bulunan kamerayı devre dışı bırakmaya başladı. Bunun hukuk dışı olduğunu söyleyen uzmanlar müşterin önemli hakları olduğu bilgisini paylaşıyor.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/arac-tamir-arac-ici-kamera-yapay-zeka-2510383.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/arac-tamir-arac-ici-kamera-yapay-zeka-2510383.jpg" length="86382" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/oto-servisleri-arac-ici-kamerayi-kapatabilir-mi-966197.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/arac-tamir-arac-ici-kamera-yapay-zeka-2510383.jpg" class="type:primaryImage"/><h2>Son dönemlerde özellikle oto servislerinde araç içi kameraya yansıyan usulsüzlükler ‘benim de başıma benzeri gelir mi?’ tedirginliğine yol açıyor. Öte yandan kimi oto servisleri tamir için gelen araçta bulunan kamerayı devre dışı bırakmaya başladı. Bunun hukuk dışı olduğunu söyleyen uzmanlar müşterin önemli hakları olduğu bilgisini paylaşıyor.</h2><time class="op-published" dateTime="Fri, 11 Dec 2026 10:30:00 +0300">11/12/2026 10:30</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/deniz-yavuzyilmaz-yeni-partiden-istifa-etti-966176.html</guid>
+<pubDate>Fri, 11 Dec 2026 07:29:00 +0300</pubDate>
+<title>Deniz Yavuzyılmaz Yeni Parti'den istifa etti</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/deniz-yavuzyilmaz-aa-2510379.jpg"/>Yeni Parti Genel Başkan Yardımcısı ve Zonguldak Milletvekili Deniz Yavuzyılmaz partisinden istifa ettiğini açıkladı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/deniz-yavuzyilmaz-aa-2510379.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/deniz-yavuzyilmaz-aa-2510379.jpg" length="44438" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/deniz-yavuzyilmaz-yeni-partiden-istifa-etti-966176.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/deniz-yavuzyilmaz-aa-2510379.jpg" class="type:primaryImage"/><h2>Yeni Parti Genel Başkan Yardımcısı ve Zonguldak Milletvekili Deniz Yavuzyılmaz partisinden istifa ettiğini açıkladı.</h2><time class="op-published" dateTime="Fri, 11 Dec 2026 07:29:00 +0300">11/12/2026 07:29</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/arac-plakalarinda-yeni-donem-1-ocakta-basliyor-966226.html</guid>
+<pubDate>Fri, 11 Dec 2026 11:41:00 +0300</pubDate>
+<title>Araç plakalarında yeni dönem 1 Ocak'ta başlıyor</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2444000/plaka-basim-2445454.jpg"/>Yeni yılda Türkiye Şoförler ve Otomobilciler Federasyonunca üretilerek ülke genelinde tüm şoför odalarına dağıtımı yapılan yeni plaka kalıpları kullanılmaya başlanacak.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2444000/plaka-basim-2445454.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2444000/plaka-basim-2445454.jpg" length="77655" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/arac-plakalarinda-yeni-donem-1-ocakta-basliyor-966226.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2444000/plaka-basim-2445454.jpg" class="type:primaryImage"/><h2>Yeni yılda Türkiye Şoförler ve Otomobilciler Federasyonunca üretilerek ülke genelinde tüm şoför odalarına dağıtımı yapılan yeni plaka kalıpları kullanılmaya başlanacak.</h2><time class="op-published" dateTime="Fri, 11 Dec 2026 11:41:00 +0300">11/12/2026 11:41</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/israilde-netanyahu-donemi-sona-erdi-eisenkot-basbakan-oldu-966153.html</guid>
+<pubDate>Thu, 10 Dec 2026 23:19:00 +0300</pubDate>
+<title>İsrail'de Netanyahu dönemi sona erdi: Eisenkot başbakan oldu</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2502000/eisenkot-aa-2502098.jpg"/>İsrail'de Yashar Partisi Başkanı Gadi Eisenkot liderliğindeki koalisyonun Meclis'te güvenoyu almasıyla Binyamin Netanyahu liderliğindeki 4 yıllık aşırı sağcı iktidar son buldu.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2502000/eisenkot-aa-2502098.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2502000/eisenkot-aa-2502098.jpg" length="70285" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/israilde-netanyahu-donemi-sona-erdi-eisenkot-basbakan-oldu-966153.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2502000/eisenkot-aa-2502098.jpg" class="type:primaryImage"/><h2>İsrail'de Yashar Partisi Başkanı Gadi Eisenkot liderliğindeki koalisyonun Meclis'te güvenoyu almasıyla Binyamin Netanyahu liderliğindeki 4 yıllık aşırı sağcı iktidar son buldu.</h2><time class="op-published" dateTime="Thu, 10 Dec 2026 23:19:00 +0300">10/12/2026 23:19</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/boluda-43-buyuklugunde-deprem-966178.html</guid>
+<pubDate>Fri, 11 Dec 2026 08:10:00 +0300</pubDate>
+<title>Bolu'da 4,3 büyüklüğünde deprem</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2480000/deprem-2480656.jpg"/>Bolu'da saat 08.01'de 4,3 büyüklüğünde deprem meydana geldi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2480000/deprem-2480656.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2480000/deprem-2480656.jpg" length="93247" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/boluda-43-buyuklugunde-deprem-966178.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2480000/deprem-2480656.jpg" class="type:primaryImage"/><h2>Bolu'da saat 08.01'de 4,3 büyüklüğünde deprem meydana geldi.</h2><time class="op-published" dateTime="Fri, 11 Dec 2026 08:10:00 +0300">11/12/2026 08:10</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-ozdemir-davran-turkiyeye-getirildi-966195.html</guid>
+<pubDate>Fri, 11 Dec 2026 10:07:00 +0300</pubDate>
+<title>Kırmızı bültenle aranan Özdemir Davran Türkiye'ye getirildi</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/suclu-iadesi-2510381.jpg"/>Kırmızı bültenle uluslararası seviyede aranan organize suç örgütü üyesi Özdemir Davran, Sırbistan'dan Türkiye'ye getirildi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/suclu-iadesi-2510381.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/suclu-iadesi-2510381.jpg" length="89744" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-ozdemir-davran-turkiyeye-getirildi-966195.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/suclu-iadesi-2510381.jpg" class="type:primaryImage"/><h2>Kırmızı bültenle uluslararası seviyede aranan organize suç örgütü üyesi Özdemir Davran, Sırbistan'dan Türkiye'ye getirildi.</h2><time class="op-published" dateTime="Fri, 11 Dec 2026 10:07:00 +0300">11/12/2026 10:07</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/ekonomi/yilin-son-faiz-karari-aciklandi-966099.html</guid>
+<pubDate>Thu, 10 Dec 2026 14:00:00 +0300</pubDate>
+<title>Yılın son faiz kararı açıklandı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2434000/merkez-bankasi-tcmb-2434438.jpg"/>Türkiye Cumhuriyet Merkez Bankası (TCMB) Para Politikası Kurulu (PPK), politika faizi olan bir hafta vadeli repo ihale faiz oranını yüzde 36 seviyesinde sabit tuttu.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2434000/merkez-bankasi-tcmb-2434438.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2434000/merkez-bankasi-tcmb-2434438.jpg" length="59096" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/ekonomi/yilin-son-faiz-karari-aciklandi-966099.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2434000/merkez-bankasi-tcmb-2434438.jpg" class="type:primaryImage"/><h2>Türkiye Cumhuriyet Merkez Bankası (TCMB) Para Politikası Kurulu (PPK), politika faizi olan bir hafta vadeli repo ihale faiz oranını yüzde 36 seviyesinde sabit tuttu.</h2><time class="op-published" dateTime="Thu, 10 Dec 2026 14:00:00 +0300">10/12/2026 14:00</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/trump-erdoganin-buyuk-hayraniyim-pazartesi-burada-olacak-onunla-gorusecegim-966133.html</guid>
+<pubDate>Thu, 10 Dec 2026 17:46:00 +0300</pubDate>
+<title>Trump: Erdoğan'ın büyük hayranıyım, pazartesi burada olacak onunla görüşeceğim</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2490000/erdogan-trump-aa-2490402.jpg"/>ABD Başkanı Donald Trump, Cumhurbaşkanı Recep Tayyip Erdoğan'ın pazartesi günü Miami'ye geleceğini ve kendisiyle görüşeceğini açıkladı. Trump, "Türkiye'nin ve Cumhurbaşkanı Erdoğan'ın büyük hayranıyım" ifadelerini kullandı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2490000/erdogan-trump-aa-2490402.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2490000/erdogan-trump-aa-2490402.jpg" length="127496" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/trump-erdoganin-buyuk-hayraniyim-pazartesi-burada-olacak-onunla-gorusecegim-966133.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2490000/erdogan-trump-aa-2490402.jpg" class="type:primaryImage"/><h2>ABD Başkanı Donald Trump, Cumhurbaşkanı Recep Tayyip Erdoğan'ın pazartesi günü Miami'ye geleceğini ve kendisiyle görüşeceğini açıkladı. Trump, "Türkiye'nin ve Cumhurbaşkanı Erdoğan'ın büyük hayranıyım" ifadelerini kullandı.</h2><time class="op-published" dateTime="Thu, 10 Dec 2026 17:46:00 +0300">10/12/2026 17:46</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-tatili-966135.html</guid>
+<pubDate>Thu, 10 Dec 2026 18:08:00 +0300</pubDate>
+<title>Birçok ilde eğitime kar tatili</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2144000/kar-tatili-aa-2144208.jpg"/>Birçok ilde devam eden kar yağışı ve buzlanma riski nedeniyle eğitim öğretime bir gün ara verildi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2144000/kar-tatili-aa-2144208.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2144000/kar-tatili-aa-2144208.jpg" length="113758" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-tatili-966135.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2144000/kar-tatili-aa-2144208.jpg" class="type:primaryImage"/><h2>Birçok ilde devam eden kar yağışı ve buzlanma riski nedeniyle eğitim öğretime bir gün ara verildi.</h2><time class="op-published" dateTime="Thu, 10 Dec 2026 18:08:00 +0300">10/12/2026 18:08</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/ekonomi/turkiye-yurt-disinda-kamu-eliyle-ilk-altin-uretimini-nijerde-gerceklestirdi-966101.html</guid>
+<pubDate>Thu, 10 Dec 2026 13:58:00 +0300</pubDate>
+<title>Türkiye, yurt dışında kamu eliyle ilk altın üretimini Nijer'de gerçekleştirdi</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/alparslan-bayraktar-nijer-2510286.jpg"/>Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin yurt dışında kamu eliyle ilk altın üretimini Nijer'de gerçekleştirdiğini belirterek, "Nijer'de attığımız bu tarihi adımın önümüzdeki dönemde başka kıtalarda ve başka dost ülkelerde hayata geçireceğimiz yeni projelere de öncülük edeceğine yürekten inanıyorum" dedi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/alparslan-bayraktar-nijer-2510286.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/alparslan-bayraktar-nijer-2510286.jpg" length="114938" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/ekonomi/turkiye-yurt-disinda-kamu-eliyle-ilk-altin-uretimini-nijerde-gerceklestirdi-966101.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/alparslan-bayraktar-nijer-2510286.jpg" class="type:primaryImage"/><h2>Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin yurt dışında kamu eliyle ilk altın üretimini Nijer'de gerçekleştirdiğini belirterek, "Nijer'de attığımız bu tarihi adımın önümüzdeki dönemde başka kıtalarda ve başka dost ülkelerde hayata geçireceğimiz yeni projelere de öncülük edeceğine yürekten inanıyorum" dedi.</h2><time class="op-published" dateTime="Thu, 10 Dec 2026 13:58:00 +0300">10/12/2026 13:58</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/fetocu-terorist-burkay-karatepeye-agirlastirilmis-muebbet-hapis-cezasi-966093.html</guid>
+<pubDate>Thu, 10 Dec 2026 12:50:00 +0300</pubDate>
+<title>FETÖ'cü terörist Burkay Karatepe'ye ağırlaştırılmış müebbet hapis cezası</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2478000/fetocu-burkay-karatepe-aa-2479917.jpg"/>10 yıllık firarın ardından yakalanan FETÖ'cü terörist Burkay Karatepe, Muğla 2'nci Ağır Ceza Mahkemesi'nde yargılandığı Cumhurbaşkanına suikast girişimi davasında 4 kez ağırlaştırılmış müebbet hapis cezasına çarptırıldı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2478000/fetocu-burkay-karatepe-aa-2479917.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2478000/fetocu-burkay-karatepe-aa-2479917.jpg" length="186771" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/fetocu-terorist-burkay-karatepeye-agirlastirilmis-muebbet-hapis-cezasi-966093.html</link>
+<author>TRT Haber/AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2478000/fetocu-burkay-karatepe-aa-2479917.jpg" class="type:primaryImage"/><h2>10 yıllık firarın ardından yakalanan FETÖ'cü terörist Burkay Karatepe, Muğla 2'nci Ağır Ceza Mahkemesi'nde yargılandığı Cumhurbaşkanına suikast girişimi davasında 4 kez ağırlaştırılmış müebbet hapis cezasına çarptırıldı.</h2><time class="op-published" dateTime="Thu, 10 Dec 2026 12:50:00 +0300">10/12/2026 12:50</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/regaip-kandili-yurt-genelindeki-camilerde-idrak-edilecek-966102.html</guid>
+<pubDate>Thu, 10 Dec 2026 14:27:00 +0300</pubDate>
+<title>Regaip Kandili yurt genelindeki camilerde idrak edilecek</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2168000/regaip-kandili-aa-2169246.jpg"/>İslam aleminde rahmeti ve bereketi bol "üç ayların" başlangıcını simgeleyen Regaip Kandili, bu akşam yurt genelindeki camilerde idrak edilecek.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2168000/regaip-kandili-aa-2169246.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2168000/regaip-kandili-aa-2169246.jpg" length="175082" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/regaip-kandili-yurt-genelindeki-camilerde-idrak-edilecek-966102.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2168000/regaip-kandili-aa-2169246.jpg" class="type:primaryImage"/><h2>İslam aleminde rahmeti ve bereketi bol "üç ayların" başlangıcını simgeleyen Regaip Kandili, bu akşam yurt genelindeki camilerde idrak edilecek.</h2><time class="op-published" dateTime="Thu, 10 Dec 2026 14:27:00 +0300">10/12/2026 14:27</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/msb-f-35-tedarikine-yonelik-girisimlerimiz-surduruluyor-966083.html</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0300</pubDate>
+<title>MSB: F35 tedarikine yönelik girişimlerimiz sürdürülüyor</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2230000/milli-savunma-bakanligi-2230027.jpg"/>Milli Savunma Bakanlığı, "F-35 tedarikine yönelik girişimlerimiz ile F-16 modernizasyon ve tedarik faaliyetlerimiz ülkemizin millî güvenlik ihtiyaçları doğrultusunda sürdürülmektedir" açıklamasını yaptı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2230000/milli-savunma-bakanligi-2230027.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2230000/milli-savunma-bakanligi-2230027.jpg" length="139383" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/msb-f-35-tedarikine-yonelik-girisimlerimiz-surduruluyor-966083.html</link>
+<author>TRT Haber/AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2230000/milli-savunma-bakanligi-2230027.jpg" class="type:primaryImage"/><h2>Milli Savunma Bakanlığı, "F-35 tedarikine yönelik girişimlerimiz ile F-16 modernizasyon ve tedarik faaliyetlerimiz ülkemizin millî güvenlik ihtiyaçları doğrultusunda sürdürülmektedir" açıklamasını yaptı.</h2><time class="op-published" dateTime="Thu, 10 Dec 2026 12:00:00 +0300">10/12/2026 12:00</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/erdogan-zulme-ve-adaletsizlige-karsi-durmaya-devam-edecegiz-966074.html</guid>
+<pubDate>Thu, 10 Dec 2026 11:08:00 +0300</pubDate>
+<title>Erdoğan: Zulme ve adaletsizliğe karşı durmaya devam edeceğiz</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/recep-tayyip-erdoganaa-2509300.jpg"/>Cumhurbaşkanı Recep Tayyip Erdoğan, "Türkiye olarak, tarihimizden ve kadim değerlerimizden aldığımız güçle, zulme, adaletsizliğe ve hukuksuzluğa karşı durmaya devam edeceğimizi bugün bir kez daha ifade etmek istiyorum." dedi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/recep-tayyip-erdoganaa-2509300.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/recep-tayyip-erdoganaa-2509300.jpg" length="57849" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/erdogan-zulme-ve-adaletsizlige-karsi-durmaya-devam-edecegiz-966074.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/recep-tayyip-erdoganaa-2509300.jpg" class="type:primaryImage"/><h2>Cumhurbaşkanı Recep Tayyip Erdoğan, "Türkiye olarak, tarihimizden ve kadim değerlerimizden aldığımız güçle, zulme, adaletsizliğe ve hukuksuzluğa karşı durmaya devam edeceğimizi bugün bir kez daha ifade etmek istiyorum." dedi.</h2><time class="op-published" dateTime="Thu, 10 Dec 2026 11:08:00 +0300">10/12/2026 11:08</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/bilim-teknoloji/4-turk-fizikci-dunya-listesinde-ilk-100e-girdi-966097.html</guid>
+<pubDate>Thu, 10 Dec 2026 13:47:00 +0300</pubDate>
+<title>4 Türk fizikçi dünya listesinde ilk 100'e girdi</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/kadin-fizikciler-yok-2510203.jpg"/>Yükseköğretim Kurulu (YÖK), AD Scientific Index 2027 tarafından hazırlanan "World's Top 100 Women Scientists 2027" listesinde Türkiye'den 4 kadın fizikçinin ilk 100'e girdiğini açıkladı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/kadin-fizikciler-yok-2510203.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/kadin-fizikciler-yok-2510203.jpg" length="137456" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/bilim-teknoloji/4-turk-fizikci-dunya-listesinde-ilk-100e-girdi-966097.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/kadin-fizikciler-yok-2510203.jpg" class="type:primaryImage"/><h2>Yükseköğretim Kurulu (YÖK), AD Scientific Index 2027 tarafından hazırlanan "World's Top 100 Women Scientists 2027" listesinde Türkiye'den 4 kadın fizikçinin ilk 100'e girdiğini açıkladı.</h2><time class="op-published" dateTime="Thu, 10 Dec 2026 13:47:00 +0300">10/12/2026 13:47</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/ibb-sorusturmasinda-murat-gulibrahimoglu-icin-kirmizi-bulten-talebi-966086.html</guid>
+<pubDate>Thu, 10 Dec 2026 12:09:00 +0300</pubDate>
+<title>İBB soruşturmasında Murat Gülibrahimoğlu için kırmızı bülten talebi</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/murat-gulibrahimoglu-2494783.jpg"/>İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen İBB soruşturması dosyası kapsamında, 41,6 milyar liralık kripto para iddiasının yanı sıra şüpheli Murat Gülibrahimoğlu hakkında kırmızı bülten talebinde bulunuldu.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/murat-gulibrahimoglu-2494783.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/murat-gulibrahimoglu-2494783.jpg" length="42480" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/ibb-sorusturmasinda-murat-gulibrahimoglu-icin-kirmizi-bulten-talebi-966086.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/murat-gulibrahimoglu-2494783.jpg" class="type:primaryImage"/><h2>İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen İBB soruşturması dosyası kapsamında, 41,6 milyar liralık kripto para iddiasının yanı sıra şüpheli Murat Gülibrahimoğlu hakkında kırmızı bülten talebinde bulunuldu.</h2><time class="op-published" dateTime="Thu, 10 Dec 2026 12:09:00 +0300">10/12/2026 12:09</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/turkiye-buz-kesti-81-ilde-sicakliklar-sifirin-altini-gordu-966080.html</guid>
+<pubDate>Thu, 10 Dec 2026 11:43:00 +0300</pubDate>
+<title>Türkiye buz kesti: 81 ilde sıcaklıklar sıfırın altını gördü</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/kars-kar-2510140.jpg"/>Soğuk ve yağışlı havanın etkisini sürdürdüğü yurtta, dün 81 ilin tamamında termometreler sıfırın altını gösterirken, en düşük sıcaklık Erzurum'un Aziziye ilçesinde ölçüldü.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/kars-kar-2510140.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/kars-kar-2510140.jpg" length="136014" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/turkiye-buz-kesti-81-ilde-sicakliklar-sifirin-altini-gordu-966080.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/kars-kar-2510140.jpg" class="type:primaryImage"/><h2>Soğuk ve yağışlı havanın etkisini sürdürdüğü yurtta, dün 81 ilin tamamında termometreler sıfırın altını gösterirken, en düşük sıcaklık Erzurum'un Aziziye ilçesinde ölçüldü.</h2><time class="op-published" dateTime="Thu, 10 Dec 2026 11:43:00 +0300">10/12/2026 11:43</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/mukaddes-uc-aylar-basladi-regaip-kandili-bugun-idrak-edilecek-966027.html</guid>
+<pubDate>Thu, 10 Dec 2026 05:15:00 +0300</pubDate>
+<title>Mukaddes üç aylar başladı: Regaip Kandili bugün idrak edilecek</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1762000/kandil-gunleri-ibadet-camii-getty-1762081.jpg"/>Recep, şaban ve ramazanı kapsayan mukaddes üç aylar başladı. Üç ayların başladığı bu akşam Regaip Kandili de idrak edilecek.
+]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1762000/kandil-gunleri-ibadet-camii-getty-1762081.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1762000/kandil-gunleri-ibadet-camii-getty-1762081.jpg" length="100628" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/mukaddes-uc-aylar-basladi-regaip-kandili-bugun-idrak-edilecek-966027.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1762000/kandil-gunleri-ibadet-camii-getty-1762081.jpg" class="type:primaryImage"/><h2>Recep, şaban ve ramazanı kapsayan mukaddes üç aylar başladı. Üç ayların başladığı bu akşam Regaip Kandili de idrak edilecek.
+</h2><time class="op-published" dateTime="Thu, 10 Dec 2026 05:15:00 +0300">10/12/2026 05:15</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/sayistay-ibbnin-reklam-ihalelerinde-usulsuzluk-tespit-etti-966048.html</guid>
+<pubDate>Thu, 10 Dec 2026 08:09:00 +0300</pubDate>
+<title>Sayıştay, İBB'nin reklam ihalelerinde usulsüzlük tespit etti</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1736000/ibb-istanbul-buyuksehir-belediyesi-aa-1737540.jpg"/>Sayıştay, İstanbul Büyükşehir Belediyesi'nin mülkiyetinde bulunan reklam alanlarının işletmesinde usulsüzlük tespit etti. Sayıştay hazırladığı raporda, İBB'nin, reklam alanlarının işletme hakkının ihalesinde rekabeti kısıtlayıcı davrandığını belirledi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1736000/ibb-istanbul-buyuksehir-belediyesi-aa-1737540.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1736000/ibb-istanbul-buyuksehir-belediyesi-aa-1737540.jpg" length="196205" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/sayistay-ibbnin-reklam-ihalelerinde-usulsuzluk-tespit-etti-966048.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1736000/ibb-istanbul-buyuksehir-belediyesi-aa-1737540.jpg" class="type:primaryImage"/><h2>Sayıştay, İstanbul Büyükşehir Belediyesi'nin mülkiyetinde bulunan reklam alanlarının işletmesinde usulsüzlük tespit etti. Sayıştay hazırladığı raporda, İBB'nin, reklam alanlarının işletme hakkının ihalesinde rekabeti kısıtlayıcı davrandığını belirledi.</h2><time class="op-published" dateTime="Thu, 10 Dec 2026 08:09:00 +0300">10/12/2026 08:09</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/2027-kayitlardaki-en-sicak-yil-olabilir-966037.html</guid>
+<pubDate>Thu, 10 Dec 2026 07:00:00 +0300</pubDate>
+<title>2027 kayıtlardaki en sıcak yıl olabilir</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1648000/hava-sicakliklari-getty-1649661.jpg"/>İngiltere Meteoroloji Kurumu (Met Office), küresel sıcaklıkların sanayi öncesi dönem seviyelerinin 1,7 santigrat derece üzerine çıkmasının tahmin edilmesiyle gelecek yılın kayıtlardaki en sıcak yıl olmasının beklendiğini bildirdi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1648000/hava-sicakliklari-getty-1649661.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1648000/hava-sicakliklari-getty-1649661.jpg" length="82294" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/2027-kayitlardaki-en-sicak-yil-olabilir-966037.html</link>
+<author>The Guardian</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1648000/hava-sicakliklari-getty-1649661.jpg" class="type:primaryImage"/><h2>İngiltere Meteoroloji Kurumu (Met Office), küresel sıcaklıkların sanayi öncesi dönem seviyelerinin 1,7 santigrat derece üzerine çıkmasının tahmin edilmesiyle gelecek yılın kayıtlardaki en sıcak yıl olmasının beklendiğini bildirdi.</h2><time class="op-published" dateTime="Thu, 10 Dec 2026 07:00:00 +0300">10/12/2026 07:00</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-966021.html</guid>
+<pubDate>Thu, 10 Dec 2026 00:19:00 +0300</pubDate>
+<title>Birçok ilde eğitime kar engeli</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1798000/okul-kar-tatil-ardahan-aa-1799401.jpg"/>Birçok ilde devam eden kar yağışı ve buzlanma riski nedeniyle eğitim öğretime bir gün ara verildi.
+]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1798000/okul-kar-tatil-ardahan-aa-1799401.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1798000/okul-kar-tatil-ardahan-aa-1799401.jpg" length="183687" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-966021.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1798000/okul-kar-tatil-ardahan-aa-1799401.jpg" class="type:primaryImage"/><h2>Birçok ilde devam eden kar yağışı ve buzlanma riski nedeniyle eğitim öğretime bir gün ara verildi.
+</h2><time class="op-published" dateTime="Thu, 10 Dec 2026 00:19:00 +0300">10/12/2026 00:19</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/bmden-israile-kis-sartlari-altindaki-gazzeye-yardim-girisine-acilen-izin-vermesi-cagrisi-966014.html</guid>
+<pubDate>Wed, 09 Dec 2026 22:46:00 +0300</pubDate>
+<title>BM'den İsrail'e kış şartları altındaki Gazze'ye yardım girişine acilen izin vermesi çağrısı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/gazze-cadir-aa-2509135.jpg"/>Birleşmiş Milletler (BM), katil İsrail'e Gazze'ye daha fazla malzeme girişine acilen izin vermesi çağrısını sürdürürken, İsrail'in ayrıca Gazze'nin yüzde 65'ini kapsayan ve sel riskinin daha düşük olduğu yüksek bölgeleri içeren "Sarı Hat" olarak adlandırılan bölgenin ötesindeki alanlara erişim kısıtlamalarını kaldırması gerektiğini belirtti.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/gazze-cadir-aa-2509135.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/gazze-cadir-aa-2509135.jpg" length="154499" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/bmden-israile-kis-sartlari-altindaki-gazzeye-yardim-girisine-acilen-izin-vermesi-cagrisi-966014.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/gazze-cadir-aa-2509135.jpg" class="type:primaryImage"/><h2>Birleşmiş Milletler (BM), katil İsrail'e Gazze'ye daha fazla malzeme girişine acilen izin vermesi çağrısını sürdürürken, İsrail'in ayrıca Gazze'nin yüzde 65'ini kapsayan ve sel riskinin daha düşük olduğu yüksek bölgeleri içeren "Sarı Hat" olarak adlandırılan bölgenin ötesindeki alanlara erişim kısıtlamalarını kaldırması gerektiğini belirtti.</h2><time class="op-published" dateTime="Wed, 09 Dec 2026 22:46:00 +0300">09/12/2026 22:46</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/bayrampasada-5-katli-binada-kismi-cokme-965997.html</guid>
+<pubDate>Wed, 09 Dec 2026 17:19:00 +0300</pubDate>
+<title>Bayrampaşa'da 5 katlı binada kısmi çökme</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/cokme-aa-2510002.jpg"/>İstanbul Bayrampaşa'da kısmi çökme yaşanan 5 katlı iş hanında bulunan 35 kişi tahliye edildi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/cokme-aa-2510002.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/cokme-aa-2510002.jpg" length="144247" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/bayrampasada-5-katli-binada-kismi-cokme-965997.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/cokme-aa-2510002.jpg" class="type:primaryImage"/><h2>İstanbul Bayrampaşa'da kısmi çökme yaşanan 5 katlı iş hanında bulunan 35 kişi tahliye edildi.</h2><time class="op-published" dateTime="Wed, 09 Dec 2026 17:19:00 +0300">09/12/2026 17:19</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/anayasa-mahkemesinin-yeni-baskani-muhterem-ince-oldu-965931.html</guid>
+<pubDate>Wed, 09 Dec 2026 10:21:00 +0300</pubDate>
+<title>Anayasa Mahkemesi'nin yeni başkanı Muhterem İnce oldu</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/muhterem-ince-2509752.jpg"/>Anayasa Mahkemesi (AYM) Başkanlığı için yapılan seçimde 9 oy alan Muhterem İnce, Yüksek Mahkemenin yeni başkanı oldu.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/muhterem-ince-2509752.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/muhterem-ince-2509752.jpg" length="36863" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/anayasa-mahkemesinin-yeni-baskani-muhterem-ince-oldu-965931.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/muhterem-ince-2509752.jpg" class="type:primaryImage"/><h2>Anayasa Mahkemesi (AYM) Başkanlığı için yapılan seçimde 9 oy alan Muhterem İnce, Yüksek Mahkemenin yeni başkanı oldu.</h2><time class="op-published" dateTime="Wed, 09 Dec 2026 10:21:00 +0300">09/12/2026 10:21</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/yagislar-istanbulun-barajlarina-yaradi-son-10-yilin-rekoru-965954.html</guid>
+<pubDate>Wed, 09 Dec 2026 12:22:00 +0300</pubDate>
+<title>Yağışlar İstanbul'un barajlarına yaradı: Son 10 yılın rekoru</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/istanbul-barajaa-2509858.jpg"/>Son dönemde yağışların artmasıyla İstanbul'un barajlarındaki su seviyesi yükseldi. İstanbul'a su sağlayan barajlardaki ortalama doluluk oranı yüzde 74,5'e yükselerek, son 10 yılın aynı dönemindeki en yüksek seviyesine ulaştı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/istanbul-barajaa-2509858.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/istanbul-barajaa-2509858.jpg" length="52887" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/yagislar-istanbulun-barajlarina-yaradi-son-10-yilin-rekoru-965954.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/istanbul-barajaa-2509858.jpg" class="type:primaryImage"/><h2>Son dönemde yağışların artmasıyla İstanbul'un barajlarındaki su seviyesi yükseldi. İstanbul'a su sağlayan barajlardaki ortalama doluluk oranı yüzde 74,5'e yükselerek, son 10 yılın aynı dönemindeki en yüksek seviyesine ulaştı.</h2><time class="op-published" dateTime="Wed, 09 Dec 2026 12:22:00 +0300">09/12/2026 12:22</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/kirmizi-bultenle-uluslararasi-seviyede-aranan-sahis-istanbulda-yakalandi-965980.html</guid>
+<pubDate>Wed, 09 Dec 2026 15:10:00 +0300</pubDate>
+<title>Kırmızı bültenle uluslararası seviyede aranan şahıs İstanbul'da yakalandı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/kirmizi-bulten-dha-2509936.jpg"/>Cezayir adli makamlarınca "uyuşturucu madde ticareti, kara para aklama ve organize suç örgütü üyeliği" suçlarından kırmızı bültenle uluslararası seviyede aranan İsmail Harek isimli şahıs İstanbul’da yakalandı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/kirmizi-bulten-dha-2509936.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/kirmizi-bulten-dha-2509936.jpg" length="137863" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/kirmizi-bultenle-uluslararasi-seviyede-aranan-sahis-istanbulda-yakalandi-965980.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/kirmizi-bulten-dha-2509936.jpg" class="type:primaryImage"/><h2>Cezayir adli makamlarınca "uyuşturucu madde ticareti, kara para aklama ve organize suç örgütü üyeliği" suçlarından kırmızı bültenle uluslararası seviyede aranan İsmail Harek isimli şahıs İstanbul’da yakalandı.</h2><time class="op-published" dateTime="Wed, 09 Dec 2026 15:10:00 +0300">09/12/2026 15:10</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/yargitaydan-chpnin-mutlak-butlan-itirazina-ret-965948.html</guid>
+<pubDate>Wed, 09 Dec 2026 11:51:00 +0300</pubDate>
+<title>Yargıtay'dan CHP'nin 'mutlak butlan' itirazına ret</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2378000/chp-2378718.jpg"/>Yargıtay 3. Hukuk Dairesi, CHP kurultay davasında "mutlak butlan" nedeniyle "Özgür Özel ile parti yönetiminin tedbiren görevden uzaklaştırılması ve Kemal Kılıçdaroğlu ile yönetiminin görevi devralması" kararına ilişkin itirazı, temyiz dilekçesinden feragat nedeniyle reddetti.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2378000/chp-2378718.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2378000/chp-2378718.jpg" length="63607" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/yargitaydan-chpnin-mutlak-butlan-itirazina-ret-965948.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2378000/chp-2378718.jpg" class="type:primaryImage"/><h2>Yargıtay 3. Hukuk Dairesi, CHP kurultay davasında "mutlak butlan" nedeniyle "Özgür Özel ile parti yönetiminin tedbiren görevden uzaklaştırılması ve Kemal Kılıçdaroğlu ile yönetiminin görevi devralması" kararına ilişkin itirazı, temyiz dilekçesinden feragat nedeniyle reddetti.</h2><time class="op-published" dateTime="Wed, 09 Dec 2026 11:51:00 +0300">09/12/2026 11:51</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/bakan-bayraktar-nijerde-bu-hafta-ilk-altin-dokumu-gerceklestirilecek-965929.html</guid>
+<pubDate>Wed, 09 Dec 2026 10:15:00 +0300</pubDate>
+<title>Bakan Bayraktar: Nijer'de bu hafta ilk altın dökümü gerçekleştirilecek</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/alparslan-bayraktar-aa-2509751.jpg"/>Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, yılda 100 ton altın üretmeyi hedeflediklerini belirterek, "Ülkemizden binlerce kilometre uzakta Nijer'de, Niamey'de yıllardır yürüttüğümüz zorlu arama ve işletme çalışmalarının sonucunda bu hafta içerisinde ilk altın dökümünü gerçekleştireceğiz" diye konuştu.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/alparslan-bayraktar-aa-2509751.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/alparslan-bayraktar-aa-2509751.jpg" length="76439" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/bakan-bayraktar-nijerde-bu-hafta-ilk-altin-dokumu-gerceklestirilecek-965929.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/alparslan-bayraktar-aa-2509751.jpg" class="type:primaryImage"/><h2>Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, yılda 100 ton altın üretmeyi hedeflediklerini belirterek, "Ülkemizden binlerce kilometre uzakta Nijer'de, Niamey'de yıllardır yürüttüğümüz zorlu arama ve işletme çalışmalarının sonucunda bu hafta içerisinde ilk altın dökümünü gerçekleştireceğiz" diye konuştu.</h2><time class="op-published" dateTime="Wed, 09 Dec 2026 10:15:00 +0300">09/12/2026 10:15</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/abd-kongresinden-israile-sok-965918.html</guid>
+<pubDate>Wed, 09 Dec 2026 08:01:00 +0300</pubDate>
+<title>ABD Kongresi'nden İsrail'e şok</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2028000/ad-kongre-aa-2028535.jpg"/>Katil Netanyanu’nun desteklediği ABD-İsrail savunma ortaklığını ilerletme planı ABD 2027 Savunma Bütçe yasa tasarısından çıkarıldı. Trump yönetimi ABD-İsrail savunma endüstrilerini entegre etmeyi ve istihbarat paylaşımını pekiştirmeyi öngören planı savunma yasasına eklemek istiyordu. Yasa için Netanyahu’nun ısrarcı olduğu biliniyordu.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2028000/ad-kongre-aa-2028535.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2028000/ad-kongre-aa-2028535.jpg" length="90249" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/abd-kongresinden-israile-sok-965918.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2028000/ad-kongre-aa-2028535.jpg" class="type:primaryImage"/><h2>Katil Netanyanu’nun desteklediği ABD-İsrail savunma ortaklığını ilerletme planı ABD 2027 Savunma Bütçe yasa tasarısından çıkarıldı. Trump yönetimi ABD-İsrail savunma endüstrilerini entegre etmeyi ve istihbarat paylaşımını pekiştirmeyi öngören planı savunma yasasına eklemek istiyordu. Yasa için Netanyahu’nun ısrarcı olduğu biliniyordu.</h2><time class="op-published" dateTime="Wed, 09 Dec 2026 08:01:00 +0300">09/12/2026 08:01</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/26-yil-once-oldurulen-cagla-tugaltay-cinayetinde-5-gozalti-965911.html</guid>
+<pubDate>Wed, 09 Dec 2026 07:23:00 +0300</pubDate>
+<title>26 yıl önce öldürülen Çağla Tuğaltay cinayetinde 5 gözaltı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2428000/polis-gozalti-stok-2428656.jpg"/>Adalet Bakanı Akın Gürlek, 14 yaşındayken evinde öldürülen Çağla Tuğaltay cinayetine ilişkin yürütülen soruşturma kapsamında İstanbul, Samsun ve Kocaeli’de düzenlenen eş zamanlı operasyonlarda 5 şüphelinin gözaltına alındığını duyurdu.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2428000/polis-gozalti-stok-2428656.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2428000/polis-gozalti-stok-2428656.jpg" length="66535" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/26-yil-once-oldurulen-cagla-tugaltay-cinayetinde-5-gozalti-965911.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2428000/polis-gozalti-stok-2428656.jpg" class="type:primaryImage"/><h2>Adalet Bakanı Akın Gürlek, 14 yaşındayken evinde öldürülen Çağla Tuğaltay cinayetine ilişkin yürütülen soruşturma kapsamında İstanbul, Samsun ve Kocaeli’de düzenlenen eş zamanlı operasyonlarda 5 şüphelinin gözaltına alındığını duyurdu.</h2><time class="op-published" dateTime="Wed, 09 Dec 2026 07:23:00 +0300">09/12/2026 07:23</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-965889.html</guid>
+<pubDate>Wed, 09 Dec 2026 02:22:00 +0300</pubDate>
+<title>Birçok ilde eğitime kar engeli</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2506000/kar-yagis-aa-2507518.jpg"/>Birçok ilde devam eden kar yağışı ve buzlanma riski nedeniyle eğitim öğretime bir gün ara verildi.
+]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2506000/kar-yagis-aa-2507518.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2506000/kar-yagis-aa-2507518.jpg" length="130459" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-965889.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2506000/kar-yagis-aa-2507518.jpg" class="type:primaryImage"/><h2>Birçok ilde devam eden kar yağışı ve buzlanma riski nedeniyle eğitim öğretime bir gün ara verildi.
+</h2><time class="op-published" dateTime="Wed, 09 Dec 2026 02:22:00 +0300">09/12/2026 02:22</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/tffnin-rivadaki-tesislerine-zorla-giren-58-kisi-gozaltina-alindi-965871.html</guid>
+<pubDate>Tue, 08 Dec 2026 19:21:00 +0300</pubDate>
+<title>TFF'nin Riva'daki tesislerine zorla giren 58 kişi gözaltına alındı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/tff-rivaaa-2509707.jpg"/>Türkiye Futbol Federasyonunun (TFF) Riva'daki Hasan Doğan Milli Takımlar Kamp ve Eğitim Tesislerine zorla giren 58 kişi gözaltına alındı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/tff-rivaaa-2509707.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/tff-rivaaa-2509707.jpg" length="154033" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/tffnin-rivadaki-tesislerine-zorla-giren-58-kisi-gozaltina-alindi-965871.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/tff-rivaaa-2509707.jpg" class="type:primaryImage"/><h2>Türkiye Futbol Federasyonunun (TFF) Riva'daki Hasan Doğan Milli Takımlar Kamp ve Eğitim Tesislerine zorla giren 58 kişi gözaltına alındı.</h2><time class="op-published" dateTime="Tue, 08 Dec 2026 19:21:00 +0300">08/12/2026 19:21</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/eski-adalet-bakani-bekir-bozdag-hayatini-kaybetti-965772.html</guid>
+<pubDate>Tue, 08 Dec 2026 08:18:00 +0300</pubDate>
+<title>Eski Adalet Bakanı Bekir Bozdağ hayatını kaybetti</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1762000/bekir-bozdag-aa-1762300.jpg"/>AK Parti Şanlıurfa Milletvekili ve eski Adalet Bakanı Bekir Bozdağ 61 yaşında hayatını kaybetti. Bozdağ için yarın saat 11.00’de önce TBMM’de daha sonra Ahmet Hamdi Akseki Camii’nde cenaze töreni düzenlenecek.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1762000/bekir-bozdag-aa-1762300.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1762000/bekir-bozdag-aa-1762300.jpg" length="52053" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/eski-adalet-bakani-bekir-bozdag-hayatini-kaybetti-965772.html</link>
+<author>TRT Haber-AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1762000/bekir-bozdag-aa-1762300.jpg" class="type:primaryImage"/><h2>AK Parti Şanlıurfa Milletvekili ve eski Adalet Bakanı Bekir Bozdağ 61 yaşında hayatını kaybetti. Bozdağ için yarın saat 11.00’de önce TBMM’de daha sonra Ahmet Hamdi Akseki Camii’nde cenaze töreni düzenlenecek.</h2><time class="op-published" dateTime="Tue, 08 Dec 2026 08:18:00 +0300">08/12/2026 08:18</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-965880.html</guid>
+<pubDate>Tue, 08 Dec 2026 21:11:00 +0300</pubDate>
+<title>Birçok ilde eğitime kar molası</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2160000/kars-kar-kar-tatili-aa-2161304.jpg"/>Birçok ilde devam eden kar yağışı ve buzlanma riski nedeniyle eğitim öğretime bir gün ara verildi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2160000/kars-kar-kar-tatili-aa-2161304.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2160000/kars-kar-kar-tatili-aa-2161304.jpg" length="77015" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-965880.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2160000/kars-kar-kar-tatili-aa-2161304.jpg" class="type:primaryImage"/><h2>Birçok ilde devam eden kar yağışı ve buzlanma riski nedeniyle eğitim öğretime bir gün ara verildi.</h2><time class="op-published" dateTime="Tue, 08 Dec 2026 21:11:00 +0300">08/12/2026 21:11</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/savunma-testlerinde-tarihi-fark-turkiye-avrupayi-katladi-965802.html</guid>
+<pubDate>Tue, 08 Dec 2026 11:00:00 +0300</pubDate>
+<title>Savunma testlerinde tarihi fark: Türkiye Avrupayı katladı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/savunma-sanayii-test-yapay-zeka-2509394.jpg"/>Selçuk Bayraktar’ın "Avrupa’nın bir yılda yaptığı testi biz bir günde yapıyoruz" açıklaması aslında Türkiye’nin geldiği noktayı göstermesi adına hayli değerli. Savunma sanayiinde Ankara’nın ilerleyişini anlatan uzmanlar, savaş paradigmalarının değiştiği bir ortamda Türkiye’nin doğru adımlarla hayli stratejik bir konuma yükseldiği görüşünde.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/savunma-sanayii-test-yapay-zeka-2509394.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/savunma-sanayii-test-yapay-zeka-2509394.jpg" length="144695" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/savunma-testlerinde-tarihi-fark-turkiye-avrupayi-katladi-965802.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/savunma-sanayii-test-yapay-zeka-2509394.jpg" class="type:primaryImage"/><h2>Selçuk Bayraktar’ın "Avrupa’nın bir yılda yaptığı testi biz bir günde yapıyoruz" açıklaması aslında Türkiye’nin geldiği noktayı göstermesi adına hayli değerli. Savunma sanayiinde Ankara’nın ilerleyişini anlatan uzmanlar, savaş paradigmalarının değiştiği bir ortamda Türkiye’nin doğru adımlarla hayli stratejik bir konuma yükseldiği görüşünde.</h2><time class="op-published" dateTime="Tue, 08 Dec 2026 11:00:00 +0300">08/12/2026 11:00</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/turk-ve-gurcu-emniyet-guclerinden-ortak-operasyon-19-supheli-yakalandi-965854.html</guid>
+<pubDate>Tue, 08 Dec 2026 15:05:00 +0300</pubDate>
+<title>Türk ve Gürcü emniyet güçlerinden ortak operasyon: 19 şüpheli yakalandı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2434000/kirmizi-bulten-yapay-zeka-2434273.jpg"/>İçişleri Bakanı Mustafa Çiftçi, Türk ve Gürcü emniyet güçlerinin Gürcistan'da düzenlediği ortak operasyonda, yeni nesil suç örgütleri kapsamında ve çeşitli suçlardan aranan 8'i kırmızı bültenli toplam 19 şüphelinin yakalandığını açıkladı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2434000/kirmizi-bulten-yapay-zeka-2434273.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2434000/kirmizi-bulten-yapay-zeka-2434273.jpg" length="69405" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/turk-ve-gurcu-emniyet-guclerinden-ortak-operasyon-19-supheli-yakalandi-965854.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2434000/kirmizi-bulten-yapay-zeka-2434273.jpg" class="type:primaryImage"/><h2>İçişleri Bakanı Mustafa Çiftçi, Türk ve Gürcü emniyet güçlerinin Gürcistan'da düzenlediği ortak operasyonda, yeni nesil suç örgütleri kapsamında ve çeşitli suçlardan aranan 8'i kırmızı bültenli toplam 19 şüphelinin yakalandığını açıkladı.</h2><time class="op-published" dateTime="Tue, 08 Dec 2026 15:05:00 +0300">08/12/2026 15:05</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/ozgur-ozele-dokunulmazlik-fezlekesi-965831.html</guid>
+<pubDate>Tue, 08 Dec 2026 12:25:00 +0300</pubDate>
+<title>Özgür Özel'e dokunulmazlık fezlekesi</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/ozgur-ozel-2509542.jpg"/>Ankara Cumhuriyet Başsavcılığınca 28. dönem milletvekilleri Mustafa Sarıgül, Özgür Özel, Veli Ağbaba ve Umut Akdoğan hakkında yasama dokunulmazlıklarının kaldırılması talebiyle düzenlenen fezlekeler Adalet Bakanlığına iletildi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/ozgur-ozel-2509542.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/ozgur-ozel-2509542.jpg" length="45607" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/ozgur-ozele-dokunulmazlik-fezlekesi-965831.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/ozgur-ozel-2509542.jpg" class="type:primaryImage"/><h2>Ankara Cumhuriyet Başsavcılığınca 28. dönem milletvekilleri Mustafa Sarıgül, Özgür Özel, Veli Ağbaba ve Umut Akdoğan hakkında yasama dokunulmazlıklarının kaldırılması talebiyle düzenlenen fezlekeler Adalet Bakanlığına iletildi.</h2><time class="op-published" dateTime="Tue, 08 Dec 2026 12:25:00 +0300">08/12/2026 12:25</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/ekonomi/asgari-ucret-icin-ilk-toplanti-yarin-tum-taraflara-davet-gonderdik-965790.html</guid>
+<pubDate>Tue, 08 Dec 2026 11:00:00 +0300</pubDate>
+<title>Asgari ücret için ilk toplantı yarın: Tüm taraflara davet gönderdik</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/vedat-isikhan-aa-2508344.jpg"/>Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Tespit Komisyonu toplantısı için tüm taraflara yazılı davet gönderildiğini, sosyal diyalog sürecinin gerçekleştirileceğine inandığını söyledi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/vedat-isikhan-aa-2508344.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/vedat-isikhan-aa-2508344.jpg" length="43364" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/ekonomi/asgari-ucret-icin-ilk-toplanti-yarin-tum-taraflara-davet-gonderdik-965790.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/vedat-isikhan-aa-2508344.jpg" class="type:primaryImage"/><h2>Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Tespit Komisyonu toplantısı için tüm taraflara yazılı davet gönderildiğini, sosyal diyalog sürecinin gerçekleştirileceğine inandığını söyledi.</h2><time class="op-published" dateTime="Tue, 08 Dec 2026 11:00:00 +0300">08/12/2026 11:00</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutune-kara-para-operasyonu-965780.html</guid>
+<pubDate>Tue, 08 Dec 2026 09:06:00 +0300</pubDate>
+<title>İmamoğlu çıkar amaçlı suç örgütüne kara para operasyonu</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2416000/ekrem-imamoglu-stok-2416167.jpg"/>“İmamoğlu çıkar amaçlı suç örgütü”ne yönelik yürütülen soruşturma kapsamında, suçtan elde edilen gelirlerin kripto para platformları aracılığıyla yurt dışına aktarıldığı iddiasına ilişkin 20 şüpheli gözaltına alındı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2416000/ekrem-imamoglu-stok-2416167.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2416000/ekrem-imamoglu-stok-2416167.jpg" length="140199" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutune-kara-para-operasyonu-965780.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2416000/ekrem-imamoglu-stok-2416167.jpg" class="type:primaryImage"/><h2>“İmamoğlu çıkar amaçlı suç örgütü”ne yönelik yürütülen soruşturma kapsamında, suçtan elde edilen gelirlerin kripto para platformları aracılığıyla yurt dışına aktarıldığı iddiasına ilişkin 20 şüpheli gözaltına alındı.</h2><time class="op-published" dateTime="Tue, 08 Dec 2026 09:06:00 +0300">08/12/2026 09:06</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/savunma/siper-1d-fuzesi-tcg-istanbuldan-basariyla-ateslendi-965782.html</guid>
+<pubDate>Tue, 08 Dec 2026 09:17:00 +0300</pubDate>
+<title>SİPER1D füzesi TCG İstanbul'dan başarıyla ateşlendi</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/siper-1d-2509351.jpg"/>HAVELSAN, ASELSAN ve ROKETSAN ile birlikte yürüttüğü entegrasyon projeleri kapsamında, Türkiye’nin millî uzun menzilli hava savunma kabiliyetlerine katkı sağlayan önemli bir başarıya daha imza attı. ]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/siper-1d-2509351.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/siper-1d-2509351.jpg" length="64817" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/savunma/siper-1d-fuzesi-tcg-istanbuldan-basariyla-ateslendi-965782.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/siper-1d-2509351.jpg" class="type:primaryImage"/><h2>HAVELSAN, ASELSAN ve ROKETSAN ile birlikte yürüttüğü entegrasyon projeleri kapsamında, Türkiye’nin millî uzun menzilli hava savunma kabiliyetlerine katkı sağlayan önemli bir başarıya daha imza attı. </h2><time class="op-published" dateTime="Tue, 08 Dec 2026 09:17:00 +0300">08/12/2026 09:17</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/gazzede-siddetli-firtina-100-binden-fazla-cadira-zarar-verdi-965777.html</guid>
+<pubDate>Tue, 08 Dec 2026 08:37:00 +0300</pubDate>
+<title>Gazze'de şiddetli fırtına 100 binden fazla çadıra zarar verdi</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/gazze-cadir-aa-2509135.jpg"/>Gazze, bu kışın şu ana kadarki en şiddetli hava koşullarına maruz kalırken, şiddetli rüzgar ve sağanak yağış yüz binlerce yerinden edilmiş Filistinlinin barınağını sular altında bıraktı veya kullanılamaz hale getirdi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/gazze-cadir-aa-2509135.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/gazze-cadir-aa-2509135.jpg" length="154499" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/gazzede-siddetli-firtina-100-binden-fazla-cadira-zarar-verdi-965777.html</link>
+<author>The Guardian</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/gazze-cadir-aa-2509135.jpg" class="type:primaryImage"/><h2>Gazze, bu kışın şu ana kadarki en şiddetli hava koşullarına maruz kalırken, şiddetli rüzgar ve sağanak yağış yüz binlerce yerinden edilmiş Filistinlinin barınağını sular altında bıraktı veya kullanılamaz hale getirdi.</h2><time class="op-published" dateTime="Tue, 08 Dec 2026 08:37:00 +0300">08/12/2026 08:37</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/nasa-nancy-grace-roman-uzay-teleskobunun-elde-ettigi-ilk-goruntuleri-yayinladi-965766.html</guid>
+<pubDate>Tue, 08 Dec 2026 07:15:00 +0300</pubDate>
+<title>NASA, Nancy Grace Roman Uzay Teleskobu'nun elde ettiği ilk görüntüleri yayınladı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/carina-nebula-complex-nasa-2509347.jpg"/>ABD Ulusal Havacılık ve Uzay Dairesi (NASA) "geniş görüş alanına sahip" Nancy Grace Roman Uzay Teleskobu'nun elde ettiği ilk görüntüleri yayınladı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/carina-nebula-complex-nasa-2509347.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/carina-nebula-complex-nasa-2509347.jpg" length="185378" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/nasa-nancy-grace-roman-uzay-teleskobunun-elde-ettigi-ilk-goruntuleri-yayinladi-965766.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/carina-nebula-complex-nasa-2509347.jpg" class="type:primaryImage"/><h2>ABD Ulusal Havacılık ve Uzay Dairesi (NASA) "geniş görüş alanına sahip" Nancy Grace Roman Uzay Teleskobu'nun elde ettiği ilk görüntüleri yayınladı.</h2><time class="op-published" dateTime="Tue, 08 Dec 2026 07:15:00 +0300">08/12/2026 07:15</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/ekonomi/gozler-merkez-bankasinin-faiz-kararinda-olacak-965775.html</guid>
+<pubDate>Tue, 08 Dec 2026 08:22:00 +0300</pubDate>
+<title>Gözler Merkez Bankası'nın faiz kararında olacak</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2372000/tcmb-merkez-bankasi-faiz-2372055.jpg"/>Yurt içinde gözler Türkiye Cumhuriyet Merkez Bankasının (TCMB) faiz kararına çevrilirken, perşembe günü açıklanacak karar öncesi beklenti anketine katılan ekonomistler, aralık ayında TCMB'nin politika faizini yüzde 36 seviyesinde sabit tutmasını bekliyor.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2372000/tcmb-merkez-bankasi-faiz-2372055.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2372000/tcmb-merkez-bankasi-faiz-2372055.jpg" length="97462" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/ekonomi/gozler-merkez-bankasinin-faiz-kararinda-olacak-965775.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2372000/tcmb-merkez-bankasi-faiz-2372055.jpg" class="type:primaryImage"/><h2>Yurt içinde gözler Türkiye Cumhuriyet Merkez Bankasının (TCMB) faiz kararına çevrilirken, perşembe günü açıklanacak karar öncesi beklenti anketine katılan ekonomistler, aralık ayında TCMB'nin politika faizini yüzde 36 seviyesinde sabit tutmasını bekliyor.</h2><time class="op-published" dateTime="Tue, 08 Dec 2026 08:22:00 +0300">08/12/2026 08:22</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/turk-pilotun-ilk-eurofighter-ucusu-965729.html</guid>
+<pubDate>Mon, 07 Dec 2026 16:28:00 +0300</pubDate>
+<title>Türk pilotun ilk Eurofighter uçuşu</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/turk-pilot-eurofighter-ucusu-2509256.jpg"/>Milli Savunma Bakanlığı (MSB), İngiltere'de Eurofighter Typhoon eğitimi alan Türk pilotunun ilk yalnız uçuşunu başarıyla gerçekleştirdiğini açıkladı. ]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/turk-pilot-eurofighter-ucusu-2509256.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/turk-pilot-eurofighter-ucusu-2509256.jpg" length="64363" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/turk-pilotun-ilk-eurofighter-ucusu-965729.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/turk-pilot-eurofighter-ucusu-2509256.jpg" class="type:primaryImage"/><h2>Milli Savunma Bakanlığı (MSB), İngiltere'de Eurofighter Typhoon eğitimi alan Türk pilotunun ilk yalnız uçuşunu başarıyla gerçekleştirdiğini açıkladı. </h2><time class="op-published" dateTime="Mon, 07 Dec 2026 16:28:00 +0300">07/12/2026 16:28</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-hayal-dahi-edilemeyecek-bir-konuma-ulastirdik-965734.html</guid>
+<pubDate>Mon, 07 Dec 2026 18:03:00 +0300</pubDate>
+<title>Cumhurbaşkanı Erdoğan: Türkiye'yi hayal dahi edilemeyecek bir konuma ulaştırdık</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/recep-tayyip-erdoganaa-2509300.jpg"/>Savunma sanayii olmak üzere askeri alanda güçlü ve caydırıcı olmanın tercihten öte bir zorunluluk olduğunu söyleyen Cumhurbaşkanı Erdoğan, "Büyük uğraşlar, mücadeleler, fedakarlıklar neticesinde Türkiye'yi bundan 24 sene önce hayal dahi edilemeyecek bir konuma ulaştırdık" açıklamasını yaptı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/recep-tayyip-erdoganaa-2509300.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/recep-tayyip-erdoganaa-2509300.jpg" length="57849" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-hayal-dahi-edilemeyecek-bir-konuma-ulastirdik-965734.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/recep-tayyip-erdoganaa-2509300.jpg" class="type:primaryImage"/><h2>Savunma sanayii olmak üzere askeri alanda güçlü ve caydırıcı olmanın tercihten öte bir zorunluluk olduğunu söyleyen Cumhurbaşkanı Erdoğan, "Büyük uğraşlar, mücadeleler, fedakarlıklar neticesinde Türkiye'yi bundan 24 sene önce hayal dahi edilemeyecek bir konuma ulaştırdık" açıklamasını yaptı.</h2><time class="op-published" dateTime="Mon, 07 Dec 2026 18:03:00 +0300">07/12/2026 18:03</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/kultur-sanat/2026da-126-kultur-varligi-turkiyeye-geri-getirildi-965693.html</guid>
+<pubDate>Mon, 07 Dec 2026 11:11:00 +0300</pubDate>
+<title>2026da 126 kültür varlığı Türkiyeye geri getirildi</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/iade-eser-2509099.jpg"/>Türkiye’den yurt dışına kaçırılan tarihi eserler 2026’da da ait olduğu topraklara dönmeye devam etti. ABD, İngiltere, İspanya, Fransa, Kanada ve Avustralya’dan toplam 126 kültür varlığının Türkiye’ye iadesi sağlandı. ]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/iade-eser-2509099.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/iade-eser-2509099.jpg" length="72088" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/kultur-sanat/2026da-126-kultur-varligi-turkiyeye-geri-getirildi-965693.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/iade-eser-2509099.jpg" class="type:primaryImage"/><h2>Türkiye’den yurt dışına kaçırılan tarihi eserler 2026’da da ait olduğu topraklara dönmeye devam etti. ABD, İngiltere, İspanya, Fransa, Kanada ve Avustralya’dan toplam 126 kültür varlığının Türkiye’ye iadesi sağlandı. </h2><time class="op-published" dateTime="Mon, 07 Dec 2026 11:11:00 +0300">07/12/2026 11:11</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-965737.html</guid>
+<pubDate>Mon, 07 Dec 2026 19:23:00 +0300</pubDate>
+<title>Birçok ilde eğitime kar molası</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1748000/kar-tatili-aa-1749076.jpg"/>Yoğun kar yağışı ve soğuk hava nedeniyle birçok ilde eğitim öğretime bugün ara verildi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1748000/kar-tatili-aa-1749076.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1748000/kar-tatili-aa-1749076.jpg" length="113946" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-965737.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1748000/kar-tatili-aa-1749076.jpg" class="type:primaryImage"/><h2>Yoğun kar yağışı ve soğuk hava nedeniyle birçok ilde eğitim öğretime bugün ara verildi.</h2><time class="op-published" dateTime="Mon, 07 Dec 2026 19:23:00 +0300">07/12/2026 19:23</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+</channel>
+</rss>
