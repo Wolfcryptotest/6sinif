@@ -1,4 +1,9 @@
-<!doctype html><html lang="tr"><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><title>Netpusula YKS</title></head><body>
+<!doctype html><html lang="tr"><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><title>Netpusula YKS</title>
+<meta name="description" content="TYT ve AYT için ücretsiz konu videoları, sorular ve çıkmış sınav takibi.">
+<meta property="og:type" content="website"><meta property="og:title" content="Netpusula YKS"><meta property="og:description" content="TYT ve AYT için ücretsiz konu videoları, sorular ve çıkmış sınav takibi."><meta property="og:url" content="https://wolfcryptotest.github.io/6sinif/yks/"><meta property="og:image" content="https://wolfcryptotest.github.io/6sinif/yks/paylas.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="tr_TR">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="ikon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#F3F5F8" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#111318" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Netpusula"></head><body>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Source+Sans+3:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
@@ -205,6 +210,7 @@ button.it:active,a.it:active,.kt-a:active{background:var(--paper)}
 nav.tabs .in{grid-template-columns:repeat(5,1fr)}nav.tabs a{font-size:.75rem;min-height:56px}
 .od-kart .btn.sm{min-height:42px}
 .alan{display:grid;gap:8px}.alan button{border:1px solid var(--line);background:var(--sheet);border-radius:10px;padding:10px 14px;text-align:left;min-height:54px}.alan button b{display:block;font-weight:700}.alan button span{font-size:.88rem;color:var(--muted)}.alan button[aria-checked=true]{border-color:var(--form);background:var(--form-soft)}
+.yuk{display:flex;gap:8px;margin-top:14px}.yuk .btn:first-child{flex:1}.yuk .btn{margin:0}.tarif{margin:12px 0;padding-left:22px}.tarif li{margin:10px 0}
 .seg.yil{display:grid;grid-template-columns:repeat(5,1fr)}@media(min-width:700px){.seg.yil{grid-template-columns:repeat(9,1fr)}}.seg.yil button{font-family:var(--f-mono);padding:0}
 .ck{padding:12px 16px;border-top:1px solid var(--line)}.ck:first-child{border-top:0}.ck small{font-weight:400;color:var(--muted)}.ck-s{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;margin-top:8px}
 .ck-b{border:1px solid var(--line);background:var(--paper);border-radius:10px;min-height:52px;padding:6px 8px;text-align:center}.ck-b span{display:block;font-weight:700;font-size:.95rem}.ck-b small{font-size:.8rem}.ck-b.d{background:var(--ok-soft);border-color:var(--ok)}.ck-b.y{border-color:var(--form)}
@@ -841,7 +847,7 @@ function panel(){
    ${due?satir("A.review()","Yanlışlarını tekrar et","Tekrar zamanı gelen sorular",due):""}
    ${satir("A.smart()","Akıllı test","Zayıf konularından 20 soru")}
    ${window.YKS_BILGE?satir("A.go('bilge')","Bilge’ye sor","Eksiklerin, planın, yanlışlarının nedeni"):""}
-  </div></div>`;
+  </div>${!yuklu()&&!S.yukGizle?`<div class="yuk"><button class="btn" onclick="A.yukle()">Uygulamayı yükle</button><button class="btn ghost" onclick="A.yukGizle()">Şimdi değil</button></div>`:""}</div>`;
 }
 function weakTopics(n){
   return Object.entries(S.stats).filter(([k,s])=>s.t>=3).map(([k,s])=>{const [d,kk]=k.split("|");return{d,k:kk,t:s.t,c:s.c,sc:(s.c+1)/(s.t+2)}}).filter(x=>DERS[x.d]).sort((a,b)=>a.sc-b.sc).slice(0,n);
@@ -958,11 +964,24 @@ function defter(){
 const defAcik=new Set();
 
 /* ---- Menü ---- */
+/* Yükleme: Android/bilgisayarda tarayıcının kendi penceresi; iPhone'da Apple izin vermediği için tarif gösterilir */
+let yukIstek=null;
+const yuklu=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();yukIstek=e});
+addEventListener("appinstalled",()=>{yukIstek=null;S.yukGizle=1;save();if(!Z)render()});
+function yukTarif(){
+  const u=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1),ic=/Instagram|FBAN|FBAV|FB_IAB/.test(u),an=/Android/.test(u);
+  const l=ic?["Sağ üstteki <b>⋯</b> menüsüne dokun.",`<b>${ios?"Safari’de aç":"Tarayıcıda aç"}</b>’ı seç.`,"Açılan sayfada yeniden <b>Uygulamayı yükle</b>’ye dokun."]
+   :ios?["Tarayıcının <b>Paylaş</b> düğmesine dokun (yukarı oklu kare). Görünmüyorsa önce <b>⋯</b> menüsünü aç.","Listeden <b>Ana Ekrana Ekle</b>’yi seç.","Sağ üstte <b>Ekle</b>’ye dokun."]
+   :an?["Tarayıcının sağ üstündeki <b>⋮</b> menüsünü aç.","<b>Uygulamayı yükle</b> ya da <b>Ana ekrana ekle</b>’yi seç."]
+   :["Chrome ya da Edge’de adres çubuğunun sağındaki <b>yükle</b> simgesine tıkla.","<b>Yükle</b>’yi seç."];
+  modal(`<h2>Uygulamayı yükle</h2><ol class="tarif">${l.map(x=>`<li>${x}</li>`).join("")}</ol>${ios&&!ic&&Object.keys(S.stats).length?`<p class="note">iPhone yüklenen uygulamayı boş başlatır. İlerlemeni taşımak için önce Menü › Yedekle ve taşı’dan yedek kodunu kopyala.</p>`:""}<button class="btn pri tam" onclick="A.close()">Tamam</button>`)}
 function menu(){
   return ust("Menü")+`<div class="iki">
   <div class="sec"><h2>Çalışma</h2><div class="lst">${satir("A.go('analiz')","İlerlemem","Başarı oranların, zayıf konuların, netlerin")}${satir("A.go('pomodoro')","Pomodoro","Süreli odaklanma ve mola")}</div></div>
   <div class="sec"><h2>Sınav</h2><div class="lst">${satir("A.go('takvim')","Sınav takvimi ve soru dağılımı","TYT, AYT ve YDT",)}${satir("A.go('puan')","TYT puanı hesapla","Netlerinden tahmini puan")}</div></div>
-  <div class="sec"><h2>Ayarlar</h2><div class="lst">${satir("A.go('ayar')","Hedefin ve günlük soru sayısı",`${ALAN_AD[S.alan]} · günde ${S.goal} soru`)}${satir("A.go('yedek')","Yedekle ve taşı","İlerlemeni başka cihaza aktar")}</div></div></div>`;
+  <div class="sec"><h2>Ayarlar</h2><div class="lst">${satir("A.go('ayar')","Hedefin ve günlük soru sayısı",`${ALAN_AD[S.alan]} · günde ${S.goal} soru`)}${satir("A.go('yedek')","Yedekle ve taşı","İlerlemeni başka cihaza aktar")}</div></div>
+  <div class="sec"><h2>Uygulama</h2><div class="lst">${yuklu()?"":satir("A.yukle()","Uygulamayı yükle","Ana ekranına ekle, internetsiz de açılsın")}${satir("A.paylas()","Arkadaşına gönder","Bağlantıyı paylaş")}</div></div></div>`;
 }
 function ayar(){
   return ust("Ayarlar","menu","Menü")+`
@@ -1165,6 +1184,9 @@ const A={
     if(b){b.classList.toggle("d",st.d);b.setAttribute("aria-pressed",st.d);b.textContent=st.d?"✓ Bu konuyu bitirdin":"Konuyu bitirdim"}else render()},
   konuQ(id,i){const m=MUF.find(x=>x.id===id),k=m.k[i];startQuiz(draw({d:[m.d],k:k[2]},10),{title:`${m.ad} · ${k[0]}`,mode:"learn"})},
   dersTest(id){const m=MUF.find(x=>x.id===id);startQuiz(draw({d:[m.d],s:BANK.concat(GEN).some(x=>x.d===m.d&&x.s===m.sinav)?m.sinav:null},20),{title:`${m.sinav} ${m.ad}`,mode:"learn"})},
+  async yukle(){if(!yukIstek)return yukTarif();const i=yukIstek;yukIstek=null;try{i.prompt();await i.userChoice}catch(e){yukTarif()}},
+  yukGizle(){S.yukGizle=1;save();render();toast("Menü’den istediğin zaman yükleyebilirsin")},
+  async paylas(){const url=location.href.split(/[?#]/)[0];if(navigator.share){try{await navigator.share({title:"Netpusula YKS",text:"TYT ve AYT için ücretsiz konu videoları ve sorular",url});return}catch(e){if(e.name==="AbortError")return}}try{await navigator.clipboard.writeText(url);toast("Bağlantı kopyalandı")}catch(e){modal(`<h2>Bağlantı</h2><p style="overflow-wrap:anywhere">${url}</p><button class="btn tam" onclick="A.close()">Tamam</button>`)}},
   close(){document.getElementById("layer").innerHTML=""},
   setAlan(v){S.alan=v;S.alanOk=1;if(S.ozel&&!S.ozel.basla)S.ozel.gun="";save();render()},
   sf(k,v){soruF[k]=v;if(k==="m")soruF.k="";render()},
@@ -1234,5 +1256,6 @@ render();
 </script>
 <script src="yks-bilge.js"></script>
 <script src="yks-ozel-ders.js"></script>
+<script>if("serviceWorker" in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
 
 </body></html>
