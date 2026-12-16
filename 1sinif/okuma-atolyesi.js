@@ -521,7 +521,7 @@
     ["Primo Türk Çocuğu", "Ömer Seyfettin", "Hikâye", 8], ["Kızıl Elma Neresi?", "Ömer Seyfettin", "Hikâye", 7], ["Yüksek Ökçeler", "Ömer Seyfettin", "Hikâye", 9], ["Perili Köşk", "Ömer Seyfettin", "Hikâye", 7],
     ["Pireler", "Ömer Seyfettin", "Hikâye", 8], ["Üç Nasihat", "Ömer Seyfettin", "Hikâye", 9], ["Zeytin Ekmek", "Ömer Seyfettin", "Hikâye", 9], ["Bahar ve Kelebekler", "Ömer Seyfettin", "Hikâye", 9],
     ["Çakmak", "Ömer Seyfettin", "Hikâye", 6], ["Büyücü", "Ömer Seyfettin", "Hikâye", 8], ["İlk Namaz", "Ömer Seyfettin", "Hikâye", 8], ["Bir Hatıra", "Ömer Seyfettin", "Hikâye", 7],
-    ["Aleko", "Ömer Seyfettin", "Hikâye", 8], ["Kurumuş Ağaçlar", "Ömer Seyfettin", "Hikâye", 7], ["Dünyanın Düzeni", "Ömer Seyfettin", "Hikâye", 9], ["Velinimet", "Ömer Seyfettin", "Hikâye", 7],
+    ["Aleko", "Ömer Seyfettin", "Hikâye", 9], ["Kurumuş Ağaçlar", "Ömer Seyfettin", "Hikâye", 7], ["Dünyanın Düzeni", "Ömer Seyfettin", "Hikâye", 9], ["Velinimet", "Ömer Seyfettin", "Hikâye", 7],
     ["Korkunç Bir Ceza", "Ömer Seyfettin", "Hikâye", 9], ["Yuf Borusu Seni Bekliyor", "Ömer Seyfettin", "Hikâye", 7], ["Kır Sineği", "Ömer Seyfettin", "Hikâye", 8], ["Vire", "Ömer Seyfettin", "Hikâye", 7],
     ...Object.entries(YEREL).map(([t, e]) => [t, e.yazar, e.tur, e.sinif]),
     ["Parayı Veren Düdüğü Çalar", "Nasreddin Hoca", "Fıkra", 5], ["O Konuşursa Bu da Düşünür", "Nasreddin Hoca", "Fıkra", 5], ["Beni Baş Aşağı Gömün", "Nasreddin Hoca", "Fıkra", 5],
@@ -582,7 +582,8 @@
     kok.querySelectorAll("table,style,script,.ambox,[class*='mbox'],[class*='sister'],[class*='kardes'],[class*='license'],[class*='lisans'],[class*='metadata'],[role='navigation'],.toc,#toc,sup.reference,ol.references,.reference,.mw-references-wrap,.mw-editsection,.noprint,.ws-noexport,.navbox,img,figure,.thumb,.licenseContainer,#headertemplate,.header_template,.ws-header,.catlinks,.pagenum,.ws-pagenum,.mw-empty-elt,.mw-kartographer-maplink").forEach((e) => e.remove());
     kok.querySelectorAll("br").forEach((b) => b.replaceWith("\n"));
     kok.querySelectorAll("p,div,h1,h2,h3,h4,h5,h6,li,dd,dt,blockquote,center,pre,section").forEach((b) => b.append("\n\n"));
-    const par = kok.textContent.replace(/\r/g, "").split(/\n[ \t ]*\n/)
+    // Bazı sayfalarda (ör. Kütük) metnin sonuna düzenleyici menüsü ve eserin ikinci kopyası yapıştırılmış; oradan sonrası atılır.
+    const par = kok.textContent.replace(/\r/g, "").replace(/\n\s*Gelişmiş\s+Özel karakterler\s+Yardım[\s\S]*$/, "").split(/\n[ \t ]*\n/)
       .map((s) => s.split("\n").map((x) => x.replace(/[ \t ]+/g, " ").trim()).filter(Boolean).join("\n"))
       .filter((s) => s && !/^(Kaynak|İkincil kaynak|Telif durumu|İlk yayımlanış|Kaynakça)\s*:/i.test(s) && !/kamuya maledilmiştir|Fikir ve Sanat Eserleri Kanunu|koruma süresi dolmuştur|tamamlanmamış olduğu yönünde|kardeş projeler|Vikiveri ögesi|Daha fazla bilgi$/i.test(s) && !/^\[?\d+\]?$/.test(s));
     return { par, alt, eksik };
@@ -766,6 +767,90 @@
       ["Barhan Bey kuyuya ve sarnıca siyah toz döktürerek ne yapmak istedi?", "Düşmanın suyu zehirli sanıp içmekten korkmasını", ["Suyu gerçekten zehirleyip düşmanı öldürmeyi", "Kışın suyun donmasını önlemeyi", "Suyu kendi askerleri için temizlemeyi"]],
       ["Şövalyeler kaleye girdikten hemen sonra Türk askerleri ne yaptı?", "Tümseği tutup düşmanın dışarıdaki cephanesini ele geçirdi.", ["Memleketlerine doğru hızla yola çıktı.", "Kale duvarlarına merdiven dayayıp hücum etti.", "Padişahtan yardım istemek için ulak gönderdi."]],
       ["Hikâyenin ana düşüncesi aşağıdakilerden hangisidir?", "Akıl ve tedbir, sayıca üstün düşmanı bile yenebilir.", ["Sayıca kalabalık olan taraf her savaşı kazanır.", "Zor durumdaki komutan hemen teslim olmalıdır.", "Düşmanla konuşmak her zaman yenilgi getirir."]]
+    ],
+    "Çakmak": [
+      ["İboş ile Mıstık, Makedonya'dayken ne iş yapardı?", "Sürücülük ve mevsimlik ticaret", ["Çiftçilik ve bahçıvanlık", "Fırıncılık ve bakkallık", "Marangozluk ve demircilik"]],
+      ["İboş'a neden \"Bir pire için yorgan yakan\" derlerdi?", "En küçük hakkının bile peşini bırakmadığı için", ["Evinin temizliğine herkesten çok düşkün olduğu için", "Çok cömert olup parasını arkadaşlarına dağıttığı için", "Dalgın olduğundan eşyalarını sık sık kaybettiği için"]],
+      ["Mıstık mahkemede davayı nasıl kazandı?", "Çakmağı almadığına yalan yere yemin ederek", ["Çakmağın kendisine ait olduğunu kanıtlayarak", "Yanında getirdiği iki şahidi konuşturarak", "İboş'tan özür dileyip onunla anlaşarak"]],
+      ["Mıstık, davayı kazandığı hâlde çakmağı neden geri verdi?", "Mahkeme parası çakmağın değerinden fazla olduğu için", ["Yaptığından utanıp arkadaşından af dilemek istediği için", "Hâkim onun yalan söylediğini anlayıp ceza verdiği için", "Çakmağın bozuk olduğunu mahkemede fark ettiği için"]],
+      ["Mıstık'ın, başkalarını yalan yere yemin etmekle suçladıktan sonra yaptıkları neyi gösterir?", "Kınadığı kusurun kendisinde de olduğunu", ["Verdiği sözü her zaman tuttuğunu", "Arkadaşlığa her şeyden çok değer verdiğini", "Mahkemelere hiç güvenmediğini"]]
+    ],
+    "Kütük": [
+      ["Esir aldığı iki Türk gencini kaleden gönderirken Zondi ne yaptı?", "Onları güzelce giydirip ceplerini altınla doldurdu.", ["Serbest bırakmak için paşadan yüksek bir fidye istedi.", "Onları bir daha savaşmamaları için yemin ettirdi.", "Türk ordusunun planlarını anlatmaya zorladı."]],
+      ["Arslan Bey'in en yakın adamları bile onun planını neden bilmiyordu?", "Sırların duyulacağını düşünüp planını saklardı.", ["Son ana kadar kendisinin de bir planı yoktu.", "Planı yalnızca Ali Paşa'ya mektupla bildirmişti.", "Adamları planı dinlemek istemeyip uyumuşlardı."]],
+      ["Arslan Bey, kaleyi almak için havanın nasıl olmasını bekledi?", "Sisli", ["Güneşli", "Karlı", "Rüzgârlı"]],
+      ["Kaledekileri teslim olmaya razı eden büyük \"top\" aslında neydi?", "Siyaha boyanmış kocaman bir ağaç kütüğü", ["İstanbul'un fethinde kullanılan gerçek bir top", "Düşmandan ele geçirilmiş eski ve bozuk bir top", "Üzeri çullarla örtülmüş büyük bir yük arabası"]],
+      ["Hikâyenin ana düşüncesi aşağıdakilerden hangisidir?", "Akıl, bazen silah kullanmadan da zafer kazandırır.", ["Savaşı her zaman en büyük topu olan taraf kazanır.", "İyi bir komutan planını bütün askerlerine anlatır.", "Yüksek yere kurulan kaleleri kimse ele geçiremez."]]
+    ],
+    "Ferman": [
+      ["Konak yerinde padişahın otağı neden kurulamamıştı?", "Otağcılar fırtınada yollarını kaybettiği için", ["Padişah o gece Semlin'de kalmak istediği için", "Haydutlar otağı taşıyan develeri kaçırdığı için", "Sadrazam otağı İstanbul'da unuttuğu için"]],
+      ["Tosun Bey, otağın kaybolması yüzünden kimi ağır sözlerle eleştirdi?", "Sadrazamı", ["Padişahı", "Yeniçeri ağasını", "Kazasker Perviz Efendi'yi"]],
+      ["Tosun Bey, taşıdığı fermanı açınca ne öğrendi?", "Kendi idam emrini taşıdığını", ["Beylerbeyi yapıldığını", "Niş kalesinin kuşatıldığını", "Otağın bulunduğunu"]],
+      ["Tosun Bey önce kaçmayı düşündüğü hâlde bundan neden vazgeçti?", "Padişahın emrinden çıkmama öğüdünü hatırladığı için", ["Atı çok yorulduğundan uzağa gidemeyeceğini anladığı için", "Çiftlikteki adamların onu yakalayacağından korktuğu için", "Niş Beyi'nin kendisini saklayacağına güvendiği için"]],
+      ["Fermanı okuyan ihtiyar Bey, Tosun Bey'e ne önerdi?", "Af isteğini yazıp padişaha ulaştırmayı", ["Hemen İran'a kaçıp izini kaybettirmeyi", "Fermanı yakıp hiç gelmemiş gibi yapmayı", "Yanına asker toplayıp İstanbul'a yürümeyi"]]
+    ],
+    "Büyücü": [
+      ["Şam halkı Doğan'ı neden uğursuz sayıyordu?", "Evinde ne yaptığını bilmedikleri için", ["Komşularının eşyasını çaldığı için", "Düşmana gizlice haber gönderdiği için", "Çarşıda insanlarla kavga ettiği için"]],
+      ["Durumu araştıran Ferruhşah, Doğan hakkında hangi sonuca vardı?", "Kimseye zararı olmayan bir bilgin olduğu", ["Halkı büyüyle korkutan bir sahtekâr olduğu", "Haçlılar için çalışan gizli bir casus olduğu", "Hazine saklayan zengin bir tüccar olduğu"]],
+      ["Selahaddin, büyüye inanmadığı hâlde Doğan'ı şehirden neden gönderdi?", "Halk arasında kavga çıkmasını önlemek için", ["Onu Akkâ kalesinin komutanı yapmak için", "Yeni buluşlarını başkentte denetlemek için", "Kitaplarını ve aletlerini ele geçirmek için"]],
+      ["Düşmanın Akkâ önüne kurduğu burçlar ilk başta neden yakılamadı?", "Deriyle ve yanmaz maddelerle kaplı oldukları için", ["Sürekli yağan yağmurla ıslanıp durdukları için", "Tamamı demirden ve taştan yapıldıkları için", "Kaleden atılan ateşin ulaşamayacağı kadar uzak oldukları için"]],
+      ["Kaleyi kurtaran Doğan, hikâyenin sonunda sultandan ne istedi?", "Onu emir yapmak isteyen halktan kurtarılmayı", ["Yüz bin dinarla bir deve ve geniş topraklar", "Şam'daki evinin ve aletlerinin geri verilmesini", "Kendisine kötü davranan Şamlıların cezalandırılmasını"]]
+    ],
+    "Pireler": [
+      ["Hikâyedeki İtalyan veterinere göre Koton neden hastalanmıştı?", "Sürekli uyuyup hiç hareket etmediği için", ["Sokakta bozulmuş yiyecekler yediği için", "Başka bir hasta köpekten mikrop kaptığı için", "Sahipleri ona yeterince yemek vermediği için"]],
+      ["Anlatıcı, veterinerin \"bir avuç pire\" önerisini duyunca nasıl davrandı?", "Alay edildiğini sanıp ona hakaret etti.", ["Öneriyi çok mantıklı bulup teşekkür etti.", "Hiçbir şey söylemeden başka bir şehre gitti.", "Gülerek veterinere iki kat ücret ödedi."]],
+      ["Anlatıcı, Koton için pireleri nerede buldu?", "Arkadaşının mağazasındaki çuval deposunda", ["Oturdukları apartmanın bodrumunda", "İtalyan veterinerin bahçesindeki kulübede", "İzmir'deki otelin eski halılarında"]],
+      ["İhtiyar veterinere göre bir hastalığı tedavi etmek için önce ne yapılmalıdır?", "Hastalığın nedeni bulunmalıdır.", ["Hemen güçlü bir ilaç verilmelidir.", "Hasta her gün yıkanmalıdır.", "Hasta uzun süre uyutulmalıdır."]],
+      ["Anlatıcının veterinere karşı tutumu hikâye boyunca nasıl değişti?", "Önce kızdı, sonra pişman olup sözünü dinledi.", ["Önce güvendi, sonra kandırıldığını anladı.", "Baştan sona ona kızgın kaldı.", "Baştan sona ona hayranlık duydu."]]
+    ],
+    "Bir Hatıra": [
+      ["Genç anlatıcının uykularını aylarca kaçıran şey neydi?", "Anlamını çözemediği kısa bir cümle", ["Okulda kaldığı zor bir matematik sınavı", "İzmir'den ayrılmak zorunda kalması", "Kaybettiği değerli bir kitap"]],
+      ["Anlatıcıya bu konuda yardım eden Logaritmacı Hasan kimdir?", "Eski matematik öğretmeni", ["Çocukluk arkadaşı", "Kıraathanenin sahibi", "Ünlü bir filozof"]],
+      ["Hasan, yeşile boyanmış kaz ve at gibi kişneyen kedi örnekleriyle neyi anlatmak istiyor?", "Kendine uymayan duruma giren insanın gülünç olduğunu", ["Hayvanların insanlardan daha akıllı davrandığını", "Her insanın çalışarak istediği mesleği yapabileceğini", "Doğada hiçbir canlının birbirine benzemediğini"]],
+      ["Memiş Ağa \"paşa\" olmadan önce köyünde nasıl biriydi?", "Sözü dinlenen, saygı gören biriydi.", ["Kimsenin güvenmediği bir tüccardı.", "Herkesin güldüğü bir palyaçoydu.", "Çok kitap okuyan bir öğretmendi."]],
+      ["Memiş Paşa, açık havada bile palto ve şemsiyesini uşaklarına neden taşıtıyordu?", "Herkes ona bakıp saygı göstersin diye", ["Havanın birden bozacağından korktuğu için", "Eşyalarını pazarda satmak istediği için", "Doktoru ona üşümemesini söylediği için"]]
+    ],
+    "Kurumuş Ağaçlar": [
+      ["Deli Murat hacca gitmek istediği hâlde neden çekiniyordu?", "Geçmişteki büyük suçlarından utandığı için", ["Yolculuk için yeterli parası olmadığı için", "Yolda düşmanlarının onu beklediğini bildiği için", "Ağır bir hastalıktan yeni kurtulduğu için"]],
+      ["Karababa'nın gösterdiği iki yoldan Deli Murat hangisini seçti?", "Gelen geçen herkesi doyuracağı bir menzil açmayı", ["Servetinin tamamını satıp tekkede yaşamayı", "Yaktığı köyleri yeniden kurup halkını geri getirmeyi", "Ölümü hak eden bir adamı bulup cezalandırmayı"]],
+      ["Deli Murat affedildiğini nasıl anlayacaktı?", "Diktiği kurumuş ağaçlar çiçek açınca", ["Rüyasında bir deveye binince", "Karababa ona mektup yazınca", "Kırk yolcu ona teşekkür edince"]],
+      ["Deli Murat tabancasını ateşlerken aslında ne yapmak istiyordu?", "Atı durdurup yolcuya yemek yedirmek", ["Yolcunun üzerindeki mektubu almak", "Kaçan yolcuyu cezalandırmak", "Uşaklarına nişancılığını göstermek"]],
+      ["Yolcunun üzerinden çıkan mektup neyi ortaya çıkardı?", "Herkesin iyi bildiği adamın bir kadına kötülük edeceğini", ["Adamın Deli Murat'ın yıllardır aradığı kardeşi olduğunu", "Adamın menzile yardım için para götürdüğünü", "Adamın Karababa'nın gönderdiği bir haberci olduğunu"]]
+    ],
+    "Velinimet": [
+      ["Otomobilden inen zengin genç, eskiden Hasan'ın nesiydi?", "Selanik'teki uşağı", ["Okuldaki öğrencisi", "Fabrikadaki ortağı", "İzmir'deki komşusu"]],
+      ["Hasan, köpeği Koton'u hangi özelliği nedeniyle Ahmet'e örnek gösterdi?", "Yarını düşünüp yiyeceğini sakladığı için", ["Sahibini hırsızlara karşı koruduğu için", "Aç kaldığında bile hiç ses çıkarmadığı için", "Bahçedeki çiçeklere zarar vermediği için"]],
+      ["Hasan, aç olduğunu söyleyen Ahmet'e neden para vermedi?", "Karşılıksız yardımın onun azmini kıracağını düşündüğü için", ["Ahmet'in kendisine yalan söylediğinden emin olduğu için", "O gün yanında hiç para bulunmadığını fark ettiği için", "Ahmet eskiden ondan aldığı borcu geri ödemediği için"]],
+      ["Hasan, para vermek yerine Ahmet için ne yaptı?", "Ona çalışabileceği yerleri gösterdi.", ["Onu yeniden uşak olarak yanına aldı.", "Onu evine götürüp yemek yedirdi.", "Ona okuması için kitaplar verdi."]],
+      ["Anlatıcı, zengin genç için neden \"Yeni zengin işte\" diyerek yüzünü ekşitti?", "Onun başarısını içten içe kıskandığı için", ["Gencin kendisine selam vermeden gittiğini gördüğü için", "Gencin parasını haksız yoldan kazandığını öğrendiği için", "Gencin eski dostunu unutup kibirlendiğini düşündüğü için"]]
+    ],
+    "Yuf Borusu Seni Bekliyor": [
+      ["Hikâyeye göre Câbir Paşa rütbelerini nasıl kazanmıştı?", "Saraylı eşinin sayesinde", ["Savaşlarda gösterdiği kahramanlıkla", "Askerî okulu birincilikle bitirerek", "Uzun yıllar sınırda görev yaparak"]],
+      ["Emekli olan paşa, geçim sıkıntısı artınca köşkün zemin katını ne yaptı?", "Bakkal dükkânına çevirdi.", ["Okul olarak bağışladı.", "Askerlere kışla yaptı.", "Komşusuna sattı."]],
+      ["Takunyalı Fitnat, paşayı neyle suçladı?", "Halkın şeker hakkından çalmakla", ["Veresiye defterini kaybetmekle", "Dükkânı geç saatte açmakla", "Mahalleye hiç selam vermemekle"]],
+      ["Her gün paşayı görmezden gelenlerin, o üniformasını giyince eğilip kutlaması neyi gösterir?", "Saygılarının içten değil, makama göre olduğunu", ["Paşayı yıllardır gizlice çok sevdiklerini ve özlediklerini", "Paşanın bakkallığından çok memnun kaldıklarını", "Paşayı başka biriyle karıştırdıklarını"]],
+      ["Hikâyenin sonunda Fitnat'ı öteki insanlardan ayıran nedir?", "Paşa hakkındaki düşüncesini değiştirmemesi", ["Paşaya yeni görevinde başarılar dilemesi", "Paşadan özür dileyip onu yolcu etmesi", "Paşayı tanımayıp ona kim olduğunu sorması"]]
+    ],
+    "Kır Sineği": [
+      ["Anlatıcı neden kitaplarını karıştırmaya başladı?", "Yağmurlu bir kış günü canı sıkıldığı için", ["Sınavına çalışmak için bir kitap aradığı için", "Evden taşınacağı için eşyalarını topladığı için", "Arkadaşına hediye edecek bir kitap seçtiği için"]],
+      ["Anlatıcı, eski cep defterinin sayfaları arasında ne buldu?", "Bir çiçekle birlikte kurumuş bir sinek", ["Bir dostundan gelmiş eski bir mektup", "Çocukken çekilmiş solgun bir fotoğraf", "Unuttuğu bir miktar kâğıt para"]],
+      ["Defterdeki yazılar ne zaman yazılmıştı?", "Dört yıl önce", ["Bir ay önce", "On yıl önce", "Çocukluğunda"]],
+      ["Anlatıcının bulduğu şey karşısındaki duygusu hangisidir?", "Tatlı bir hüzün", ["Büyük bir korku", "Derin bir öfke", "Hafif bir tiksinti"]],
+      ["Anlatıcı o sayfayı neden özenle yeniden kapattı?", "Eski bir bahar hatırasını bozmamak için", ["Yazdıklarını kimsenin okumasını istemediği için", "Sinekten kurtulup defteri temizlemek için", "Yarım kalan şiiri daha sonra bitirmek için"]]
+    ],
+    "Bir Temiz Havlu Uğruna": [
+      ["Üç arkadaş bu konuşmayı nerede yapıyor?", "Kalabalık bir Boğaz vapurunda", ["Sarıyer'deki okulun bahçesinde", "Sümbülefendi'deki bir evde", "Deniz kıyısındaki bir kahvede"]],
+      ["Zayıf arkadaş, evlenmeden önce annesinden neye dikkat etmesini istemişti?", "İstemediği üç özelliğin gelinde olmamasına", ["Gelinin zengin bir aileden gelmesine", "Gelinin okuma yazma bilmesine", "Gelinin kendisiyle önceden tanışmasına"]],
+      ["Zayıf arkadaş, mutsuz olduğu hâlde eşinden neden ayrılmadı?", "Eşinin bunda bir suçu olmadığını düşündüğü için", ["Annesi ayrılmasına kesin olarak izin vermediği için", "Zamanla eşini çok sevmeye başladığı için", "Eşinin ailesinden çok çekindiği için"]],
+      ["Şişman arkadaşın annesi, gelin olarak seçtiği kızı neden beğendi?", "Evi tertemizdi ve ona temiz bir havlu tutmuştu.", ["Çok kitap okumuştu ve güzel konuşuyordu.", "Soylu ve zengin bir ailenin tek kızıydı.", "Oğluyla uzun zamandır tanışıyor ve anlaşıyordu."]],
+      ["İki arkadaşın anlattıklarından çıkan ortak düşünce hangisidir?", "Evlilikte kişilerin kendi isteği göz ardı edilmemelidir.", ["Mutlu olmak için evin temiz olması tek başına yeterlidir.", "Anneler çocukları için her zaman en doğru seçimi yapar.", "Eski günleri konuşmak insana bütün dertlerini unutturur."]]
+    ],
+    "Aleko": [
+      ["Küçük Ali, kafiledeki papaza neden adının \"Aleko\" olduğunu söyledi?", "Kendisine yardım etmeyeceklerinden korktuğu için", ["Ailesi ona küçükken bu adı verdiği için", "Jandarmalardan kaçan bir suçlu olduğu için", "Kafiledeki bir çocukla yer değiştirdiği için"]],
+      ["Ali, köyündeki hocanın Hristiyanlar hakkında ne dediğini hatırlıyordu?", "Onlara kötülük etmenin büyük günah olduğunu", ["Onlarla hiçbir zaman konuşulmaması gerektiğini", "Onların köyden uzaklaştırılması gerektiğini", "Onların dilini öğrenmenin yasak olduğunu"]],
+      ["Papaz, Ali'yi Çanakkale'ye hangi görevle gönderdi?", "İngiliz komutana gizli bir mektup götürmesi için", ["Yaralı askerlere yiyecek ve ilaç taşıması için", "Ailesini bulup köye geri getirmesi için", "Türk paşasından köy için yardım istemesi için"]],
+      ["Ali, kendisine verilen mektubu ne yaptı?", "Türk paşasına ulaştırdı.", ["Yolda ırmağa attı.", "Jandarma karakoluna bıraktı.", "Okumadan papaza geri verdi."]],
+      ["Son bölümde okurun acı duymasını sağlayan anlatım özelliği hangisidir?", "Paşanın bilmediği sonu okurun biliyor olması", ["Olayların Ali'nin ağzından anlatılıyor olması", "Hikâyenin mutlu bir kavuşmayla bitiyor olması", "Yazarın olayın gerçek nedenini okurdan saklaması"]]
     ]
   };
   const KITAP_SORU = Object.assign({}, YEREL_SORU, VK_SORU, window.KITAP_SORU || {});
