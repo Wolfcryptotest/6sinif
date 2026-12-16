@@ -216,7 +216,7 @@ nav.tabs .in{grid-template-columns:repeat(5,1fr)}nav.tabs a{font-size:.75rem;min
 .ck-b{border:1px solid var(--line);background:var(--paper);border-radius:10px;min-height:52px;padding:6px 8px;text-align:center}.ck-b span{display:block;font-weight:700;font-size:.95rem}.ck-b small{font-size:.8rem}.ck-b.d{background:var(--ok-soft);border-color:var(--ok)}.ck-b.y{border-color:var(--form)}
 .cf{margin:10px 0 4px}.cr{display:grid;grid-template-columns:40px repeat(5,minmax(0,1fr));gap:6px;align-items:center;justify-items:center;padding:5px 0;border-top:1px solid var(--line);max-width:460px}.cr:first-child{border-top:0}.cr .mono{font-weight:700;justify-self:start}.cr .mono small{display:block;font-size:.72rem;font-weight:400;color:var(--muted)}
 .cb{width:42px;height:42px;border-radius:50%;border:2px solid var(--form);background:none;color:var(--form);font-family:var(--f-display);font-weight:800;padding:0}.cb.on{background:var(--lead);border-color:var(--lead);color:var(--lead-ink)}.cb.ok{background:var(--ok);border-color:var(--ok);color:#fff}
-.cr.s{grid-template-columns:14px 28px 1fr auto;justify-items:start;max-width:none;min-height:46px}.cr.s select{width:auto;max-width:150px;min-height:42px}
+.cr.s{grid-template-columns:14px 28px 1fr auto;justify-items:start;max-width:none;min-height:46px}.cr-y .lnk{display:block;padding:6px 0;font-size:.9rem}.cr.s select{width:auto;max-width:150px;min-height:42px}
 /* ---- Ekrana göre düzen: kullanıcıya sorulmaz; genişlik değişince (tablet döndürme, pencere küçültme) kendiliğinden uyarlanır ----
    <700px telefon: altta sekmeler · 700px+ tablet ve yatay telefon: solda dar menü · 1100px+ bilgisayar: solda geniş menü, iki sütun */
 @media (min-width:700px){
@@ -687,6 +687,7 @@ function soruOzet(t){let h=2166136261;for(let i=0;i<t.length;i++){h^=t.charCodeA
 
 /* ============ Dersler, konular ve videolar ============ */
 let dersSel=null,konuSel=null,cikSel=null;
+const konuYolu=q=>{for(const m of alanMuf().concat(MUF)){if(m.d!==q.d)continue;const i=m.k.findIndex(k=>(k[2]||[]).includes(q.k));if(i>=0)return`dersler/${m.id}/${i}`}return""};
 const kKey=(m,k)=>m.id+"|"+k[0];
 const kDurum=(m,k)=>S.konu[kKey(m,k)]||{};
 function kStat(m,k){let t=0,c=0;(k[2]||[]).forEach(n=>{const s=S.stats[m.d+"|"+n];if(s){t+=s.t;c+=s.c}});return{t,c}}
@@ -903,6 +904,9 @@ const CIK_SAY={
  2020:[[[3,5,8,12],[17,18,19,20,22],[24,26,29,32],[36,39,41],44],[[3,6,10,12],[14,16,18,21,22],[25,27,30,32],[36,40,43],48]],
  2019:[[[3,5,8,12],[17,18,19,21,22],[24,26,29,31],[35,38,39],43],[[3,6,10,12],[14,16,19,22,24],[26,28,31,33],[37,41,44],49]],
  2018:[[[3,6,8,11],[16,17,18,19,20],[22,24,27,30],[34,36,38],42],[[3,6,9,11],[13,15,18,21,23],[25,28,30,33],[37,42,45],50]]};
+/* Çözüm: MEB OGM Materyal'de yıl yıl video çözümler (listede olan yıllar) ve konu konu 2018–2026 kitapları. Tek soru için YouTube araması. */
+const CIK_MEB=["2018","2019","2021","2022","2023","2024"],MEB_COZUM="https://ogmmateryal.eba.gov.tr/yks-cikmis-soru-cozumleri",MEB_KITAP="https://ogmmateryal.eba.gov.tr/yks-cikmis-soru-kitaplari";
+const cikCoz=(y,m,t,no)=>"https://www.youtube.com/results?search_query="+encodeURIComponent(`${y} ${m.sinav} ${cikAd(m.id,t)} ${no}. soru çözümü`);
 const CIK_ILK=[[["Türkçe",1,11,21,31],["Sosyal",1,6,11,16,21],["Temel",1,11,21,31],["Fen",1,8,15]],[["Türk Dili",1,13,25,35],["Sosyal",1,12,23,35,41],["Matematik",1,11,21,31],["Fen",1,15,28]]];
 const cikSay=(y,sinav,t)=>{const a=sinav==="AYT"?1:0,x=CIK_ILK[a].findIndex(l=>t[0].startsWith(l[0]));return CIK_SAY[y][a][x][CIK_ILK[a][x].indexOf(t[1])-1]};
 const cikPdf=(y,sinav,s)=>"https://dokuman.osym.gov.tr/pdfdokuman/"+CIK_YIL[y][sinav==="AYT"?1:0]+(s?"#page="+s:"");
@@ -936,7 +940,7 @@ function cikSet(y,d,i){
     if(asama===1)return`<div class="cr"><span class="mono">${t[1]+j}</span>${[..."ABCDE"].map(h=>bub(j,h,a===h?"on":"",`A.cikIs(${j},'${h}')`)).join("")}</div>`;
     if(asama===2)return`<div class="cr"><span class="mono">${t[1]+j}<small>${a||"boş"}</small></span>${[..."ABCDE"].map(h=>bub(j,h,k===h?"ok":"",`A.cikAn(${j},'${h}')`)).join("")}</div>`;
     const st=a===undefined?"bos":a===k?"ok":"bad";
-    return`<div class="cr s ${st}"><span class="dot ${st==="bos"?"blank":st}"></span><span class="mono">${t[1]+j}</span><span class="cr-y">${st==="ok"?"Doğru":st==="bos"?"Boş · doğrusu "+k:`Sen ${a} · doğrusu ${k}`}</span>${st==="ok"?"":`<select aria-label="${t[1]+j}. sorunun konusu" onchange="A.cikKonu(${j},this.value)"><option value="">Konusu ne?</option>${konuSecenek(m).map(([v,ad])=>`<option value="${v}" ${(c.konu||{})[j]===v?"selected":""}>${ad}</option>`).join("")}</select>`}</div>`}).join("");
+    return`<div class="cr s ${st}"><span class="dot ${st==="bos"?"blank":st}"></span><span class="mono">${t[1]+j}</span><span class="cr-y">${st==="ok"?"Doğru":st==="bos"?"Boş · doğrusu "+k:`Sen ${a} · doğrusu ${k}`}${st==="ok"?"":`<a class="lnk" href="${cikCoz(y,m,t,t[1]+j)}" target="_blank" rel="noopener" aria-label="${t[1]+j}. sorunun çözüm videosunu YouTube’da ara">Çözümü ↗</a>`}</span>${st==="ok"?"":`<select aria-label="${t[1]+j}. sorunun konusu" onchange="A.cikKonu(${j},this.value)"><option value="">Konusu ne?</option>${konuSecenek(m).map(([v,ad])=>`<option value="${v}" ${(c.konu||{})[j]===v?"selected":""}>${ad}</option>`).join("")}</select>`}</div>`}).join("");
   const calis=r?[...new Set(Object.values(c.konu||{}).filter(Boolean))]:[];
   return ust(`${cikAd(d,t)} ${t[1]}–${t[2]}`,"cikmis","Çıkmış sorular",`${y} ${m.sinav} · ${t[0]}${t[3]?" · "+t[3]:""}`)+
   (asama===1?`<div class="sheet stack" style="margin-top:14px"><div><b>1. Kitapçığı aç ve soruları çöz</b><div class="note"><b>${t[0]}</b>, ${t[1]}–${t[2]}. sorular. PDF’in <b>${sf}. sayfasında</b> başlıyor. Önerilen süre ${sure} dakika.</div></div><a class="btn ink tam" style="margin:0" href="${cikPdf(y,m.sinav,sf)}" target="_blank" rel="noopener">${y} ${m.sinav} kitapçığını aç (s. ${sf}) ↗</a><div class="note">Açılmazsa <a class="lnk" href="${cikSayfa(y)}" target="_blank" rel="noopener">ÖSYM’nin sayfasından</a> aç.</div></div>
@@ -944,6 +948,7 @@ function cikSet(y,d,i){
   :asama===2?`<div class="sheet" style="margin-top:14px"><b>3. Doğru cevapları işaretle</b><div class="note">Cevap anahtarı PDF’in <b>son sayfasında (${sonSf})</b>. Her sorunun doğru şıkkına dokun; netin kendiliğinden hesaplanır. Solda senin cevabın yazıyor.</div><div class="cf">${satirlar}</div><div class="note">${Object.keys(an).length} / ${n} girildi</div><div class="row" style="margin-top:10px"><a class="btn" href="${cikPdf(y,m.sinav,sonSf)}" target="_blank" rel="noopener">Cevap anahtarını aç ↗</a><button class="btn ghost" onclick="A.cikGeri()">Cevaplarıma dön</button></div></div>`
   :`<div class="sheet kv" style="margin-top:14px;grid-template-columns:repeat(4,1fr)"><div><b>${tr(+r.net.toFixed(2))}</b><span>net</span></div><div><b style="color:var(--ok)">${r.D}</b><span>doğru</span></div><div><b style="color:var(--bad)">${r.Y}</b><span>yanlış</span></div><div><b>${r.B}</b><span>boş</span></div></div>
    <div class="sheet" style="margin-top:12px">${r.Y+r.B?`<b>Yanlış ve boşların konusunu seç</b><div class="note">Seçtiğin konuların dersine buradan gidebilirsin.</div>`:`<b>Hepsi doğru, tebrikler!</b>`}<div class="cf">${satirlar}</div></div>
+   <div class="sec"><h2>Çözümleri izle</h2><div class="lst">${CIK_MEB.includes(y)?satir(`window.open('${MEB_COZUM}','_blank','noopener')`,`MEB video çözümleri ↗`,`Listeden “${y} - ${m.sinav}”yi seç`):""}${satir(`window.open('${MEB_KITAP}','_blank','noopener')`,"MEB çıkmış soru kitapları ↗","2018–2026, konu konu")}</div></div>
    ${calis.length?`<div class="sec"><h2>Bu konuları çalış</h2><div class="lst">${calis.map(v=>{const [mi,ki]=v.split("/"),mm=MUF.find(x=>x.id===mi),k=mm&&mm.k[+ki];return k?satir(`A.go('dersler/${v}')`,k[0],"Video, özet ve sorular"):""}).join("")}</div></div>`:""}
    <div class="row" style="margin-top:14px">${CIK[d][i+1]?`<button class="btn pri" onclick="A.go('cikmis/${y}/${d}/${i+1}',true)">Sonraki set</button>`:""}<button class="btn" onclick="A.cikYeni()">Yeniden çöz</button></div>`);
 }
@@ -1145,7 +1150,7 @@ function resultView(){
   <div class="sheet tbl-wrap" style="margin-top:10px"><table><thead><tr><th>Test</th><th class="n">D</th><th class="n">Y</th><th class="n">B</th><th class="n">Net</th></tr></thead><tbody>${Object.entries(r.groups).map(([g,G])=>`<tr><td>${g}</td><td class="n">${G.D}</td><td class="n">${G.Y}</td><td class="n">${G.B}</td><td class="n"><b>${tr(+G.net.toFixed(2))}</b></td></tr>`).join("")}</tbody></table><div class="note" style="margin-top:6px">Net = Doğru − Yanlış ÷ 4. Ortalama ${Math.round(r.dur/n)} sn/soru${Z.kind&&DENEME[Z.kind]?` (hedef ${Math.round(DENEME[Z.kind].sure/n)} sn)`:""}.</div></div>
   <div class="sheet" style="margin-top:10px"><div class="optik">${Z.qs.map((q,j)=>{const a=Z.ans[j];return`<a href="#r${j}" class="oc ${a===null?"r-blank":a===q.a?"r-ok":"r-bad"}" style="text-align:center;text-decoration:none" onclick="event.preventDefault();document.getElementById('r${j}').open=true;document.getElementById('r${j}').scrollIntoView({behavior:'smooth',block:'center'})">${j+1}</a>`}).join("")}</div></div>
   <div class="row" style="margin-top:12px">${Y+B?`<button class="btn pri" onclick="A.retryWrong()">Yanlış ve boşları tekrar çöz (${Y+B})</button>`:""}<button class="btn" onclick="A.bitti()">Bitti</button></div>
-  <div class="sec"><h2>Soru soru çözümler</h2><div class="sheet">${Z.qs.map((q,j)=>{const a=Z.ans[j];const st=a===null?"blank":a===q.a?"ok":"bad";return`<details class="rev" id="r${j}" ${st!=="ok"&&j<3?"":""}><summary><span class="dot ${st}"></span><span class="mono" style="font-weight:700">${j+1}.</span><span style="flex:1;min-width:0"><b>${DERS[q.d].ad}</b><span class="note"> · ${q.k} · ${Math.round(Z.times[j]/1000)} sn</span></span><span class="mono note">${a===null?"–":LET[a]} / ${LET[q.a]}</span></summary><div class="q-text">${q.q}</div><div class="opts">${q.o.map((o,k)=>`<div class="opt ${k===q.a?"right":k===a?"wrong":""}"><span class="bub">${LET[k]}</span><span class="otx">${o}</span></div>`).join("")}</div><div class="sol" style="margin-top:10px">${q.c}</div></details>`}).join("")}</div></div>
+  <div class="sec"><h2>Soru soru çözümler</h2><div class="sheet">${Z.qs.map((q,j)=>{const a=Z.ans[j];const st=a===null?"blank":a===q.a?"ok":"bad";return`<details class="rev" id="r${j}" ${st!=="ok"&&j<3?"":""}><summary><span class="dot ${st}"></span><span class="mono" style="font-weight:700">${j+1}.</span><span style="flex:1;min-width:0"><b>${DERS[q.d].ad}</b><span class="note"> · ${q.k} · ${Math.round(Z.times[j]/1000)} sn</span></span><span class="mono note">${a===null?"–":LET[a]} / ${LET[q.a]}</span></summary><div class="q-text">${q.q}</div><div class="opts">${q.o.map((o,k)=>`<div class="opt ${k===q.a?"right":k===a?"wrong":""}"><span class="bub">${LET[k]}</span><span class="otx">${o}</span></div>`).join("")}</div><div class="sol" style="margin-top:10px">${q.c}</div>${st!=="ok"&&konuYolu(q)?`<button class="btn" style="margin-top:10px" onclick="A.konuya('${konuYolu(q)}')">Anlamadım, konunun videosunu izle</button>`:""}</details>`}).join("")}</div></div>
   </div>`;
 }
 
@@ -1187,6 +1192,8 @@ const A={
   async yukle(){if(!yukIstek)return yukTarif();const i=yukIstek;yukIstek=null;try{i.prompt();await i.userChoice}catch(e){yukTarif()}},
   yukGizle(){S.yukGizle=1;save();render();toast("Menü’den istediğin zaman yükleyebilirsin")},
   async paylas(){const url=location.href.split(/[?#]/)[0];if(navigator.share){try{await navigator.share({title:"Netpusula YKS",text:"TYT ve AYT için ücretsiz konu videoları ve sorular",url});return}catch(e){if(e.name==="AbortError")return}}try{await navigator.clipboard.writeText(url);toast("Bağlantı kopyalandı")}catch(e){modal(`<h2>Bağlantı</h2><p style="overflow-wrap:anywhere">${url}</p><button class="btn tam" onclick="A.close()">Tamam</button>`)}},
+  /* geri dönüş eşzamansız: konu, popstate işlendikten sonra açılır */
+  konuya(y){if((history.state||{}).test)addEventListener("popstate",()=>A.go(y),{once:true});testtenCik();if(!(history.state||{}).test)A.go(y)},
   close(){document.getElementById("layer").innerHTML=""},
   setAlan(v){S.alan=v;S.alanOk=1;if(S.ozel&&!S.ozel.basla)S.ozel.gun="";save();render()},
   sf(k,v){soruF[k]=v;if(k==="m")soruF.k="";render()},
