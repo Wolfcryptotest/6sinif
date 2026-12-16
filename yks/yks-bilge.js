@@ -96,8 +96,7 @@
     konuStat().filter((x) => x.c / x.t < 0.6 && alanDers().includes(x.d)).sort((a, b) => a.sc - b.sc).slice(0, 2)
       .forEach((x) => plan.push({ ad: `${x.k} (${DERS[x.d].ad})`, neden: `başarın %${yuzde(x)}`, btn: tBtn(x.d, x.k) }));
     // Yeni konu: puan türündeki derslerden, en az çalışılan dersin işaretlenmemiş ve hiç soru çözülmemiş ilk konusu
-    const dersN = (d) => Object.entries(S.stats || {}).filter(([k]) => k.split("|")[0] === d).reduce((a, [, s]) => a + s.t, 0);
-    const adaylar = MUF.filter((m) => alanDers().includes(m.d)).sort((a, b) => dersN(a.d) - dersN(b.d) || (a.sinav === "TYT" ? -1 : 1));
+    const adaylar = dersSirasi();
     for (const m of adaylar) {
       if (plan.length >= 3) break;
       const i = m.k.findIndex((k) => !(S.konu[kKey(m, k)] || {}).d && !(k[2] || []).some((n) => (S.stats[m.d + "|" + n] || {}).t));
@@ -108,7 +107,7 @@
     return {
       html: `📋 <b>Bugünkü çalışma planın</b>:<br>${plan.map((p, i) => `${i + 1}. <b>${esc(p.ad)}</b> <small>(${esc(p.neden)})</small>`).join("<br>")}` +
         `<br><br>🎯 Günlük hedefin <b>${S.goal}</b> soru; bugün ${bugun} çözdün${kalan ? `, <b>${kalan}</b> soru kaldı` : ", hedefe ulaştın! 🎉"}.` +
-        `<br><small>Yeni konuda önce videoyu izle, “İzledim”e dokun, sonra Soru çöz. 25 dakika çalış, 5 dakika ara ver (Araçlar › Pomodoro). 🦉</small>`,
+        `<br><small>Yeni konuda önce videoyu izle, “İzledim”e dokun, sonra Soru çöz. 25 dakika çalış, 5 dakika ara ver (Menü › Pomodoro). 🦉</small>`,
       btn: [...(window.YKS_OZEL && YKS_OZEL.bugunku() ? [["🎓 Bugünkü dersim", "YKS_OZEL.ac()"]] : []), ...plan.map((p) => p.btn)]
     };
   }
@@ -168,7 +167,7 @@
       return { html: `📅 <b>TYT</b>: 19 Haziran 2027 → <b>${g(TYT_DATE)}</b> gün kaldı.<br><b>AYT ve YDT</b>: 20 Haziran 2027 → <b>${g(AYT_DATE)}</b> gün kaldı.<br><small>Başvurular 4 Şubat – 2 Mart 2027 (ÖSYM takvimi). Güncel bilgiyi her zaman <a href="https://www.osym.gov.tr/" target="_blank" rel="noopener">osym.gov.tr</a> adresinden kontrol et.</small>` };
     }
     if (/\bnet\b.*(hesap|nasıl|nedir)|netim kaç|puan.*hesap|puanım|kaç puan|yanlış doğruyu|yanlış götür/.test(q))
-      return { html: `Net = doğru − yanlış ÷ 4 (4 yanlış 1 doğruyu götürür; boş bırakılan soru neti etkilemez). Örneğin 30 doğru 8 yanlış → 30 − 2 = <b>28 net</b>.<br>Netlerinden tahmini TYT puanını <b>Araçlar</b> bölümündeki hesaplayıcıda bulabilirsin.`, btn: [["🧮 Puan hesapla", "A.go('araclar')"]] };
+      return { html: `Net = doğru − yanlış ÷ 4 (4 yanlış 1 doğruyu götürür; boş bırakılan soru neti etkilemez). Örneğin 30 doğru 8 yanlış → 30 − 2 = <b>28 net</b>.<br>Netlerinden tahmini TYT puanını <b>Menü › TYT puanı hesapla</b> sayfasında bulabilirsin.`, btn: [["🧮 Puan hesapla", "A.go('puan')"]] };
 
     const h = hesapla(girdi.replace(/kaç(tır|eder)?|eder|sonucu|hesapla/gi, ""));
     if (h) return h.hata ? { html: h.hata } : { html: `<b>${esc(h.ifade.replace(/\s+/g, " ").trim())} = ${String(h.sonuc).replace(".", ",")}</b><br><small>İşlem önceliği: parantez → üs → çarpma-bölme (soldan sağa) → toplama-çıkarma. Sınavda hesap makinesi yok; bunu bir de kâğıtta yapmayı dene. ✏️</small>` };
@@ -204,7 +203,7 @@
 .bl-o{margin:6px 0 4px;padding-left:22px}
 .bl-d summary{cursor:pointer;color:var(--form);font-weight:600}
 .bl-oneri{display:flex;flex-wrap:wrap;gap:6px}
-.bl-oneri button{font-size:.88rem;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--sheet)}
+.bl-oneri button{font-size:.92rem;padding:8px 13px;min-height:42px;border-radius:999px;border:1px solid var(--line);background:var(--sheet)}
 .bl-giris{display:flex;gap:8px;margin-top:12px;position:sticky;bottom:calc(64px + env(safe-area-inset-bottom,0px));background:var(--paper);padding:8px 0}
 .bl-giris input{flex:1;min-width:0;background:var(--sheet);border:1px solid var(--line);border-radius:999px;padding:10px 14px;min-height:44px}
 .tile.bilge-t{grid-column:1/-1;flex-direction:row;align-items:center;gap:12px;min-height:0;border-color:var(--form)}
@@ -214,8 +213,7 @@
   const ORNEK = ["Neyi bilmiyorum?", "Bugün ne çalışayım?", "Bu soruyu neden yanlış yaptım?", "Türev", "Paragrafta ana düşünce", "Sınava kaç gün kaldı?"];
   function gorunum() {
     if (!mesajlar.length) mesajlar.push({ kim: "bilge", html: `Merhaba! Ben <b>Bilge</b> 🦉 YKS hazırlığında yanındayım.<br>Çözdüğün sorulara bakıp <b>eksiklerini</b> söylerim, <b>bugünkü çalışma planını</b> çıkarırım, <b>yanlışlarının nedenini</b> açıklarım. Bir konunun adını yazarsan videosunu, çözümlü örneğini ve sorularını getiririm.<br><small>Cevaplarımı bu sayfadaki konu ve soru bankasından veriyorum. Yazdıkların hiçbir yere gönderilmez.</small>` });
-    return `<div class="topbar"><div class="brand"><span class="eyebrow">Asistan öğretmen · çevrimdışı</span><h1>🦉 Bilge'ye Sor</h1></div><button class="btn sm" onclick="A.go('panel')">‹ Panel</button></div>
-    <div class="ticks" style="margin-top:10px"></div>
+    return `${ust("🦉 Bilge’ye sor", "panel", "Bugün")}
     <div class="bl-kutu" id="blKutu">${mesajlar.map((m) => `<div class="bl-m ${m.kim}">${m.html}${m.btn && m.btn.length ? `<div class="bl-btn">${m.btn.map(([a, e]) => `<button class="btn sm" onclick="${e}">${esc(a)}</button>`).join("")}</div>` : ""}</div>`).join("")}
     ${mesajlar.length <= 1 ? `<div class="bl-oneri">${ORNEK.map((x) => `<button onclick="YKS_BILGE.sor('${js(x)}')">${esc(x)}</button>`).join("")}</div>` : ""}</div>
     <form class="bl-giris" onsubmit="event.preventDefault();YKS_BILGE.sor()"><input id="blIn" type="text" placeholder="Sorunu yaz…" autocomplete="off" enterkeyhint="send" maxlength="200" aria-label="Sorunu yaz"><button class="btn pri" type="submit">Gönder</button></form>`;

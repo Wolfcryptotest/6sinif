@@ -14,14 +14,13 @@
   };
   const bugunK = () => todayKey();
   const yarinSabah = (gun) => { const d = new Date(); d.setHours(0, 0, 0, 0); return d.getTime() + (gun || 1) * GUN; };
-  const alanDers = () => ALAN[S.alan] || ALAN.TUM;
   const js = (s) => String(s).replace(/\\/g, "\\\\").replace(/'/g, "\\'").replace(/"/g, "&quot;");
   const oran = (s) => (s.t ? Math.round((s.c / s.t) * 100) : 0);
 
   // ---------- Konular ----------
   function tumKonular() {
     const l = [];
-    MUF.forEach((m) => { if (alanDers().includes(m.d)) m.k.forEach((k, i) => { if (hasQ(m, k)) l.push({ m, k, i, key: kKey(m, k) }); }); });
+    alanMuf().forEach((m) => m.k.forEach((k, i) => { if (hasQ(m, k)) l.push({ m, k, i, key: kKey(m, k) }); }));
     return l;
   }
   const bul = (key) => { for (const m of MUF) { const i = m.k.findIndex((k) => kKey(m, k) === key); if (i >= 0) return { m, k: m.k[i], i, key }; } return null; };
@@ -44,9 +43,8 @@
     const dSay = (x) => (x.k[2] || []).reduce((a, n) => a + (dd[x.m.d + "|" + n] || 0), 0);
     tum.filter((x) => ((o.takvim[x.key] || {}).due || Infinity) <= now || dSay(x) >= 3)
       .sort((a, b) => ((o.takvim[a.key] || {}).due || now) - ((o.takvim[b.key] || {}).due || now) || dSay(b) - dSay(a)).forEach((x) => ekle(x, "tekrar"));
-    // 3) Yeni konu: en az çalışılan dersten, hiç soru çözülmemiş ve tamamlanmamış ilk konu (TYT önce)
-    const dersN = (d) => Object.entries(S.stats || {}).filter(([k]) => k.split("|")[0] === d).reduce((a, [, s]) => a + s.t, 0);
-    const sira = MUF.filter((m) => alanDers().includes(m.d)).sort((a, b) => dersN(a.d) - dersN(b.d) || (a.sinav === "TYT" ? -1 : 1) - (b.sinav === "TYT" ? -1 : 1));
+    // 3) Yeni konu: sınavdaki ağırlığına göre en az çalışılan dersin, hiç soru çözülmemiş ve tamamlanmamış ilk konusu (dersSirasi: index.html)
+    const sira = dersSirasi();
     sira.forEach((m) => tum.filter((x) => x.m === m && !st(x).t && !(S.konu[x.key] || {}).d).forEach((x) => ekle(x, "yeni")));
     return l;
   }
@@ -70,12 +68,14 @@
 
   // ---------- Anlatım dosyası (yalnızca ders açılınca yüklenir) ----------
   let yukleniyor = false;
+  const bekleyen = [];
   function anlatimYukle(sonra) {
     if (window.YKS_ANLAT) return sonra();
+    bekleyen.push(sonra);
     if (yukleniyor) return;
     yukleniyor = true;
     const s = document.createElement("script"); s.src = "anlatim.js";
-    s.onload = s.onerror = () => { yukleniyor = false; window.YKS_ANLAT = window.YKS_ANLAT || {}; window.YKS_ANLAT_SEC = window.YKS_ANLAT_SEC || {}; sonra(); };
+    s.onload = s.onerror = () => { yukleniyor = false; window.YKS_ANLAT = window.YKS_ANLAT || {}; window.YKS_ANLAT_SEC = window.YKS_ANLAT_SEC || {}; bekleyen.splice(0).forEach((f) => f()); };
     document.head.appendChild(s);
   }
   const anlatimi = (x) => { const r = ((window.YKS_ANLAT_SEC || {})[x.m.id] || [])[x.i]; return r && (window.YKS_ANLAT || {})[r] ? { ref: r, g: +r.split(":")[0], ...YKS_ANLAT[r] } : null; };
@@ -134,8 +134,7 @@
   // ---------- Görünüm ----------
   const bilge = (html) => `<div class="od-bilge"><span class="od-baykus" aria-hidden="true">🦉</span><div>${html}</div></div>`;
   const ADIM = ["📖 Anlatım", "🧩 Örnek", "✏️ Sorular", "📅 Tekrar"];
-  const ust = (a) => `<div class="topbar"><div class="brand"><span class="eyebrow">Bilge · özel ders · ~10 dk</span><h1 style="font-size:1.6rem">🎓 Bugünkü Dersin</h1></div><button class="btn sm" style="white-space:nowrap;flex:none" onclick="YKS_OZEL.cik()">‹ Panel</button></div>
-    <div class="ticks" style="margin-top:10px"></div>
+  const ust = (a) => `<header class="ust"><button class="geri" onclick="YKS_OZEL.cik()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Bugün</button><h1>Bugünkü dersin</h1></header>
     <div class="od-adim">${ADIM.map((t, i) => `<span class="${i < a ? "tamam" : i === a ? "simdi" : ""}">${t}</span>`).join("")}</div>`;
 
   function gorunum() {
@@ -197,7 +196,7 @@
     const ileri = bitti ? `<button class="btn pri od-ileri" onclick="YKS_OZEL.sonraki()">${c && c.yeni ? "Benzer soruyu çöz →" : D.i + 1 < n ? "Sonraki soru →" : "Dersi bitir →"}</button>` : "";
     return ust(2) + `<div class="od-sayac"><span>${seviye}</span><span class="mono">Soru ${D.i + 1} / ${n}</span></div>
       <div class="bar"><i style="width:${(D.i / n) * 100}%"></i></div>
-      <div class="sheet" style="margin-top:12px"><div class="q-meta"><span class="pill f">${esc(DERS[q.d].ad)}</span><span class="pill">${esc(q.k)}</span>${q.src ? `<span class="pill">${q.src}. sınıf kaynağı</span>` : ""}</div>
+      <div class="sheet" style="margin-top:12px"><div class="q-meta"><span class="pill f">${esc(DERS[q.d].ad)}</span><span class="pill">${esc(q.k)}</span></div>
       <div class="q-text">${q.q}</div><div class="opts">${opts}</div>${alt}</div>${ileri}`;
   }
   function sec(j) {
@@ -247,7 +246,7 @@
     return ust(3) + bilge(`<b>Bilge:</b> ${mesaj}`) +
       `<div class="od-sonuc"><div class="sheet"><b class="mono">${d}/${n}</b><small>ilk denemede doğru</small></div><div class="sheet"><b class="mono">${D.p0 == null ? "—" : "%" + D.p0} → %${oran(s)}</b><small>konu başarın</small></div></div>
       <div class="od-kutu od-takvim">📅 <b>Tekrar takvimine ekledim:</b> Bu konuyu ${gun <= 1 ? "<b>yarın</b>" : `<b>${gun} gün sonra</b>`} (${esc(tarih)}) sana yeniden getireceğim. Tam unutmaya başlayacağın zamanda tekrar etmek, öğrendiğini sınava kadar kalıcı yapar.</div>
-      <div class="row" style="margin-top:4px"><button class="btn pri" onclick="YKS_OZEL.cik()">Panele dön</button><button class="btn" onclick="A.video('${x.m.id}',${x.i})">▶ Konu videosu</button><button class="btn" onclick="YKS_OZEL.baska()">➕ Bir ders daha</button></div>`;
+      <div class="row" style="margin-top:4px"><button class="btn pri" onclick="YKS_OZEL.cik()">Ana sayfaya dön</button><button class="btn" onclick="A.video('${x.m.id}',${x.i})">▶ Konu videosu</button><button class="btn" onclick="YKS_OZEL.baska()">➕ Bir ders daha</button></div>`;
   }
 
   // ---------- Panel kartı ----------
@@ -268,7 +267,7 @@
     ac();
   }
   function adim(a) { D.adim = a; if (a === 2) sorulariHazirla(); render(); window.scrollTo(0, 0); }
-  function cik() { D = null; go("panel"); }
+  function cik() { D = null; window.A.geri("panel"); }
 
   const st = document.createElement("style");
   st.textContent = `
@@ -290,6 +289,9 @@
 .od-sonuc b{display:block;font-size:1.5rem}.od-sonuc small{color:var(--muted)}`;
   document.head.appendChild(st);
 
-  window.YKS_OZEL = { kart, gorunum, ac, sec, sonraki, adim, cik, baska, degis, adaylar, bugunku, durum: () => D };
-  if (view === "panel" || view === "ozel") render();
+  // Konu sayfasındaki "Kısa konu özeti" için: anlatım dosyası gerektiğinde yüklenir
+  const anlat = (m, i, sonra) => anlatimYukle(() => sonra(anlatimi({ m, i })));
+
+  window.YKS_OZEL = { anlat, kart, gorunum, ac, sec, sonraki, adim, cik, baska, degis, adaylar, bugunku, durum: () => D };
+  if (view === "panel" || view === "ozel" || (view === "dersler" && konuSel !== null)) render();
 })();

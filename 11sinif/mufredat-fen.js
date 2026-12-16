@@ -59,7 +59,7 @@
       "Bir mıknatısı bobinin içine sokup çıkardığımızda bobine bağlı ampermetre sapar: akı değiştiği için indüksiyon akımı oluşur. Mıknatıs bobin içinde hareketsiz durursa akı değişmez, akım oluşmaz.",
       "Lenz kuralı: İndüksiyon akımı, kendisini oluşturan akı değişimine karşı koyacak yönde oluşur; enerjinin korunumunun sonucudur.",
       "Elektrik santrallerinde üretilen gerilim, iletim hatlarında yükseltici transformatörlerle çok yükseltilir; böylece aynı güç için akım küçülür ve tellerde ısı olarak kaybolan enerji azalır. Şehre gelince düşürücü transformatörlerle kullanım gerilimine (220 V) indirilir.",
-      "Programa göre Coulomb yasası, elektrik alan ve Ørsted modelinde sayısal hesaplama yapılmaz; ilişkiler (yük artarsa kuvvet artar, uzaklık artarsa azalır) nitel olarak yorumlanır."
+      "Yük artarsa elektriksel kuvvet artar, yükler arasındaki uzaklık artarsa kuvvet azalır; bu ilişkiler işlem yapmadan yorumlanır."
     ],
     sorular: [
       ["Primer sarım sayısı 200, sekonder sarım sayısı 1000 olan ideal transformatörün primerine 220 V uygulanıyor. Sekonder gerilimi kaç V'tur?", "1100", "44", "220", "2200", "Vs = Vp · Ns / Np = 220 · 1000 / 200 = 1100 V"],
