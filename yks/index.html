@@ -105,6 +105,13 @@ textarea{min-height:110px;font-family:var(--f-mono);font-size:.78rem}
 .otx{overflow-wrap:anywhere}
 .sol{border-left:3px solid var(--form);background:var(--form-soft);padding:12px 14px;border-radius:0 8px 8px 0;font-size:.97rem}
 .sol b{font-weight:700}
+.adim{margin:0;padding-left:1.4em}.adim li{padding:3px 0}.adim li::marker{font-weight:700;color:var(--form)}
+.kes{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.25;font-size:.9em;margin:0 3px}.kes i{font-style:normal;padding:0 3px}.kes i:first-child{border-bottom:1.5px solid currentColor}.kes s{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.q-text p{margin:0 0 10px}.q-text u{text-underline-offset:3px}
+.q-text table{border-collapse:collapse;margin:12px auto;font-size:.95rem}.q-text th,.q-text td{border:1px solid var(--line);padding:6px 8px;text-align:center;white-space:nowrap;font-size:.95rem;letter-spacing:0;text-transform:none}.q-text th{background:var(--paper)}
+.q-text svg{display:block;overflow:visible;width:100%;max-width:340px;margin:12px auto;fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:round}
+.q-text svg text{fill:var(--ink);stroke:none;font-size:13px;font-weight:700;text-anchor:middle}.q-text svg text.m{font-weight:500}
+.q-text svg .k{stroke:var(--form);stroke-width:2}.q-text svg .f{fill:var(--form-soft)}.q-text svg .f2{fill:var(--line)}.q-text svg .d{fill:var(--ink);stroke:none}.q-text svg .n{stroke:var(--muted);stroke-dasharray:4 4;fill:none}
 .verdict{font-family:var(--f-display);font-weight:800;font-stretch:85%;font-size:1.1rem}
 .verdict.ok{color:var(--ok)}.verdict.bad{color:var(--bad)}
 /* Sınav ekranı */
@@ -257,6 +264,7 @@ nav.tabs .in{grid-template-columns:repeat(5,1fr)}nav.tabs a{font-size:.75rem;min
 <script src="yks-alternatif.js"></script>
 <script src="yks-ek.js"></script>
 <script src="yks-ek2.js"></script>
+<script src="yks-sinav.js"></script>
 <script src="yks-cikmis-cozum.js"></script>
 <script>
 "use strict";
@@ -501,7 +509,7 @@ function record(q,ok,ms){
 }
 function toDefter(q){
   const e=S.defter[q.id];
-  const clean={id:q.id,d:q.d,k:q.k,s:q.s,z:q.z,q:q.q,o:q.o,a:q.a,c:q.c,fixed:q.fixed};
+  const clean={id:q.id,d:q.d,k:q.k,s:q.s,z:q.z,q:q.q,o:q.o,a:q.a,c:q.c,fixed:q.fixed,sn:q.sn};
   if(e){e.box=1;e.due=Date.now()+DAY;e.wrong=(e.wrong||1)+1;e.q=clean;e.son=Date.now()}
   else S.defter[q.id]={q:clean,box:1,due:Date.now()+DAY,added:Date.now(),son:Date.now(),wrong:1};
 }
@@ -516,8 +524,8 @@ function prep(q){
 }
 function genQ(g){const r=g.f();return{id:"g-"+g.id+"-"+Date.now().toString(36)+Math.random().toString(36).slice(2,6),d:g.d,k:g.k,s:g.s,z:g.z,gen:true,...r}}
 function sources(f){
-  const ok=x=>(!f.d||f.d.includes(x.d))&&(!f.s||x.s===f.s)&&(!f.k||(Array.isArray(f.k)?f.k.includes(x.k):x.k===f.k))&&(!f.z||x.z===f.z);
-  return{st:BANK.filter(ok),gn:GEN.filter(ok)};
+  const ok=x=>(!f.d||f.d.includes(x.d))&&(!f.s||x.s===f.s)&&(!f.k||(Array.isArray(f.k)?f.k.includes(x.k):x.k===f.k))&&(!f.z||x.z===f.z)&&(!f.sn||x.sn)&&(!f.yeni||!(S.gor||{})[soruOzet(x.q)]);
+  return{st:BANK.filter(ok),gn:f.sn?[]:GEN.filter(ok)};
 }
 function draw(f,n,used){
   used=used||new Set();const {st,gn}=sources(f);const out=[];
@@ -532,6 +540,8 @@ function draw(f,n,used){
   }
   return out;
 }
+/* Testin en çok p kadarı çözülmemiş sınav tarzı sorulardan; bunlar sona konur (kolaydan zora) */
+function karma(f,n,p,used){used=used||new Set();const a=draw({...f,sn:1,yeni:1},Math.ceil(n*p),used);return draw(f,n-a.length,used).concat(a)}
 function konular(dlist,s){const set=new Map();BANK.concat(GEN).forEach(x=>{if(dlist.includes(x.d)&&(!s||x.s===s))set.set(x.k,x.d)});return [...set.keys()].sort((a,b)=>a.localeCompare(b,"tr"))}
 
 /* ============ Deneme şablonları ============ */
@@ -676,6 +686,8 @@ function soruOzet(t){let h=2166136261;for(let i=0;i<t.length;i++){h^=t.charCodeA
 (function(){
   const ekle=(m,k)=>{k[2]=k[2]||[];if(!k[2].includes(k[0]))k[2].push(k[0])};
   (window.YKS_EK||[]).forEach((r,i)=>{const m=MUF.find(x=>x.id===r[0]),k=m&&m.k.find(x=>x[0]===r[1]);if(!k)return;BANK.push({id:"e"+i,d:m.d,k:r[1],s:m.sinav,z:r[2],q:r[3],o:r[4],a:0,c:r[5]});ekle(m,k)});
+  /* Sınav tarzı özgün sorular (yks-sinav.js): 5 şıklı, adım adım çözümlü; kimlik soru metninden üretilir */
+  (window.YKS_SINAV||[]).forEach(r=>{const m=MUF.find(x=>x.id===r[0]),k=m&&m.k.find(x=>x[0]===r[1]);if(!k)return;BANK.push({id:"n"+soruOzet(r[3]),d:m.d,k:r[1],s:m.sinav,z:r[2],q:r[3],o:r[4],a:r[5],c:r[6],fixed:!!r[7],sn:1});k.sn=(k.sn||0)+1;ekle(m,k)});
   (window.YKS_GEN||[]).forEach(g=>{const m=MUF.find(x=>x.id===g.m),k=m&&m.k.find(x=>x[0]===g.k);if(!k)return;GEN.push(Object.assign(g,{d:m.d}));ekle(m,k)});
   /* Konu anlatım videoları: yks-video.js (bir konunun birden çok bölümü olabilir) */
   MUF.forEach(m=>{const L=(window.YKS_VIDEO||{})[m.id];if((window.YKS_LISTE||{})[m.id])m.pl=YKS_LISTE[m.id];
@@ -790,7 +802,7 @@ function konuSayfa(m,i){
   return ust(k[0],"dersler/"+m.id,m.ad.replace(/ \(.*\)/,""),`${m.sinav} ${m.ad} · ${i+1}. konu / ${m.k.length}`)+`
   <div class="konu">${videoBolum(m,i)}
   <details class="sheet oz" id="ozet" hidden><summary>Kısa konu özeti</summary><div id="ozetIc"></div></details>
-  <div class="konu-s">${hasQ(m,k)?`<button class="btn pri tam" onclick="A.konuQ('${m.id}',${i})">Bu konudan ${soruSay(m,k)} soru çöz</button>${s.t?`<div class="note orta">Şimdiye kadar ${s.t} soru çözdün, %${Math.round(s.c/s.t*100)} doğru</div>`:""}`:""}
+  <div class="konu-s">${hasQ(m,k)?`<button class="btn pri tam" onclick="A.konuQ('${m.id}',${i})">Bu konudan ${soruSay(m,k)} soru çöz</button>${k.sn?`<button class="btn tam" onclick="A.konuSn('${m.id}',${i})">Sınav tarzı ${k.sn} soru</button>`:""}${s.t?`<div class="note orta">Şimdiye kadar ${s.t} soru çözdün, %${Math.round(s.c/s.t*100)} doğru</div>`:""}`:""}
   <button class="btn tam bitir${st.d?" d":""}" id="bitirB" aria-pressed="${!!st.d}" onclick="A.konuDone('${m.id}',${i})">${st.d?"✓ Bu konuyu bitirdin":"Konuyu bitirdim"}</button>
   <div class="onceki">${i>0?`<button onclick="A.go('dersler/${m.id}/${i-1}',true)"><small>‹ Önceki</small>${ad(i-1)}</button>`:"<span></span>"}${i<m.k.length-1?`<button class="sag" onclick="A.go('dersler/${m.id}/${i+1}',true)"><small>Sonraki ›</small>${ad(i+1)}</button>`:""}</div></div></div>`;
 }
@@ -813,7 +825,8 @@ const UST_SEKME={cikmis:"deneme",analiz:"menu",takvim:"menu",puan:"menu",pomodor
 const ESKI_ADRES={araclar:"menu"};
 let view="panel";
 let Z=null; /* aktif sınav */
-let soruF={m:"tyt-mat",k:"",n:20,mode:"learn"};
+let soruF={m:"tyt-mat",k:"",n:20,mode:"learn",sn:0};
+const snSay=(m,k)=>k?k.sn||0:m.k.reduce((a,x)=>a+(x.sn||0),0);
 const kayma={}; /* sayfa → kaydırma konumu (geri dönünce aynı yere) */
 function coz(r){
   let [v,m,i]=String(r||"").split("/");v=ESKI_ADRES[v]||v;
@@ -890,13 +903,14 @@ function heatmap(){
 
 /* ---- Soru Çöz ---- */
 function deneme(){
-  const am=alanMuf(),m=am.find(x=>x.id===soruF.m)||am[0],hist=S.denemeler.slice(-5).reverse();
+  const am=alanMuf(),m=am.find(x=>x.id===soruF.m)||am[0],sn=snSay(m,soruF.k===""?null:m.k[+soruF.k]),hist=S.denemeler.slice(-5).reverse();
   const den=["hiz","tyt","tam"].concat({SAY:["ayt"],EA:["ea"],SOZ:["soz"],TYT:[],TUM:["ayt","ea","soz"]}[S.alan]||[]);
   return ust("Soru Çöz")+`
   <div class="iki"><div class="sheet stack" style="margin-top:14px">
    <label class="fld">Ders<select onchange="A.sf('m',this.value)">${["TYT","AYT"].filter(s=>am.some(x=>x.sinav===s)).map(s=>`<optgroup label="${s}">${am.filter(x=>x.sinav===s).map(x=>`<option value="${x.id}" ${x===m?"selected":""}>${s} ${x.ad.replace(/ \(.*\)/,"")}</option>`).join("")}</optgroup>`).join("")}</select></label>
    <label class="fld">Konu<select onchange="A.sf('k',this.value)"><option value="">Tüm konular (karışık)</option>${m.k.map((k,i)=>hasQ(m,k)?`<option value="${i}" ${soruF.k===String(i)?"selected":""}>${k[0]}</option>`:"").join("")}</select></label>
    <div class="fld" role="group" aria-label="Soru sayısı"><span>Soru sayısı</span><div class="seg ic">${[10,20,40].map(n=>`<button class="${soruF.n===n?"on":""}" aria-pressed="${soruF.n===n}" onclick="A.sf('n',${n})">${n}</button>`).join("")}</div></div>
+   ${sn?`<div class="fld" role="group" aria-label="Soru türü"><span>Soru türü</span><div class="seg ic"><button class="${soruF.sn?"":"on"}" aria-pressed="${!soruF.sn}" onclick="A.sf('sn',0)">Karışık</button><button class="${soruF.sn?"on":""}" aria-pressed="${!!soruF.sn}" onclick="A.sf('sn',1)">Sınav tarzı (${sn})</button></div></div>`:""}
    <div class="fld" role="group" aria-label="Çözümler"><span>Çözümler</span><div class="seg ic"><button class="${soruF.mode==="learn"?"on":""}" aria-pressed="${soruF.mode==="learn"}" onclick="A.sf('mode','learn')">Her soruda</button><button class="${soruF.mode==="test"?"on":""}" aria-pressed="${soruF.mode==="test"}" onclick="A.sf('mode','test')">Süreli, sonda</button></div></div>
    <button class="btn pri tam" style="margin:0" onclick="A.startSoru()">Teste başla</button>
   </div>
@@ -1144,7 +1158,7 @@ function quizView(){
   </div>
     ${Z.showOptik?`<div class="sheet" style="margin-top:10px"><div class="optik">${Z.qs.map((x,j)=>`<button class="oc ${Z.ans[j]!==null?"ans":""} ${j===i?"cur":""} ${Z.flag[j]?"flag":""}" onclick="A.jump(${j})">${j+1}${Z.ans[j]!==null?LET[Z.ans[j]]:""}</button>`).join("")}</div><div class="note" style="margin-top:8px">${answered} işaretli · ${n-answered} boş · ${Z.flag.filter(Boolean).length} işaretlenmiş soru</div></div>`:""}
   <div class="sheet" style="margin-top:12px">
-   <div class="q-meta"><span class="pill f">${DERS[q.d].ad}</span><span class="pill">${q.k}</span></div>
+   <div class="q-meta"><span class="pill f">${DERS[q.d].ad}</span><span class="pill">${q.k}</span>${q.sn?`<span class="pill">Sınav tarzı</span>`:""}</div>
    <div class="q-text">${q.q}</div>
    <div class="opts">${q.o.map((o,j)=>{let c="opt";if(Z.ans[i]===j)c+=" sel";if(Z.elim[i].includes(j))c+=" elim";if(learn&&rev){if(j===q.a)c+=" right";else if(Z.ans[i]===j)c+=" wrong"}return`<button class="${c}" ${learn&&rev?"disabled":""} onclick="A.pick(${j})"><span class="bub">${LET[j]}</span><span class="otx">${o}</span></button>`}).join("")}</div>
    ${learn&&rev?`<div class="stack" style="margin-top:14px"><div class="verdict ${Z.ans[i]===q.a?"ok":"bad"}">${Z.ans[i]===q.a?"Doğru":Z.ans[i]===null?"Boş bırakıldı":"Yanlış · doğru cevap "+LET[q.a]}</div><div class="sol">${q.c}</div></div>`:""}
@@ -1233,8 +1247,9 @@ const A={
   konuDone(id,i){const m=MUF.find(x=>x.id===id),k=kKey(m,m.k[i]);const st=S.konu[k]||(S.konu[k]={});st.d=!st.d;save();
     const b=document.getElementById("bitirB"); /* konu sayfasında oynayan video kesilmesin */
     if(b){b.classList.toggle("d",st.d);b.setAttribute("aria-pressed",st.d);b.textContent=st.d?"✓ Bu konuyu bitirdin":"Konuyu bitirdim"}else render()},
-  konuQ(id,i){const m=MUF.find(x=>x.id===id),k=m.k[i];startQuiz(draw({d:[m.d],k:k[2]},10),{title:`${m.ad} · ${k[0]}`,mode:"learn"})},
-  dersTest(id){const m=MUF.find(x=>x.id===id);startQuiz(draw({d:[m.d],s:BANK.concat(GEN).some(x=>x.d===m.d&&x.s===m.sinav)?m.sinav:null},20),{title:`${m.sinav} ${m.ad}`,mode:"learn"})},
+  konuQ(id,i){const m=MUF.find(x=>x.id===id),k=m.k[i];startQuiz(karma({d:[m.d],k:k[2]},10,.3),{title:`${m.ad} · ${k[0]}`,mode:"learn"})},
+  konuSn(id,i){const m=MUF.find(x=>x.id===id),k=m.k[i];startQuiz(draw({d:[m.d],k:k[2],sn:1},10),{title:`${k[0]} · Sınav tarzı`,mode:"learn"})},
+  dersTest(id){const m=MUF.find(x=>x.id===id);startQuiz(karma({d:[m.d],s:BANK.concat(GEN).some(x=>x.d===m.d&&x.s===m.sinav)?m.sinav:null},20,.3),{title:`${m.sinav} ${m.ad}`,mode:"learn"})},
   async yukle(){if(!yukIstek)return yukTarif();const i=yukIstek;yukIstek=null;try{i.prompt();await i.userChoice}catch(e){yukTarif()}},
   yukGizle(){S.yukGizle=1;save();render();toast("Menü’den istediğin zaman yükleyebilirsin")},
   async paylas(){const url=location.href.split(/[?#]/)[0];if(navigator.share){try{await navigator.share({title:"Netpusula YKS",text:"TYT ve AYT için ücretsiz konu videoları ve sorular",url});return}catch(e){if(e.name==="AbortError")return}}try{await navigator.clipboard.writeText(url);toast("Bağlantı kopyalandı")}catch(e){modal(`<h2>Bağlantı</h2><p style="overflow-wrap:anywhere">${url}</p><button class="btn tam" onclick="A.close()">Tamam</button>`)}},
@@ -1243,11 +1258,11 @@ const A={
   close(){document.getElementById("layer").innerHTML=""},
   setAlan(v){S.alan=v;S.alanOk=1;if(S.ozel&&!S.ozel.basla)S.ozel.gun="";save();render()},
   sf(k,v){soruF[k]=v;if(k==="m")soruF.k="";render()},
-  startSoru(){const am=alanMuf(),m=am.find(x=>x.id===soruF.m)||am[0];if(soruF.k===""&&soruF.mode==="learn"&&soruF.n===20)return A.dersTest(m.id);
+  startSoru(){const am=alanMuf(),m=am.find(x=>x.id===soruF.m)||am[0];if(soruF.k===""&&soruF.mode==="learn"&&soruF.n===20&&!soruF.sn)return A.dersTest(m.id);
     const k=soruF.k===""?null:m.k[+soruF.k];
     const f=k?{d:[m.d],k:k[2]}:{d:[m.d],s:BANK.concat(GEN).some(x=>x.d===m.d&&x.s===m.sinav)?m.sinav:null};
-    const qs=draw(f,soruF.n);
-    startQuiz(qs,{title:k?`${m.ad} · ${k[0]}`:`${m.sinav} ${m.ad}`,mode:soruF.mode,limit:soruF.mode==="test"?Math.round(qs.length*82):0})},
+    const sn=soruF.sn&&snSay(m,k),qs=sn?draw({...f,sn:1},soruF.n):karma(f,soruF.n,.3);
+    startQuiz(qs,{title:(sn?"Sınav tarzı · ":"")+(k?`${m.ad} · ${k[0]}`:`${m.sinav} ${m.ad}`),mode:soruF.mode,limit:soruF.mode==="test"?Math.round(qs.length*82):0})},
   konuTest(d,k){startQuiz(draw({d:[d],k},10),{title:`${DERS[d].ad} · ${k}`,mode:"learn"})},
   smart(){
     const tops=[],gor=new Set();BANK.concat(GEN).forEach(x=>{const a=x.s+"|"+x.d+"|"+x.k;if(!gor.has(a)&&alanda(x.s,x.d)){gor.add(a);tops.push({d:x.d,k:x.k,s:x.s})}});
@@ -1264,7 +1279,7 @@ const A={
   yarimDevam(){const y=yarim();if(!y)return render();startQuiz(y.qs,Object.assign({},y,{iv:0,start:Date.now()-y.gecen,qStart:Date.now()-(y.simdi||0)}))},
   yarimSil(){sinavSil();render()},
   deneme(id){const D=DENEME[id];const used=new Set();const qs=[],groupOf=[];
-    D.parts.forEach(p=>{draw({d:p.d,s:p.s||null},p.n,used).forEach(q=>{qs.push(q);groupOf.push(p.g)})});
+    D.parts.forEach(p=>{shuf(karma({d:p.d,s:p.s||null},p.n,1,used)).forEach(q=>{qs.push(q);groupOf.push(p.g)})});
     startQuiz(qs,{title:D.ad,mode:"test",limit:D.sure,kind:id,groupOf})},
   pick(j){const i=Z.i;
     if(Z.elimMode){const e=Z.elim[i];const k=e.indexOf(j);if(k>=0)e.splice(k,1);else{e.push(j);if(Z.ans[i]===j)Z.ans[i]=null}render();return}

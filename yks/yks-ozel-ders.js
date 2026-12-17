@@ -82,7 +82,7 @@
   const sinifYol = (g) => (g === 6 ? "../" : `../${g}sinif/`);
 
   // ---------- Zorluk ve ipucu ----------
-  const duz = (h) => String(h).replace(/<sup>(.*?)<\/sup>/g, "^$1").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+  const duz = (h) => String(h).replace(/<svg.*?<\/svg>/g, " ").replace(/<sup>(.*?)<\/sup>/g, "^$1").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
   const zorluk = (q) => (q.z || 2) * 1000 + duz(q.q).length + q.o.join("").length * 0.4 + (/değildir|yanlıştır|olamaz|ulaşılamaz/i.test(q.q) ? 60 : 0);
   const kelimeler = (t) => new Set(duz(t).toLocaleLowerCase("tr").match(/[\p{L}]{4,}/gu) || []);
   function ipucuBul(an, q, yanlis) {

@@ -15,7 +15,7 @@
   const DOLGU = new Set("ve veya ile bir bu şu o ne neden nasıl nedir niçin mi mı mu mü da de ki için gibi kadar daha en çok az var yok olan olarak ama fakat hangi hangisi kim kaç acaba lütfen bana beni bize sen sana ben biz siz şey şeyi anlat anlatır açıkla söyle öğrenmek istiyorum demek anlamı hakkında ilgili bilgi ver verir misin yardım eder konusu konusunu konu soru soruları çalışmak tyt ayt yks".split(" "));
   const kok = (w) => (w.length > 5 ? w.slice(0, 5) : w);
   const kelimeler = (s) => sade(s).split(" ").filter((w) => w.length > 1 && !DOLGU.has(w));
-  const duz = (h) => String(h).replace(/<sup>(.*?)<\/sup>/g, "^$1").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ");
+  const duz = (h) => String(h).replace(/<svg.*?<\/svg>/g, " ").replace(/<sup>(.*?)<\/sup>/g, "^$1").replace(/<(br|p|\/p|td|tr|li)[^>]*>/g, " ").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
   const kisalt = (s, n) => (s.length > n ? s.slice(0, n - 1) + "…" : s);
   const sec = (a) => a[Math.floor(Math.random() * a.length)];
   const js = (s) => String(s).replace(/\\/g, "\\\\").replace(/'/g, "\\'").replace(/"/g, "&quot;");
