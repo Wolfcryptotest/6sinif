@@ -515,10 +515,10 @@
   const SECKI = [
     ["Kürk Mantolu Madonna", "Sabahattin Ali", "Roman", 9], ["Kuyucaklı Yusuf", "Sabahattin Ali", "Roman", 9], ["Birdenbire Sönen Kandilin Hikâyesi", "Sabahattin Ali", "Hikâye", 9],
     ["Kaşağı", "Ömer Seyfettin", "Hikâye", 5], ["Pembe İncili Kaftan", "Ömer Seyfettin", "Hikâye", 8], ["Falaka", "Ömer Seyfettin", "Hikâye", 6], ["Forsa", "Ömer Seyfettin", "Hikâye", 7],
-    ["Diyet", "Ömer Seyfettin", "Hikâye", 8], ["Başını Vermeyen Şehit", "Ömer Seyfettin", "Hikâye", 8], ["Kurbağa Duası", "Ömer Seyfettin", "Hikâye", 7], ["Bomba", "Ömer Seyfettin", "Hikâye", 8],
-    ["And", "Ömer Seyfettin", "Hikâye", 8], ["Ferman", "Ömer Seyfettin", "Hikâye", 8], ["Kütük", "Ömer Seyfettin", "Hikâye", 7], ["Külah", "Ömer Seyfettin", "Hikâye", 7],
+    ["Diyet", "Ömer Seyfettin", "Hikâye", 8], ["Başını Vermeyen Şehit", "Ömer Seyfettin", "Hikâye", 8], ["Kurbağa Duası", "Ömer Seyfettin", "Hikâye", 7], ["Bomba", "Ömer Seyfettin", "Hikâye", 9],
+    ["And", "Ömer Seyfettin", "Hikâye", 7], ["Ferman", "Ömer Seyfettin", "Hikâye", 8], ["Kütük", "Ömer Seyfettin", "Hikâye", 7], ["Külah", "Ömer Seyfettin", "Hikâye", 7],
     ["Elma", "Ömer Seyfettin", "Hikâye", 9], ["Kerâmet", "Ömer Seyfettin", "Hikâye", 7], ["Bir Temiz Havlu Uğruna", "Ömer Seyfettin", "Hikâye", 7], ["Yalnız Efe", "Ömer Seyfettin", "Hikâye", 8],
-    ["Primo Türk Çocuğu", "Ömer Seyfettin", "Hikâye", 8], ["Kızıl Elma Neresi?", "Ömer Seyfettin", "Hikâye", 7], ["Yüksek Ökçeler", "Ömer Seyfettin", "Hikâye", 9], ["Perili Köşk", "Ömer Seyfettin", "Hikâye", 7],
+    ["Primo Türk Çocuğu", "Ömer Seyfettin", "Hikâye", 9], ["Kızıl Elma Neresi?", "Ömer Seyfettin", "Hikâye", 7], ["Yüksek Ökçeler", "Ömer Seyfettin", "Hikâye", 9], ["Perili Köşk", "Ömer Seyfettin", "Hikâye", 7],
     ["Pireler", "Ömer Seyfettin", "Hikâye", 8], ["Üç Nasihat", "Ömer Seyfettin", "Hikâye", 9], ["Zeytin Ekmek", "Ömer Seyfettin", "Hikâye", 9], ["Bahar ve Kelebekler", "Ömer Seyfettin", "Hikâye", 9],
     ["Çakmak", "Ömer Seyfettin", "Hikâye", 6], ["Büyücü", "Ömer Seyfettin", "Hikâye", 8], ["İlk Namaz", "Ömer Seyfettin", "Hikâye", 8], ["Bir Hatıra", "Ömer Seyfettin", "Hikâye", 7],
     ["Aleko", "Ömer Seyfettin", "Hikâye", 9], ["Kurumuş Ağaçlar", "Ömer Seyfettin", "Hikâye", 7], ["Dünyanın Düzeni", "Ömer Seyfettin", "Hikâye", 9], ["Velinimet", "Ömer Seyfettin", "Hikâye", 7],
@@ -559,7 +559,17 @@
   const katalog = {}; // sayfa adı → {ad, yazar, tur, raf}
   SECKI.forEach((x, i) => (katalog[x[0]] = { ad: x[0], yazar: x[1], tur: x[2], sira: i, sinif: x[3] }));
   Object.entries(YEREL).forEach(([t, e]) => { if (katalog[t]) Object.assign(katalog[t], { ad: e.ad, kaynak: e.kaynak, yerel: true }); });
-  const sinifUygun = (t) => !(katalog[t] && katalog[t].sinif > NO); // önerilen sınıfı gelmemiş eser değil (bilinmeyenler uygun sayılır)
+  // Eserin ilk sayfasında gösterilen kısa not. agir: true → ağır konulu; kendiliğinden önerilmez ("sınıfına önerilenler", "bana bir eser seç", sıradaki eser), öğrenci isterse listeden açar.
+  const ESER_NOTU = {
+    "And": { not: "Çocukların kan karıştırması o dönemin bir âdetidir. Kanla hastalık bulaşabilir, sakın deneme! Bir hayvan ısırırsa yara hemen bol su ve sabunla yıkanır, bir büyüğe haber verilir ve vakit kaybetmeden sağlık kuruluşuna gidilir." },
+    "Bomba": { agir: true, not: "Bu hikâyede ağır şiddet, bir kadına yönelik saldırı ve sarsıcı bir son var. Okumak istemezsen başka bir eser seçebilirsin." },
+    "Zeytin Ekmek": { agir: true, not: "Bu hikâye, savaş yıllarında yoksul bir kadının kandırılıp kötüye kullanılmak istenmesini ve çaresizliğini anlatıyor. Konusu ağırdır; okurken üzülürsen güvendiğin bir yetişkinle konuş." },
+    "Dünyanın Düzeni": { agir: true, not: "Bu hikâyenin anlatıcısı, kadınların ezilmesini doğal gösteren düşünceler söylüyor. Bunlar bugünkü eşitlik ve insan hakları anlayışına aykırıdır; hikâyeyi eleştirel bir gözle oku. Şiddet hiçbir ilişkide kabul edilemez." },
+    "Korkunç Bir Ceza": { agir: true, not: "Yetişkinler arasında geçen bir gülmece hikâyesidir; kaba sözler ve kadınlar için küçümseyici ifadeler içerir." },
+    "Primo Türk Çocuğu": { agir: true, not: "Vikikaynak'taki bu metin hikâyenin özgün hâli değil, özetidir. Ayrıca Trablusgarp Savaşı günlerinde yazıldığı için başka milletler hakkında öfkeli sözler içerir; dönemin koşullarını düşünerek oku." }
+  };
+  const agirKonu = (t) => !!(ESER_NOTU[t] && ESER_NOTU[t].agir);
+  const sinifUygun = (t) => !(katalog[t] && katalog[t].sinif > NO) && !agirKonu(t); // önerilen sınıfı gelmemiş ya da ağır konulu eser değil (bilinmeyenler uygun sayılır)
   const rafYukle = async (raf) => {
     const an = "vk-raf-" + raf.id, c = yerel.al(an);
     if (c && Date.now() - c.t < 7 * 864e5 && c.l && c.l.length) return c.l;
@@ -574,6 +584,9 @@
   };
   const rafEserleri = (raf, l) => l.filter((t) => !vkv().bos || !vkv().bos[t]).map((t) => (katalog[t] = katalog[t] || { ad: t.replace(/ \((hikâye|Nasreddin Hoca fıkrası|Orhan Veli|Sabahattin Ali|Mehmet Âkif Ersoy|Ahmet Haşim|şiir)\)$/, ""), yazar: raf.yazar, tur: raf.tur, raf: raf.id }, t));
 
+  // Bazı sayfalarda (ör. And) metnin içine dil bilgisi ödevi notları karışmış: "doğan(-an,sıfat fiil)", "bildiğim()". Bunlar atılır; yapışan kelimeler ayrılır.
+  const NOT_KALIP = /\(\s*\)|\(\s*-\s*[a-zçğıöşü]+\s*[,.]?\s*(?:isim|sıfat|zarf)\s*-?\s*fiil/i;
+  const notTemizle = (s) => !NOT_KALIP.test(s) ? s : String(s).replace(/\s*\((?:\s*-\s*[a-zçğıöşü]+\s*[,.]?\s*(?:isim|sıfat|zarf)\s*-?\s*fiil\s*\)?|\s*\))(\s*)(?=(.?))/gi, (m, b, c) => (b || /[\p{L}\d"“—]/u.test(c) ? " " : "")).replace(/ +([,.;:!?…])/g, "$1");
   // HTML → paragraflar (şiirlerde satır sonları korunur) + alt sayfa (bölüm) bağlantıları
   function vkCoz(html, baslik) {
     const d = new DOMParser().parseFromString(html, "text/html"), kok = d.querySelector(".mw-parser-output") || d.body;
@@ -586,7 +599,7 @@
     const par = kok.textContent.replace(/\r/g, "").replace(/\n\s*Gelişmiş\s+Özel karakterler\s+Yardım[\s\S]*$/, "").split(/\n[ \t ]*\n/)
       .map((s) => s.split("\n").map((x) => x.replace(/[ \t ]+/g, " ").trim()).filter(Boolean).join("\n"))
       .filter((s) => s && !/^(Kaynak|İkincil kaynak|Telif durumu|İlk yayımlanış|Kaynakça)\s*:/i.test(s) && !/kamuya maledilmiştir|Fikir ve Sanat Eserleri Kanunu|koruma süresi dolmuştur|tamamlanmamış olduğu yönünde|kardeş projeler|Vikiveri ögesi|Daha fazla bilgi$/i.test(s) && !/^\[?\d+\]?$/.test(s));
-    return { par, alt, eksik };
+    return { par: par.map(notTemizle), alt, eksik };
   }
   async function vkSayfa(t) {
     const j = await vkApi({ action: "parse", page: t, prop: "text", redirects: "1", disableeditsection: "1", disablelimitreport: "1" });
@@ -595,7 +608,7 @@
   // Eseri getir: önbellek → Vikikaynak. Kısa ana sayfa + alt sayfalar varsa bölümler sırayla birleştirilir.
   async function eserGetir(t, ilerle) {
     const ye = yerelEser(t); if (ye) return { t: Date.now(), b: [{ ad: "", par: ye.par }], eksik: false, yerel: true };
-    const an = "vk-m-" + t, c = yerel.al(an); if (c && c.b) return c;
+    const an = "vk-m-" + t, c = yerel.al(an); if (c && c.b) return { ...c, b: c.b.map((x) => ({ ...x, par: (x.par || []).map(notTemizle) })) };
     const ana = await vkSayfa(t), b = [];
     if (ana.alt.length && wc(ana.par.join(" ")) < 600) {
       for (let i = 0; i < ana.alt.length; i++) {
@@ -654,7 +667,7 @@
   // KITAP_SORU: metni doğrulanmış eserler için çoktan seçmeli anlama soruları. Anahtar Vikikaynak sayfa adıdır.
   // Biçim: "Kaşağı": [[soru, doğru, [yanlış, yanlış, yanlış]], ...] (her esere 5 soru — Adem'in isteği). Soru yalnızca metin okunup doğrulandıktan sonra eklenir.
   // Sorusu olmayan her eserde öğrenci türe göre "okuma kartı"nı doldurur (kendi cümleleriyle) ve ne kadar anladığını kendisi değerlendirir.
-  // Vikikaynak eserleri: sorular eserin Vikikaynak metni okunarak yazıldı (2026-12-12).
+  // Vikikaynak eserleri: sorular eserin Vikikaynak metni okunarak yazıldı (2026-12-12'den beri).
   const VK_SORU = {
     "Kaşağı": [
       ["Anlatıcı, İstanbul'dan gelen güzel kaşağıyı neden kırdı?", "Atlar rahat durmayınca öfkesini kaşağıdan çıkarmak istediği için", ["Kardeşi Hasan'ı kıskanıp onu suçlamak istediği için", "Kaşağı paslanıp kullanılamaz hâle geldiği için", "Babası onu ahırda oynadığı için azarladığı için"]],
@@ -851,6 +864,56 @@
       ["Papaz, Ali'yi Çanakkale'ye hangi görevle gönderdi?", "İngiliz komutana gizli bir mektup götürmesi için", ["Yaralı askerlere yiyecek ve ilaç taşıması için", "Ailesini bulup köye geri getirmesi için", "Türk paşasından köy için yardım istemesi için"]],
       ["Ali, kendisine verilen mektubu ne yaptı?", "Türk paşasına ulaştırdı.", ["Yolda ırmağa attı.", "Jandarma karakoluna bıraktı.", "Okumadan papaza geri verdi."]],
       ["Son bölümde okurun acı duymasını sağlayan anlatım özelliği hangisidir?", "Paşanın bilmediği sonu okurun biliyor olması", ["Olayların Ali'nin ağzından anlatılıyor olması", "Hikâyenin mutlu bir kavuşmayla bitiyor olması", "Yazarın olayın gerçek nedenini okurdan saklaması"]]
+    ],
+    // 2026-12-17: metinler baştan sona okunarak yazıldı
+    "And": [
+      ["Musluğu Ali kopardığı hâlde diğer çocuk neden suçu üstlendi?", "Hasta olan kan kardeşini falakadan korumak istedi.", ["Ali ona bunun karşılığında para vermişti.", "Musluğu gerçekten kendisinin kopardığını sanıyordu.", "Büyük Hoca'nın onu hiç dövmeyeceğini biliyordu."]],
+      ["Büyük Hoca, anlatıcının kulağını neden çekti?", "Doğru söylediği hâlde onun yalan söylediğini sandı.", ["Bahçedeki fıçının musluğunu kopardığını gördü.", "Derste arkadaşıyla konuştuğunu fark etti.", "Mektebe her gün geç kalıp dersi bölmesine çok kızdı."]],
+      ["Anlatıcı, and içmek istediğini söyleyince annesi ne yaptı?", "Bunu uygun bulmayıp yapmamasını tembih etti.", ["Mıstık'la and içmesine hemen izin verdi.", "Onu Büyük Hoca'ya şikâyet etti.", "Bunun ne demek olduğunu bilmediğini söyledi."]],
+      ["Kara köpek üzerlerine koşunca Mıstık ne yaptı?", "Anlatıcıyı arkasına alıp köpeğin önüne geçti.", ["Anlatıcıyı bırakıp evlerine doğru kaçtı.", "Yıkık duvarın üstüne çıkıp sopalı adamlardan yardım istedi.", "Sopalı adamların arkasına saklandı."]],
+      ["Anlatıcı, parmağındaki küçük yara izini neden kutsal sayar?", "Kendisi için hayatını veren arkadaşını hatırlattığı için", ["Çocukken cirit oyununu kazandığı günü gösterdiği için", "Annesinin sözünü dinlemesi gerektiğini öğrettiği için", "Gönen'den ayrıldığı günün hatırası olduğu için"]]
+    ],
+    "Yalnız Efe": [
+      ["Yaşlı kılavuz, çam ağacının altında neden tütün içilmesini istemez?", "Orayı Yalnız Efe'nin sır olduğu yer bildiği için", ["Ormanda yangın çıkmasından korktuğu için", "Avlayacakları ayıların kokuyu alıp kaçacağını düşündüğü için", "Orada bir köy mezarlığı bulunduğu için"]],
+      ["Yalnız Efe'nin erkeklere görünmemesinin nedeni nedir?", "Genç bir kız olması", ["Yüzünde yara izi olması", "Aranan bir asker olması", "Gözlerinin görmemesi"]],
+      ["Kız, dağa çıkmadan önce babasını öldüren kişi için ne yapmıştı?", "Hükümete başvurup yakalanmasını istemişti.", ["Köylüleri toplayıp çiftliği geceleyin basmıştı.", "Onu affettiğini herkese duyurmuştu.", "İzmir'e gidip bir avukat tutmuştu."]],
+      ["Yalnız Efe, kendisini saran askerlere nasıl davrandı?", "Onlara kardeş deyip canlarını yakmak istemedi.", ["Onları tuzağa düşürüp silahlarını aldı.", "Hemen teslim olup silahını bıraktı.", "Para verip yolu açmalarını istedi."]],
+      ["Hikâyede halkın bir efeye güvenmesine yol açan asıl sorun nedir?", "Görevlilerin adaleti sağlamaması", ["Köylülerin askere gitmek istememesi", "Dağ yollarının bakımsız ve uzun olması", "Köylerde yeterince okul bulunmaması"]]
+    ],
+    "Bomba": [
+      ["Boris ile Magda neden Amerika'ya gitmek istiyor?", "Korkudan uzak, çalışarak huzur içinde yaşamak için", ["Orada yaşayan zengin akrabalarının yanına yerleşmek için", "Boris'in Sofya'da yarım kalan öğrenimini bitirmesi için", "Komitenin verdiği gizli bir görevi yerine getirmek için"]],
+      ["Komite, Boris'i mektupla neden tehdit eder?", "Fikirlerini hainlik sayıp onu kendi yanlarına çekmek için", ["Köydeki okulu kapatıp Magda'yı işten çıkarmak için", "Babasının tarlasını ucuza satın almak için", "Türk askerlerinden kaçırdığı silahları geri almak için"]],
+      ["Melina, Baba İstoyan'ın çağrıldığını söyleyince Boris neden kendisi gider?", "Yaşlı babasına işkence edilmesinden korktuğu için", ["Komitacılarla birlikte dağa çıkmaya karar verdiği için", "Babası o gece başka bir köyde kaldığı için", "Evdeki parayı onlara kendi eliyle vermek istediği için"]],
+      ["Magda, haydutların hakaretlerine neden katlanır?", "Boris'i ancak böyle kurtarabileceğine inandığı için", ["Baba İstoyan ondan böyle istediği için", "Satılan evlerini geri alabileceğini düşündüğü için", "Haydutları eskiden beri tanıyıp onlara güvendiği için"]],
+      ["\"Bomba\" sözü hikâyenin sonunda nasıl bir anlam kazanır?", "Bohçadaki korkunç gerçeği gizleyen acımasız bir yalan olduğu anlaşılır.", ["Komitacıların köyü havaya uçurma planının adı olduğu ortaya çıkar.", "Boris'in yıllardır evde sakladığı gerçek bir silah olduğu anlaşılır.", "Magda'nın haydutlardan kurtulmak için hazırladığı bir tuzak olduğu görülür."]]
+    ],
+    "Elma": [
+      ["Süzun, anlatıcının soyduğu elmaya neden dalgın dalgın bakar?", "Elma ona ilk tanıştıkları akşamı hatırlatır.", ["Elmayı kendisi yemek istemektedir.", "Elmanın içinin çürük olduğunu fark etmiştir.", "Anlatıcının elini kesmesinden korkar."]],
+      ["\"Bu elma sana bir şey hissettirmiyor mu?\" sorusu anlatıcıya neyi çağrıştırır?", "Newton'un yer çekimini bulmasını", ["Çocukken bahçesinde oynadığı ağacı", "Musset'nin bir şiirini", "Derste yapacağı bir deneyi"]],
+      ["Süzun, anlatıcının verdiği cevaba nasıl tepki gösterir?", "Darılır ve onu susturur.", ["Güler ve başka konuya geçer.", "İlgiyle dinleyip soru sorar.", "Sofradan kalkıp evi terk eder, bir daha dönmez."]],
+      ["Anlatıcının mesleğiyle ilgili hangi ipucu metinde yer alır?", "Öğrencilerine yazdıracağı notları hazırlaması", ["Her akşam tiyatroda sahneye çıkması", "Hastalarına ilaç tarifleri yazması", "Geceleri geç saatlere kadar gazeteye haber yazması"]],
+      ["Elma, iki kişinin hangi farkını ortaya koyar?", "Birinin duyguyla, ötekinin bilgiyle bakmasını", ["Birinin zengin, ötekinin yoksul olmasını", "Birinin genç, ötekinin yaşlı olmasını", "Birinin çok çalışkan, ötekinin ise tembel olmasını"]]
+    ],
+    "Dünyanın Düzeni": [
+      ["Hikâye kimin ağzından, hangi türde bir metin gibi anlatılır?", "Genç bir kızın hatıra defteri gibi", ["Bir annenin kızına mektubu gibi", "Bir gazetecinin haberi gibi", "Yaşlı bir adamın masalı gibi"]],
+      ["Anlatıcı, horozu öldürdükten sonra hangi kararı vermişti?", "Hiç evlenmemeye", ["Bir daha hayvan beslememeye", "Evden ayrılıp çalışmaya", "Günlük tutmayı bırakmaya"]],
+      ["Kâbustaki horoz, kendisinin öldürülmesini neye bağlar?", "Güzelliğinin kıskanılmasına", ["Sabahları erken ötmesine", "Bahçedeki çiçekleri ezmesine", "Yemleri tek başına yemesine"]],
+      ["Anlatıcı, horozsuz geçen bir ayda kümeste ne değiştiğini görür?", "Tavuklar yumurtlamayı bırakmış, birbirleriyle dövüşür olmuştur.", ["Tavukların hepsi kümesten kaçıp komşu bahçelere dağılmıştır.", "Tavuklar eskisinden daha çok yumurta vermeye başlamıştır.", "Civcivler büyümüş, kümes iyice kalabalıklaşmıştır."]],
+      ["Anlatıcının düşüncesi bugün hangi yönüyle eleştirilmelidir?", "Kümesteki durumu insanlara uygulayıp baskıyı doğal görmesi", ["Hayvanların davranışlarını dikkatle gözlemlemeye çalışması", "Gördüğü bir kâbusu hatıra defterine yazmış olması", "Annesinden bahçeye yeni bir horoz alınmasını istemesi"]]
+    ],
+    "Korkunç Bir Ceza": [
+      ["Hasan Ağa, İstanbul'da ne iş yapar?", "Helvacı dükkânı işletir.", ["Bekçilik yapar.", "Kunduracı dükkânında çalışır.", "Hamallık yapar."]],
+      ["Yanlış anlama hangi sözden doğar?", "Hasan Ağa'nın \"bir kişicik bul\" demesinden", ["Gülsüm'ün \"memlekete dönelim\" demesinden", "Hemşerilerin \"karını da getir\" demesinden", "Ayan Musa'nın \"tilki dalar\" demesinden"]],
+      ["Hasan Ağa, öfkesini hangi yolla yatıştırır?", "Bir atasözünü hatırlayarak", ["Soğuk suyla yüzünü yıkayarak", "Komşusundan öğüt isteyerek", "Dua edip uykuya yatarak"]],
+      ["Külhanbeyi yol boyunca neye inanır?", "Öldürülmeye götürüldüğüne", ["Karakola teslim edileceğine", "Memleketine gönderileceğine", "Hasan Ağa'nın şaka yaptığına"]],
+      ["Hikâyenin başlığındaki \"korkunç\" sözü neden gülünçtür?", "Ceza, adamı sırtta taşıyıp uzağa bırakmaktan ibarettir.", ["Ceza olarak külhanbeyine bir tepsi helva yedirilmiştir.", "Cezayı Hasan Ağa değil, mahallenin bekçisi vermiştir.", "Hasan Ağa ceza vermeyi unutup hemen uyuyakalmıştır."]]
+    ],
+    "Zeytin Ekmek": [
+      ["Naciye ile Sabire birbirlerini nereden tanıyor?", "Çocukluk arkadaşıdırlar.", ["Aynı dikişhanede çalışmışlardır.", "Üsküdar'da kapı komşusudurlar.", "Uzaktan akrabadırlar."]],
+      ["Naciye, eşi askerdeyken nasıl geçinmektedir?", "Küçük bir maaş ve eşinin getirdiği zeytinle", ["Sabire'nin her ay gönderdiği parayla", "Babasından kalan evin kirası ve biriktirdiği parayla", "Komşularına yemek pişirip satarak"]],
+      ["Naciye, kuşkulandığı hâlde kadınların yanından neden ayrılmaz?", "Açlığı ve sıcak bir yemek özlemi ağır bastığı için", ["Eşi ondan kadınlarla gitmesini istediği için", "Sabire'ye eski bir borcu olduğu için", "Kadıköy'deki akrabalarını aramak istediği için"]],
+      ["Naciye, köşkün sofrasında tabağı görünce neden ağlar?", "Kaçmak istediği yoksulluk yine karşısına çıktığı için", ["Yemeğin soğuk ve tatsız hazırlandığını gördüğü için", "Eşinin onu köşkte bulmasından korktuğu için", "Tabaktaki zeytinlerin zehirli olduğunu sandığı için"]],
+      ["Yazar, zengin kadınların sözleriyle en çok neyi eleştirir?", "Yoksulluğa acır görünüp ondan çıkar sağlamayı", ["Pahalı eşyaların çabuk eskimesini", "Komşuların birbirini yeterince ziyaret etmemesini", "Kadınların çalışma hayatına katılmasını"]]
     ]
   };
   const KITAP_SORU = Object.assign({}, YEREL_SORU, VK_SORU, window.KITAP_SORU || {});
@@ -922,7 +985,7 @@
     const satir = (t) => {
       const e = katalog[t] || { ad: t, yazar: "" }, d = k.vk[t];
       const dur = d ? (d.bitti ? "✔ Okundu" : d.yuzde ? `%${d.yuzde}` : "") : "";
-      return `<button class="vk-sat" data-ac="${esc(t)}"><span class="vk-ad">${esc(e.ad)}</span><small>${esc(e.yazar || "")}${e.tur ? " · " + esc(e.tur) : ""}${d && d.kel ? " · " + dkMetin(d.kel) : ""}${e.sinif > NO ? ` · <span class="vk-ileri">📌 ${e.sinif}. sınıftan itibaren önerilir</span>` : ""}</small>${dur ? `<em class="${d.bitti ? "ok" : ""}">${dur}</em>` : ""}</button>`;
+      return `<button class="vk-sat" data-ac="${esc(t)}"><span class="vk-ad">${esc(e.ad)}</span><small>${esc(e.yazar || "")}${e.tur ? " · " + esc(e.tur) : ""}${d && d.kel ? " · " + dkMetin(d.kel) : ""}${e.sinif > NO ? ` · <span class="vk-ileri">📌 ${e.sinif}. sınıftan itibaren önerilir</span>` : ""}${agirKonu(t) ? ` · <span class="vk-ileri">⚠️ ağır konu</span>` : ""}</small>${dur ? `<em class="${d.bitti ? "ok" : ""}">${dur}</em>` : ""}</button>`;
     };
     const ciz = async () => {
       const devam = devamEdenler().slice(0, 3);
@@ -946,7 +1009,7 @@
         } else if (raf === "secki") {
           const gr = {}; SECKI.forEach((x) => (gr[x[2]] = gr[x[2]] || []).push(x[0]));
           // 🎯 Sınıfına önerilenler: okunmamış, önerilen sınıfı gelmiş eserler; sınıfına en yakın olanlar önce, türler karışık
-          const oner = SECKI.map((x, i) => ({ t: x[0], s: x[3], tur: x[2], i })).filter((x) => x.s <= NO && !(k.vk[x.t] && k.vk[x.t].bitti) && !(k.bos && k.bos[x.t]))
+          const oner = SECKI.map((x, i) => ({ t: x[0], s: x[3], tur: x[2], i })).filter((x) => x.s <= NO && !agirKonu(x.t) && !(k.vk[x.t] && k.vk[x.t].bitti) && !(k.bos && k.bos[x.t]))
             .sort((a, b) => (b.s - a.s) || (a.i - b.i));
           const secilen = []; const turSay = {};
           oner.forEach((x) => { if (secilen.length < 6 && (turSay[x.tur] || 0) < 3) { secilen.push(x.t); turSay[x.tur] = (turSay[x.tur] || 0) + 1; } });
@@ -1031,6 +1094,7 @@
               <div><span>Görünüm</span><button data-a="t-acik" class="${A.tema === "acik" ? "on" : ""}">☀️ Açık</button><button data-a="t-sepya" class="${A.tema === "sepya" ? "on" : ""}">📜 Sepya</button><button data-a="t-koyu" class="${A.tema === "koyu" ? "on" : ""}">🌙 Koyu</button></div>
             </div></div>
           ${eser.eksik ? `<p class="vk-uyari">⚠️ Vikikaynak'ta bu eserin metninin eksik olabileceği belirtilmiş.</p>` : ""}
+          ${no === 0 && ESER_NOTU[t] ? `<p class="vk-uyari">${agirKonu(t) ? "⚠️" : "ℹ️"} ${esc(ESER_NOTU[t].not)}</p>` : ""}
           <article class="vk-metin ${A.font}" lang="tr" style="font-size:${A.boy}px;line-height:${A.aralik}">
             ${no === 0 ? `<div class="vk-bas"><h1>${esc(e.ad)}</h1><p>${esc(e.yazar || "")}</p>${e.kaynak ? `<p class="vk-kaynak" style="font-size:.7em;opacity:.75;line-height:1.45">📜 ${esc(e.kaynak)}</p>` : ""}</div>` : ""}
             ${p.ad && (no === 0 || P[no - 1].bol !== p.bol) ? `<h2>${esc(p.ad)}</h2>` : ""}
