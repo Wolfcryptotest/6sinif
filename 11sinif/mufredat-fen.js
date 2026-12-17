@@ -148,7 +148,7 @@
         "Kırılma: ışık farklı ortama geçerken hızı değiştiği için doğrultu değiştirir. Kırıcılık indisi n = c / v (c: ışığın boşluktaki hızı).",
         "Snell yasası: n₁ · sin θ₁ = n₂ · sin θ₂. Az yoğundan çok yoğuna geçen ışık normale yaklaşır, çok yoğundan az yoğuna geçen ışık normalden uzaklaşır.",
         "Tam yansıma: ışık çok yoğun ortamdan az yoğuna geçerken gelme açısı sınır açısından büyükse kırılmaz, tamamen yansır. Fiber optik kablolar bu ilkeyle çalışır.",
-        "Görünür derinlik: sudaki cisim olduğundan daha yakında (yukarıda) görünür (programa göre hesaplama yapılmaz).",
+        "Görünür derinlik: sudaki cisim olduğundan daha yakında (yukarıda) görünür.",
         "Prizma beyaz ışığı renklerine ayırır (renk tayfı); mor ışık en çok, kırmızı ışık en az kırılır.",
         "İnce kenarlı (yakınsak) mercek ışığı toplar; kalın kenarlı (ıraksak) mercek dağıtır. Mercek denklemi 1/f = 1/d_c + 1/d_g. Hipermetropta ince kenarlı, miyopta kalın kenarlı mercek kullanılır."
       ],

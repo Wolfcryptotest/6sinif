@@ -496,6 +496,7 @@ function record(q,ok,ms){
   const k=key(q);const st=S.stats[k]||(S.stats[k]={t:0,c:0,ms:0});
   st.t++;if(ok)st.c++;st.ms+=Math.min(ms||0,600000);
   const t=todayKey();S.days[t]=(S.days[t]||0)+1;
+  if(!q.gen){const g=S.gor||(S.gor={});g[soruOzet(q.q)]=Math.floor(Date.now()/DAY);const a=Object.keys(g);if(a.length>6000)a.sort((x,y)=>g[x]-g[y]).slice(0,500).forEach(x=>delete g[x])}
   if(!ok)toDefter(q);
 }
 function toDefter(q){
@@ -521,7 +522,9 @@ function sources(f){
 function draw(f,n,used){
   used=used||new Set();const {st,gn}=sources(f);const out=[];
   const usedT=used.T||(used.T=new Set());
-  let stl=shuf(st.filter(q=>!used.has(q.id)&&!usedT.has(q.q)));
+  /* Sondan alınır: hiç çözülmemiş sorular en sonda (önce gelir), çözülmüşlerde en eski önce */
+  const gr=S.gor||{},gz=new Map();let stl=shuf(st.filter(q=>!used.has(q.id)&&!usedT.has(q.q)));
+  stl.forEach(q=>gz.set(q,gr[soruOzet(q.q)]||0));stl.sort((a,b)=>gz.get(b)-gz.get(a));
   for(let i=0;i<n;i++){
     const useGen=gn.length&&(!stl.length||Math.random()<gn.length/(gn.length+stl.length*0.9));
     if(useGen)out.push(genQ(pick(gn)));
@@ -545,6 +548,14 @@ const DENEME={
   ea:{ad:"AYT Eşit Ağırlık Mini",alt:"28 soru · 55 dk",sure:55*60,parts:[
     {d:["edb"],n:8,g:"Edebiyat"},{d:["tar"],n:4,g:"Tarih"},{d:["cog"],n:4,g:"Coğrafya"},
     {d:["mat"],n:8,g:"Matematik"},{d:["geo"],n:4,g:"Matematik"}]},
+  soz:{ad:"AYT Sözel Mini",alt:"30 soru · 60 dk",sure:60*60,parts:[
+    {d:["edb"],n:9,s:"AYT",g:"Edebiyat"},{d:["tar"],n:8,s:"AYT",g:"Tarih"},{d:["cog"],n:6,s:"AYT",g:"Coğrafya"},
+    {d:["fel"],n:5,s:"AYT",g:"Felsefe grubu"},{d:["din"],n:2,s:"AYT",g:"Din Kültürü"}]},
+  tam:{ad:"TYT Tam Deneme",alt:"120 soru · 165 dk · gerçek sınav süresi",sure:165*60,parts:[
+    {d:["tur"],n:40,s:"TYT",g:"Türkçe"},
+    {d:["tar"],n:5,s:"TYT",g:"Sosyal"},{d:["cog"],n:5,s:"TYT",g:"Sosyal"},{d:["fel"],n:5,s:"TYT",g:"Sosyal"},{d:["din"],n:5,s:"TYT",g:"Sosyal"},
+    {d:["mat"],n:30,s:"TYT",g:"Matematik"},{d:["geo"],n:10,s:"TYT",g:"Matematik"},
+    {d:["fiz"],n:7,s:"TYT",g:"Fen"},{d:["kim"],n:7,s:"TYT",g:"Fen"},{d:["bio"],n:6,s:"TYT",g:"Fen"}],olcek:{}},
   hiz:{ad:"Hız Testi",alt:"20 soru · 20 dk · karışık",sure:20*60,parts:[
     {d:["tur"],n:5,s:"TYT",g:"Türkçe"},{d:["mat","geo"],n:7,s:"TYT",g:"Matematik"},
     {d:["tar","cog","fel","din"],n:4,s:"TYT",g:"Sosyal"},{d:["fiz","kim","bio"],n:4,s:"TYT",g:"Fen"}]}
@@ -821,7 +832,7 @@ function go(r,yerine){
   render();window.scrollTo(0,0);
 }
 function geri(r){if((history.state||{}).onceki===r)history.back();else go(r)}
-function testtenCik(){if(Z)clearInterval(Z.iv);Z=null;if((history.state||{}).test)history.back();else{render();window.scrollTo(0,0)}}
+function testtenCik(){if(Z&&Z.mode==="test"&&!Z.done)sinavSil();if(Z)clearInterval(Z.iv);Z=null;if((history.state||{}).test)history.back();else{render();window.scrollTo(0,0)}}
 window.addEventListener("popstate",()=>{
   const katman=document.getElementById("layer");
   if(Z&&!Z.done){ /* telefonun geri tuşu sınavı sormadan kapatmasın */
@@ -841,7 +852,7 @@ function tabs(){
 function render(){
   tabs();
   const app=document.getElementById("app");
-  if(Z){app.innerHTML=Z.done?resultView():quizView();return}
+  if(Z){app.innerHTML=Z.done?resultView():quizView();sinavSakla();return}
   app.innerHTML=`<div class="wrap${["panel","dersler","deneme","menu"].includes(view)?"":" dar"}">${({panel,dersler,deneme,defter,menu,cikmis,analiz,takvim,puan,pomodoro,ayar,yedek,bilge:()=>window.YKS_BILGE?YKS_BILGE.gorunum():"",ozel:()=>window.YKS_OZEL?YKS_OZEL.gorunum():""})[view]()}</div>`;
   if(view==="pomodoro")pomoPaint();
   if(view==="puan")A.calc();
@@ -861,7 +872,7 @@ function panel(){
   <div>${window.YKS_OZEL?YKS_OZEL.kart():""}
   <div class="sheet" style="margin-top:12px"><div class="yan"><span><b>Bugün ${bugun}</b> / ${S.goal} soru</span><span class="note">${sr>1?sr+" gündür aralıksız":""}</span></div><div class="bar" style="margin-top:8px"><i style="width:${Math.min(100,bugun/S.goal*100)}%"></i></div></div></div>
   <div class="lst">
-   ${skk&&!kDurum(sm,skk).d?satir(`A.go('${S.sonKonu}')`,"Kaldığın yerden devam et",`${sm.sinav} ${sm.ad} · ${skk[0]}`):""}
+   ${yarimSatir()}${skk&&!kDurum(sm,skk).d?satir(`A.go('${S.sonKonu}')`,"Kaldığın yerden devam et",`${sm.sinav} ${sm.ad} · ${skk[0]}`):""}
    ${due?satir("A.review()","Yanlışlarını tekrar et","Tekrar zamanı gelen sorular",due):""}
    ${satir("A.smart()","Akıllı test","Zayıf konularından 20 soru")}
    ${window.YKS_BILGE?satir("A.go('bilge')","Bilge’ye sor","Eksiklerin, planın, yanlışlarının nedeni"):""}
@@ -880,7 +891,7 @@ function heatmap(){
 /* ---- Soru Çöz ---- */
 function deneme(){
   const am=alanMuf(),m=am.find(x=>x.id===soruF.m)||am[0],hist=S.denemeler.slice(-5).reverse();
-  const den=["tyt","hiz"].concat({SAY:["ayt"],EA:["ea"],SOZ:[],TYT:[],TUM:["ayt","ea"]}[S.alan]||[]);
+  const den=["hiz","tyt","tam"].concat({SAY:["ayt"],EA:["ea"],SOZ:["soz"],TYT:[],TUM:["ayt","ea","soz"]}[S.alan]||[]);
   return ust("Soru Çöz")+`
   <div class="iki"><div class="sheet stack" style="margin-top:14px">
    <label class="fld">Ders<select onchange="A.sf('m',this.value)">${["TYT","AYT"].filter(s=>am.some(x=>x.sinav===s)).map(s=>`<optgroup label="${s}">${am.filter(x=>x.sinav===s).map(x=>`<option value="${x.id}" ${x===m?"selected":""}>${s} ${x.ad.replace(/ \(.*\)/,"")}</option>`).join("")}</optgroup>`).join("")}</select></label>
@@ -889,8 +900,8 @@ function deneme(){
    <div class="fld" role="group" aria-label="Çözümler"><span>Çözümler</span><div class="seg ic"><button class="${soruF.mode==="learn"?"on":""}" aria-pressed="${soruF.mode==="learn"}" onclick="A.sf('mode','learn')">Her soruda</button><button class="${soruF.mode==="test"?"on":""}" aria-pressed="${soruF.mode==="test"}" onclick="A.sf('mode','test')">Süreli, sonda</button></div></div>
    <button class="btn pri tam" style="margin:0" onclick="A.startSoru()">Teste başla</button>
   </div>
-  <div><div class="sec"><h2>Çıkmış sorular</h2><div class="lst">${satir("A.go('cikmis')","ÖSYM çıkmış soruları","2022 – 2026 YKS, ders ders kısa setler")}</div></div>
-  <div class="sec"><h2>Süreli denemeler</h2><div class="lst">${den.map(id=>satir(`A.deneme('${id}')`,DENEME[id].ad,DENEME[id].alt)).join("")}</div>
+  <div><div class="sec"><h2>Çıkmış sorular</h2><div class="lst">${satir("A.go('cikmis')","ÖSYM çıkmış soruları","2018 – 2026 YKS, ders ders kısa setler")}</div></div>
+  <div class="sec"><h2>Süreli denemeler</h2><div class="lst">${yarimSatir()}${den.map(id=>satir(`A.deneme('${id}')`,DENEME[id].ad,DENEME[id].alt)).join("")}</div>
   <details class="acik"><summary>Denemeler nasıl hazırlanıyor?</summary><p>Gerçek sınavda TYT 120 soru / 165 dk, AYT 160 soru / 180 dk sürer. Mini denemeler aynı soru başı süreyle hazırlanır; 4 yanlış 1 doğruyu götürür. Sınav sırasında şık eleme, soru işaretleme ve optik form kullanılabilir.</p></details></div></div></div>
   ${hist.length?`<div class="sec"><h2>Son denemelerin</h2><div class="sheet tbl-wrap"><table><thead><tr><th>Deneme</th><th class="n">Net</th><th class="n">Puan*</th></tr></thead><tbody>${hist.map(h=>`<tr><td>${DENEME[h.type]?DENEME[h.type].ad:h.type}<div class="note">${new Date(h.t).toLocaleDateString("tr-TR",{day:"numeric",month:"short"})}</div></td><td class="n">${tr(+h.net.toFixed(2))} / ${h.n}</td><td class="n">${h.puan?tr(Math.round(h.puan)):"—"}</td></tr>`).join("")}</tbody></table><div class="note" style="margin-top:8px">* TYT mini denemesi için 120 soruya ölçeklenmiş tahmini ham puan.</div></div></div>`:""}`;
 }
@@ -938,6 +949,8 @@ const cikAd=(id,t)=>{const m=MUF.find(x=>x.id===id),ek=/^(tyt|ayt)-(tar|cog)$/.t
 /* Sitedeki çözüm: [cevap, konu, anlatım] ya da undefined. Kitapçıktaki test adından kısa koda: T S M F E */
 const cikKod=t=>/^Türkçe/.test(t[0])?"T":/^Türk Dili/.test(t[0])?"E":/^Sosyal/.test(t[0])?"S":/^Fen/.test(t[0])?"F":"M";
 const cikCozum=(y,m,t,no)=>((typeof YKS_COZUM==="undefined"?{}:YKS_COZUM)[`${y}|${m.sinav}|${cikKod(t)}`]||{})[no];
+/* Çözümü sitede olan çıkmış sorular konu başarısına da işlenir: eksik konular ve akıllı test bunları da görür */
+const cikIst=(yol,ok)=>{const [d,i]=yol.split("/"),m=MUF.find(x=>x.id===d),k=m.k[+i],ad=(k[2]||[]).includes(k[0])?k[0]:(k[2]||[k[0]])[0],a=m.d+"|"+ad,st=S.stats[a]||(S.stats[a]={t:0,c:0,ms:0});st.ms+=st.t?st.ms/st.t:60000;st.t++;if(ok)st.c++};
 const cikTam=(y,d,i)=>{const t=CIK[d][i],m=MUF.find(x=>x.id===d);for(let no=t[1];no<=t[2];no++)if(!cikCozum(y,m,t,no))return false;return true};
 const cikK=(y,d,i)=>`${y}|${d}|${i}`;
 function cikSonuc(y,d,i){const t=CIK[d][i],n=t[2]-t[1]+1,c=(S.cikmis||{})[cikK(y,d,i)];if(!c||!c.bit||Object.keys(c.k||{}).length<n)return null;
@@ -1103,8 +1116,14 @@ function startQuiz(qs,opt){
   render();window.scrollTo(0,0);
   clearInterval(Z.iv);Z.iv=setInterval(quizTick,1000);
 }
+/* Yarım kalan süreli sınav: sayfa kapanırsa cevaplar ve kalan süre durur, süre kaldığı yerden işler */
+const SY=LS+"-sinav";
+function sinavSakla(){if(!Z||Z.done||Z.mode!=="test"||Z.review)return;try{localStorage.setItem(SY,JSON.stringify(Object.assign({},Z,{iv:0,gecen:Date.now()-Z.start,simdi:Date.now()-Z.qStart,an:Date.now()})))}catch(e){}}
+const sinavSil=()=>{try{localStorage.removeItem(SY)}catch(e){}};
+function yarim(){try{const y=JSON.parse(localStorage.getItem(SY)||"null");if(y&&Array.isArray(y.qs)&&y.qs.length&&y.ans.length===y.qs.length&&Date.now()-y.an<3*DAY)return y}catch(e){}return null}
+const yarimSatir=()=>{const y=yarim();return y?satir("A.yarimAc()","Yarım kalan sınavın",`${y.title} · ${y.ans.filter(a=>a!==null).length}/${y.qs.length} soru işaretli${y.limit?" · "+fmt(y.limit-Math.floor(y.gecen/1000))+" kaldı":""}`):""};
 function quizTick(){
-  if(!Z||Z.done)return;const el=document.getElementById("qTimer");if(!el)return;
+  if(!Z||Z.done)return;if((Date.now()-Z.start)%10000<1000)sinavSakla();const el=document.getElementById("qTimer");if(!el)return;
   const el2=Math.floor((Date.now()-Z.start)/1000);
   if(Z.limit){const left=Z.limit-el2;if(left<=0){finish(true);return}el.textContent=fmt(left);el.classList.toggle("warn",left<300)}
   else el.textContent=fmt(el2);
@@ -1138,7 +1157,7 @@ function quizView(){
   </div>`;
 }
 function finish(auto){
-  stamp();Z.done=true;clearInterval(Z.iv);
+  stamp();Z.done=true;clearInterval(Z.iv);if(Z.mode==="test")sinavSil();
   const groups={};
   Z.qs.forEach((q,j)=>{
     const g=Z.groupOf?Z.groupOf[j]:DERS[q.d].ad;const G=groups[g]||(groups[g]={D:0,Y:0,B:0});
@@ -1150,7 +1169,7 @@ function finish(auto){
   Z.res={groups,net,auto,dur:Math.round((Date.now()-Z.start)/1000)};
   if(Z.kind&&DENEME[Z.kind]){
     let puan=null;
-    if(Z.kind==="tyt"){puan=100;Object.entries(groups).forEach(([g,G])=>{puan+=Math.max(0,G.net)*(DENEME.tyt.olcek[g]||1)*(TYT_K[g]||3.3)});puan=Math.min(500,puan)}
+    if(Z.kind==="tyt"||Z.kind==="tam"){puan=100;Object.entries(groups).forEach(([g,G])=>{puan+=Math.max(0,G.net)*(DENEME[Z.kind].olcek[g]||1)*(TYT_K[g]||3.3)});puan=Math.min(500,puan)}
     Z.res.puan=puan;
     S.denemeler.push({t:Date.now(),type:Z.kind,net,n:Z.qs.length,puan,groups:Object.fromEntries(Object.entries(groups).map(([g,G])=>[g,+G.net.toFixed(2)]))});
   }
@@ -1204,7 +1223,7 @@ const A={
   cikDers(id){S.sinavSec=id.slice(0,3).toUpperCase();save();go("cikmis")},
   cikIs(j,h){const c=cikVeri();if(c.c[j]===h)delete c.c[j];else c.c[j]=h;save();render()},
   cikBit(){const c=cikVeri(),t=CIK[cikSel[1]][cikSel[2]],n=t[2]-t[1]+1,b=n-Object.keys(c.c).length;
-    const son=()=>{c.bit=Date.now();if(cikTam(...cikSel)){const m=MUF.find(x=>x.id===cikSel[1]);c.konu={};for(let j=0;j<n;j++){const z=cikCozum(cikSel[0],m,t,t[1]+j);c.k[j]=z[0];if(c.c[j]!==z[0])c.konu[j]=z[1]}}if(!c.say){c.say=1;const g=todayKey();S.days[g]=(S.days[g]||0)+n-b}save();render();window.scrollTo(0,0)};
+    const son=()=>{c.bit=Date.now();if(cikTam(...cikSel)){const m=MUF.find(x=>x.id===cikSel[1]);c.konu={};for(let j=0;j<n;j++){const z=cikCozum(cikSel[0],m,t,t[1]+j);c.k[j]=z[0];if(c.c[j]!==z[0])c.konu[j]=z[1];if(!c.ist&&c.c[j])cikIst(z[1],c.c[j]===z[0])}c.ist=1}if(!c.say){c.say=1;const g=todayKey();S.days[g]=(S.days[g]||0)+n-b}save();render();window.scrollTo(0,0)};
     if(b===n){toast("Önce en az bir soruyu işaretle");return}
     if(!b)return son();A._son=son;modal(`<h2>${b} soru boş</h2><p>Boş bırakılan sorular neti etkilemez. Kontrole geçilsin mi?</p><div class="row"><button class="btn pri" onclick="A.close();A._son()">Kontrole geç</button><button class="btn" onclick="A.close()">Devam et</button></div>`)},
   cikAn(j,h){const c=cikVeri();c.k[j]=h;save();render();if(cikSonuc(...cikSel))window.scrollTo(0,0)},
@@ -1241,6 +1260,9 @@ const A={
     startQuiz(qs,{title:"Akıllı Test",mode:"learn"})},
   review(){const d=shuf(dueList()).slice(0,30);if(!d.length){toast("Bugün tekrar bekleyen soru yok");return}
     startQuiz(d.map(e=>{const q=prep(Object.assign({},e.q,{gen:false}));q.gen=e.q.gen;return q}),{title:"Aralıklı Tekrar",mode:"learn",review:true})},
+  yarimAc(){const y=yarim();if(!y)return render();modal(`<h2>${y.title}</h2><p>Cevapların duruyor. Süre kaldığın yerden devam eder.</p><div class="row"><button class="btn pri" onclick="A.close();A.yarimDevam()">Devam et</button><button class="btn" onclick="A.close();A.yarimSil()">Sınavı sil</button></div>`)},
+  yarimDevam(){const y=yarim();if(!y)return render();startQuiz(y.qs,Object.assign({},y,{iv:0,start:Date.now()-y.gecen,qStart:Date.now()-(y.simdi||0)}))},
+  yarimSil(){sinavSil();render()},
   deneme(id){const D=DENEME[id];const used=new Set();const qs=[],groupOf=[];
     D.parts.forEach(p=>{draw({d:p.d,s:p.s||null},p.n,used).forEach(q=>{qs.push(q);groupOf.push(p.g)})});
     startQuiz(qs,{title:D.ad,mode:"test",limit:D.sure,kind:id,groupOf})},
