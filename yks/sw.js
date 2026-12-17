@@ -1,8 +1,8 @@
 // Netpusula: çevrimdışı çalışma. Önce internetten güncel sürüm alınır; internet yoksa ya da 4 saniyede yanıt gelmezse kayıtlı sürüm açılır.
 // Bu yüzden içerik değişince swbump gerekmez. Yeni .js dosyası eklenince DOSYALAR listesine yazılır.
 const ONEK = "yks-";
-const SURUM = ONEK + "2";
-const DOSYALAR = ["./", "index.html", "havuz.js", "yks-ayrim.js", "yks-video.js", "yks-ek.js", "yks-ek2.js", "yks-cikmis-cozum.js", "yks-bilge.js", "yks-ozel-ders.js", "anlatim.js", "manifest.webmanifest", "ikon-192.png", "ikon-512.png", "apple-touch-icon.png"];
+const SURUM = ONEK + "3";
+const DOSYALAR = ["./", "index.html", "havuz.js", "yks-ayrim.js", "yks-video.js", "yks-alternatif.js", "yks-ek.js", "yks-ek2.js", "yks-cikmis-cozum.js", "yks-bilge.js", "yks-ozel-ders.js", "anlatim.js", "manifest.webmanifest", "ikon-192.png", "ikon-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(SURUM).then((c) => c.addAll(DOSYALAR.map((d) => new Request(d, { cache: "no-cache" })))).then(() => self.skipWaiting()));

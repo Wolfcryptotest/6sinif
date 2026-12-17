@@ -1,5 +1,5 @@
 // YKS konu anlatım videoları: YKS_VIDEO[ders][konu sırası] = "videoId Kısa ad;videoId Kısa ad" (izleme sırasıyla).
-// Yalnızca konu anlatımı videoları alınır; soru çözümü videoları eklenmez. Kısa ad yoksa konu adı ve sırası yazılır.
+// Yalnızca konu anlatımı videoları alınır; soru çözümü ve başka hoca videoları yks-alternatif.js'dedir. Kısa ad yoksa konu adı ve sırası yazılır.
 // Konu sırası index.html'deki MUF listesiyle aynıdır; MUF'a konu eklenirse buraya da eklenir (araclar/denetle.js sayıyı denetler).
 // YKS_LISTE[ders]: dersin konu anlatımı oynatma listesi (MUF'taki pl'nin yerine geçer).
 // 2026-12-16'da 805 video YouTube oEmbed ile tek tek denendi: hepsi yayında.

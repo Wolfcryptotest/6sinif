@@ -210,6 +210,7 @@ button.it:active,a.it:active,.kt-a:active{background:var(--paper)}
 nav.tabs .in{grid-template-columns:repeat(5,1fr)}nav.tabs a{font-size:.75rem;min-height:56px}
 .od-kart .btn.sm{min-height:42px}
 .alan{display:grid;gap:8px}.alan button{border:1px solid var(--line);background:var(--sheet);border-radius:10px;padding:10px 14px;text-align:left;min-height:54px}.alan button b{display:block;font-weight:700}.alan button span{font-size:.88rem;color:var(--muted)}.alan button[aria-checked=true]{border-color:var(--form);background:var(--form-soft)}
+.vh2{font-size:.85rem;font-weight:700;color:var(--muted);margin:14px 0 6px}#vsek{margin:8px 0 10px}#vsek button:disabled{opacity:.45}
 .yuk{display:flex;gap:8px;margin-top:14px}.yuk .btn:first-child{flex:1}.yuk .btn{margin:0}.tarif{margin:12px 0;padding-left:22px}.tarif li{margin:10px 0}
 .seg.yil{display:grid;grid-template-columns:repeat(5,1fr)}@media(min-width:700px){.seg.yil{grid-template-columns:repeat(9,1fr)}}.seg.yil button{font-family:var(--f-mono);padding:0}
 .ck{padding:12px 16px;border-top:1px solid var(--line)}.ck:first-child{border-top:0}.ck small{font-weight:400;color:var(--muted)}.ck-s{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;margin-top:8px}
@@ -253,6 +254,7 @@ nav.tabs .in{grid-template-columns:repeat(5,1fr)}nav.tabs a{font-size:.75rem;min
 <script src="havuz.js"></script>
 <script src="yks-ayrim.js"></script>
 <script src="yks-video.js"></script>
+<script src="yks-alternatif.js"></script>
 <script src="yks-ek.js"></script>
 <script src="yks-ek2.js"></script>
 <script src="yks-cikmis-cozum.js"></script>
@@ -667,6 +669,10 @@ function soruOzet(t){let h=2166136261;for(let i=0;i<t.length;i++){h^=t.charCodeA
   /* Konu anlatım videoları: yks-video.js (bir konunun birden çok bölümü olabilir) */
   MUF.forEach(m=>{const L=(window.YKS_VIDEO||{})[m.id];if((window.YKS_LISTE||{})[m.id])m.pl=YKS_LISTE[m.id];
     m.k.forEach((k,i)=>{if(L&&L[i]){k.v=L[i].split(";").map((x,j,a)=>({id:x.slice(0,11),ad:x.slice(12)||(a.length>1?k[0].replace(/ \(.*\)/,"")+" "+(j+1):k[0])}));k[1]=k.v[0].id}})});
+  /* Başka hocadan anlatım ve soru çözümü videoları: yks-alternatif.js */
+  MUF.forEach(m=>m.k.forEach((k,i)=>{const y=(window.YKS_ALT||{})[m.id+"/"+i];if(!y)return;
+    const ac=s=>s?s.split(";").map(x=>{const [id,dk,kn,dis]=x.split(" ");if(dis&&window.YKS_DIS)YKS_DIS.add(id);return{id,ad:YKS_KANAL[+kn],alt:dk+" dk"}}):[];
+    k.av=ac(y[0]);k.sv=ac(y[1])}));
   if(!window.HAVUZ||!window.HAVUZ_ESLE)return;let n=0;
   const ayrim=window.YKS_AYRIM||{};
   MUF.forEach(m=>{const es=HAVUZ_ESLE[m.id]||[],ay=ayrim[m.id]||{},islenen=new Set();
@@ -739,24 +745,34 @@ function dersDetay(m){
   ${sn>=0?`<button class="siradaki" onclick="A.go('dersler/${m.id}/${sn}')"><span class="vplay">▶</span><span><small>${p.done?"Sıradaki konun":"Buradan başla"}</small><b>${m.k[sn][0]}</b></span></button>`:`<div class="empty" style="margin-top:12px">Bütün konuları bitirdin. Şimdi karışık sorularla pekiştir.</div>`}
   <div class="lst cok">${m.k.map((k,i)=>{const st=kDurum(m,k),s=kStat(m,k),n=(k.v||[]).length;return`<div class="it kt"><button class="bub${st.d?" d":""}" aria-pressed="${!!st.d}" aria-label="${esc(k[0])}: bitirdim olarak işaretle" onclick="A.konuDone('${m.id}',${i})">${st.d?"✓":i+1}</button><button class="kt-a" onclick="A.go('dersler/${m.id}/${i}')"><span class="it-m"><b>${k[0]}</b><span>${n>1?n+" video":"1 video"}${s.t?` · ${s.t} soru çözdün, %${Math.round(s.c/s.t*100)} doğru`:""}</span></span>${OK}</button></div>`}).join("")}</div>
   ${m.not?`<div class="note" style="margin-top:10px">${m.not}</div>`:""}
-  <div class="sec"><h2>Dersin tamamı</h2><div class="lst">${satir(`A.dersTest('${m.id}')`,"Karışık 20 soru",`${m.sinav} ${m.ad} konularından`)}${satir(`A.cikDers('${m.id}')`,"Çıkmış sorular","ÖSYM kitapçıkları, 2022 – 2026")}${m.tekrar?satir(`A.video('${m.id}',-2)`,"Tek videoda genel tekrar","Konular bitince izle"):""}${satir(`A.video('${m.id}',-1)`,"Oynatma listesi","Dersin bütün videoları sırayla")}</div></div>`;
+  <div class="sec"><h2>Dersin tamamı</h2><div class="lst">${satir(`A.dersTest('${m.id}')`,"Karışık 20 soru",`${m.sinav} ${m.ad} konularından`)}${satir(`A.cikDers('${m.id}')`,"Çıkmış sorular","ÖSYM kitapçıkları, 2018 – 2026")}${m.tekrar?satir(`A.video('${m.id}',-2)`,"Tek videoda genel tekrar","Konular bitince izle"):""}${satir(`A.video('${m.id}',-1)`,"Oynatma listesi","Dersin bütün videoları sırayla")}</div></div>`;
 }
 function vKutu(v,oyna){
   const ic=`<img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="vplay">▶</span><span class="vad">${v.ad}${disVideo(v.id)?" · YouTube’da açılır":""}</span>`;
   return disVideo(v.id)?`<a class="vframe vt" href="${ytLink(v.id)}" target="_blank" rel="noopener" onclick="${oyna}">${ic}</a>`:`<button class="vframe vt" onclick="${oyna}" aria-label="${esc(v.ad)} videosunu oynat">${ic}</button>`;
 }
+/* Konu sayfasındaki videolar iki sekmede: konu anlatımı (ana bölümler + başka hoca) ve soru çözümü.
+   Anahtar: sayı = ana anlatımın bölümü, "a0" = başka hocadan anlatım, "s0" = soru çözümü. */
+let bolumAcik=false,vTab="a",vSec=null;
+const vAl=(k,x)=>typeof x==="number"?(k.v||[])[x]:(x[0]==="a"?k.av:k.sv)[+x.slice(1)];
+const vAnaSira=(m,k)=>Math.min(kDurum(m,k).b||0,(k.v||[]).length-1);
+const vSimdi=(m,k)=>vSec!==null?vSec:vTab==="s"?"s0":vAnaSira(m,k);
+const vTik=x=>typeof x==="number"?x:`'${x}'`;
 function videoBolum(m,i){
-  const k=m.k[i],st=kDurum(m,k),vs=k.v||[],s=Math.min(st.b||0,vs.length-1);
-  if(!vs.length)return"";
-  return`<div id="vkutu">${vKutu(vs[s],`A.oyna('${m.id}',${i},${s})`)}</div><div id="vbol">${bolumler(m,i)}</div>`;
+  const k=m.k[i],sv=(k.sv||[]).length;
+  if(!(k.v||[]).length)return"";
+  if(!sv&&vTab==="s"){vTab="a";vSec=null}
+  const x=vSimdi(m,k);
+  return`<div id="vsek" class="seg" role="tablist" aria-label="Video türü">${[["a","Konu anlatımı"],["s","Soru çözümü"]].map(([t,ad])=>`<button role="tab" class="${vTab===t?"on":""}" aria-selected="${vTab===t}" ${t==="s"&&!sv?"disabled":""} onclick="A.vSekme('${m.id}',${i},'${t}')">${ad}</button>`).join("")}</div>${sv?"":`<div class="note orta">Bu konuya uygun soru çözümü videosu bulunamadı.</div>`}<div id="vkutu">${vKutu(vAl(k,x),`A.oyna('${m.id}',${i},${vTik(x)})`)}</div><div id="vbol">${bolumler(m,i)}</div>`;
 }
-let bolumAcik=false;
 function bolumler(m,i){
-  const k=m.k[i],st=kDurum(m,k),vs=k.v||[],s=Math.min(st.b||0,vs.length-1),g=st.g||[];
-  const v=vs[s],yt=`<a class="lnk" href="${ytLink(v.id)}" target="_blank" rel="noopener">YouTube’da aç</a>`;
-  if(vs.length===1)return disVideo(v.id)?"":`<div class="yan vh"><span class="note">Video açılmazsa</span>${yt}</div>`;
-  const hep=bolumAcik||vs.length<=6||s>=5,l=hep?vs:vs.slice(0,5);
-  return`<div class="yan vh"><b>${vs.length} bölüm</b>${yt}</div><div class="lst bol">${l.map((x,j)=>{const ic=`<span class="mono no">${g.includes(j)?"✓":j+1}</span><span class="it-m"><b>${x.ad}</b></span>${disVideo(x.id)?`<span class="note">YouTube ↗</span>`:""}`,o=`A.oyna('${m.id}',${i},${j})`,c=`it${j===s?" on":""}`;return disVideo(x.id)?`<a class="${c}" href="${ytLink(x.id)}" target="_blank" rel="noopener" onclick="${o}">${ic}</a>`:`<button class="${c}" onclick="${o}">${ic}</button>`}).join("")}${hep?"":`<button class="it tum" onclick="A.bolumHep('${m.id}',${i})">Tüm bölümleri göster (${vs.length})</button>`}</div>`;
+  const k=m.k[i],st=kDurum(m,k),vs=k.v||[],x=vSimdi(m,k),g=(st.g||[]).concat(st.ga||[]),v=vAl(k,x);
+  const yt=`<a class="lnk" href="${ytLink(v.id)}" target="_blank" rel="noopener">YouTube’da aç</a>`;
+  const sat=(y,no,key,tek)=>{const ic=`<span class="mono no">${g.includes(key)?"✓":no}</span><span class="it-m"><b>${y.ad}</b>${y.alt?`<small>${y.alt}</small>`:""}</span>${disVideo(y.id)?`<span class="note">YouTube ↗</span>`:""}`,o=`A.oyna('${m.id}',${i},${vTik(key)})`,c=`it${key===x?" on":""}`;return disVideo(y.id)?`<a class="${c}" href="${ytLink(y.id)}" target="_blank" rel="noopener" onclick="${o}">${ic}</a>`:`<button class="${c}" onclick="${o}">${ic}</button>`};
+  if(vTab==="s")return`<div class="yan vh"><b>${k.sv.length>1?k.sv.length+" soru çözümü videosu":"Soru çözümü videosu"}</b>${yt}</div><div class="lst bol">${k.sv.map((y,j)=>sat(y,j+1,"s"+j)).join("")}</div>`;
+  const av=k.av||[],s=vAnaSira(m,k),hep=bolumAcik||vs.length<=6||s>=5,l=hep?vs:vs.slice(0,5);
+  const ana=vs.length>1||av.length?`<div class="lst bol">${l.map((y,j)=>sat(y,j+1,j)).join("")}${hep?"":`<button class="it tum" onclick="A.bolumHep('${m.id}',${i})">Tüm bölümleri göster (${vs.length})</button>`}</div>`:"";
+  return`<div class="yan vh">${vs.length>1?`<b>${vs.length} bölüm</b>`:`<span class="note">Video açılmazsa</span>`}${yt}</div>${ana}${av.length?`<div class="vh2">Başka hocadan</div><div class="lst bol">${av.map((y,j)=>sat(y,"▶","a"+j)).join("")}</div>`:""}`;
 }
 function konuSayfa(m,i){
   const k=m.k[i],st=kDurum(m,k),s=kStat(m,k),ad=x=>m.k[x][0];
@@ -799,7 +815,7 @@ const rota=()=>view==="dersler"&&dersSel?`dersler/${dersSel}${konuSel!==null?"/"
 function go(r,yerine){
   const eski=rota();if(!Z)kayma[eski]=window.scrollY;
   if(Z){clearInterval(Z.iv);Z=null}
-  coz(r);bolumAcik=false;const yeni=rota(),ayni=yerine||yeni===eski;
+  coz(r);bolumAcik=false;vTab="a";vSec=null;const yeni=rota(),ayni=yerine||yeni===eski;
   try{history[ayni?"replaceState":"pushState"]({onceki:ayni?(history.state||{}).onceki:eski},"","#"+yeni)}catch(e){}
   if(view==="dersler"&&konuSel!==null){S.sonKonu=rota();save()}
   render();window.scrollTo(0,0);
@@ -1171,11 +1187,16 @@ const A={
   ders(id){go(id?"dersler/"+id:"dersler")},
   sinavSec(s){S.sinavSec=s;save();render()},
   video(id,i){if(i>=0&&view!=="ozel")go(`dersler/${id}/${i}`);else videoModal(MUF.find(x=>x.id===id),i)},
-  oyna(id,i,j){const m=MUF.find(x=>x.id===id),key=kKey(m,m.k[i]),st=S.konu[key]||(S.konu[key]={}),v=m.k[i].v[j];
-    st.b=j;st.g=[...new Set([...(st.g||[]),j])];save();
-    document.getElementById("vkutu").innerHTML=disVideo(v.id)?vKutu(v,`A.oyna('${id}',${i},${j})`):IFR(v.id,v.ad);
+  oyna(id,i,j){const m=MUF.find(x=>x.id===id),k=m.k[i],key=kKey(m,k),st=S.konu[key]||(S.konu[key]={}),v=vAl(k,j);
+    if(typeof j==="number"){st.b=j;st.g=[...new Set([...(st.g||[]),j])]}else st.ga=[...new Set([...(st.ga||[]),j])];
+    vSec=j;save();
+    document.getElementById("vkutu").innerHTML=disVideo(v.id)?vKutu(v,`A.oyna('${id}',${i},${vTik(j)})`):IFR(v.id,v.ad);
     document.getElementById("vbol").innerHTML=bolumler(m,i);
     if(!disVideo(v.id))document.getElementById("vkutu").scrollIntoView({block:"nearest"})},
+  vSekme(id,i,t){if(vTab===t)return;vTab=t;vSec=null;const m=MUF.find(x=>x.id===id),k=m.k[i],x=vSimdi(m,k);
+    document.querySelectorAll("#vsek button").forEach((b,n)=>{const on=(n===1)===(t==="s");b.classList.toggle("on",on);b.setAttribute("aria-selected",on)});
+    document.getElementById("vkutu").innerHTML=vKutu(vAl(k,x),`A.oyna('${id}',${i},${vTik(x)})`);
+    document.getElementById("vbol").innerHTML=bolumler(m,i)},
   bolumHep(id,i){bolumAcik=true;document.getElementById("vbol").innerHTML=bolumler(MUF.find(x=>x.id===id),i)},
   defAc(d,a){defAcik[a?"add":"delete"](d)},
   bitti:testtenCik,
