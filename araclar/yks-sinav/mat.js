@@ -238,4 +238,34 @@ G("Katı Cisimler", 2, "Taban ayrıtları 6 cm ve 5 cm, yüksekliği 10 cm olan 
  ["Yükselen suyun hacmi, batan küpün hacmine eşittir: 3³ = 27 cm³.", "Kabın taban alanı 6 · 5 = 30 cm².", "Yükselme: 27 / 30 = <b>0,9</b> cm."], () => 27 / 30);
 G("Katı Cisimler", 3, `Kenar uzunlukları 20 cm ve 14 cm olan dikdörtgen biçimindeki bir kartonun dört köşesinden, bir kenarı 3 cm olan kareler kesiliyor. Kalan parça katlanarak üstü açık bir kutu yapılıyor.<svg viewBox="0 0 240 165" role="img" aria-label="Köşelerinden kareler kesilecek 20 ye 14 santimetrelik karton"><path class="f" d="M20 15H220V155H20Z"/><path class="n" d="M20 45H50V15M190 15V45H220M220 125H190V155M50 155V125H20M50 45H190V125H50Z"/><text x="120" y="12" class="m">20</text><text x="10" y="88" class="m">14</text><text x="35" y="36" class="m">3</text></svg>Buna göre kutunun hacmi kaç cm³’tür?`, ["336", "252", "280", "561", "840"],
  ["Her kenardan iki uçtan 3’er cm eksilir: taban 20 − 6 = 14 cm ve 14 − 6 = 8 cm.", "Katlanınca yükseklik, kesilen karenin kenarı kadar, 3 cm olur.", "Hacim = 14 · 8 · 3 = <b>336</b> cm³."], () => (20 - 6) * (14 - 6) * 3);
+
+/* ---- Geometri 2. bölüm (2026-12-18) ---- */
+G("Doğruda Açılar", 2, "Bir açının tümleri ile bütünlerinin ölçüleri toplamı 210°’dir.<br>Buna göre bu açı kaç derecedir?", ["30", "15", "20", "35", "60"],
+ ["Açı x olsun: tümleri 90 − x, bütünleri 180 − x.", "(90 − x) + (180 − x) = 210 → 270 − 2x = 210.", "x = <b>30</b>°."], () => R(1, 89).find((x) => 90 - x + 180 - x == 210));
+G("Üçgende Açılar", 3, "ABC üçgeninde B ve C köşelerindeki iç açıortaylar D noktasında kesişmektedir.<br>m(BDC) = 118° olduğuna göre m(A) kaç derecedir?", ["56", "52", "62", "64", "68"],
+ ["İç açıortayların kesiştiği noktada m(BDC) = 90 + m(A)/2 olur.", "Nedeni: BDC üçgeninde m(BDC) = 180 − (B + C)/2 = 180 − (180 − A)/2.", "90 + A/2 = 118 → A/2 = 28 → m(A) = <b>56</b>°."], () => R(1, 179).find((A) => 180 - (180 - A) / 2 == 118));
+G("Dik ve Özel Üçgenler", 2, "Bir ABC dik üçgeninde m(B) = 90°, m(C) = 30° ve |AC| = 14 cm’dir.<br>Buna göre ABC üçgeninin çevresi kaç cm’dir?", ["21 + 7√3", "14 + 7√3", "21 + 14√3", "28", "21 + 7√2"],
+ ["30°-60°-90° üçgeninde kenarlar k, k√3, 2k biçimindedir; hipotenüs |AC| = 2k = 14 → k = 7.", "30°’nin karşısı |AB| = 7, 60°’nin karşısı |BC| = 7√3.", "Çevre = 7 + 7√3 + 14 = <b>21 + 7√3</b> cm."], () => Math.abs(7 + 7 * Math.sqrt(3) + 14 - (21 + 7 * Math.sqrt(3))) < 1e-9 ? "21 + 7√3" : "?");
+G("İkizkenar ve Eşkenar Üçgen", 2, "Çevresi 36 cm olan bir eşkenar üçgenin alanı kaç cm²’dir?", ["36√3", "18√3", "24√3", "48√3", "72√3"],
+ ["Bir kenar: 36 / 3 = 12 cm.", "Eşkenar üçgenin alanı a²√3 / 4’tür.", "12² · √3 / 4 = 144√3 / 4 = <b>36√3</b> cm²."], () => Math.abs(144 * Math.sqrt(3) / 4 - 36 * Math.sqrt(3)) < 1e-9 ? "36√3" : "?");
+G("Üçgende Açıortay ve Kenarortay", 3, "ABC dik üçgeninde m(A) = 90°, |AB| = 6 cm ve |AC| = 8 cm’dir. [AD], hipotenüse ait kenarortaydır.<br>Buna göre |AD| kaç cm’dir?", ["5", "4", "4,8", "6", "7"],
+ ["Hipotenüs |BC| = √(6² + 8²) = 10 cm.", "Dik üçgende hipotenüse ait kenarortay hipotenüsün yarısıdır (D, çevrel çemberin merkezidir).", "|AD| = 10 / 2 = <b>5</b> cm."], () => Math.hypot(3, 4));
+G("Üçgende Eşlik ve Benzerlik", 2, "Boyu 1,6 m olan bir öğrencinin gölgesi 2 m iken aynı anda bir ağacın gölgesi 15 m’dir.<br>Buna göre ağacın boyu kaç metredir?", ["12", "9,6", "10", "13,5", "18,75"],
+ ["Güneş ışınları paralel geldiğinden öğrenci ile gölgesi ve ağaç ile gölgesi benzer dik üçgenler oluşturur.", "1,6 / 2 = h / 15.", "h = 15 · 0,8 = <b>12</b> m."], () => 1.6 / 2 * 15);
+G("Üçgende Alan", 2, "Kenar uzunlukları 13 cm, 14 cm ve 15 cm olan üçgenin alanı kaç cm²’dir?", ["84", "72", "80", "91", "105"],
+ ["Heron formülü: u = (13 + 14 + 15) / 2 = 21 (yarı çevre).", "Alan = √(21 · (21 − 13) · (21 − 14) · (21 − 15)) = √(21 · 8 · 7 · 6).", "√7056 = <b>84</b> cm². (14 tabanına inen yükseklik 12’dir: 14 · 12 / 2 = 84.)"], () => Math.sqrt(21 * 8 * 7 * 6));
+G("Açı - Kenar Bağıntıları", 3, "Bir ABC üçgeninde m(A) = 50° ve m(B) = 72°’dir.<br>Buna göre kenarların uzunlukları arasındaki sıralama aşağıdakilerden hangisidir?", ["a &lt; c &lt; b", "a &lt; b &lt; c", "b &lt; a &lt; c", "c &lt; a &lt; b", "c &lt; b &lt; a"],
+ ["m(C) = 180 − 50 − 72 = 58°.", "Büyük açının karşısında büyük kenar bulunur: A &lt; C &lt; B.", "a, A’nın; b, B’nin; c, C’nin karşısındaki kenardır: <b>a &lt; c &lt; b</b>."], () => { const s = { a: Math.sin(50 * Math.PI / 180), b: Math.sin(72 * Math.PI / 180), c: Math.sin(58 * Math.PI / 180) }; return Object.keys(s).sort((x, y) => s[x] - s[y]).join(" &lt; "); });
+G("Çokgenler", 2, "İç açıları toplamı 1440° olan bir çokgenin kaç kenarı vardır?", ["10", "8", "9", "12", "14"],
+ ["n kenarlı çokgenin iç açıları toplamı (n − 2) · 180°’dir.", "(n − 2) · 180 = 1440 → n − 2 = 8.", "n = <b>10</b>."], () => R(3, 50).find((n) => (n - 2) * 180 == 1440));
+G("Dörtgenler ve Özel Dörtgenler", 2, "Köşegen uzunlukları 10 cm ve 24 cm olan bir eşkenar dörtgenin çevresi kaç cm’dir?", ["52", "34", "48", "56", "68"],
+ ["Eşkenar dörtgenin köşegenleri birbirini dik ortalar: yarılar 5 cm ve 12 cm.", "Bir kenar, dik kenarları 5 ve 12 olan dik üçgenin hipotenüsüdür: √(25 + 144) = 13 cm.", "Çevre = 4 · 13 = <b>52</b> cm."], () => 4 * Math.hypot(5, 12));
+G("Dörtgenler ve Özel Dörtgenler", 3, "Bir ABCD yamuğunda [AB] // [DC], |AB| = 16 cm, |DC| = 10 cm ve yüksekliği 6 cm’dir.<br>Buna göre yamuğun orta tabanı ile alanının toplamı kaç birimdir? (Uzunluk cm, alan cm² alınmıştır.)", ["91", "78", "84", "96", "104"],
+ ["Orta taban = (16 + 10) / 2 = 13 cm.", "Alan = orta taban · yükseklik = 13 · 6 = 78 cm².", "Toplam: 13 + 78 = <b>91</b>."], () => 13 + 13 * 6);
+G("Çember ve Daire", 3, "Yarıçapı 10 cm olan bir çemberde, merkeze uzaklığı 6 cm olan bir kirişin uzunluğu kaç cm’dir?", ["16", "8", "12", "14", "20"],
+ ["Merkezden kirişe inen dikme kirişi ortalar.", "Yarıçap, dikme ve kirişin yarısı dik üçgen oluşturur: yarım kiriş = √(10² − 6²) = 8 cm.", "Kiriş = 2 · 8 = <b>16</b> cm."], () => 2 * Math.sqrt(100 - 36));
+G("Noktanın ve Doğrunun Analitiği", 3, "A(2, 3) noktasından geçen ve 2x − y + 5 = 0 doğrusuna dik olan doğrunun y eksenini kestiği noktanın ordinatı kaçtır?", ["4", "2", "3", "5", "8"],
+ ["Verilen doğru y = 2x + 5; eğimi 2.", "Dik doğruların eğimleri çarpımı −1’dir: yeni eğim −1/2.", "y − 3 = −½(x − 2) → x = 0 için y = 3 + 1 = <b>4</b>."], () => 3 + (-1 / 2) * (0 - 2));
+G("Katı Cisimler", 2, "Taban yarıçapı 4 cm, yüksekliği 9 cm olan dik dairesel silindir biçimindeki bir kap tamamen su ile doludur. Bu su, taban yarıçapı 6 cm olan silindir biçimindeki başka bir kaba boşaltılıyor.<br>Buna göre ikinci kaptaki suyun yüksekliği kaç cm olur?", ["4", "3", "5", "6", "6,75"],
+ ["Su hacmi: π · 4² · 9 = 144π cm³.", "İkinci kapta: π · 6² · h = 36πh.", "36πh = 144π → h = <b>4</b> cm."], () => 16 * 9 / 36);
 };
