@@ -184,6 +184,7 @@ Bilge'nin kuralları:
 
 ## Çalışma günlüğü
 (Her çalışmada bir satır: tarih — yapılan iş — denetim sonucu)
+- 2026-12-19 — YKS sınav tarzı: sos2.js ile Tarih 14, Coğrafya 10, Din 7, Felsefe 2, Kimya 1 soru; TYT'nin bütün konularında en az bir sınav tarzı soru var (toplam 267).
 - 2026-12-19 — YKS sınav tarzı: paragraf +11, TYT Fizik 12, Kimya 10, Biyoloji 10, Tarih 8, Coğrafya 8, Felsefe 7, Din 4 (toplam 233). Kaynak dosyalar tur2.js, fen.js, sos.js; uret.js artık konu adını müfredatla da karşılaştırıyor.
 - 2026-12-18 — Denetim temizdi. B1 (kısmi): Kitaplık'taki 5 Nasreddin Hoca fıkrası ile Tevfik Fikret'in Küçük Asker ve Ağustos Böceği ile Karınca şiirlerinin Vikikaynak metni okunarak her birine 5 anlama sorusu yazıldı (35 soru; 1–12 ve v2 kopyaları). Telefon boyutunda 5. sınıfta 7 eserin hepsi okuma → bitiş → 5 soru → sonuç yoluyla, 9'da Küçük Asker denendi (Vikikaynak yanıtı indirilen metinle taklit edildi; konsol hatası yok). Ders soruları değişmediği için YKS havuzu yenilenmedi. Denetim: sorun yok.
 - 2026-12-18 — YKS sınav tarzı: geometriye 14 soru daha (her konuda en az 2), toplam 163. Anahtarlar hesapla denetlendi.
