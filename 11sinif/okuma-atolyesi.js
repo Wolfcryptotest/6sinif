@@ -914,6 +914,56 @@
       ["Naciye, kuşkulandığı hâlde kadınların yanından neden ayrılmaz?", "Açlığı ve sıcak bir yemek özlemi ağır bastığı için", ["Eşi ondan kadınlarla gitmesini istediği için", "Sabire'ye eski bir borcu olduğu için", "Kadıköy'deki akrabalarını aramak istediği için"]],
       ["Naciye, köşkün sofrasında tabağı görünce neden ağlar?", "Kaçmak istediği yoksulluk yine karşısına çıktığı için", ["Yemeğin soğuk ve tatsız hazırlandığını gördüğü için", "Eşinin onu köşkte bulmasından korktuğu için", "Tabaktaki zeytinlerin zehirli olduğunu sandığı için"]],
       ["Yazar, zengin kadınların sözleriyle en çok neyi eleştirir?", "Yoksulluğa acır görünüp ondan çıkar sağlamayı", ["Pahalı eşyaların çabuk eskimesini", "Komşuların birbirini yeterince ziyaret etmemesini", "Kadınların çalışma hayatına katılmasını"]]
+    ],
+    // Nasreddin Hoca fıkraları ve Tevfik Fikret şiirleri (2026-12-18): Vikikaynak metni okunarak yazıldı (fıkralar anonim; Tevfik Fikret öl. 1915).
+    "Parayı Veren Düdüğü Çalar": [
+      ["Nasreddin Hoca o gün nereye gitmek için yola çıkmıştı?", "Akşehir pazarına", ["Komşu köydeki bir düğüne", "Komşusunun tarlasına", "Konya'daki bir camiye"]],
+      ["Mahallenin çocukları Hoca'dan ne istedi?", "Pazardan kendilerine düdük almasını", ["Onları da pazara götürmesini", "Kendilerine bir masal anlatmasını", "Eşeğine binmelerine izin vermesini"]],
+      ["Hoca, çocuklara \"Peki, alayım.\" derken asıl ne istiyordu?", "Çocukların dilinden kurtulmayı", ["Her birine bir düdük almayı", "Çocuklardan para toplamayı", "Pazarda düdük satmayı"]],
+      ["Hoca, akşam neden yalnızca bir çocuğa düdük verdi?", "Yalnızca o çocuk ona düdük parası verdiği için", ["O çocuk hepsinin en küçüğü olduğu için", "Pazarda tek bir düdük kaldığı için", "Öteki çocuklar onu yolda beklemediği için"]],
+      ["\"Parayı veren düdüğü çalar.\" sözü bugün hangi anlamda kullanılır?", "Bir işin masrafını kim karşılarsa o işte söz sahibi odur.", ["Müzik öğrenmek isteyen önce para biriktirmelidir.", "Pazardan alışveriş yapan mutlaka pazarlık etmelidir.", "Borç alan kişi borcunu zamanında ödemelidir."]]
+    ],
+    "O Konuşursa Bu da Düşünür": [
+      ["Hoca'nın pazarda gördüğü papağan kaç altına satılmıştı?", "100 altına", ["200 altına", "50 altına", "1000 altına"]],
+      ["Hoca, satmak için pazara hangi hayvanı getirdi?", "Hindi", ["Horoz", "Kaz", "Papağan"]],
+      ["Hoca, hindisinin 200 altın etmesi gerektiğini ilk önce neye dayandırdı?", "Hindinin, satılan papağanın iki katı büyüklükte olmasına", ["Hindinin papağandan daha güzel ötmesine", "Hindiyi çok uzak bir yerden getirmiş olmasına", "Hindinin papağandan daha yaşlı olmasına"]],
+      ["Pazardakilere göre papağanı değerli yapan neydi?", "İnsanlar gibi konuşabilmesi", ["Rengârenk tüylerinin olması", "Çok uzun yaşaması", "Uzak bir ülkeden gelmesi"]],
+      ["Bu fıkranın vermek istediği düşünce hangisidir?", "Düşünmek, çok konuşmaktan daha değerlidir.", ["Hayvanlar pazarda yüksek fiyata satılmalıdır.", "Papağan gibi kuşlar evde beslenmemelidir.", "Alışverişte her zaman pazarlık yapılmalıdır."]]
+    ],
+    "Beni Baş Aşağı Gömün": [
+      ["Hoca, dostlarıyla bir mecliste konuşurken ne istedi?", "Öldüğünde baş aşağı gömülmeyi", ["Mezarının Akşehir'de olmasını", "Mezar taşına bir fıkra yazılmasını", "Eşeğinin de yanına gömülmesini"]],
+      ["Fıkrada geçen \"vasiyet\" sözcüğünün anlamı hangisidir?", "Kişinin ölümünden sonra yapılmasını istediği şey", ["Bir kimseye verilen değerli hediye", "Dostlar arasında yapılan şakalaşma", "Bir sorunun hazır ve kısa cevabı"]],
+      ["Dostları, Hoca'nın bu isteğini nasıl karşıladı?", "Garip buldular ve nedenini sordular.", ["Gülüp hemen kabul ettiler.", "Ona kızıp meclisten ayrıldılar.", "Hiç sesini çıkarmadan dinlediler."]],
+      ["Hoca'ya göre kıyamet koptuğunda dünyaya ne olacaktı?", "Dünya altüst olacaktı.", ["Dünya tamamen kararacaktı.", "Dünya sulara gömülecekti.", "Dünya durup dönmeyecekti."]],
+      ["Hoca neden baş aşağı gömülmek istiyordu?", "Dünya altüst olunca kendisinin dosdoğru kalkacağını düşündüğü için", ["Dostlarını şaşırtıp onlarla şakalaşmak istediği için", "Akşehir'de böyle bir gelenek olduğu için", "Mezarında daha rahat uyuyacağına inandığı için"]]
+    ],
+    "Çok Gezseydi Bizim Eve de Uğrardı": [
+      ["Hoca'nın evine gelen komşu kadın ne söyledi?", "Hoca'nın karısının çok gezdiğini", ["Hoca'nın eşeğinin kaybolduğunu", "Hoca'nın çok geç saatte eve döndüğünü", "Kendi kocasının hiç evde durmadığını"]],
+      ["Komşu kadın, söylediğinin doğru olduğunu neye dayandırdı?", "Bunu kendi gözleriyle gördüğüne", ["Bunu mahalledekilerden duyduğuna", "Hoca'nın karısının ona anlattığına", "Bunu rüyasında gördüğüne"]],
+      ["Hoca, kadının sözüne önce ne cevap verdi?", "\"Yanlışın var.\" dedi.", ["\"Haklısın.\" dedi.", "\"Bana ne!\" dedi.", "\"Sonra konuşalım.\" dedi."]],
+      ["Hoca'nın son sözüyle aslında anlatmak istediği nedir?", "Karısının, evine bile uğramayacak kadar çok gezdiğini", ["Karısının evden hiç dışarı çıkmadığını", "Komşu kadının yalan söylediğini", "Karısının evde çok çalıştığını"]],
+      ["Bu fıkrayı güldüren nokta hangisidir?", "Hoca'nın kadına itiraz eder gibi görünüp onu fazlasıyla doğrulaması", ["Kadının Hoca'nın evine habersiz gelmesi", "Hoca'nın kadını hiç dinlememesi", "Kadının sözünden hemen vazgeçmesi"]]
+    ],
+    "Allah Versin": [
+      ["Dilenci seslendiğinde Hoca ne yapıyordu?", "Damda çalışıyordu.", ["Pazarda alışveriş yapıyordu.", "Eşeğine binmiş yolda gidiyordu.", "Evinde kitap okuyordu."]],
+      ["Dilenci, Hoca'yı aşağı indirdikten sonra ne istedi?", "Allah rızası için sadaka", ["Bir gece kalacak yer", "Damı onarmak için iş", "Gideceği yolun tarifini"]],
+      ["Hoca, dilencinin isteğini duyunca ne yaptı?", "Onu dama çıkarıp orada \"Allah versin!\" dedi.", ["Ona hemen bir miktar para verdi.", "Onu evine alıp yemek yedirdi.", "Hiç konuşmadan yeniden dama çıktı."]],
+      ["Hoca'nın \"Allah versin!\" sözü burada ne anlama gelir?", "Kendisinin verecek bir şeyi olmadığı, isteği geri çevirdiği", ["Dilenciye bol para vereceği", "Dilenciyle birlikte dua etmek istediği", "Dilencinin kendisine yardım etmesini istediği"]],
+      ["Hoca, cevabını vermek için dilenciyi neden yukarı çıkardı?", "Kendisini boş yere aşağı indirdiği için ona aynı şekilde karşılık vermek istediğinden", ["Damda ona bir iş vermek istediğinden", "Aşağıda kimsenin onları duymasını istemediğinden", "Yukarıdan pazarı göstermek istediğinden"]]
+    ],
+    "Küçük Asker": [
+      ["Şiirde vatan kime benzetiliyor?", "Nineye", ["Anneye", "Öğretmene", "Kardeşe"]],
+      ["Şiire göre vatan için emek çekmek kimin borcudur?", "Herkesin", ["Yalnızca askerlerin", "Yalnızca büyüklerin", "Yalnızca çocukların"]],
+      ["Şair, \"Vatan için ölmek de var\" dedikten sonra küçük askerin asıl borcunun ne olduğunu söylüyor?", "Yaşamak", ["Savaşmak", "Silah taşımak", "Nöbet tutmak"]],
+      ["\"Tüfek değil, vatan yarın / O omuza yüklenecek\" dizeleriyle anlatılmak istenen nedir?", "Bugünün çocukları büyüyünce vatanın sorumluluğunu taşıyacaktır.", ["Çocuklar küçük yaşta ağır yük taşımamalıdır.", "Askerlik yalnızca güçlü omuzları olanların işidir.", "Tüfek taşımak vatanı korumaktan daha zordur."]],
+      ["Şaire göre küçük asker kılıcını ve kurşununu ne için saklamalıdır?", "Haksızlığa karşı durmak için", ["Av mevsimine çıkmak için", "Bayram törenlerinde atmak için", "Arkadaşlarına göstermek için"]]
+    ],
+    "Ağustos Böceği ile Karınca": [
+      ["Şair, karıncanın hangi özelliğini kusur olarak görüyor?", "Bencil (hodgam) olmasını", ["Çok çalışkan olmasını", "Tutumlu olmasını", "Minimini olmasını"]],
+      ["Ağustos böceği neden aç kalmıştı?", "Yaz boyunca çalışmayıp ötüp eğlendiği için", ["Yiyeceklerini karınca çaldığı için", "Kış çok erken bastırdığı için", "Hastalanıp yuvasından çıkamadığı için"]],
+      ["Ağustos böceği karıncadan ne istedi?", "Bir lokma yiyecek", ["Kışı geçirecek bir yuva", "Yeni bir saz", "Yaz için bir iş"]],
+      ["Karınca, yardım isteyen ağustos böceğine nasıl davrandı?", "Sert davrandı, onunla alay edip yardım etmedi.", ["Acıyıp yiyeceğini onunla paylaştı.", "Onu çalışması için öğüt verip evine aldı.", "Hiçbir şey söylemeden kapıyı kapattı."]],
+      ["Karıncanın son sözü olan \"Yazın çalan kışın oynar.\" ne anlatır?", "Zamanında çalışmayıp eğlenen, sonra sıkıntı çeker.", ["Yazın müzik öğrenen, kışın dans etmeyi de öğrenir.", "Her mevsimin kendine göre bir eğlencesi vardır.", "Çok çalışan, kışın dinlenmeyi de hak eder."]]
     ]
   };
   const KITAP_SORU = Object.assign({}, YEREL_SORU, VK_SORU, window.KITAP_SORU || {});
