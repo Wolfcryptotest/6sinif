@@ -189,6 +189,7 @@ Bilge'nin kuralları:
 
 ## Çalışma günlüğü
 (Her çalışmada bir satır: tarih — yapılan iş — denetim sonucu)
+- 2026-12-19 — YKS soru artırma 1. parti: `vmat.js` ile TYT/AYT Matematik ve Geometri'nin bütün konuları en az 5 sınav tarzı soruya çıktı (+165, toplam 579). Sayı değiştirilmiş özgün varyantlar; her cevap soru metnindeki sayılarla ayrıca hesaplandı. Sırada Fen (TYT+AYT), sonra Türkçe dil bilgisi, sonra sözel dersler.
 - 2026-12-19 — YKS C4b tamam: AYT Edebiyat 16, Tarih 8, Coğrafya 11, Felsefe grubu 19, Din 10 sınav tarzı soru; 285/285 konu kapsandı, toplam 414.
 - 2026-12-19 — YKS C4b: AYT Fizik 19, Kimya 12, Biyoloji 14 sınav tarzı soru (her konuya bir); hesaplı olanlar bağımsız hesapla denetlendi. Toplam 350.
 - 2026-12-19 — YKS C4b: AYT Matematik 27 + Geometri 11 sınav tarzı soru (bütün konular); her cevap bağımsız hesapla denetlendi. Toplam 305.
