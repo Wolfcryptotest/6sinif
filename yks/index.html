@@ -553,11 +553,11 @@ const DENEME={
     {d:["fiz"],n:3,s:"TYT",g:"Fen"},{d:["kim"],n:2,s:"TYT",g:"Fen"},{d:["bio"],n:2,s:"TYT",g:"Fen"}],
     olcek:{"Türkçe":40/13,"Sosyal":20/7,"Matematik":40/13,"Fen":20/7}},
   ayt:{ad:"AYT Sayısal Mini",alt:"30 soru · 65 dk",sure:65*60,parts:[
-    {d:["mat"],n:7,s:"AYT",g:"Matematik"},{d:["mat"],n:5,s:"TYT",g:"Matematik"},{d:["geo"],n:3,g:"Matematik"},
-    {d:["fiz"],n:5,g:"Fizik"},{d:["kim"],n:5,g:"Kimya"},{d:["bio"],n:5,g:"Biyoloji"}]},
+    {d:["mat"],n:7,s:"AYT",g:"Matematik"},{d:["mat"],n:5,s:"TYT",g:"Matematik"},{d:["geo"],n:3,s:"AYT",g:"Matematik"},
+    {d:["fiz"],n:5,s:"AYT",g:"Fizik"},{d:["kim"],n:5,s:"AYT",g:"Kimya"},{d:["bio"],n:5,s:"AYT",g:"Biyoloji"}]},
   ea:{ad:"AYT Eşit Ağırlık Mini",alt:"28 soru · 55 dk",sure:55*60,parts:[
-    {d:["edb"],n:8,g:"Edebiyat"},{d:["tar"],n:4,g:"Tarih"},{d:["cog"],n:4,g:"Coğrafya"},
-    {d:["mat"],n:8,g:"Matematik"},{d:["geo"],n:4,g:"Matematik"}]},
+    {d:["edb"],n:8,s:"AYT",g:"Edebiyat"},{d:["tar"],n:4,s:"AYT",g:"Tarih"},{d:["cog"],n:4,s:"AYT",g:"Coğrafya"},
+    {d:["mat"],n:8,s:"AYT",g:"Matematik"},{d:["geo"],n:4,s:"AYT",g:"Matematik"}]},
   soz:{ad:"AYT Sözel Mini",alt:"30 soru · 60 dk",sure:60*60,parts:[
     {d:["edb"],n:9,s:"AYT",g:"Edebiyat"},{d:["tar"],n:8,s:"AYT",g:"Tarih"},{d:["cog"],n:6,s:"AYT",g:"Coğrafya"},
     {d:["fel"],n:5,s:"AYT",g:"Felsefe grubu"},{d:["din"],n:2,s:"AYT",g:"Din Kültürü"}]},
@@ -566,6 +566,16 @@ const DENEME={
     {d:["tar"],n:5,s:"TYT",g:"Sosyal"},{d:["cog"],n:5,s:"TYT",g:"Sosyal"},{d:["fel"],n:5,s:"TYT",g:"Sosyal"},{d:["din"],n:5,s:"TYT",g:"Sosyal"},
     {d:["mat"],n:30,s:"TYT",g:"Matematik"},{d:["geo"],n:10,s:"TYT",g:"Matematik"},
     {d:["fiz"],n:7,s:"TYT",g:"Fen"},{d:["kim"],n:7,s:"TYT",g:"Fen"},{d:["bio"],n:6,s:"TYT",g:"Fen"}],olcek:{}},
+  /* AYT tam deneme: gerçek sınav gibi 180 dk, puan türünün 80 sorusu (ÖSYM soru dağılımı) */
+  aytsay:{ad:"AYT Tam Deneme · Sayısal",alt:"80 soru · 180 dk · Matematik ve Fen",sure:180*60,parts:[
+    {d:["mat"],n:30,s:"AYT",g:"Matematik"},{d:["geo"],n:10,s:"AYT",g:"Matematik"},
+    {d:["fiz"],n:14,s:"AYT",g:"Fizik"},{d:["kim"],n:13,s:"AYT",g:"Kimya"},{d:["bio"],n:13,s:"AYT",g:"Biyoloji"}]},
+  aytea:{ad:"AYT Tam Deneme · Eşit Ağırlık",alt:"80 soru · 180 dk · Matematik ve Edebiyat-Sosyal 1",sure:180*60,parts:[
+    {d:["mat"],n:30,s:"AYT",g:"Matematik"},{d:["geo"],n:10,s:"AYT",g:"Matematik"},
+    {d:["edb"],n:24,s:"AYT",g:"Edebiyat"},{d:["tar"],n:10,s:"AYT",g:"Tarih-1"},{d:["cog"],n:6,s:"AYT",g:"Coğrafya-1"}]},
+  aytsoz:{ad:"AYT Tam Deneme · Sözel",alt:"80 soru · 180 dk · Edebiyat-Sosyal 1 ve Sosyal 2",sure:180*60,parts:[
+    {d:["edb"],n:24,s:"AYT",g:"Edebiyat"},{d:["tar"],n:21,s:"AYT",g:"Tarih"},{d:["cog"],n:17,s:"AYT",g:"Coğrafya"},
+    {d:["fel"],n:12,s:"AYT",g:"Felsefe grubu"},{d:["din"],n:6,s:"AYT",g:"Din Kültürü"}]},
   hiz:{ad:"Hız Testi",alt:"20 soru · 20 dk · karışık",sure:20*60,parts:[
     {d:["tur"],n:5,s:"TYT",g:"Türkçe"},{d:["mat","geo"],n:7,s:"TYT",g:"Matematik"},
     {d:["tar","cog","fel","din"],n:4,s:"TYT",g:"Sosyal"},{d:["fiz","kim","bio"],n:4,s:"TYT",g:"Fen"}]}
@@ -904,7 +914,7 @@ function heatmap(){
 /* ---- Soru Çöz ---- */
 function deneme(){
   const am=alanMuf(),m=am.find(x=>x.id===soruF.m)||am[0],sn=snSay(m,soruF.k===""?null:m.k[+soruF.k]),hist=S.denemeler.slice(-5).reverse();
-  const den=["hiz","tyt","tam"].concat({SAY:["ayt"],EA:["ea"],SOZ:["soz"],TYT:[],TUM:["ayt","ea","soz"]}[S.alan]||[]);
+  const den=["hiz","tyt","tam"].concat({SAY:["ayt","aytsay"],EA:["ea","aytea"],SOZ:["soz","aytsoz"],TYT:[],TUM:["ayt","ea","soz","aytsay","aytea","aytsoz"]}[S.alan]||[]);
   return ust("Soru Çöz")+`
   <div class="iki"><div class="sheet stack" style="margin-top:14px">
    <label class="fld">Ders<select onchange="A.sf('m',this.value)">${["TYT","AYT"].filter(s=>am.some(x=>x.sinav===s)).map(s=>`<optgroup label="${s}">${am.filter(x=>x.sinav===s).map(x=>`<option value="${x.id}" ${x===m?"selected":""}>${s} ${x.ad.replace(/ \(.*\)/,"")}</option>`).join("")}</optgroup>`).join("")}</select></label>
@@ -1085,6 +1095,8 @@ function puan(){
    <div class="grid2">${[["tur","Türkçe",40],["sos","Sosyal",20],["mat","Matematik",40],["fen","Fen",20]].map(([id,ad,mx])=>`<label class="fld">${ad} neti (en çok ${mx})<input id="pc_${id}" type="number" inputmode="decimal" min="0" max="${mx}" step="0.25" value="${{tur:28,sos:12,mat:22,fen:8}[id]}" oninput="A.calc()"></label>`).join("")}
    </div><label class="fld">Diploma notu (50–100)<input id="pc_dip" type="number" inputmode="decimal" min="50" max="100" step="0.01" value="80" oninput="A.calc()"></label>
    <div id="calcOut"></div>
+   <label class="fld">Hedef TYT ham puanın (100–500)<input id="pc_hedef" type="number" inputmode="decimal" min="150" max="500" step="1" placeholder="ör. 380" oninput="A.calc()"></label>
+   <div id="hedefOut"></div>
    <div class="note">Örnek netlerle açılır; kendi netlerini yaz. Yaklaşık katsayılar kullanılır (1 net ≈ 3,28–3,38 puan, taban 100). ÖSYM puanı her yıl tüm adayların ortalaması ve standart sapmasıyla hesapladığı için gerçek puan sapabilir.</div>
   </div>`;
 }
@@ -1193,6 +1205,14 @@ function leitner(q,ok){
   const e=S.defter[q.id];if(!e)return;
   if(ok){e.box++;e.due=Date.now()+(BOX_DAYS[Math.min(e.box,5)]||30)*DAY}else{e.box=1;e.due=Date.now()+DAY}
 }
+/* Konu konu sonuç: en çok soru kaybedilen konular (yanlış + boş), konuya git */
+function konuAnaliz(){
+  if(Z.qs.length<10)return"";const K={};
+  Z.qs.forEach((q,j)=>{const y=konuYolu(q)||"?"+q.d+q.k,e=K[y]||(K[y]={y,q,D:0,Y:0,B:0});const a=Z.ans[j];if(a===null)e.B++;else if(a===q.a)e.D++;else e.Y++});
+  const l=Object.values(K).filter(e=>e.Y+e.B).sort((a,b)=>(b.Y+b.B)-(a.Y+a.B)||b.Y-a.Y).slice(0,8);if(!l.length)return"";
+  const ad=e=>{const p=e.y.split("/");const m=MUF.find(x=>x.id===p[1]);return m?m.k[+p[2]][0]:e.q.k};
+  return`<div class="sec"><h2>Eksik konuların</h2><div class="sheet tbl-wrap"><table><thead><tr><th>Konu</th><th class="n">D</th><th class="n">Y</th><th class="n">B</th><th></th></tr></thead><tbody>${l.map(e=>`<tr><td>${ad(e)}<div class="note">${DERS[e.q.d].ad}</div></td><td class="n">${e.D}</td><td class="n">${e.Y}</td><td class="n">${e.B}</td><td>${e.y[0]!=="?"?`<button class="btn" style="padding:6px 10px" onclick="A.konuya('${e.y}')">Çalış</button>`:""}</td></tr>`).join("")}</tbody></table></div><div class="note">En çok yanlış ve boş bırakılan konular. Konuya gidip videosunu izleyip soru çözebilirsin.</div></div>`;
+}
 function resultView(){
   const r=Z.res,n=Z.qs.length;let D=0,Y=0,B=0;Object.values(r.groups).forEach(G=>{D+=G.D;Y+=G.Y;B+=G.B});
   return`<div class="wrap">
@@ -1203,6 +1223,7 @@ function resultView(){
   </div>
   ${r.puan?`<div class="sheet" style="margin-top:10px;border-color:var(--form)"><span class="eyebrow">Tahmini TYT ham puanı</span><div class="row" style="align-items:baseline"><span class="mono" style="font-size:2rem;font-weight:700">${tr(Math.round(r.puan))}</span><span class="note">netler 120 soruya ölçeklendi; yaklaşık değerdir</span></div></div>`:""}
   <div class="sheet tbl-wrap" style="margin-top:10px"><table><thead><tr><th>Test</th><th class="n">D</th><th class="n">Y</th><th class="n">B</th><th class="n">Net</th></tr></thead><tbody>${Object.entries(r.groups).map(([g,G])=>`<tr><td>${g}</td><td class="n">${G.D}</td><td class="n">${G.Y}</td><td class="n">${G.B}</td><td class="n"><b>${tr(+G.net.toFixed(2))}</b></td></tr>`).join("")}</tbody></table><div class="note" style="margin-top:6px">Net = Doğru − Yanlış ÷ 4. Ortalama ${Math.round(r.dur/n)} sn/soru${Z.kind&&DENEME[Z.kind]?` (hedef ${Math.round(DENEME[Z.kind].sure/n)} sn)`:""}.</div></div>
+  ${konuAnaliz()}
   <div class="sheet" style="margin-top:10px"><div class="optik">${Z.qs.map((q,j)=>{const a=Z.ans[j];return`<a href="#r${j}" class="oc ${a===null?"r-blank":a===q.a?"r-ok":"r-bad"}" style="text-align:center;text-decoration:none" onclick="event.preventDefault();document.getElementById('r${j}').open=true;document.getElementById('r${j}').scrollIntoView({behavior:'smooth',block:'center'})">${j+1}</a>`}).join("")}</div></div>
   <div class="row" style="margin-top:12px">${Y+B?`<button class="btn pri" onclick="A.retryWrong()">Yanlış ve boşları tekrar çöz (${Y+B})</button>`:""}<button class="btn" onclick="A.bitti()">Bitti</button></div>
   <div class="sec"><h2>Soru soru çözümler</h2><div class="sheet">${Z.qs.map((q,j)=>{const a=Z.ans[j];const st=a===null?"blank":a===q.a?"ok":"bad";return`<details class="rev" id="r${j}" ${st!=="ok"&&j<3?"":""}><summary><span class="dot ${st}"></span><span class="mono" style="font-weight:700">${j+1}.</span><span style="flex:1;min-width:0"><b>${DERS[q.d].ad}</b><span class="note"> · ${q.k} · ${Math.round(Z.times[j]/1000)} sn</span></span><span class="mono note">${a===null?"–":LET[a]} / ${LET[q.a]}</span></summary><div class="q-text">${q.q}</div><div class="opts">${q.o.map((o,k)=>`<div class="opt ${k===q.a?"right":k===a?"wrong":""}"><span class="bub">${LET[k]}</span><span class="otx">${o}</span></div>`).join("")}</div><div class="sol" style="margin-top:10px">${q.c}</div>${st!=="ok"&&konuYolu(q)?`<button class="btn" style="margin-top:10px" onclick="A.konuya('${konuYolu(q)}')">Anlamadım, konunun videosunu izle</button>`:""}</details>`}).join("")}</div></div>
@@ -1304,7 +1325,10 @@ const A={
   calc(){const g=id=>{const v=parseFloat((document.getElementById("pc_"+id)||{}).value);return isFinite(v)?v:0};
     const tur=Math.min(40,g("tur")),sos=Math.min(20,g("sos")),mat=Math.min(40,g("mat")),fen=Math.min(20,g("fen"));const dip=Math.min(100,Math.max(50,g("dip")||50));
     const ham=Math.min(500,100+tur*TYT_K["Türkçe"]+sos*TYT_K["Sosyal"]+mat*TYT_K["Matematik"]+fen*TYT_K["Fen"]);const obp=dip*5;const yer=ham+obp*0.12;
-    const o=document.getElementById("calcOut");if(o)o.innerHTML=`<div class="grid3"><div class="sheet" style="padding:12px"><span class="eyebrow">Toplam net</span><div class="mono" style="font-size:1.5rem;font-weight:700">${tr(+(tur+sos+mat+fen).toFixed(2))}</div></div><div class="sheet" style="padding:12px"><span class="eyebrow">TYT ham</span><div class="mono" style="font-size:1.5rem;font-weight:700">${tr(+ham.toFixed(1))}</div></div><div class="sheet" style="padding:12px;border-color:var(--form)"><span class="eyebrow">Yerleştirme</span><div class="mono" style="font-size:1.5rem;font-weight:700">${tr(+yer.toFixed(1))}</div><div class="note">OBP ${tr(obp)} × 0,12 eklendi</div></div></div>`},
+    const o=document.getElementById("calcOut");if(o)o.innerHTML=`<div class="grid3"><div class="sheet" style="padding:12px"><span class="eyebrow">Toplam net</span><div class="mono" style="font-size:1.5rem;font-weight:700">${tr(+(tur+sos+mat+fen).toFixed(2))}</div></div><div class="sheet" style="padding:12px"><span class="eyebrow">TYT ham</span><div class="mono" style="font-size:1.5rem;font-weight:700">${tr(+ham.toFixed(1))}</div></div><div class="sheet" style="padding:12px;border-color:var(--form)"><span class="eyebrow">Yerleştirme</span><div class="mono" style="font-size:1.5rem;font-weight:700">${tr(+yer.toFixed(1))}</div><div class="note">OBP ${tr(obp)} × 0,12 eklendi</div></div></div>`;A.hedef()},
+  hedef(){const h=parseFloat((document.getElementById("pc_hedef")||{}).value),o=document.getElementById("hedefOut");if(!o)return;
+    if(!(h>100&&h<=500)){o.innerHTML="";return}const k=3.33,top=(h-100)/k;
+    o.innerHTML=top>120?`<div class="note">Bu puan için 120 netin üzerinde gerekir; hedefi biraz düşür.</div>`:`<div class="sheet" style="padding:12px"><span class="eyebrow">Hedef için gereken toplam net</span><div class="mono" style="font-size:1.5rem;font-weight:700">≈ ${tr(Math.ceil(top))}</div><div class="note">Örnek dağılım: Türkçe ${tr(Math.min(40,Math.round(top*.36)))}, Matematik ${tr(Math.min(40,Math.round(top*.33)))}, Sosyal ${tr(Math.min(20,Math.round(top*.16)))}, Fen ${tr(Math.min(20,Math.round(top*.15)))}. Bölümlerin taban puanları için YÖK Atlas’a bak.</div></div>`},
   pomo(){if(pomo.run){pomo.left=Math.max(0,Math.round((pomo.end-Date.now())/1000));pomo.run=false}else{pomo.end=Date.now()+pomo.left*1000;pomo.run=true}pomoPaint()},
   pomoReset(){pomo.run=false;pomo.phase="Odak";pomo.left=pomo.len;pomoPaint()},
   pomoLen(m){pomo.len=m*60;if(!pomo.run&&pomo.phase==="Odak")pomo.left=pomo.len;pomoPaint()},

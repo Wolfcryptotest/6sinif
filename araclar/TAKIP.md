@@ -44,7 +44,7 @@ Bot her çalışmada önce bu dosyayı okur, sonunda "Çalışma günlüğü" b�
   - `yks/havuz.js`: 5–12'den otomatik üretilir.
   - `yks/yks-ek.js`: özgün sorular ve soru üreticileri.
   - `araclar/yks-esleme.json`: YKS konusu ile sınıf konusu eşlemesi.
-  - `yks/yks-video.js`: her YKS konusunun konu anlatım videoları (bir konuda birden çok bölüm olabilir). Sıra MUF ile aynıdır; `denetle.js` denetler. Yalnızca konu anlatımı eklenir, soru çözümü eklenmez. Sahibi siteye gömmeyi kapatmış videolar `YKS_DIS` listesindedir ve YouTube'da açılır. Yeni video eklenince YouTube oEmbed ile denenir (200: gömülür, 401: `YKS_DIS`'e yazılır, 403/404: eklenmez).
+  - `yks/yks-video.js`: her YKS konusunun konu anlatım videoları (bir konuda birden çok bölüm olabilir). Sıra MUF ile aynıdır; `denetle.js` denetler. Burada yalnızca konu anlatımı bulunur; başka hocadan anlatım ve soru çözümü videoları `yks/yks-alternatif.js`'tedir (konu sayfasında "Konu anlatımı | Soru çözümü" sekmeleri). Sahibi siteye gömmeyi kapatmış videolar `YKS_DIS` listesindedir ve YouTube'da açılır. Yeni video eklenince YouTube oEmbed ile denenir (200: gömülür, 401: `YKS_DIS`'e yazılır, 403/404: eklenmez).
   - `yks/yks-ayrim.js`: bir sınıf konusu birden çok YKS konusuna bağlıysa her sorunun gideceği konu. Eşlemeye yeni ortak konu eklenirse buraya da yazılır.
   - `yks/yks-ek2.js`: özgün sorular, 2. bölüm. Yeni sorular listenin sonuna eklenir (soru kimliği sıraya bağlıdır).
   - `yks/yks-sinav.js`: sınav tarzı özgün sorular. **Elle düzenlenmez;** kaynak `araclar/yks-sinav/` (mat.js, tur.js), üretim `node araclar/yks-sinav/uret.js`. Doğru şık ilk yazılır; matematikte her soruya cevabı bağımsız hesaplayan bir işlev eklenir, tutmazsa dosya yazılmaz. ÖSYM ya da yayınevi sorusu kopyalanmaz.
@@ -166,9 +166,12 @@ Bilge'nin kuralları:
   - Mevcut deneme ekranı (`8sinif/lgs.js`, Sözel 50 / 75 dk, Sayısal 40 / 80 dk) bugün genel havuzdan rastgele soru çekiyor. Hedef: gerçek LGS'nin ders başına soru sayısına ve konu dağılımına uyan, numaralı hazır denemeler ("LGS Tarzı Deneme 1, 2…"), sonuçta konu bazlı eksik listesi.
   - Sıra: Matematik → Fen → Türkçe → İnkılap, Din, İngilizce. YKS için aynı yaklaşım C3'te (TYT/AYT tarzı denemeler).
 - [ ] C2. 11. sınıf biyoloji, edebiyat ve tarihin Maarif programıyla ayrıntılı karşılaştırılması. Eksik konular yeni kimlikle eklenir.
-- [ ] C3. YKS: tam deneme (TYT 120 soru / 165 dk; AYT 160 soru / 180 dk), konu bazlı net analizi ve "hedef bölüm → gereken net" hesaplayıcı.
+- [x] C3. YKS: tam deneme (TYT 120 soru / 165 dk; AYT puan türüne göre 80 soru / 180 dk: `aytsay`, `aytea`, `aytsoz`), sonuçta "Eksik konuların" tablosu (konu konu D/Y/B, konuya git) ve Menü › TYT puanı'nda "hedef puan → gereken net" (2026-12-19).
+  - [ ] "Hedef bölüm → gereken net" için bölüm taban puanları gerekir (YÖK Atlas, her yıl değişir). Veri kaynağı ve güncelleme yolu Adem'in kararıyla eklenir; şimdilik öğrenci YÖK Atlas'a yönlendiriliyor.
 - [ ] C3b. YKS eşlemesi (`araclar/yks-esleme.json`) yeni 11. sınıf Maarif konularına (bio11*, ede11*, tar11*, cog11*, fel11*) ve 9–10 Maarif değişikliklerine göre gözden geçirilir. Programdan çıkan 32 konunun (11. sınıfta 28, 9'da 3, 10'da 1) soruları şimdilik eski havuzdan korunuyor (yks-havuz-uret.js, 2026-11-21).
-- [ ] C4. YKS'de eşlemesi zayıf kalan konulara özgün soru eklenmesi: Mutlak Değer, Yaş, Hareket, İşçi-Havuz (üreticiler var, sabit soru eklenecek) ve Kalıtım.
+- [x] C4. YKS'de eşlemesi zayıf kalan konulara özgün soru eklenmesi: Mutlak Değer, Yaş, Hareket, İşçi-Havuz ve Kalıtım (`yks-sinav.js` sınav tarzı sorularıyla, 2026-12-17/19).
+- [ ] C4b. AYT'ye sınav tarzı sorular (131 konu; AYT Matematik → Fen → Edebiyat → sözel). Kaynak `araclar/yks-sinav/`, kurallar TYT ile aynı.
+- [ ] C4c. Soru sayısı 8'in altındaki 30 YKS konusuna (çoğu AYT Felsefe grubu, Din, Coğrafya, Biyoloji) soru eklenmesi.
 - [ ] C5. Her konuda "neden böyle?" sorusunu cevaplayan anlayarak öğrenme kartları: günlük hayattan bir örnek ve bir mini deney.
 
 ### D. Deneyim
@@ -185,6 +188,7 @@ Bilge'nin kuralları:
 
 ## Çalışma günlüğü
 (Her çalışmada bir satır: tarih — yapılan iş — denetim sonucu)
+- 2026-12-19 — YKS C3: AYT tam denemeleri (Sayısal, EA, Sözel; 80 soru / 180 dk), sonuç ekranında "Eksik konuların" tablosu, hedef TYT puanı → gereken net. AYT mini denemelerdeki fen/sözel parçalar artık yalnız AYT sorusu çekiyor (önceden TYT sorusu da gelebiliyordu). C4 tamam; C4b/C4c açıldı.
 - 2026-12-19 — Denetim temizdi. B1 (kısmi): Kitaplık'taki 6 şiirin (Küfe, Seyfi Baba, Bedava, Gemilerim, Deniz, Anlatamıyorum) Vikikaynak metni okunarak her birine 5 anlama sorusu yazıldı (30 soru; 1–12 ve v2 kopyaları); Küfe ağır dili nedeniyle 7. sınıfa önerildi. Telefon boyutunda 7'de beş şiir, 8'de Seyfi Baba okuma → bitiş → 5 soru → sonuç yoluyla denendi (Vikikaynak yanıtı indirilen metinle taklit edildi; konsol hatası yok). Ders soruları değişmediği için YKS havuzu yenilenmedi. Denetim: sorun yok.
 - 2026-12-19 — YKS sınav tarzı: sos2.js ile Tarih 14, Coğrafya 10, Din 7, Felsefe 2, Kimya 1 soru; TYT'nin bütün konularında en az bir sınav tarzı soru var (toplam 267).
 - 2026-12-19 — YKS sınav tarzı: paragraf +11, TYT Fizik 12, Kimya 10, Biyoloji 10, Tarih 8, Coğrafya 8, Felsefe 7, Din 4 (toplam 233). Kaynak dosyalar tur2.js, fen.js, sos.js; uret.js artık konu adını müfredatla da karşılaştırıyor.
