@@ -171,7 +171,7 @@ Bilge'nin kuralları:
   - [ ] Her yıl Ağustos'ta yeni tablolarla güncellenir (Adem'e dosyaları hatırlat).
 - [ ] C3b. YKS eşlemesi (`araclar/yks-esleme.json`) yeni 11. sınıf Maarif konularına (bio11*, ede11*, tar11*, cog11*, fel11*) ve 9–10 Maarif değişikliklerine göre gözden geçirilir. Programdan çıkan 32 konunun (11. sınıfta 28, 9'da 3, 10'da 1) soruları şimdilik eski havuzdan korunuyor (yks-havuz-uret.js, 2026-11-21).
 - [x] C4. YKS'de eşlemesi zayıf kalan konulara özgün soru eklenmesi: Mutlak Değer, Yaş, Hareket, İşçi-Havuz ve Kalıtım (`yks-sinav.js` sınav tarzı sorularıyla, 2026-12-17/19).
-- [ ] C4b. AYT'ye sınav tarzı sorular (131 konu; AYT Matematik → Fen → Edebiyat → sözel). AYT Matematik 13/13 ve Geometri 9/9 konu tamam (2026-12-19, `aytmat.js`, 38 soru); sırada AYT Fizik, Kimya, Biyoloji. Kaynak `araclar/yks-sinav/`, kurallar TYT ile aynı.
+- [ ] C4b. AYT'ye sınav tarzı sorular (131 konu; AYT Matematik → Fen → Edebiyat → sözel). AYT Matematik 13/13 ve Geometri 9/9 (`aytmat.js`, 38 soru), AYT Fizik 19/19, Kimya 12/12, Biyoloji 14/14 (`aytfen.js`, 45 soru) tamam (2026-12-19); sırada AYT Edebiyat, Tarih, Coğrafya, Felsefe grubu, Din. Kaynak `araclar/yks-sinav/`, kurallar TYT ile aynı.
 - [ ] C4c. Soru sayısı 8'in altındaki 30 YKS konusuna (çoğu AYT Felsefe grubu, Din, Coğrafya, Biyoloji) soru eklenmesi.
 - [ ] C5. Her konuda "neden böyle?" sorusunu cevaplayan anlayarak öğrenme kartları: günlük hayattan bir örnek ve bir mini deney.
 
@@ -189,6 +189,7 @@ Bilge'nin kuralları:
 
 ## Çalışma günlüğü
 (Her çalışmada bir satır: tarih — yapılan iş — denetim sonucu)
+- 2026-12-19 — YKS C4b: AYT Fizik 19, Kimya 12, Biyoloji 14 sınav tarzı soru (her konuya bir); hesaplı olanlar bağımsız hesapla denetlendi. Toplam 350.
 - 2026-12-19 — YKS C4b: AYT Matematik 27 + Geometri 11 sınav tarzı soru (bütün konular); her cevap bağımsız hesapla denetlendi. Toplam 305.
 - 2026-12-19 — YKS taban puanları: ÖSYM 2026 TABLO-3/4'ten `yks/taban.js` (21.493 program); Menü › Taban puanları: arama, puan türü ve devlet/vakıf süzgeci, program kartı, "Hedefim yap", diploma notuna göre yaklaşık gereken TYT ve alan neti. Örnek 48 programda tabloyla birebir aynı.
 - 2026-12-19 — YKS C3: AYT tam denemeleri (Sayısal, EA, Sözel; 80 soru / 180 dk), sonuç ekranında "Eksik konuların" tablosu, hedef TYT puanı → gereken net. AYT mini denemelerdeki fen/sözel parçalar artık yalnız AYT sorusu çekiyor (önceden TYT sorusu da gelebiliyordu). C4 tamam; C4b/C4c açıldı.

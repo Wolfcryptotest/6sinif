@@ -25,7 +25,7 @@ function S(ders, konu, z, q, o, adim, dene) {
   else if (o.every((x) => /^\d\d\.\d\d$/.test(x))) { o = [...o].sort(); sabit = 1; }
   L.push([ders, konu, z, q, o, o.indexOf(dogru), adim.length > 1 ? `<ol class="adim">${adim.map((x) => `<li>${x}</li>`).join("")}</ol>` : adim[0], sabit]);
 }
-for (const f of ["mat.js", "tur.js", "tur2.js", "fen.js", "sos.js", "sos2.js", "aytmat.js"]) if (fs.existsSync(path.join(__dirname, f))) require("./" + f)({ S, K, sek, R, ebob, ekok });
+for (const f of ["mat.js", "tur.js", "tur2.js", "fen.js", "sos.js", "sos2.js", "aytmat.js", "aytfen.js"]) if (fs.existsSync(path.join(__dirname, f))) require("./" + f)({ S, K, sek, R, ebob, ekok });
 // Konu adları sitedeki müfredatla birebir aynı olmalı; yoksa soru sayfada görünmez
 { const h = fs.readFileSync(path.join(__dirname, "../../yks/index.html"), "utf8"), i = h.indexOf("const MUF=["), j = h.indexOf("\n];", i);
   const MUF = Function("return " + h.slice(i + 10, j + 3))(); L.forEach((x) => { const m = MUF.find((y) => y.id == x[0]); if (!m || !m.k.some((k) => k[0] == x[1])) H.push(`müfredatta yok: ${x[0]} / ${x[1]}`); }); }
