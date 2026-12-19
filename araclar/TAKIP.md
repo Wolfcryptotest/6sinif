@@ -167,7 +167,8 @@ Bilge'nin kuralları:
   - Sıra: Matematik → Fen → Türkçe → İnkılap, Din, İngilizce. YKS için aynı yaklaşım C3'te (TYT/AYT tarzı denemeler).
 - [ ] C2. 11. sınıf biyoloji, edebiyat ve tarihin Maarif programıyla ayrıntılı karşılaştırılması. Eksik konular yeni kimlikle eklenir.
 - [x] C3. YKS: tam deneme (TYT 120 soru / 165 dk; AYT puan türüne göre 80 soru / 180 dk: `aytsay`, `aytea`, `aytsoz`), sonuçta "Eksik konuların" tablosu (konu konu D/Y/B, konuya git) ve Menü › TYT puanı'nda "hedef puan → gereken net" (2026-12-19).
-  - [ ] "Hedef bölüm → gereken net" için bölüm taban puanları gerekir (YÖK Atlas, her yıl değişir). Veri kaynağı ve güncelleme yolu Adem'in kararıyla eklenir; şimdilik öğrenci YÖK Atlas'a yönlendiriliyor.
+  - [x] Hedef bölüm (Adem'in isteği, 2026-12-19): Menü › Taban puanları. `yks/taban.js` (21.493 program, yalnız genel kontenjan) **elle düzenlenmez**; `python3 araclar/taban-uret.py <yıl>` ile `araclar/taban/<yıl>-tablo3.xlsx` ve `-tablo4.xlsx`'ten üretilir (ÖSYM › YKS › Sayısal Bilgiler › En Küçük ve En Büyük Puanlar; dosyalar cdn.osym.gov.tr'de, bot ortamından erişilemiyor, Adem yükler). Sayfa açılınca yüklenir ve önbelleğe alınır. Gereken net yaklaşık: puan ≈ 100 + 400·b + OBP·0,12 (TYT ve alan testinde aynı başarı b). Başarı sırası yok, YÖK Atlas'a yönlendirilir.
+  - [ ] Her yıl Ağustos'ta yeni tablolarla güncellenir (Adem'e dosyaları hatırlat).
 - [ ] C3b. YKS eşlemesi (`araclar/yks-esleme.json`) yeni 11. sınıf Maarif konularına (bio11*, ede11*, tar11*, cog11*, fel11*) ve 9–10 Maarif değişikliklerine göre gözden geçirilir. Programdan çıkan 32 konunun (11. sınıfta 28, 9'da 3, 10'da 1) soruları şimdilik eski havuzdan korunuyor (yks-havuz-uret.js, 2026-11-21).
 - [x] C4. YKS'de eşlemesi zayıf kalan konulara özgün soru eklenmesi: Mutlak Değer, Yaş, Hareket, İşçi-Havuz ve Kalıtım (`yks-sinav.js` sınav tarzı sorularıyla, 2026-12-17/19).
 - [ ] C4b. AYT'ye sınav tarzı sorular (131 konu; AYT Matematik → Fen → Edebiyat → sözel). Kaynak `araclar/yks-sinav/`, kurallar TYT ile aynı.
@@ -188,6 +189,7 @@ Bilge'nin kuralları:
 
 ## Çalışma günlüğü
 (Her çalışmada bir satır: tarih — yapılan iş — denetim sonucu)
+- 2026-12-19 — YKS taban puanları: ÖSYM 2026 TABLO-3/4'ten `yks/taban.js` (21.493 program); Menü › Taban puanları: arama, puan türü ve devlet/vakıf süzgeci, program kartı, "Hedefim yap", diploma notuna göre yaklaşık gereken TYT ve alan neti. Örnek 48 programda tabloyla birebir aynı.
 - 2026-12-19 — YKS C3: AYT tam denemeleri (Sayısal, EA, Sözel; 80 soru / 180 dk), sonuç ekranında "Eksik konuların" tablosu, hedef TYT puanı → gereken net. AYT mini denemelerdeki fen/sözel parçalar artık yalnız AYT sorusu çekiyor (önceden TYT sorusu da gelebiliyordu). C4 tamam; C4b/C4c açıldı.
 - 2026-12-19 — Denetim temizdi. B1 (kısmi): Kitaplık'taki 6 şiirin (Küfe, Seyfi Baba, Bedava, Gemilerim, Deniz, Anlatamıyorum) Vikikaynak metni okunarak her birine 5 anlama sorusu yazıldı (30 soru; 1–12 ve v2 kopyaları); Küfe ağır dili nedeniyle 7. sınıfa önerildi. Telefon boyutunda 7'de beş şiir, 8'de Seyfi Baba okuma → bitiş → 5 soru → sonuç yoluyla denendi (Vikikaynak yanıtı indirilen metinle taklit edildi; konsol hatası yok). Ders soruları değişmediği için YKS havuzu yenilenmedi. Denetim: sorun yok.
 - 2026-12-19 — YKS sınav tarzı: sos2.js ile Tarih 14, Coğrafya 10, Din 7, Felsefe 2, Kimya 1 soru; TYT'nin bütün konularında en az bir sınav tarzı soru var (toplam 267).
