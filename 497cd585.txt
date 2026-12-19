@@ -1,0 +1,694 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC9TDTjbOjFB9jADmPhSAPsw"/>
+ <id>yt:channel:9TDTjbOjFB9jADmPhSAPsw</id>
+ <yt:channelId>9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+ <title>NTV</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw"/>
+ <author>
+  <name>NTV</name>
+  <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+ </author>
+ <published>2006-03-23T06:24:02+00:00</published>
+ <entry>
+  <id>yt:video:m9ihyWOPZd0</id>
+  <yt:videoId>m9ihyWOPZd0</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: Hakan Fidan Berlin Temaslarının Ardından 'Made In EU Konusu Gündeme Geldi' | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=m9ihyWOPZd0"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-18T20:58:59+00:00</published>
+  <updated>2026-12-19T06:26:26+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: Hakan Fidan Berlin Temaslarının Ardından 'Made In EU Konusu Gündeme Geldi' | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/m9ihyWOPZd0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/m9ihyWOPZd0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Dışişleri Bakanı Hakan Fidan, Almanya’nın başkenti Berlin’de düzenlenen Bölgesel Dörtlü (R4) ve Avrupa Dörtlüsü (E4) toplantıları ile ikili temaslarının ardından basın mensuplarına değerlendirmelerde bulundu.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #HakanFidan #Berlin</media:description>
+   <media:community>
+    <media:starRating count="317" average="5.00" min="1" max="5"/>
+    <media:statistics views="56272"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:UE7m4crBys8</id>
+  <yt:videoId>UE7m4crBys8</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>ABD'den Küba'ya Askeri Operasyon İddiası: Pentagon'da Kritik Toplantı | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=UE7m4crBys8"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-18T20:42:11+00:00</published>
+  <updated>2026-12-19T07:30:23+00:00</updated>
+  <media:group>
+   <media:title>ABD'den Küba'ya Askeri Operasyon İddiası: Pentagon'da Kritik Toplantı | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/UE7m4crBys8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/UE7m4crBys8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Venezuela Devlet Başkanı Nicolas Maduro'ya yönelik operasyonun ardından ABD'nin bu kez Küba'ya özel kuvvetlerle askeri harekat planladığı iddia edildi.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #ABD #Küba</media:description>
+   <media:community>
+    <media:starRating count="23" average="5.00" min="1" max="5"/>
+    <media:statistics views="2808"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:LVJstvL4cGg</id>
+  <yt:videoId>LVJstvL4cGg</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Salgın En Çok Onları Etkiliyor! Hastaneye Yatan Her 10 Kişiden 9'unun Ortak Özelliği | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=LVJstvL4cGg"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-18T19:36:56+00:00</published>
+  <updated>2026-12-19T07:23:02+00:00</updated>
+  <media:group>
+   <media:title>Salgın En Çok Onları Etkiliyor! Hastaneye Yatan Her 10 Kişiden 9'unun Ortak Özelliği | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/LVJstvL4cGg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/LVJstvL4cGg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Hızla yayılan influenza vakaları, hastanelerde ve yoğun bakım ünitelerinde Covid dönemini andıran bir yoğunluğa neden oluyor.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #İnfluenza #GripSalgını</media:description>
+   <media:community>
+    <media:starRating count="144" average="5.00" min="1" max="5"/>
+    <media:statistics views="37378"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:qvXg-JKQ2Co</id>
+  <yt:videoId>qvXg-JKQ2Co</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Yerli ve Milli Güç Siper 2 İçin Yeni Dönem Başlıyor! Son Testin Ardından Geri Sayım Başladı | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=qvXg-JKQ2Co"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-18T15:30:26+00:00</published>
+  <updated>2026-12-19T06:26:01+00:00</updated>
+  <media:group>
+   <media:title>Yerli ve Milli Güç Siper 2 İçin Yeni Dönem Başlıyor! Son Testin Ardından Geri Sayım Başladı | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/qvXg-JKQ2Co?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/qvXg-JKQ2Co/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye’nin çok katmanlı hava savunma sistemi Çelik Kubbe’nin kritik unsurlarından Siper 2’de, başarıyla tamamlanan kalifikasyon testlerinin ardından seri üretim için geri sayım başladı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #ÇelikKubbe #Siper2</media:description>
+   <media:community>
+    <media:starRating count="28" average="5.00" min="1" max="5"/>
+    <media:statistics views="4323"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:wW2U8Va0VMU</id>
+  <yt:videoId>wW2U8Va0VMU</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>AB'de 'Made In EU' Görüşmeleri Askıya Alındı | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=wW2U8Va0VMU"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-18T14:47:36+00:00</published>
+  <updated>2026-12-19T06:35:49+00:00</updated>
+  <media:group>
+   <media:title>AB'de 'Made In EU' Görüşmeleri Askıya Alındı | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/wW2U8Va0VMU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/wW2U8Va0VMU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Avrupa Birliği'nde Türkiye'nin de yakından izlediği &quot;Made in EU&quot; müzakereleri, üye ülkeler arasındaki görüş ayrılıkları nedeniyle tıkanarak askıya alındı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #AvrupaBirliği #MadeInEU</media:description>
+   <media:community>
+    <media:starRating count="61" average="5.00" min="1" max="5"/>
+    <media:statistics views="12584"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:JABECFCAQhY</id>
+  <yt:videoId>JABECFCAQhY</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>İsrail Ordusu Hakkında Çarpıcı İddia: Oyun Konsolları ile Ölüm Saçmışlar! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=JABECFCAQhY"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-18T14:14:16+00:00</published>
+  <updated>2026-12-19T06:57:50+00:00</updated>
+  <media:group>
+   <media:title>İsrail Ordusu Hakkında Çarpıcı İddia: Oyun Konsolları ile Ölüm Saçmışlar! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/JABECFCAQhY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/JABECFCAQhY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İngiltere merkezli Middle East Eye'ın araştırmasına göre, İsrail ordusunun Gazze'deki saldırılarında kullandığı insansız hava araçları ve zırhlı buldozerleri piyasada satılan oyun konsolları ve direksiyon setleriyle kontrol ettiği ortaya çıktı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #Gazze #İsrail</media:description>
+   <media:community>
+    <media:starRating count="8" average="5.00" min="1" max="5"/>
+    <media:statistics views="2297"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:LmxH_jkV0sk</id>
+  <yt:videoId>LmxH_jkV0sk</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Zeytinburnu'nda Bir Bina Çöktü! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=LmxH_jkV0sk"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-18T13:44:28+00:00</published>
+  <updated>2026-12-19T07:37:21+00:00</updated>
+  <media:group>
+   <media:title>Zeytinburnu'nda Bir Bina Çöktü! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/LmxH_jkV0sk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/LmxH_jkV0sk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İstanbul'un Zeytinburnu ilçesi Nuripaşa Mahallesi'nde kentsel dönüşüm çalışmaları kapsamında yıkımı yapılan 3 katlı metruk bina aniden çökerek iş makinesinin üzerine devrildi.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #Zeytinburnu #İstanbul</media:description>
+   <media:community>
+    <media:starRating count="58" average="5.00" min="1" max="5"/>
+    <media:statistics views="16062"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Xn61ttsTX1k</id>
+  <yt:videoId>Xn61ttsTX1k</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>İBB'den Öğrencilere Müjde: Toplu Ulaşımda Her Geçiş Sadece 1 Lira Olacak! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Xn61ttsTX1k"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-18T13:33:57+00:00</published>
+  <updated>2026-12-19T07:05:46+00:00</updated>
+  <media:group>
+   <media:title>İBB'den Öğrencilere Müjde: Toplu Ulaşımda Her Geçiş Sadece 1 Lira Olacak! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/Xn61ttsTX1k?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/Xn61ttsTX1k/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İstanbul Büyükşehir Belediye Meclisi'nde oy birliği ile kabul edilen yeni düzenlemeyle birlikte, aylık öğrenci abonmanında her geçiş hakkı yeni yıldan itibaren 1 lira olarak belirlendi.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #İBB #ÖğrenciAbonmanı</media:description>
+   <media:community>
+    <media:starRating count="71" average="5.00" min="1" max="5"/>
+    <media:statistics views="19113"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:cKiUXbcY9jU</id>
+  <yt:videoId>cKiUXbcY9jU</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Kredi Kartı Borçlularına 48 Ay Yapılandırma Müjdesi: Dikkat Etmeniz Gereken Kritik Detaylar! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=cKiUXbcY9jU"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-18T12:51:09+00:00</published>
+  <updated>2026-12-19T06:37:57+00:00</updated>
+  <media:group>
+   <media:title>Kredi Kartı Borçlularına 48 Ay Yapılandırma Müjdesi: Dikkat Etmeniz Gereken Kritik Detaylar! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/cKiUXbcY9jU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/cKiUXbcY9jU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), 17 Aralık itibarıyla dönem borcu ödenmemiş bireysel kredi kartları ve 30 günden fazla gecikmiş ihtiyaç kredileri için en fazla 48 ay vadeli yapılandırma sürecini başlattı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #KrediKartıYapılandırma #BDDK</media:description>
+   <media:community>
+    <media:starRating count="41" average="5.00" min="1" max="5"/>
+    <media:statistics views="12087"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:0dMmtAwz3pk</id>
+  <yt:videoId>0dMmtAwz3pk</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Ankara'da 'Made In EU' Toplantısı: Bakanlık Yetkilileri AB Elçileriyle Görüştü! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=0dMmtAwz3pk"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-18T12:30:44+00:00</published>
+  <updated>2026-12-19T06:33:42+00:00</updated>
+  <media:group>
+   <media:title>Ankara'da 'Made In EU' Toplantısı: Bakanlık Yetkilileri AB Elçileriyle Görüştü! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/0dMmtAwz3pk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/0dMmtAwz3pk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="46" average="5.00" min="1" max="5"/>
+    <media:statistics views="8058"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:2W2yWxXWw1g</id>
+  <yt:videoId>2W2yWxXWw1g</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Yasin Kol'a Dijital İnceleme Sonrası Eski Hakem ve Futbolcular Dahil 6 Kişi Gözaltına Alındı! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=2W2yWxXWw1g"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-18T11:26:13+00:00</published>
+  <updated>2026-12-19T07:12:38+00:00</updated>
+  <media:group>
+   <media:title>Yasin Kol'a Dijital İnceleme Sonrası Eski Hakem ve Futbolcular Dahil 6 Kişi Gözaltına Alındı! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/2W2yWxXWw1g?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/2W2yWxXWw1g/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Tutuklu hakem Yasin Kol'un dijital materyallerine ilişkin hazırlanan bilirkişi raporu doğrultusunda bu sabah saatlerinde aralarında eski futbolcular Orhan Terzi ve Okan Terzi'nin de olduğu altı kişi daha gözaltına alındı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="22" average="5.00" min="1" max="5"/>
+    <media:statistics views="4732"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:zncbu6Ou14g</id>
+  <yt:videoId>zncbu6Ou14g</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Libya Üzerinden Geliyor: Yarın Akşam Bu Belirtilere Dikkat! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=zncbu6Ou14g"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-18T09:00:10+00:00</published>
+  <updated>2026-12-19T06:27:40+00:00</updated>
+  <media:group>
+   <media:title>Libya Üzerinden Geliyor: Yarın Akşam Bu Belirtilere Dikkat! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/zncbu6Ou14g?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/zncbu6Ou14g/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye genelinde 10 gündür etkili olan soğuk havanın ardından, Libya üzerinden gelen lodosla birlikte özellikle batı illerinde sıcaklıkların artışa geçmesi bekleniyor. İstanbul ve Marmara hattında rüzgarın sertleşeceği, hava kalitesinde düşüş yaşanacağı ve önümüzdeki salı günü sağanak yağışın etkili olabileceği belirtiliyor.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #HavaDurumu #Lodos</media:description>
+   <media:community>
+    <media:starRating count="165" average="5.00" min="1" max="5"/>
+    <media:statistics views="50375"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:gCclpvVi4As</id>
+  <yt:videoId>gCclpvVi4As</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Ayzenkot Trump'ın Kapısında! İsrail'in Yeni Türkiye ve İran Planı! | Yakın Plan - 17 Aralık 2026</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=gCclpvVi4As"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-18T08:35:51+00:00</published>
+  <updated>2026-12-18T11:58:38+00:00</updated>
+  <media:group>
+   <media:title>Ayzenkot Trump'ın Kapısında! İsrail'in Yeni Türkiye ve İran Planı! | Yakın Plan - 17 Aralık 2026</media:title>
+   <media:content url="https://www.youtube.com/v/gCclpvVi4As?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/gCclpvVi4As/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Avrupa Parlamentosunda oylanan &quot;Made in Europe&quot; düzenlemesinde Türkiye'nin kapsam dışı bırakılması, Gümrük Birliği'nin geleceği ve ihracat sektörlerine yönelik olası riskler değerlendirildi.
+
+Deniz Kilislioğlu moderatörlüğündeki Yakın Plan'ın konukları; Medeniyet Üniversitesi Öğretim Üyesi Doç. Dr. Helin Sarıertem, Eski Diplomat Gülru Gezer ve NTV Siyaset Yorumcusu Kemal Öztürk...
+
+0:00 Giriş
+2:19 AB'nin Made in Europe Kararı Ekonomik mi Siyasi mi
+6:07 Avrupa Birliği'nin Stratejik Körlüğü ve Tedarik Zinciri
+11:22 Trump Politikaları ve Küresel Korumacılık Dalgası
+15:00 Türkiye'nin AB Diplomasisi ve Alternatif Çıkış Yolları
+19:41 Gümrük Birliği Modernizasyonu ve İhracat Riskleri
+26:33 Yunanistan ve Güney Kıbrıs'ın AB İçindeki Tutumu
+32:35 S-400 Devri ve F-35 Sürecinde Son Durum
+38:06 F-35 Teslimatında ABD Kongresi ve CAATSA Süreci
+44:15 Trump'ın Türkiye Mesajlarının Bölgesel Etkileri
+48:50 İsrail Başbakanı Eisenkot'un Kritik Trump Ziyareti
+54:53 Netanyahu Sonrası İsrail ve ABD'nin Bölge Planı
+58:52 İsrail'in Uluslararası Tecridi ve Filistin Meselesi
+1:04:48 Türkiye-İsrail İlişkilerinde Yeni Sayfa Mümkün mü
+1:14:03 Hürmüz Boğazı Krizi ve İran'da Savaş Riski
+1:20:01 İran'ın Stratejik Sabrı ve Ekonomik Dayanıklılık Mücadelesi
+1:23:02 Berlin'deki E4 ve R4 Toplantısından Beklentiler
+1:29:49 Avrupa'nın Ortadoğu Nüfuzu ve İran Diplomasisi
+1:36:45 Körfez Ülkelerinin İran ile Perde Arkası Temasları
+1:40:05 Kapanış
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="8" average="5.00" min="1" max="5"/>
+    <media:statistics views="1599"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:kZSaZkGVCdQ</id>
+  <yt:videoId>kZSaZkGVCdQ</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Eşinin Kalbi Durdu, Kalp Masajı Yapan Kadın Ambulans Gelene Kadar Hayat Kurtardı! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=kZSaZkGVCdQ"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-18T07:57:40+00:00</published>
+  <updated>2026-12-19T06:43:19+00:00</updated>
+  <media:group>
+   <media:title>Eşinin Kalbi Durdu, Kalp Masajı Yapan Kadın Ambulans Gelene Kadar Hayat Kurtardı! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/kZSaZkGVCdQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/kZSaZkGVCdQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Erzurum Atatürk Üniversitesi İletişim Fakültesi Öğretim Üyesi 52 yaşındaki Prof. Dr. Adem Yılmaz, evinde aniden fenalaşarak kalbinin durması üzerine eşi Feyza Yılmaz'ın 112 Acil Çağrı Merkezi'ni aramasıyla hayata tutundu.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #Erzurum #KalpMasajı</media:description>
+   <media:community>
+    <media:starRating count="24" average="5.00" min="1" max="5"/>
+    <media:statistics views="3631"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:_VFQoQy3kv8</id>
+  <yt:videoId>_VFQoQy3kv8</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Komşular Silah Sesleriyle İrkildi! Genç Başsavcı ve Doktor Eşinin Evinde Kan Donduran Manzara! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=_VFQoQy3kv8"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-18T07:37:54+00:00</published>
+  <updated>2026-12-19T06:16:25+00:00</updated>
+  <media:group>
+   <media:title>Komşular Silah Sesleriyle İrkildi! Genç Başsavcı ve Doktor Eşinin Evinde Kan Donduran Manzara! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/_VFQoQy3kv8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/_VFQoQy3kv8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Sivas'ın Yıldızeli ilçesi Cumhuriyet Başsavcısı 31 yaşındaki Yunus Kaan Eroğlu'nun, iddiaya göre aralarında çıkan tartışmanın kavgaya dönüşmesi sonucu Cumhuriyet Üniversitesi Araştırma Hastanesi'nde görevli 30 yaşındaki asistan doktor eşi Nazlı Can Eroğlu'nu tabancayla öldürdükten sonra kendi hayatına son verdiği belirlendi.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #Sivas #Yıldızeli</media:description>
+   <media:community>
+    <media:starRating count="205" average="5.00" min="1" max="5"/>
+    <media:statistics views="72527"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

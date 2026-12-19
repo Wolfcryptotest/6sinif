@@ -1,0 +1,715 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCV6zcRug6Hqp1UX_FdyUeBg"/>
+ <id>yt:channel:V6zcRug6Hqp1UX_FdyUeBg</id>
+ <yt:channelId>V6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+ <title>CNN TÜRK</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg"/>
+ <author>
+  <name>CNN TÜRK</name>
+  <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+ </author>
+ <published>2006-07-14T23:54:41+00:00</published>
+ <entry>
+  <id>yt:video:WbP7kCXbU8k</id>
+  <yt:videoId>WbP7kCXbU8k</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>İzmir'deki Dev Işık Topunun Sırrı Ne? | CANLI HABER</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=WbP7kCXbU8k"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-19T08:52:27+00:00</published>
+  <updated>2026-12-19T10:07:47+00:00</updated>
+  <media:group>
+   <media:title>İzmir'deki Dev Işık Topunun Sırrı Ne? | CANLI HABER</media:title>
+   <media:content url="https://www.youtube.com/v/WbP7kCXbU8k?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/WbP7kCXbU8k/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#CANLI</media:description>
+   <media:community>
+    <media:starRating count="18" average="5.00" min="1" max="5"/>
+    <media:statistics views="1502"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:41sLqDSe1DE</id>
+  <yt:videoId>41sLqDSe1DE</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>F-35 Düğümü Nasıl Çözülecek? Murat Bekmezci Anlattı: İşte Masadaki 5 Aşamalı Yol Haritası!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=41sLqDSe1DE"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-19T10:30:10+00:00</published>
+  <updated>2026-12-19T10:30:10+00:00</updated>
+  <media:group>
+   <media:title>F-35 Düğümü Nasıl Çözülecek? Murat Bekmezci Anlattı: İşte Masadaki 5 Aşamalı Yol Haritası!</media:title>
+   <media:content url="https://www.youtube.com/v/41sLqDSe1DE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/41sLqDSe1DE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+F-35 Düğümü Nasıl Çözülecek? Murat Bekmezci Anlattı: İşte Masadaki 5 Aşamalı Yol Haritası!
+
+SON DAKİKA ABD HABERLERİ
+SON DAKİKA İSRAİL HABERLERİ
+SON DAKİKA TÜRKİYE HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#F35</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="4"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:CoUndqh57Yw</id>
+  <yt:videoId>CoUndqh57Yw</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Made in EU nedir, Türkiye neden tepkili? | 3 ülke savaşta ölecek adam arıyor - Ne Oluyor? 18.12.2026</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=CoUndqh57Yw"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-19T10:28:58+00:00</published>
+  <updated>2026-12-19T10:32:07+00:00</updated>
+  <media:group>
+   <media:title>Made in EU nedir, Türkiye neden tepkili? | 3 ülke savaşta ölecek adam arıyor - Ne Oluyor? 18.12.2026</media:title>
+   <media:content url="https://www.youtube.com/v/CoUndqh57Yw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/CoUndqh57Yw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+Made in Europe nedir? Türkiye neden tepkili? AB için &quot;Çin bahane, hedef Türkiye&quot; mi? Türkiye'siz Made in EU olur mu? Avrupa kendi ayağına mı sıkıyor? Netanyahu İsrail'de isyan çağrısı yaptı: &quot;Yıkılış İsrail&quot; senaryosu mu? İsrail kendi iç savaşında mı boğulacak? Ayzenkot Netanyahu'dan beter çıkar mı? Eurofighter Türk pilotlara emanet: Uçuşta neler yaşandı? Cumhurbaşkanı Erdoğan'ın &quot;KAAN ayrı, F35 ayrı&quot; mesajının ayrıntıları ne? Rusya-İsrail-Ukrayna ölecek adam arıyor: &quot;Yabancıya parayla savaşta öl&quot; diyorlar! Sistem nasıl işliyor? Özgür Özel, Halk-Sözcü'ye kayyumdan mutlu mu? Vahdettin'in mezarını ziyaret suç mu? Göksu Öngören Özgür &quot;Ne Oluyor?&quot;da sordu; Ekonomiden Sorumlu eski Devlet Bakanı Dr. Masum Türker, emekli Kurmay Albay Dr. Çağlar Özer, İletişimci-Yazar Nur Tuğba Aktay, Gazeteciler Özay Şendir, Güngör Yavuzaslan ve CNN TÜRK ABD Temsilcisi Yunus Paksoy yanıtladı. 
+
+0:00 Giriş
+0:44 Nedir bu Made in EU yasası saçmalığı?
+48:26 Netanyahu İsrail'de isyan çağrısı yaptı
+1:15:40 Trump Ayzenkot'a dur der mi?
+1:37:36 Gökyüzünde Türk-Eurofighter şovu
+2:05:52 Cumhurbaşkanı Erdoğan: KAAN ayrı, F35 ayrı
+2:27:27 Rusya-İsrail-Ukrayna ölecek adam arıyor
+2:56:50 Özel, Halk-Sözcü'ya kayyumdan mutlu mu?
+3:13:14 Özgür Özel'den papağana: Yeni Parti de
+3:25:58 Salıcı: Vahdettin'in mezarına gitmedim
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#NeOluyor?</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="4"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:yaAY_rx28DI</id>
+  <yt:videoId>yaAY_rx28DI</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Firariler Kaçamadı, Zehir Tacirlerine Geçit Verilmedi: İşte 2026'nın Asayiş Bilançosu!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=yaAY_rx28DI"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-19T10:00:06+00:00</published>
+  <updated>2026-12-19T10:00:06+00:00</updated>
+  <media:group>
+   <media:title>Firariler Kaçamadı, Zehir Tacirlerine Geçit Verilmedi: İşte 2026'nın Asayiş Bilançosu!</media:title>
+   <media:content url="https://www.youtube.com/v/yaAY_rx28DI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/yaAY_rx28DI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Firariler Kaçamadı, Zehir Tacirlerine Geçit Verilmedi! İçişleri Bakanlığı Açıkladı: İşte 2026'nın Asayiş Bilançosu!
+
+SON DAKİKA ASAYİŞ HABERLERİ
+SON DAKİKA HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#AsayişBilançosu</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="37"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:bZydEBDslbo</id>
+  <yt:videoId>bZydEBDslbo</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>İzmir'in tarihi ilçesi Tire'nin kültürel zenginliği - Yeşil Doğa 19.12.2026 Cumartesi</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=bZydEBDslbo"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-19T09:48:53+00:00</published>
+  <updated>2026-12-19T10:15:19+00:00</updated>
+  <media:group>
+   <media:title>İzmir'in tarihi ilçesi Tire'nin kültürel zenginliği - Yeşil Doğa 19.12.2026 Cumartesi</media:title>
+   <media:content url="https://www.youtube.com/v/bZydEBDslbo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/bZydEBDslbo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+İzmir'in tarihi ilçesi Tire, köklü pazar geleneği ve ustalıkla yaşatılan el sanatlarıyla Ege'nin kültürel zenginliğini yansıtıyor. Yeşil Doğa bu bölümde her hafta binlerce kişinin buluştuğu Salı Pazarı'nı, körüklü çizme ustalarının atölyelerini ve Tire Kent Müzesi'ni ekranlara taşıdı.
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#İzmir 
+#Tire 
+#YeşilDoğa</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="23"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:tw7Nf4P_tAc</id>
+  <yt:videoId>tw7Nf4P_tAc</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>AB Ülkeleri Uzlaşamadı, &quot;Made In Europe&quot; Görüşmeleri Askıda! Otomotiv İhracatı Tehlikede Mi?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=tw7Nf4P_tAc"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-19T09:30:03+00:00</published>
+  <updated>2026-12-19T09:49:23+00:00</updated>
+  <media:group>
+   <media:title>AB Ülkeleri Uzlaşamadı, &quot;Made In Europe&quot; Görüşmeleri Askıda! Otomotiv İhracatı Tehlikede Mi?</media:title>
+   <media:content url="https://www.youtube.com/v/tw7Nf4P_tAc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/tw7Nf4P_tAc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Hakan Çelik’le Hafta Sonu konu ve konuklarıyla gündem yaratmaya devam ediyor. Türkiye’nin savunmasında yeni bir dönem mi başlıyor? F35 ve S400 dosyasındaki son gelişmeler kimleri, neden endişelendiriyor? G20 Zirvesi’nin arından küresel ekonomik düzen nasıl şekillenecek? Orta Asya’yı Avrupa’ya bağlayacak yeni proje bölgesel dengeleri nasıl değiştirecek? Made In Europe düzenlemesi Türkiye’nin Avrupa ile ticaretini nasıl etkileyecek? Hakan Çelik sordu, emekli Hava Albayı Prof. Dr. Eylem Şimşek ve Gazeteci Sadi Özdemir cevaplıadı.
+
+AB Ülkeleri Uzlaşamadı, &quot;Made In Europe&quot; Görüşmeleri Askıda! Otomotiv İhracatı Tehlikede Mi?
+
+SON DAKİKA AVRUPA HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#MadeInEurope</media:description>
+   <media:community>
+    <media:starRating count="19" average="5.00" min="1" max="5"/>
+    <media:statistics views="373"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:nVTi_fTHEW8</id>
+  <yt:videoId>nVTi_fTHEW8</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Uzayda Yeni Soğuk Savaş! Putin, Starlink'e Rakip Uydu Ağı Kuruyor: Hedef ABD ve Avrupa Mı?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=nVTi_fTHEW8"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-19T09:00:17+00:00</published>
+  <updated>2026-12-19T09:00:18+00:00</updated>
+  <media:group>
+   <media:title>Uzayda Yeni Soğuk Savaş! Putin, Starlink'e Rakip Uydu Ağı Kuruyor: Hedef ABD ve Avrupa Mı?</media:title>
+   <media:content url="https://www.youtube.com/v/nVTi_fTHEW8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/nVTi_fTHEW8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Uzayda Yeni Soğuk Savaş! Putin, Starlink'e Rakip Uydu Ağı Kuruyor: Hedef ABD ve Avrupa Mı?
+
+SON DAKİKA RUSYA HABERLERİ
+SON DAKİKA AVRUPA HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#Rusya 
+#Avrupa</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="332"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:h2ZM4PaJULc</id>
+  <yt:videoId>h2ZM4PaJULc</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>İngiltere'de Lordlar Kamarası Kaldırılıyor Mu?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/h2ZM4PaJULc"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-19T08:36:20+00:00</published>
+  <updated>2026-12-19T09:35:32+00:00</updated>
+  <media:group>
+   <media:title>İngiltere'de Lordlar Kamarası Kaldırılıyor Mu?</media:title>
+   <media:content url="https://www.youtube.com/v/h2ZM4PaJULc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/h2ZM4PaJULc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+İngiltere'de Lordlar Kamarası Kaldırılıyor Mu?
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#İngiltere</media:description>
+   <media:community>
+    <media:starRating count="8" average="5.00" min="1" max="5"/>
+    <media:statistics views="499"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:1XxoSOavuMA</id>
+  <yt:videoId>1XxoSOavuMA</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Rus Askerleri Ukraynalı Kadınlara Ne Yaptı? &quot;Savaşta Cinsel Şiddet Yalnızca Savaş Suçu Değildir&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=1XxoSOavuMA"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-19T08:30:11+00:00</published>
+  <updated>2026-12-19T08:30:12+00:00</updated>
+  <media:group>
+   <media:title>Rus Askerleri Ukraynalı Kadınlara Ne Yaptı? &quot;Savaşta Cinsel Şiddet Yalnızca Savaş Suçu Değildir&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/1XxoSOavuMA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/1XxoSOavuMA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Rusya-Ukrayna Savaşı'nda neredeyse 5 yıl geride kalıyor. Çatışma bağlantılı cinsel şiddete maruz kalan, yaşları 15 ile 74 arasında değişen 12 Ukraynalı kadın ve kız çocuğu için Birleşmiş Milletler nezdinde tarihî bir hukuk mücadelesi başlatıldı. Dosyayı yürüten hukuk danışmanı Kate McFarland, CNN TÜRK Dış Haberler Muhabiri Elif Nur Acar'ın sorularını yanıtladı.
+
+Rus Askerleri Ukraynalı Kadınlara Ne Yaptı? &quot;Savaşta Cinsel Şiddet Yalnızca Savaş Suçu Değildir&quot;
+
+SON DAKİKA RUSYA HABERLERİ
+SON DAKİKA UKRAYNA HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#Ukrayna</media:description>
+   <media:community>
+    <media:starRating count="13" average="5.00" min="1" max="5"/>
+    <media:statistics views="586"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:tceipkOSS6w</id>
+  <yt:videoId>tceipkOSS6w</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Bakan İbrahim Yumaklı'dan Anında Müdahale: İstiklal Marşı 2. Kıtadan Başlayınca Baştan Okuttu!</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/tceipkOSS6w"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-19T08:01:59+00:00</published>
+  <updated>2026-12-19T09:55:14+00:00</updated>
+  <media:group>
+   <media:title>Bakan İbrahim Yumaklı'dan Anında Müdahale: İstiklal Marşı 2. Kıtadan Başlayınca Baştan Okuttu!</media:title>
+   <media:content url="https://www.youtube.com/v/tceipkOSS6w?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/tceipkOSS6w/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Bakan İbrahim Yumaklı'dan Anında Müdahale: İstiklal Marşı 2. Kıtadan Başlayınca Baştan Okuttu!
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#İbrahimYumaklı</media:description>
+   <media:community>
+    <media:starRating count="63" average="5.00" min="1" max="5"/>
+    <media:statistics views="4737"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:rlBZwjI4WJU</id>
+  <yt:videoId>rlBZwjI4WJU</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>G20 Zirvesi'nin Kazananı Türkiye Mi, Öne Çıkan Başlıklar Ne? G20'nin Yansımaları Ne Olur?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=rlBZwjI4WJU"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-19T08:00:02+00:00</published>
+  <updated>2026-12-19T08:44:19+00:00</updated>
+  <media:group>
+   <media:title>G20 Zirvesi'nin Kazananı Türkiye Mi, Öne Çıkan Başlıklar Ne? G20'nin Yansımaları Ne Olur?</media:title>
+   <media:content url="https://www.youtube.com/v/rlBZwjI4WJU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/rlBZwjI4WJU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Hakan Çelik’le Hafta Sonu konu ve konuklarıyla gündem yaratmaya devam ediyor. Türkiye’nin savunmasında yeni bir dönem mi başlıyor? F35 ve S400 dosyasındaki son gelişmeler kimleri, neden endişelendiriyor? G20 Zirvesi’nin arından küresel ekonomik düzen nasıl şekillenecek? Orta Asya’yı Avrupa’ya bağlayacak yeni proje bölgesel dengeleri nasıl değiştirecek? Made In Europe düzenlemesi Türkiye’nin Avrupa ile ticaretini nasıl etkileyecek? Hakan Çelik sordu, emekli Hava Albayı Prof. Dr. Eylem Şimşek ve Gazeteci Sadi Özdemir cevaplıadı.
+
+G20 Zirvesi'nin Kazananı Türkiye Mi, Öne Çıkan Başlıklar Ne? G20'nin Yansımaları Ne Olur?
+
+SON DAKİKA ABD HABERLERİ
+G20 SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#G20</media:description>
+   <media:community>
+    <media:starRating count="12" average="5.00" min="1" max="5"/>
+    <media:statistics views="828"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:NntQORuHPP0</id>
+  <yt:videoId>NntQORuHPP0</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Rusya'dan Avrupa'ya Rest, Uzaya Yeni Proje! Soğuk Savaş Uzaya Mı Taşınacak?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=NntQORuHPP0"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-19T07:30:34+00:00</published>
+  <updated>2026-12-19T10:02:17+00:00</updated>
+  <media:group>
+   <media:title>Rusya'dan Avrupa'ya Rest, Uzaya Yeni Proje! Soğuk Savaş Uzaya Mı Taşınacak?</media:title>
+   <media:content url="https://www.youtube.com/v/NntQORuHPP0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/NntQORuHPP0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Rusya'dan Avrupa'ya Rest, Uzaya Yeni Proje! Soğuk Savaş Uzaya Mı Taşınacak?
+
+SON DAKİKA RUSYA HABERLERİ
+SON DAKİKA AVRUPA HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#Rusya 
+#Avrupa</media:description>
+   <media:community>
+    <media:starRating count="10" average="5.00" min="1" max="5"/>
+    <media:statistics views="1472"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Owijz0ZLvpc</id>
+  <yt:videoId>Owijz0ZLvpc</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>F-35 İçin Kritik Eşik Aşıldı! &quot;Türkiye'ye F-35&quot; Gelişmesi Yunanistan ve İsrail'i Neden Korkuttu?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Owijz0ZLvpc"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-19T07:00:11+00:00</published>
+  <updated>2026-12-19T07:19:43+00:00</updated>
+  <media:group>
+   <media:title>F-35 İçin Kritik Eşik Aşıldı! &quot;Türkiye'ye F-35&quot; Gelişmesi Yunanistan ve İsrail'i Neden Korkuttu?</media:title>
+   <media:content url="https://www.youtube.com/v/Owijz0ZLvpc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/Owijz0ZLvpc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+F-35 İçin Kritik Eşik Aşıldı! &quot;Türkiye'ye F-35&quot; Gelişmesi Yunanistan ve İsrail'i Neden Korkuttu?
+
+SON DAKİKA ABD HABERLERİ
+SON DAKİKA İSRAİL HABERLERİ
+SON DAKİKA TÜRKİYE HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#F35</media:description>
+   <media:community>
+    <media:starRating count="28" average="5.00" min="1" max="5"/>
+    <media:statistics views="2754"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:73zFftXS2AI</id>
+  <yt:videoId>73zFftXS2AI</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>ABD'de Siber Saldırı Alarmı! Vatandaşlara 2 Haftalık Hazırlık Çağrısı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/73zFftXS2AI"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-19T06:47:23+00:00</published>
+  <updated>2026-12-19T08:59:30+00:00</updated>
+  <media:group>
+   <media:title>ABD'de Siber Saldırı Alarmı! Vatandaşlara 2 Haftalık Hazırlık Çağrısı</media:title>
+   <media:content url="https://www.youtube.com/v/73zFftXS2AI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/73zFftXS2AI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+ABD'de Siber Saldırı Alarmı! Vatandaşlara 2 Haftalık Hazırlık Çağrısı
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#ABD</media:description>
+   <media:community>
+    <media:starRating count="26" average="5.00" min="1" max="5"/>
+    <media:statistics views="1643"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:IraclsLAqQM</id>
+  <yt:videoId>IraclsLAqQM</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>İsrail'de Aşırı Sağcılar Sokaklarda! &quot;Eisenkot İsrail Düşmanlarıyla Aynı Safta Yer Aldı&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/IraclsLAqQM"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-19T06:32:18+00:00</published>
+  <updated>2026-12-19T08:28:54+00:00</updated>
+  <media:group>
+   <media:title>İsrail'de Aşırı Sağcılar Sokaklarda! &quot;Eisenkot İsrail Düşmanlarıyla Aynı Safta Yer Aldı&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/IraclsLAqQM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/IraclsLAqQM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+İsrail'de Aşırı Sağcılar Sokaklarda! &quot;Eisenkot İsrail Düşmanlarıyla Aynı Safta Yer Aldı&quot;
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#İsrail</media:description>
+   <media:community>
+    <media:starRating count="146" average="5.00" min="1" max="5"/>
+    <media:statistics views="4589"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCXjEo88xEwWlx9BdoYWeEgQ"/>
+ <id>yt:channel:XjEo88xEwWlx9BdoYWeEgQ</id>
+ <yt:channelId>XjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+ <title>Gün Özeti</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ"/>
+ <author>
+  <name>Gün Özeti</name>
+  <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+ </author>
+ <published>2026-10-06T19:09:57+00:00</published>
+ <entry>
+  <id>yt:video:q1OvW7tSNlA</id>
+  <yt:videoId>q1OvW7tSNlA</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Fatih Uzunyayla Türkiye'ye getirildi</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/q1OvW7tSNlA"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-18T15:27:15+00:00</published>
+  <updated>2026-12-18T16:10:34+00:00</updated>
+  <media:group>
+   <media:title>Fatih Uzunyayla Türkiye'ye getirildi</media:title>
+   <media:content url="https://www.youtube.com/v/q1OvW7tSNlA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/q1OvW7tSNlA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kırmızı bültenle aranan suç örgütü elebaşı Fatih Uzunyayla Yunanistan'dan Türkiye'ye iade edildi. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="1196"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:iLxbm-OBIJU</id>
+  <yt:videoId>iLxbm-OBIJU</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Made in EU'da Türkiye dışarıda mı?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/iLxbm-OBIJU"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-18T15:26:03+00:00</published>
+  <updated>2026-12-18T15:50:39+00:00</updated>
+  <media:group>
+   <media:title>Made in EU'da Türkiye dışarıda mı?</media:title>
+   <media:content url="https://www.youtube.com/v/iLxbm-OBIJU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/iLxbm-OBIJU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>AB'nin Made in EU taslağı otomotivde Türkiye'yi kapsam dışında bırakıyor; üye ülkeler henüz ortak tutumda anlaşamadı. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="5" average="5.00" min="1" max="5"/>
+    <media:statistics views="730"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Na3p9Bh4ijg</id>
+  <yt:videoId>Na3p9Bh4ijg</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Kredi kartı borcuna yeni karar</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Na3p9Bh4ijg"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-18T15:25:09+00:00</published>
+  <updated>2026-12-18T16:41:03+00:00</updated>
+  <media:group>
+   <media:title>Kredi kartı borcuna yeni karar</media:title>
+   <media:content url="https://www.youtube.com/v/Na3p9Bh4ijg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/Na3p9Bh4ijg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>BDDK kararıyla kredi kartı ve ihtiyaç kredisi borçları 48 aya kadar yapılandırılabilecek; başvuru 17 Mart 2027'ye kadar. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="120"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:SlDXx6lMCPo</id>
+  <yt:videoId>SlDXx6lMCPo</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Kredi kartı borcu olanlar 17 Mart'a dikkat | 18 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=SlDXx6lMCPo"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-18T15:23:52+00:00</published>
+  <updated>2026-12-18T16:21:46+00:00</updated>
+  <media:group>
+   <media:title>Kredi kartı borcu olanlar 17 Mart'a dikkat | 18 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/SlDXx6lMCPo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/SlDXx6lMCPo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kredi kartı ve ihtiyaç kredisi borcu olanlar için yeni karar: borçlar 48 aya kadar yapılandırılabilecek, başvuru için son gün 17 Mart. Made in EU düzenlemesinde Türkiye'nin otomotivde dışarıda kalması tartışılıyor, Fatih Uzunyayla Yunanistan'dan getirildi.
+
+BÖLÜMLER
+00:00 EKONOMİ: Kart borcuna 48 ay yapılandırma
+01:15 GÜNDEM: Made in EU'da Türkiye dışarıda mı?
+01:54 ASAYİŞ: Fatih Uzunyayla Türkiye'ye getirildi
+02:17 HAVA: Hafta sonu çoğu yer kuru
+02:41 SPOR: Trabzonspor kaybetti ama turladı
+02:59 Kapanış
+
+Piyasa verileri 18 Aralık 2026 gün içi değerleridir.
+Bu videodaki her bilgi en az iki bağımsız kaynaktan teyit edilmiştir.
+Seslendirme yapay zekâ ile üretilmiştir.
+
+#GünÖzeti #KrediKartı #MadeInEU</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="3"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:JF1TdLYZyec</id>
+  <yt:videoId>JF1TdLYZyec</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Kadir İnanır'ın vasiyeti okundu</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/JF1TdLYZyec"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-17T14:11:48+00:00</published>
+  <updated>2026-12-17T14:12:26+00:00</updated>
+  <media:group>
+   <media:title>Kadir İnanır'ın vasiyeti okundu</media:title>
+   <media:content url="https://www.youtube.com/v/JF1TdLYZyec?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/JF1TdLYZyec/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kadir İnanır'ın vasiyeti Beykoz'da mahkemede okundu; 28 yasal mirasçı itiraz etti. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="1014"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:-YsXKmNL1AI</id>
+  <yt:videoId>-YsXKmNL1AI</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Mevduat stopajı 31 Aralık'ta ne olacak?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/-YsXKmNL1AI"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-17T14:10:36+00:00</published>
+  <updated>2026-12-17T14:11:10+00:00</updated>
+  <media:group>
+   <media:title>Mevduat stopajı 31 Aralık'ta ne olacak?</media:title>
+   <media:content url="https://www.youtube.com/v/-YsXKmNL1AI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/-YsXKmNL1AI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>TL mevduatta stopaj oranları 31 Aralık 2026'ya kadar geçerli; yeni yıl için karar henüz yayımlanmadı. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="513"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:dA7tfxnsU4o</id>
+  <yt:videoId>dA7tfxnsU4o</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>F-35 için S-400 şartı ne?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/dA7tfxnsU4o"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-17T14:09:20+00:00</published>
+  <updated>2026-12-17T14:10:48+00:00</updated>
+  <media:group>
+   <media:title>F-35 için S-400 şartı ne?</media:title>
+   <media:content url="https://www.youtube.com/v/dA7tfxnsU4o?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/dA7tfxnsU4o/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Milli Savunma Bakanlığı, S-400 devri tamamlanınca CAATSA ve F-35 süreçlerinin birlikte yürüyebileceğini söyledi; tarih verilmedi. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="878"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ovSIdMzs2uo</id>
+  <yt:videoId>ovSIdMzs2uo</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>F-35 için S-400 şartı ne? | 17 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=ovSIdMzs2uo"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-17T14:08:15+00:00</published>
+  <updated>2026-12-17T14:10:18+00:00</updated>
+  <media:group>
+   <media:title>F-35 için S-400 şartı ne? | 17 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/ovSIdMzs2uo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/ovSIdMzs2uo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>MSB, S-400 devri tamamlanınca CAATSA yaptırımlarının kalkması ve F-35 engelinin aşılmasının birlikte yürüyebileceğini söyledi; devir için tarih verilmedi. Mevduat stopajı oranları 31 Aralık'a kadar geçerli, rapçi Ati242 tutuklandı, Kadir İnanır'ın vasiyeti okundu.
+
+BÖLÜMLER
+00:00 GÜNDEM: S-400 devri ve F-35 aynı anda
+01:00 EKONOMİ: Asgari ücrette rakam yok, mevduat stopajında süre doluyor
+01:52 ASAYİŞ: Rapçi Ati242 tutuklandı
+02:11 DÜNYA: İsrail BM yerleşkesini vurdu
+02:30 HAVA: Doğuda kar, Akdeniz'de fırtına
+02:45 POPÜLER: Kadir İnanır'ın vasiyeti okundu
+03:02 SPOR: Trabzonspor bu gece Belgrad'da
+03:19 Kapanış
+
+Piyasa verileri 17 Aralık 2026 gün içi değerleridir.
+Bu videodaki her bilgi en az iki bağımsız kaynaktan teyit edilmiştir.
+Seslendirme yapay zekâ ile üretilmiştir.
+
+#GünÖzeti #S400 #MevduatFaizi</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="36"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ejn0LRNTBvs</id>
+  <yt:videoId>ejn0LRNTBvs</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Kurtlar Vadisi Deli Hikmet gözaltında</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/ejn0LRNTBvs"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-16T14:33:42+00:00</published>
+  <updated>2026-12-16T14:33:48+00:00</updated>
+  <media:group>
+   <media:title>Kurtlar Vadisi Deli Hikmet gözaltında</media:title>
+   <media:content url="https://www.youtube.com/v/ejn0LRNTBvs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/ejn0LRNTBvs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Silivri Başsavcılığı, Kozinoğlu soruşturmasında Kurtlar Vadisi Pusu oyuncuları Erdem Ergüney ve Adnan Erdoğan'ın 16 Aralık 2026'da gözaltına alındığını duyurdu. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="5" average="5.00" min="1" max="5"/>
+    <media:statistics views="1070"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:2cKJRU0IfcU</id>
+  <yt:videoId>2cKJRU0IfcU</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Gram altın neden düştü?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/2cKJRU0IfcU"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-16T14:32:53+00:00</published>
+  <updated>2026-12-16T14:32:57+00:00</updated>
+  <media:group>
+   <media:title>Gram altın neden düştü?</media:title>
+   <media:content url="https://www.youtube.com/v/2cKJRU0IfcU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/2cKJRU0IfcU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Gram altın 16 Aralık 2026 saat 16:30 itibarıyla 6.000 lira civarına indi; yatırım tavsiyesi değildir. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="1050"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:EWqRF_hg-qY</id>
+  <yt:videoId>EWqRF_hg-qY</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Asgari ücret 3. toplantı ne zaman?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/EWqRF_hg-qY"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-16T14:32:02+00:00</published>
+  <updated>2026-12-16T14:32:06+00:00</updated>
+  <media:group>
+   <media:title>Asgari ücret 3. toplantı ne zaman?</media:title>
+   <media:content url="https://www.youtube.com/v/EWqRF_hg-qY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/EWqRF_hg-qY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Asgari Ücret Tespit Komisyonu üçüncü toplantısını gelecek hafta yapacak; kesin gün ve rakam henüz açıklanmadı. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="1316"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:VZ4MSQOXljg</id>
+  <yt:videoId>VZ4MSQOXljg</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Asgari ücrette 3. toplantı ne zaman? | 16 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=VZ4MSQOXljg"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-16T14:27:12+00:00</published>
+  <updated>2026-12-16T14:29:26+00:00</updated>
+  <media:group>
+   <media:title>Asgari ücrette 3. toplantı ne zaman? | 16 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/VZ4MSQOXljg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/VZ4MSQOXljg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Asgari ücrette üçüncü toplantı gelecek hafta yapılacak, ama kesin gün ve rakam henüz belli değil. Gram altın 6 bin lira civarına indi, Malatya'da 4,7 büyüklüğünde deprem oldu.
+
+BÖLÜMLER
+00:00 EKONOMİ: Üçüncü toplantı gelecek hafta, Emekli zammında 5 ay tamam, Gram altın 6 bin liraya indi
+01:23 GÜNDEM: Malatya'da 4,7'lik deprem, Zengezur için imzalar atıldı
+01:58 ASAYİŞ: Kurtlar Vadisi'nin iki oyuncusu gözaltında
+02:25 DÜNYA: Savaşın en büyük esir takası
+02:44 HAVA: 7 ile sarı kodlu uyarı
+03:05 POPÜLER: Doomsday cuma günü sinemada
+03:21 SPOR: Çorum'da Burak Yılmaz dönemi bitti
+03:39 Kapanış
+
+Piyasa verileri 16 Aralık 2026 16:30 itibarıyladır.
+Bu videodaki her bilgi en az iki bağımsız kaynaktan teyit edilmiştir.
+Seslendirme yapay zekâ ile üretilmiştir.
+
+#GünÖzeti #AsgariÜcret #GramAltın</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="7"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:PK_TnhzuDfE</id>
+  <yt:videoId>PK_TnhzuDfE</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Yılbaşı çerez tabağı kaç lira tutuyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/PK_TnhzuDfE"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-15T15:10:27+00:00</published>
+  <updated>2026-12-15T19:33:24+00:00</updated>
+  <media:group>
+   <media:title>Yılbaşı çerez tabağı kaç lira tutuyor?</media:title>
+   <media:content url="https://www.youtube.com/v/PK_TnhzuDfE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/PK_TnhzuDfE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Yılbaşı öncesi Kayseri'de 4-5 kişilik karışık kuruyemiş ortalama 1.000 lira; fındık 600 liraya kadar indi. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="1004"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:lJdGF_ABzag</id>
+  <yt:videoId>lJdGF_ABzag</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Asgari ücret ikinci toplantıda ne oldu?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/lJdGF_ABzag"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-15T15:08:52+00:00</published>
+  <updated>2026-12-15T15:09:13+00:00</updated>
+  <media:group>
+   <media:title>Asgari ücret ikinci toplantıda ne oldu?</media:title>
+   <media:content url="https://www.youtube.com/v/lJdGF_ABzag?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/lJdGF_ABzag/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Asgari Ücret Tespit Komisyonu 15 Aralık 2026'da ikinci kez toplandı; yeni ücret 1 Ocak'ta yürürlüğe girecek. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="2287"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:oAh8xUSE4h4</id>
+  <yt:videoId>oAh8xUSE4h4</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Trump F-35 için Erdoğan'a ne dedi?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/oAh8xUSE4h4"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-15T15:07:18+00:00</published>
+  <updated>2026-12-15T15:08:08+00:00</updated>
+  <media:group>
+   <media:title>Trump F-35 için Erdoğan'a ne dedi?</media:title>
+   <media:content url="https://www.youtube.com/v/oAh8xUSE4h4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/oAh8xUSE4h4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Trump, 15 Aralık 2026'da Miami'deki Erdoğan görüşmesinin ardından F-35 konusunda Türkiye ile anlaşmaya vardıklarını söyleyebileceklerini açıkladı. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="999"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

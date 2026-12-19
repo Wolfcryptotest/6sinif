@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCpi_jv70749NkAmkdugyiPQ"/>
+ <id>yt:channel:pi_jv70749NkAmkdugyiPQ</id>
+ <yt:channelId>pi_jv70749NkAmkdugyiPQ</yt:channelId>
+ <title>DW Türkçe</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ"/>
+ <author>
+  <name>DW Türkçe</name>
+  <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+ </author>
+ <published>2011-04-19T12:22:54+00:00</published>
+ <entry>
+  <id>yt:video:YwQdjxC_FWI</id>
+  <yt:videoId>YwQdjxC_FWI</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Putin bile peşinde! Peker’in 'Telman abi' dediği Rus oligark kimdir?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/YwQdjxC_FWI"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-19T09:30:20+00:00</published>
+  <updated>2026-12-19T09:30:21+00:00</updated>
+  <media:group>
+   <media:title>Putin bile peşinde! Peker’in 'Telman abi' dediği Rus oligark kimdir?</media:title>
+   <media:content url="https://www.youtube.com/v/YwQdjxC_FWI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/YwQdjxC_FWI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 Son dakika haberleri! Azerbaycan kökenli Rus oligark Telman İsmailov gündemde. Telman İsmailov'un serveti 12 milyar dolardı. Antalya'da “dünyanın en lüks oteli” iddiasıyla Mardan Palace'ı yaptırdı. Mardan Palace açılışına Monica Bellucci, Richard Gere ve Mariah Carey gibi dünyaca ünlü isimler katıldı. Sedat Peker ile yakın dostluğuyla da bilinen İsmailov hakkında Putin Rusyasında ciddi suçlamalar var. Şimdi ise Karadağ'daki lüks villasına polis baskını düzenlendi!
+
+❓ Telman İsmailov kimdir?
+❓ Telman İsmailov son durum ne? 
+❓ Mardan Palace sahibine ne oldu?
+❓ Telman İsmailov Sedat Peker bağlantısı ne?
+
+Gündem haberinin detayları DW Türkçe’nin videosunda! 
+
+#gündem #türkiye #karadağ #antalya #dwtürkçe2026 #rusya #azerbaycan #sedatpeker #sondakika #keşfet #shorts #haber 
+
+📌 Türkiye ve Avrupa gündemini takip et: 
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="451" average="5.00" min="1" max="5"/>
+    <media:statistics views="21793"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:NH8aPL1Nkeo</id>
+  <yt:videoId>NH8aPL1Nkeo</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Erdoğan-Trump ile gündeme geldi! Son hedef Almanya…</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/NH8aPL1Nkeo"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-19T07:00:32+00:00</published>
+  <updated>2026-12-19T07:50:56+00:00</updated>
+  <media:group>
+   <media:title>Erdoğan-Trump ile gündeme geldi! Son hedef Almanya…</media:title>
+   <media:content url="https://www.youtube.com/v/NH8aPL1Nkeo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/NH8aPL1Nkeo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 Almanya son dakika haberi! Almanya'nın 100 yıllık stratejik bir şirketi var ve dünyada Çin dışında nadir toprak elementlerinden kalıcı mıknatıs üreten az sayıdaki üreticiden biri!  Nadir toprak elementleri Türkiye’de Erdoğan-Trump görüşmesinden önce Eskişehir üzerinden gündeme gelmişti. Şimdi Alman şirket ABD’li bir kritik mineral şirketine satılmanın eşiğinde. Ama bu Almanya’da panik yarattı. Neden?
+
+• Nadir toprak elementleri neden kritik önemde?
+• Alman ekonomisi ne durumda?
+• Almanya’da neler oluyor? 
+
+Almanya gündeminde yer alan olayın tüm detayları DW Türkçe'nin videosunda!
+
+#almanya #shorts #sondakika #gündem #ABD #keşfet #avrupa #viral #dwtürkçe2026 
+👉 Videoyu izle, gündemi kaçırma!
+👍 Beğen | 💬 Yorum yap | 🔔 Abone ol
+📢 Bu videoyu arkadaşlarınla paylaş!
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="544" average="5.00" min="1" max="5"/>
+    <media:statistics views="30571"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:gy-S2a77LDg</id>
+  <yt:videoId>gy-S2a77LDg</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>&quot;İmamoğlu&quot; yüzünden Londra Belediye Başkanının başı dertte</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/gy-S2a77LDg"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-18T17:00:01+00:00</published>
+  <updated>2026-12-19T07:22:36+00:00</updated>
+  <media:group>
+   <media:title>&quot;İmamoğlu&quot; yüzünden Londra Belediye Başkanının başı dertte</media:title>
+   <media:content url="https://www.youtube.com/v/gy-S2a77LDg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/gy-S2a77LDg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 Son dakika haberleri! Ekrem İmamoğlu’nun tutukluluğu Londra’da siyasi tartışmaya neden oldu. Türkiye ziyareti sırasında İmamoğlu’nun durumunu Türk yetkililerle görüşmelerinde gündeme getirmeyen Londra Belediye Başkanı Sadiq Khan’a yönelik imza kampanyası başlatıldı. Londra merkezli sivil girişim, daha önce İmamoğlu’na destek veren Khan’ın sessizliğini eleştirerek İmamoğlu’nun serbest bırakılması için çağrı yapmasını istedi. #Ekremİmamoğlu #ibb #Londra #İstanbul #Türkiye #Haber #dwtürkçe2026
+
+❓İmza kampanyasını başlatanlar kim?
+❓Ne istiyorlar?
+
+Detaylar DW Türkçe videosunda!
+📌 Gündemi takip etmek için:
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="758" average="5.00" min="1" max="5"/>
+    <media:statistics views="38855"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:1yNuQXvAPso</id>
+  <yt:videoId>1yNuQXvAPso</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Erdoğan'ın yeğenine ağır suçlama! Ne dedi?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/1yNuQXvAPso"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-18T15:13:59+00:00</published>
+  <updated>2026-12-19T06:23:49+00:00</updated>
+  <media:group>
+   <media:title>Erdoğan'ın yeğenine ağır suçlama! Ne dedi?</media:title>
+   <media:content url="https://www.youtube.com/v/1yNuQXvAPso?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/1yNuQXvAPso/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Erdoğan'ın yeğeni Üsame Erdoğan yine gündemde! Türkiye'nin gündemindeki milyarlık fon skandalında o ismi ilk kez gündeme taşımıştı. Şimdi tekrar sorduk. Yeni Parti Genel Başkanı Özgür Özel, DW Türkçe'ye konuştu. Üsame Erdoğan'ın fon skandalının doğrudan içinde olduğunu ancak şirketi satarak işin içinden çekildiğini ve üzerine &quot;pause tuşuna basılır gibi&quot; dondurulduğunu söyledi. Özel, Tayyip Erdoğan'ın yeğenine Türkiye'de dokunulamayacağını da savundu.  #erdoğan #shorts #sondakika #haberler #güncelhaberler #viral #fonvurgunu 
+✅Üsame Erdoğan fon skandalında nerede?
+✅Özgür Özel ne iddia etti?
+Detaylar DW Türkçe'nin videosunda!
+💬 Sen ne düşünüyorsun? Yorumlara yaz!
+🔔 Son dakika haberlerini kaçırmamak için abone ol, bildirimleri aç!
+
+Haber: Kıvanç El
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="2837" average="5.00" min="1" max="5"/>
+    <media:statistics views="132510"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:LtGFwnSIW1w</id>
+  <yt:videoId>LtGFwnSIW1w</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Türkiye'nin tek kadın valisi şaşırttı! Kahvalttı...</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/LtGFwnSIW1w"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-18T12:49:14+00:00</published>
+  <updated>2026-12-19T06:28:21+00:00</updated>
+  <media:group>
+   <media:title>Türkiye'nin tek kadın valisi şaşırttı! Kahvalttı...</media:title>
+   <media:content url="https://www.youtube.com/v/LtGFwnSIW1w?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/LtGFwnSIW1w/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye'nin tek kadın valisi göreve gelir gelmez ne yaptı? Vatandaşlar valinin kararını destekledi. Koyduğu şartlar sosyal medyada da gündem oldu. Isparta Valisi Nurtaç Arslan, göreve başlar başlamaz personeline 5 kural koydu. Torpil yok, mesaide kahvaltı yok, toplantıda telefon yok. Türkiye'nin 81 ilinde görevdeki tek kadın vali olan Arslan'ın kararları Isparta'da yankı uyandırdı.
+Nurtaç Arslan kimdir?
+Isparta Valisi ne gibi kararlar aldı?
+Vatandaşlar bu kararlara ne dedi?
+💬 Sen ne düşünüyorsun? Bu kurallar işe yarar mı? Yorumlara yaz, bize katıl.
+🔔 Gündem haberleri kaçırmamak için abone ol ve bildirimleri aç.
+#sondakika #shorts #haberler #gündem #viral #dwhaber #dwtürkçe2026
+
+Haber: Kıvanç El 
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="11919" average="5.00" min="1" max="5"/>
+    <media:statistics views="650953"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:xjTqVZA3Zvc</id>
+  <yt:videoId>xjTqVZA3Zvc</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Fon vurgunuyla gündeme gelmişti, şimdi de oğlunun şirketine…</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/xjTqVZA3Zvc"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-18T12:18:48+00:00</published>
+  <updated>2026-12-19T06:17:06+00:00</updated>
+  <media:group>
+   <media:title>Fon vurgunuyla gündeme gelmişti, şimdi de oğlunun şirketine…</media:title>
+   <media:content url="https://www.youtube.com/v/xjTqVZA3Zvc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/xjTqVZA3Zvc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 Son dakika haberleri! Berat Albayrak’ın doktora tez danışmanı olarak bilinen Borsa İstanbul Yönetim Kurulu Başkanı ve Türkiye Varlık Fonu Başkanvekili Prof. Dr. Erişah Arıcan, bu kez oğlunun ticari faaliyetleriyle gündemde. Sözcü’nün haberine göre 26 yaşındaki Ali Berksu Arıcan’ın şirketi Magicline Enerji, Türkiye Varlık Fonu bünyesindeki Halkbank’ın 152 şubesine elektrikli araç şarj istasyonu kurdu. Şirketin kısa sürede kaydettiği büyüme ve Halkbank ile yapılan anlaşmanın koşulları tartışma konusu oldu. #sondakika #gündem #haber #Türkiye #dwtürkçe2026
+
+❓Erişah Arıcan'ın oğluna ne kadar ödendi?
+❓İhale yapıldı mı?
+
+Detaylar DW Türkçe videosunda!
+📌 Gündemi takip etmek için:
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="1934" average="5.00" min="1" max="5"/>
+    <media:statistics views="100108"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:JwS9i6VaVHo</id>
+  <yt:videoId>JwS9i6VaVHo</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>A101 milyonluk çanta olayı patladı! Patron kim?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/JwS9i6VaVHo"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-18T09:36:50+00:00</published>
+  <updated>2026-12-19T06:41:05+00:00</updated>
+  <media:group>
+   <media:title>A101 milyonluk çanta olayı patladı! Patron kim?</media:title>
+   <media:content url="https://www.youtube.com/v/JwS9i6VaVHo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/JwS9i6VaVHo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>A101 olayı büyüyor. İş bir eyleme döndü. Parası olana bile satılmayan çanta A101'de satışa çıktı!  A101'de Hermès Birkin 25 satışa çıktı! Peki A101'in sahibi kimdir? Hermès Birkin, normalde Avrupa'da yaklaşık 10.000 Euro'ya satılıyor. Fransa'da tek bir zanaatkâr tarafından Togo dana derisinden el işçiliğiyle üretilen bu çantayı almak için para yetmiyor kota şartı var. Peki A101 bunu nasıl sattı?
+Tüm detaylar DW Türkçe videosunda 👆
+✅ Hermès Birkin nedir?
+✅ Neden bu kadar pahalı?
+✅ A101 bu çantayı nasıl sattı?
+✅ Fiyatlar ve taksit imkânı
+🔔 Kanala abone ol, önemli gelişmeleri kaçırma!
+👇 Sen ne düşünüyorsun? Yorumlarda yaz!
+#a101 #hermes #gündem #türkiye #sondakika #shorts #haberler #güncelhaber #dwhaber #dwtürkçe2026
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="2743" average="5.00" min="1" max="5"/>
+    <media:statistics views="214098"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:JB_1ccQ4wrs</id>
+  <yt:videoId>JB_1ccQ4wrs</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Cumhurbaşkanlığı dakikada kaç asgari ücret harcıyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/JB_1ccQ4wrs"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-17T16:51:53+00:00</published>
+  <updated>2026-12-18T07:05:22+00:00</updated>
+  <media:group>
+   <media:title>Cumhurbaşkanlığı dakikada kaç asgari ücret harcıyor?</media:title>
+   <media:content url="https://www.youtube.com/v/JB_1ccQ4wrs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/JB_1ccQ4wrs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Son dakika haberleri! Cumhurbaşkanlığının 2027 yılı bütçesi TBMM'de kabul edildi. Geçen yıla göre yüzde 29,4 artırılan bütçe, 27,5 milyar liraya ulaştı.
+💰 Yıllık bütçe zamana bölündüğünde ortaya çıkan rakamlar dikkat çekiyor:
+▪️ Günde 75,5 milyon TL
+▪️ Saatte 3,14 milyon TL
+▪️ Dakikada 52 bin TL
+Bir asgari ücretlinin bugünkü net maaşıyla Cumhurbaşkanlığının bir günlük bütçesine denk gelen parayı kazanabilmesi için yaklaşık 224 yıl çalışması gerekiyor. Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, bütçenin yüzde 41'inin çeşitli faaliyetler ve diğer kurumlara yapılacak aktarımlar için ayrıldığını belirtiyor. #erdoğan #cumhurbaşkanı #külliye #akp #sondakika #haber #gündem #dwtürkçe2026
+📌 Gündemi takip etmek için:
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="3838" average="5.00" min="1" max="5"/>
+    <media:statistics views="182855"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:QQgBPHu2au0</id>
+  <yt:videoId>QQgBPHu2au0</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Buğday vurgununda yeni detay, meğer kendi fabrikalarında...</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/QQgBPHu2au0"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-17T13:15:08+00:00</published>
+  <updated>2026-12-18T07:40:55+00:00</updated>
+  <media:group>
+   <media:title>Buğday vurgununda yeni detay, meğer kendi fabrikalarında...</media:title>
+   <media:content url="https://www.youtube.com/v/QQgBPHu2au0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/QQgBPHu2au0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Son dakika haberleri! Türkiye'nin konuştuğu buğday skandalında yeni ayrıntılar ortaya atıldı. Toprak Mahsulleri Ofisinin (TMO) özel bir şirketten kiraladığı depolarda saklanan buğdaydan toplam 18 bin tonun üzerinde bir kayıp olduğu ortaya çıkmıştı. İddiaya göre söz konusu şirket devlete ait buğdayları parça parça kendi fabrikalarına taşıyarak un haline getirip piyasada sattı.
+ 
+❓ Kayıp buğdayın piyasa değeri ne kadar?
+❓ Zararı kim karşılayacak?
+❓ Ticaret Bakanlığı ne dedi?
+
+Detaylar DW Türkçe videosunda!
+#sondakika #gündem #haber #buğday #shorts #türkiye #dwtürkçe2026
+📌 Gündemi takip etmek için:
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="4647" average="5.00" min="1" max="5"/>
+    <media:statistics views="334256"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:FMDscKEncQw</id>
+  <yt:videoId>FMDscKEncQw</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Kapı açılıyor… İnfaz düzenlemesiyle kimler serbest bırakılacak ?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/FMDscKEncQw"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-17T12:39:41+00:00</published>
+  <updated>2026-12-18T07:32:11+00:00</updated>
+  <media:group>
+   <media:title>Kapı açılıyor… İnfaz düzenlemesiyle kimler serbest bırakılacak ?</media:title>
+   <media:content url="https://www.youtube.com/v/FMDscKEncQw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/FMDscKEncQw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Son dakika haberleri...İnfaz düzenlemesiyle kimler tahliye edilecek? Ankara'da infaz düzenlemesi için düğmeye basıldı! 🚨 MHP'li Feti Yıldız'ın açıklamasının ardından gözler AKP'ye çevrildi. 13. Yargı Paketi hazırlıkları sürüyor. Cezaevleri kapasite aşımında: 304 bin kapasiteye karşın 442 bin 327 tutuklu ve hükümlü var. Erken denetimli serbestlik ve açık cezaevine erken geçiş masada. Peki kadına yönelik suçlar, cinsel suçlar ve terör suçları kapsama girecek mi?
+Tüm detaylar DW Türkçe videosunda! 👆
+✅ MHP'den ilk açıklama
+✅ Kimler tahliye edilecek, kimler kalmaya devam edecek?
+✅ Terör suçları kapsama girecek mi?
+Bu düzenleme kimleri kapsamalı? 👇 Yorumlarda yaz!
+📲 Bu videoyu bir yakınınla paylaş — belki onu da ilgilendiriyor! 🔁
+🔔 Kanala abone ol — Türkiye gündemini kaçırma! 👆
+
+Haber: Kıvanç El
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="1422" average="5.00" min="1" max="5"/>
+    <media:statistics views="108446"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:2xGDwx-scII</id>
+  <yt:videoId>2xGDwx-scII</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Parası olana bile… A101 milyonluk çantayı nasıl sattı?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/2xGDwx-scII"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-17T09:57:51+00:00</published>
+  <updated>2026-12-18T07:40:16+00:00</updated>
+  <media:group>
+   <media:title>Parası olana bile… A101 milyonluk çantayı nasıl sattı?</media:title>
+   <media:content url="https://www.youtube.com/v/2xGDwx-scII?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/2xGDwx-scII/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye bir çantayı neden konuşuyor? Parası olana bile satılmayan çanta A101'de satışa çıktı!  A101'de Hermès Birkin 25 satışa çıktı! 😱 Parası olana bile satılmayan, dünyaca ünlü lüks çanta 1.249.000 TL fiyatıyla A101 online mağazasında listelendi ve kısa sürede tükendi. Hermès Birkin, normalde Avrupa'da yaklaşık 10.000 Euro'ya satılıyor. Fransa'da tek bir zanaatkâr tarafından Togo dana derisinden el işçiliğiyle üretilen bu çantayı almak için para yetmiyor — kota şartı var. Peki A101 bunu nasıl sattı?
+Tüm detaylar DW Türkçe videosunda 👆
+✅ Hermès Birkin nedir?
+✅ Neden bu kadar pahalı?
+✅ A101 bu çantayı nasıl sattı?
+✅ Fiyatlar ve taksit imkânı
+🔔 Kanala abone ol, önemli gelişmeleri kaçırma!
+👇 Sen ne düşünüyorsun? Yorumlarda yaz!
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="8563" average="5.00" min="1" max="5"/>
+    <media:statistics views="1233139"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:iW9ZUs7C_y0</id>
+  <yt:videoId>iW9ZUs7C_y0</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Türkiye bu listede birinci, ama sonuncu olmayı tercih ederdi</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/iW9ZUs7C_y0"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-16T16:29:54+00:00</published>
+  <updated>2026-12-17T08:50:44+00:00</updated>
+  <media:group>
+   <media:title>Türkiye bu listede birinci, ama sonuncu olmayı tercih ederdi</media:title>
+   <media:content url="https://www.youtube.com/v/iW9ZUs7C_y0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/iW9ZUs7C_y0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 Son dakika haberleri! Türkiye, dört kıtadan 10 ülkeyi kapsayan araştırmada açık ara birinci oldu. Ancak bu, pek de sevinilecek bir birincilik değil. Greenpeace'in araştırmasına göre son beş yılda temel gıdada en büyük alım gücü kaybı, Türkiye'de yaşandı. Üstelik hesaplama euro cinsinden yapıldı. 2021 yılında 100 euroyla yaklaşık 69 kilogram temel gıda alınabilirken bugün aynı parayla sadece 38 kilogram alınabiliyor. Beş yılda patatesin fiyatı yaklaşık 14, ekmek ve tereyağının fiyatı 10, beyaz peynirin fiyatı dokuz, yumurtanın fiyatı ise altı katına çıktı.
+
+💬 Peki sizin sofranızda son beş yılda neler değişti? Yorumlarda bize yazın.
+
+#sondakika #gündem #haber #ekonomi #euro #türkiye #dwtürkçe2026
+
+📌 Gündemi takip etmek için:
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="2619" average="5.00" min="1" max="5"/>
+    <media:statistics views="129070"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:kZt8IT13QrA</id>
+  <yt:videoId>kZt8IT13QrA</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Japonya'ya var, Türkiye'ye yok! Erdoğan devrede…</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/kZt8IT13QrA"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-16T14:26:07+00:00</published>
+  <updated>2026-12-17T08:41:40+00:00</updated>
+  <media:group>
+   <media:title>Japonya'ya var, Türkiye'ye yok! Erdoğan devrede…</media:title>
+   <media:content url="https://www.youtube.com/v/kZt8IT13QrA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/kZt8IT13QrA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 Son dakika haberleri! Türkiye'de 330 bin kişinin işi tehlikede mi? Avrupa Birliği kendi sanayisini korumak istiyor. Hazırlanan taslakta Japonya'ya tanınan ayrıcalık Türkiye'ye tanınmıyor. Türkiye'nin 2035'e kadar 20 milyar euroluk otomotiv ihracatı riske girebilir.
+
+❓ Türkiye neden dışarıda bırakıldı?
+❓ Erdoğan, Almanya Başbakanı Merz'e ne söyledi?
+
+📌 Türkiye gündemini takip et: 👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+#türkiye #gündem #avrupa  #almanya  #otomotiv #ekonomi  #sondakika #dwhaber #dwtürkçe2026 #haberler  
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="2576" average="5.00" min="1" max="5"/>
+    <media:statistics views="252688"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:wCU12PK_fwg</id>
+  <yt:videoId>wCU12PK_fwg</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Erdoğan’ın basket arkadaşıydı! 28 milyon olayı ne?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/wCU12PK_fwg"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-16T13:00:20+00:00</published>
+  <updated>2026-12-17T08:04:36+00:00</updated>
+  <media:group>
+   <media:title>Erdoğan’ın basket arkadaşıydı! 28 milyon olayı ne?</media:title>
+   <media:content url="https://www.youtube.com/v/wCU12PK_fwg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/wCU12PK_fwg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 Son dakika haberleri! Erdoğan'ın Spordan Sorumlu Başdanışmanı Hidayet Türkoğlu, milyonlarca liralık fon hareketleri iddiasıyla gündemde.
+
+İddiaya göre Türkoğlu, Tera Portföy'ün serbest fonuna 11,7 milyon TL yatırdı. Hesabındaki varlık 40,6 milyon TL'ye yükselirken 23,7 milyon TL çektiği öne sürülüyor. Türkoğlu henüz bir açıklama yapmadı. 
+
+❓ 28 milyon TL kazanç iddiası ne?
+❓ Basketbol Federasyonu ile Tera Bank bağlantısı ne?
+
+📌 Türkiye gündemini takip et: 👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+#hidayettürkoğlu #türkiye #sondakika #basketbol #borsa #haberler  #gündem #dwhaber #dwtürkçe2026 #güncelhaberler #shorts 
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="700" average="5.00" min="1" max="5"/>
+    <media:statistics views="51159"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:qxgvlTzi90U</id>
+  <yt:videoId>qxgvlTzi90U</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Ogün Samast ateş etmedi mi? Hrant Dink suikastında yeni bulgular...</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/qxgvlTzi90U"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-16T12:37:24+00:00</published>
+  <updated>2026-12-17T08:50:54+00:00</updated>
+  <media:group>
+   <media:title>Ogün Samast ateş etmedi mi? Hrant Dink suikastında yeni bulgular...</media:title>
+   <media:content url="https://www.youtube.com/v/qxgvlTzi90U?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/qxgvlTzi90U/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 Son dakika haberleri! Hrant Dink cinayetinde 20 yıl sonra ortaya atılan yeni iddialar, tetikçi Ogün Samast ile ilgili bugüne kadar tüm bilinenleri değiştirebilir. Dink ailesinin bağımsız uluslararası araştırma kuruluşlarının yaptırdığı görüntü ve ses analizleri yeni bulgular ortaya çıkardı. Uzmanların değerlendirmesine göre cinayetteki bütün atışların Ogün Samast tarafından yapılmış olması mümkün görünmüyor. Yani başka birisi ya da birileri daha ateş etti deniyor. 
+❓ Ogün Samast'ın yanında kimler vardı?
+❓ Altı jandarma istihbarat görevlisi olay yerinde ne yapıyordu?
+❓ Tetiği Ogün Samast çekmedi mi?
+❓ Hrant Dink cinayetiyle ilgili bilinenler değişebilir mi?
+Detaylar DW Türkçe videosunda!
+
+#HrantDink #OgünSamast #Agos #Türkiye #SonDakika #Gündem #Haber #DWTürkçe2026
+📌 Gündemi takip etmek için:
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="1031" average="5.00" min="1" max="5"/>
+    <media:statistics views="79191"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

@@ -1,0 +1,257 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://www.haber27.com/service/rss.xsl"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<atom:link href="https://www.haber27.com/service/rss.php?feed=atom" rel="self" type="text/xml"/>
+		<title><![CDATA[Haber 27]]></title>
+		<description><![CDATA[Haber27-Son Dakika Haberler, Güncel Haber, Dünya  Haber, İsarel Haber, USA NEWS ,İran News,]]></description>
+		<link>https://www.haber27.com/</link>
+		<pubDate>Sat, 19 Dec 2026 13:41:53 +0300</pubDate>
+		<lastBuildDate>Sat, 19 Dec 2026 13:41:53 +0300</lastBuildDate>
+		<language>tr-TR</language>
+		<generator>CM News 6.0</generator>
+		<!--ttl>5</ttl-->
+		<!--category>Newspaper</category-->
+					
+			<item>
+				<pubDate>Fri, 18 Dec 2026 19:32:00 +0300</pubDate>
+				<title><![CDATA[Kan 637 yıl sonra ilk kez sıvılaşmadı]]></title>
+				<link>https://www.haber27.com/dunya/kan-637-yil-sonra-ilk-kez-sivilasmadi-13238h</link>
+				<guid isPermaLink="true">https://www.haber27.com/dunya/kan-637-yil-sonra-ilk-kez-sivilasmadi-13238h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11256.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Kan 637 yıl sonra ilk kez sıvılaşmadı"/>
+						Aziz Gennaro'nun (San Gennaro / Aziz Januarius) kurumuş kanı olayı, İtalya'nın Napoli kentinin koruyucu azizine ait olduğuna inanılan ve iki cam ampul içinde mühürlü tutulan kurumuş kanın, yılda üç kez düzenlenen dini törenlerde katı halden sıvı hale geçm
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Fri, 18 Dec 2026 19:30:00 +0300</pubDate>
+				<title><![CDATA[keyfi zam yapmayın]]></title>
+				<link>https://www.haber27.com/siyaset/keyfi-zam-yapmayin-13237h</link>
+				<guid isPermaLink="true">https://www.haber27.com/siyaset/keyfi-zam-yapmayin-13237h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11255.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="keyfi zam yapmayın"/>
+						Ticaret Bakanlığı, asgari ücret artışını gerekçe göstererek keyfi zam yapan işletmelere müsamaha gösterilmeyeceğini açıklarken, 81 ilde marketler ve elektronik ticaret platformları dahil tüm satış kanallarında denetimlerin yoğun şekilde sürdürüldüğünü bil
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Fri, 18 Dec 2026 19:28:00 +0300</pubDate>
+				<title><![CDATA[Bahçeli MHP'lilere kızdı]]></title>
+				<link>https://www.haber27.com/siyaset/bahceli-mhplilere-kizdi-13236h</link>
+				<guid isPermaLink="true">https://www.haber27.com/siyaset/bahceli-mhplilere-kizdi-13236h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11254.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Bahçeli MHP'lilere kızdı"/>
+						MHP Ankara MilletvekiliYaşar Yıldırım, MHP Genel Başkanı Devlet Bahçeli'nin Nevşehir'in Hacıbektaş ilçesinde bağışladığı arsa üzerine inşa edilen cemevine kendi adının verilmesi yönündeki teklifi reddettiğini açıkladı. Yıldırım, Bahçeli'nin siyasetin ceme
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Fri, 18 Dec 2026 19:26:00 +0300</pubDate>
+				<title><![CDATA[Türkiye'nin F-35 teminine ilişkin yol haritası]]></title>
+				<link>https://www.haber27.com/guncel/turkiyenin-f-35-teminine-iliskin-yol-haritasi-13235h</link>
+				<guid isPermaLink="true">https://www.haber27.com/guncel/turkiyenin-f-35-teminine-iliskin-yol-haritasi-13235h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11253.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Türkiye'nin F-35 teminine ilişkin yol haritası"/>
+						CAATSA sürecindeki adımlar, yaptırımların kaldırılmasına ilişkin hukuki şartların karşılandığının tespiti, ABD Başkanı tarafından ilgili Kongre komitelerine bildirim, uygulanacak hukuki mekanizmaya göre 30/60 günlük Kongre inceleme süresi, yaptırımların k
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Fri, 18 Dec 2026 19:24:00 +0300</pubDate>
+				<title><![CDATA[Melek yüzlü şeytan]]></title>
+				<link>https://www.haber27.com/dunya/melek-yuzlu-seytan-13234h</link>
+				<guid isPermaLink="true">https://www.haber27.com/dunya/melek-yuzlu-seytan-13234h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11252.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Melek yüzlü şeytan"/>
+						Zorunlu Göç ve Kota Önerisi: Gazze'de yaşanan yıkımın "fırsata çevrilmesi" gerektiğini öne süren Şaked, dünyadaki tüm ülkelerin kota sistemiyle 20 bin ila 50 bin arası Gazzeliyi kabul etmesi çağrısında bulunarak "İki milyon kişinin gitmesi gerekiyor. Dürü
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Fri, 18 Dec 2026 19:21:00 +0300</pubDate>
+				<title><![CDATA[Türkiye'nin kaç savaş uçağı var]]></title>
+				<link>https://www.haber27.com/guncel/turkiyenin-kac-savas-ucagi-var-13233h</link>
+				<guid isPermaLink="true">https://www.haber27.com/guncel/turkiyenin-kac-savas-ucagi-var-13233h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11251.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Türkiye'nin kaç savaş uçağı var"/>
+						Başkan Erdoğan'ın ABD'den F-35 müjdesiyle dönmesi, Türk Hava Kuvvetleri için yeni bir dönemin kapısını araladı. Milli savaş uçağı KAAN, F-35, Eurofighter ve insansız hava sistemlerinin envantere katılmasıyla Türkiye'nin hava gücünde önemli bir dönüşüm yaş
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Fri, 18 Dec 2026 19:19:00 +0300</pubDate>
+				<title><![CDATA[dünyanın ilk mor altın sterlini]]></title>
+				<link>https://www.haber27.com/ekonomi/dunyanin-ilk-mor-altin-sterlini-13232h</link>
+				<guid isPermaLink="true">https://www.haber27.com/ekonomi/dunyanin-ilk-mor-altin-sterlini-13232h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11250.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="dünyanın ilk mor altın sterlini"/>
+						Suudi Arabistan Haber Ajansı'na (SPA) göre, bu gelişme, Veliaht Prens ve Başbakan Muhammed bin Salman tarafından sunulan bir girişimin Kral Salman bin Abdulaziz tarafından Perşembe günü onaylanmasıyla gerçekleşti.
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Fri, 18 Dec 2026 19:17:00 +0300</pubDate>
+				<title><![CDATA[Veto işe yaramadı]]></title>
+				<link>https://www.haber27.com/dunya/veto-ise-yaramadi-13231h</link>
+				<guid isPermaLink="true">https://www.haber27.com/dunya/veto-ise-yaramadi-13231h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11249.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Veto işe yaramadı"/>
+						ABD'de Temsilciler Meclisi'nden sonra Senato da 2/3 çoğunluğu sağlayarak Epstein Dosyaları Şeffaflığı Yasası II’nin Başkan Trump'ın vetosuna rağmen yasalaşmasını sağladı.
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Fri, 18 Dec 2026 19:15:00 +0300</pubDate>
+				<title><![CDATA[Türk milletinin neslinden hain çıkmaz]]></title>
+				<link>https://www.haber27.com/guncel/turk-milletinin-neslinden-hain-cikmaz-13230h</link>
+				<guid isPermaLink="true">https://www.haber27.com/guncel/turk-milletinin-neslinden-hain-cikmaz-13230h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11248.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Türk milletinin neslinden hain çıkmaz"/>
+						MHP Tokat Milletvekili Yücel Bulut, TBMM Genel Kurulu’nda yaptığı konuşmada Sultan Vahdettin üzerinden yürütülen tartışmalara sert tepki gösterdi.
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Fri, 18 Dec 2026 19:08:00 +0300</pubDate>
+				<title><![CDATA[Endonezya S-400'leri almaktan vazgeçti]]></title>
+				<link>https://www.haber27.com/guncel/endonezya-s-400leri-almaktan-vazgecti-13229h</link>
+				<guid isPermaLink="true">https://www.haber27.com/guncel/endonezya-s-400leri-almaktan-vazgecti-13229h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11247.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Endonezya S-400'leri almaktan vazgeçti"/>
+						Türkiye'nin S-400'leri elinden çıkarması, ABD'nin F-35 programına dönüş ve yaptırımların kaldırılması yönündeki taleplerinin önünü açabilir. Fakat sistemlerin üçüncü bir ülkeye devri için Rusya'nın onayı gerekiyor.
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Fri, 18 Dec 2026 17:49:15 +0300</pubDate>
+				<title><![CDATA[İzmir, Organ Bağışında 2026’da Türkiye Birincisi Oldu]]></title>
+				<link>https://www.haber27.com/saglik/izmir-organ-bagisinda-2026da-turkiye-birincisi-oldu-13228h</link>
+				<guid isPermaLink="true">https://www.haber27.com/saglik/izmir-organ-bagisinda-2026da-turkiye-birincisi-oldu-13228h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11246.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="İzmir, Organ Bağışında 2026’da Türkiye Birincisi Oldu"/>
+						İzmir İl Sağlık Müdürlüğü İzmir Bölge Koordinasyon Merkezi, 2026 yılında da ‘Organ Bağışında’ birinciliği kimseye bırakmadı.
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Fri, 18 Dec 2026 14:04:28 +0300</pubDate>
+				<title><![CDATA[Birlik Sağlık-Sen’den banka promosyonu tepkisi: Kamu bankaları da bu dayatmaya ortak olamaz!]]></title>
+				<link>https://www.haber27.com/saglik/birlik-saglik-senden-banka-promosyonu-tepkisi-kamu-bankalari-da-bu-dayatmaya-13227h</link>
+				<guid isPermaLink="true">https://www.haber27.com/saglik/birlik-saglik-senden-banka-promosyonu-tepkisi-kamu-bankalari-da-bu-dayatmaya-13227h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11245.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Birlik Sağlık-Sen’den banka promosyonu tepkisi: Kamu bankaları da bu dayatmaya ortak olamaz!"/>
+						Birlik Sağlık-Sen İzmir Üniversiteler Şube Başkan Yardımcısı Fatma Gül, kamu kurumları ve üniversitelerde gerçekleştirilen maaş promosyonu ihalelerinde bankaların düşük tekliflerine tepki gösterdi. Kamu bankalarının da özel bankalarla benzer teklifler sunmasını eleştiren Gül, promosyon sisteminin yasal güvence altına alınması, taban tutar belirlenmesi ve merkezi ihale sistemine geçilmesi çağrısında bulundu
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Thu, 17 Dec 2026 18:08:42 +0300</pubDate>
+				<title><![CDATA[“Genel Kurul İradesine, Sendikal Demokrasiye ve Örgütlü Mücadelemize Sahip Çıkıyor”]]></title>
+				<link>https://www.haber27.com/saglik/genel-kurul-iradesine-sendikal-demokrasiye-ve-orgutlu-mucadelemize-sahip-13226h</link>
+				<guid isPermaLink="true">https://www.haber27.com/saglik/genel-kurul-iradesine-sendikal-demokrasiye-ve-orgutlu-mucadelemize-sahip-13226h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11244.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="“Genel Kurul İradesine, Sendikal Demokrasiye ve Örgütlü Mücadelemize Sahip Çıkıyor”"/>
+						Sağlık ve Sosyal Hizmet Emekçileri Sendikası (SES) İzmir 1 No'lu Şubesi genel kurulunu başarıyla gerçekleştirdi.
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Thu, 17 Dec 2026 10:30:19 +0300</pubDate>
+				<title><![CDATA[Sağlık Bakanlığı Forma Çalışması Fiyasko İle Sonuçlandı!]]></title>
+				<link>https://www.haber27.com/saglik/saglik-bakanligi-forma-calismasi-fiyasko-ile-sonuclandi-13225h</link>
+				<guid isPermaLink="true">https://www.haber27.com/saglik/saglik-bakanligi-forma-calismasi-fiyasko-ile-sonuclandi-13225h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11243.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Sağlık Bakanlığı Forma Çalışması Fiyasko İle Sonuçlandı!"/>
+						Demokratik Sağlık Sen Genel Başkanı Togan Demircan, Sağlık Bakanlığı'nın kurumsal kimlik klavuzu/standart forma renkleri uygulamasına geçişinin fiyasko ile sonuçlandığının söyledi.
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Thu, 17 Dec 2026 10:11:42 +0300</pubDate>
+				<title><![CDATA[Protein modasına kapılmayın: Fazla protein, daha fazla kas demek değil]]></title>
+				<link>https://www.haber27.com/saglik/protein-modasina-kapilmayin-fazla-protein-daha-fazla-kas-demek-degil-13224h</link>
+				<guid isPermaLink="true">https://www.haber27.com/saglik/protein-modasina-kapilmayin-fazla-protein-daha-fazla-kas-demek-degil-13224h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11242.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Protein modasına kapılmayın: Fazla protein, daha fazla kas demek değil"/>
+						Acıbadem Üniversitesi Beslenme ve Diyetetik Bölümü Başkanı Prof. Dr. Murat Baş, fazla proteinin daha fazla kas anlamına gelmediğini belirterek proteinin fazla değil, doğru tüketilmesi gerektiğini vurguladı.
+					</p>
+					]]>
+				</description>
+			</item>
+		
+	</channel>
+</rss>

@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCeMQiXmFNTtN3OHlNJxnnUw"/>
+ <id>yt:channel:eMQiXmFNTtN3OHlNJxnnUw</id>
+ <yt:channelId>eMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+ <title>BBC News Türkçe</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw"/>
+ <author>
+  <name>BBC News Türkçe</name>
+  <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+ </author>
+ <published>2009-10-22T11:19:37+00:00</published>
+ <entry>
+  <id>yt:video:Oai0ZJ9KnbM</id>
+  <yt:videoId>Oai0ZJ9KnbM</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Dünyanın en minik akciğer nakillerinden biri bir bebeğin hayatını kurtardı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Oai0ZJ9KnbM"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-19T07:00:38+00:00</published>
+  <updated>2026-12-19T07:09:20+00:00</updated>
+  <media:group>
+   <media:title>Dünyanın en minik akciğer nakillerinden biri bir bebeğin hayatını kurtardı</media:title>
+   <media:content url="https://www.youtube.com/v/Oai0ZJ9KnbM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/Oai0ZJ9KnbM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Dünyanın en minik akciğer nakillerinden biri Julieta bebeğin hayatını kurtardı
+İspanya’da Julieta adlı bir bebek milyonda bir görülen genetik bir hastalıkla doğdu. Akciğerindeki hava keseciklerini açık tutan protein olmadığı için Ocak ayından beri nefes almakta zorlanıyordu. Ailesi tam umudu kesmişken 3 günlükken hayatını kaybeden bir bebeğin minik akciğeri başarılı bir operasyonla Julieta’ya nakledildi. Julieta şu anda biraz oksijen desteğiyle rahat rahat nefes alabiliyor.
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="63" average="5.00" min="1" max="5"/>
+    <media:statistics views="2262"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:vgwMq_lVH0k</id>
+  <yt:videoId>vgwMq_lVH0k</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>'Made in Europe' Türkiye'nin otomotiv sektörünü nasıl etkileyecek?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/vgwMq_lVH0k"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-18T17:00:22+00:00</published>
+  <updated>2026-12-19T07:43:19+00:00</updated>
+  <media:group>
+   <media:title>'Made in Europe' Türkiye'nin otomotiv sektörünü nasıl etkileyecek?</media:title>
+   <media:content url="https://www.youtube.com/v/vgwMq_lVH0k?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/vgwMq_lVH0k/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Avrupa Birliği'nin Sanayi Hızlandırma Yasası kapsamında hazırlanan Made in Europe düzenlemesi, stratejik sektörlerde Avrupa sınırları içinde üretimi desteklemeyi, kamu alımları ve teşviklerde Avrupa menşeli ürünlere öncelik vermeyi amaçlıyor. 
+
+Etkilenecek sektörlerden biri elektrikli araçlar ve araç parçaları. BBC Türkçe'nin konuştuğu uzmanlara göre eğer Türkiye 'Made in EU' kapsamı dışında bırakılırsa, Türkiye'deki otomotiv üreticileri kamu ihaleleri almakta zorlanacak ve teşviklerden faydalanamadıkları durumlarda fiyat avantajını kaybedecek. 
+
+
+
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="267" average="5.00" min="1" max="5"/>
+    <media:statistics views="17976"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:D6Mdc4ergRk</id>
+  <yt:videoId>D6Mdc4ergRk</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Sırbistan'daki patlama kaza mı sabotaj mı?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=D6Mdc4ergRk"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-18T15:00:29+00:00</published>
+  <updated>2026-12-19T07:19:05+00:00</updated>
+  <media:group>
+   <media:title>Sırbistan'daki patlama kaza mı sabotaj mı?</media:title>
+   <media:content url="https://www.youtube.com/v/D6Mdc4ergRk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/D6Mdc4ergRk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Sırbistan'ın başkenti Belgrad yakınlarında, yaklaşık 80 yıldır faaliyet gösteren Prvi Partizan (İlk Kıvılcım) adlı mühimmat fabrikası büyük bir patlamayla yerle bir oldu. 
+
+
+Avrupa'nın sayılı TNT üreticilerinden biri olan fabrikadaki patlama, çevredeki yerleşim alanlarında da hasara yol açtı.
+
+
+Patlamanın nedeni henüz bilinmiyor. 
+Bu da akıllara önemli bir soruyu getiriyor: Bu bir kaza mıydı, yoksa sabotaj mı? 
+
+Bölgeden görüntüler, uydu fotoğrafları ve geçmişte yaşanan benzer olaylar üzerinden bu sorunun yanıtını arıyoruz.
+
+
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="342" average="5.00" min="1" max="5"/>
+    <media:statistics views="50222"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ueDROBpOSrY</id>
+  <yt:videoId>ueDROBpOSrY</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>18 bin ton buğday nasıl kayboldu?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/ueDROBpOSrY"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-18T13:00:29+00:00</published>
+  <updated>2026-12-19T06:35:12+00:00</updated>
+  <media:group>
+   <media:title>18 bin ton buğday nasıl kayboldu?</media:title>
+   <media:content url="https://www.youtube.com/v/ueDROBpOSrY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/ueDROBpOSrY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Toprak Mahsülleri Ofisi’nin lisanslı özel iki deposunda 18 bin tondan fazla buğdayın kaybolduğu ortaya çıktı. 
+ 
+Ticaret Bakanlığı, 13 Aralık'ta yaptığı açıklamada, depolardan birinde ürün miktarının doğru ölçülmesini engellemek amacıyla strafor köpük kullanılarak bir düzenek kurulduğunu doğruladı.
+ 
+Soruşturma kapsamında iki deponun da sahibi Van merkezli Şevginler Tarım Ürünleri Lisanslı Depoculuk AŞ’nin ortaklarından Van Ticaret Borsası Meclis Başkanı Metin Şevgin ile kardeşi Recep Tayip Şevgin zimmet suçlamasıyla tutuklandı.
+ 
+BBC Türkçe’den Melisa Gülbaş, olayla ilgili bilinenleri anlatıyor. 
+ 
+#buğday #tmo #tahıl #lisanslıdepo
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="499" average="5.00" min="1" max="5"/>
+    <media:statistics views="21872"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:t81yF2uZy7k</id>
+  <yt:videoId>t81yF2uZy7k</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Markette tanışan ikili baba oğul çıktı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/t81yF2uZy7k"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-16T15:00:35+00:00</published>
+  <updated>2026-12-17T09:24:54+00:00</updated>
+  <media:group>
+   <media:title>Markette tanışan ikili baba oğul çıktı</media:title>
+   <media:content url="https://www.youtube.com/v/t81yF2uZy7k?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/t81yF2uZy7k/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bundan bir yıl önce Londra’da bir markette Murat isimli bir adamla tanışan 21 yaşındaki Oliver, karşılaştığı kişinin hiç tanışmadığı babası olabileceğini düşündü. Oliver’ın babası hakkında bildiği tek şey isminin Murat olduğu ve İstanbullu olduğuydu. Oliver adama size bir şey sormak istiyorum dedi. Murat’a annesinin ismini söyledi ve 20 yıl önce böyle biriyle tanışıp tanışmadığını sordu. Sonuç iki taraf için de çok şaşırtıcıydı. İkilinin baba oğul oldukları ortaya çıktı. Geçtiğimiz günlerde BBC London kanalında bir programa katılan ikili birbirlerini buldukları için çok mutlu olduklarını anlattı.
+
+
+
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="7190" average="5.00" min="1" max="5"/>
+    <media:statistics views="433628"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Cv5Ch1lTRrU</id>
+  <yt:videoId>Cv5Ch1lTRrU</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Ermenistan Başbakanı Paşinyan'ın G20 vlogları</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Cv5Ch1lTRrU"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-16T12:34:29+00:00</published>
+  <updated>2026-12-17T08:49:34+00:00</updated>
+  <media:group>
+   <media:title>Ermenistan Başbakanı Paşinyan'ın G20 vlogları</media:title>
+   <media:content url="https://www.youtube.com/v/Cv5Ch1lTRrU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/Cv5Ch1lTRrU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Sosyal medyayı yaygın şekilde kullanmasıyla bilinen Ermenistan Başbakanı Nikol Paşinyan, Miami'de yapılan G-20 Zirvesi'nden de yayınlar yaptı. Paşinyan vloglarından birinde kaldığı otel odasını gezdirdi. Liderlerin ağırlandığı Trump National Doral Resort, ABD Başkanı Donald Trump'a ait. Beyaz Saray organizasyonun kar amacı güdülmeden, maliyetine yapıldığını belirterek, Trump  ya da Trump Vakfı'nın bir kazanç elde etmediğini savundu. 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="349" average="5.00" min="1" max="5"/>
+    <media:statistics views="40066"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:j1ikFiGNtnM</id>
+  <yt:videoId>j1ikFiGNtnM</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>1971 BBC arşivinden: 'Kadınlar da erkeklerle aynı işleri yapabilir!'</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/j1ikFiGNtnM"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-15T17:00:31+00:00</published>
+  <updated>2026-12-16T06:26:33+00:00</updated>
+  <media:group>
+   <media:title>1971 BBC arşivinden: 'Kadınlar da erkeklerle aynı işleri yapabilir!'</media:title>
+   <media:content url="https://www.youtube.com/v/j1ikFiGNtnM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/j1ikFiGNtnM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>“Kadınlar da erkeklerle aynı işleri yapabilir, ben büyüyene kadar bekleyin göstereceğim!”
+
+1971 yılında 10 yaşındaki iki kız öğrencinin BBC’ye verdiği röportaj yıllar sonra gün yüzüne çıktı. İki genç kız pek çok işi neden yalnızca erkeklerin yaptığını sorguluyor, BBC’deki haber sunucuları ve kameramanların neden hep erkek olduğunu soruyorlardı.
+
+Arşivlerde ortaya çıkan klip milyonlarca kez izlendi. Şimdi iki genç kıza ne olduğu merak konusu. İsimleri bilinmiyor. BBC Radio 2 programcısı Vernon Kay dün yaptığı yayında bir çağrıda bulundu, videodaki kızları tanıyan varsa BBC’ye ulaşmalarını rica etti.
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="6713" average="5.00" min="1" max="5"/>
+    <media:statistics views="139209"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:lt9ugqq1Y6Y</id>
+  <yt:videoId>lt9ugqq1Y6Y</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Bir hanedanlığın anatomisi: Kuzey Kore ve Kim ailesi</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=lt9ugqq1Y6Y"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-15T15:00:21+00:00</published>
+  <updated>2026-12-16T06:45:11+00:00</updated>
+  <media:group>
+   <media:title>Bir hanedanlığın anatomisi: Kuzey Kore ve Kim ailesi</media:title>
+   <media:content url="https://www.youtube.com/v/lt9ugqq1Y6Y?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/lt9ugqq1Y6Y/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Dünyanın en baskıcı ülkelerinden birinin bir sonraki lideri kim olacak? 
+
+Güney Kore istihbaratına göre Kuzey Kore lideri Kim Jong Un, 13 yaşındaki kızı Kim Ju Ae'yi veliahtı olarak yetiştiriyor olabilir. 
+
+Ancak Kim hanedanlığının tarihi entrikalar, cinayetler, ihanetler ve iktidar mücadeleleriyle dolu. 
+
+Bu nedenle bazı Kuzey Kore uzmanları, başka adayların da olabileceğini düşünüyor. 
+
+Bu videoda işin perde arkasını ve Kim hanedanının geleceğinin neden henüz kesinleşmemiş olabileceğini ele alıyoruz.
+
+00:00 Kim Jong Un'un kızı Kim Ju Ae kimdir?
+00:57 Kim ailesi Kuzey Kore'de iktidarı nasıl ele geçirdi?
+02:19 Kim Jong Il'in gizli aileleri ve olası veliahtları
+02:52 Kim Jong Nam ve Japonya'daki Disneyland skandalı
+03:11 Kim Jong Un nasıl Kuzey Kore lideri oldu?
+04:00 Kim Jong Un'un amcası Chang Song Thaek'in infaz edilmesi
+04:38 Kim Jong Nam'ın sinir gazıyla gerçekleştirilen suikastı
+05:16 Kim Jong Un'un kız kardeşi Kim Yo Jong
+06:28 13 yaşındaki Kim Ju Ae gerçekten Kuzey Kore'nin bir sonraki lideri olabilir mi?
+07:27 Kim Ju Ae'nin adıyla ilgili tek kaynağımız neden basketbolcu Dennis Rodman?
+08:20 Kuzey Kore'nin diğer olası liderleri
+08:56 Kim Jong Un'un gizli bir oğlu mu var?
+ 
+
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="943" average="5.00" min="1" max="5"/>
+    <media:statistics views="184836"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Ixwb2TZddc0</id>
+  <yt:videoId>Ixwb2TZddc0</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Trump F-35'ler ve S-400'ler için neler söyledi?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Ixwb2TZddc0"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-15T11:36:05+00:00</published>
+  <updated>2026-12-16T06:29:48+00:00</updated>
+  <media:group>
+   <media:title>Trump F-35'ler ve S-400'ler için neler söyledi?</media:title>
+   <media:content url="https://www.youtube.com/v/Ixwb2TZddc0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/Ixwb2TZddc0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD Başkanı Donald Trump, Cumhurbaşkanı Recep Tayyip Erdoğan ile yaptığı ikili görüşmenin ardından, Türkiye'nin çok sayıda F-35 savaş uçağı istediğini söyledi ve &quot;Bu yüzden onlarla müzakere ediyoruz&quot; dedi.
+Trump, &quot;Ne istediklerini biliyorsunuz. F-35'leri istiyorlar ve bunları alabilmek için gerekli olanı, yani S-400 meselesini çözmeyi kabul ettiler. Şimdi S-400'lerle ilgili bir anlaşmaya vardıkları için bunu yapabilecek durumdayız&quot; diye konuştu.
+
+Trump, Ankara'nın 2019'da Rusya'dan satın aldığı füze sistemlerini Türkiye'nin hangi ülkeye gönderdiğini söylemekten kaçındı. Trump, 1 Aralık'ta 'Ankara'nın S-400'lerden kurtulmayı kabul ettiğini' söylemiş ancak bir anlaşmadan söz etmemişti.
+
+
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="331" average="5.00" min="1" max="5"/>
+    <media:statistics views="33065"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:BraNHASJBKg</id>
+  <yt:videoId>BraNHASJBKg</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Koltuğunu kaybeden Netanyahu bundan sonra ne yapacak?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/BraNHASJBKg"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-14T17:00:24+00:00</published>
+  <updated>2026-12-17T21:30:08+00:00</updated>
+  <media:group>
+   <media:title>Koltuğunu kaybeden Netanyahu bundan sonra ne yapacak?</media:title>
+   <media:content url="https://www.youtube.com/v/BraNHASJBKg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/BraNHASJBKg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İsrail'in eski başbakanı Binyamin Netanyahu'nun protesto çağrısının ardından binlerce gösterici Tel Aviv'de toplandı. Bir otoyolu trafiğe kapatan onlarca gösterici gözaltına alındı.
+
+Yıllarca İsrail'e hükmeden Netanyahu artık başrolde değil. Ülkede manşetler bir dönemin sonundan bahsediyor. Ama çoğu zaman bir soru işareti de var: Gerçekten bitti mi?
+
+BBC’nin kıdemli Dış Haberler Muhabiri Lyse Doucet’in analizini BBC Türkçe websitesinde okuyabilirsiniz. 
+
+
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="237" average="5.00" min="1" max="5"/>
+    <media:statistics views="23551"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:yjUiHiejkKM</id>
+  <yt:videoId>yjUiHiejkKM</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Geçinemeyenler: &quot;Yönetenler ekonominin farkında değil&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=yjUiHiejkKM"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-14T15:32:40+00:00</published>
+  <updated>2026-12-17T21:31:00+00:00</updated>
+  <media:group>
+   <media:title>Geçinemeyenler: &quot;Yönetenler ekonominin farkında değil&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/yjUiHiejkKM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/yjUiHiejkKM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>12 Aralık'ta Ankara Tandoğan Meydanı'nda binlerce kişi, “Gelirde, Vergide Adalet; Halk İçin Bütçe; Demokratik Türkiye” mitinginde bir araya geldi.
+DİSK, KESK, TMMOB ve TTB'nin çağrısıyla düzenlenen mitingde işçiler, emekliler, öğrenciler, öğretmenler ve farklı meslek gruplarından yurttaşlar artan hayat pahalılığına, düşük ücretlere, işsizliğe ve güvencesiz çalışma koşullarına karşı taleplerini dile getirdi.
+Meydanda insanca yaşamaya yetecek ücret, adil gelir ve vergi dağılımı, kamusal eğitim, barınma ve beslenme hakkı, gençlere iş imkanı ve demokratik özgürlükler öne çıktı.
+Emekliler geçinemediklerini, aileler çocuklarının temel ihtiyaçlarını karşılamakta zorlandıklarını, gençler ise eğitim hayatlarında ve iş ararken karşılaştıkları sorunları anlattı.
+
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="1808" average="5.00" min="1" max="5"/>
+    <media:statistics views="141894"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:onC7H75CzKM</id>
+  <yt:videoId>onC7H75CzKM</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Kocasının yıllarca uyuşturarak cinsel istismara maruz bıraktığı Young yaşadıklarını anlattı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/onC7H75CzKM"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-14T14:00:28+00:00</published>
+  <updated>2026-12-17T21:29:42+00:00</updated>
+  <media:group>
+   <media:title>Kocasının yıllarca uyuşturarak cinsel istismara maruz bıraktığı Young yaşadıklarını anlattı</media:title>
+   <media:content url="https://www.youtube.com/v/onC7H75CzKM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/onC7H75CzKM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Eşi tarafından yıllarca uyuşturularak tecavüze uğrayan ve bilinci kapalıyken başka erkeklerin de kendisine cinsel istismarda bulunmasına izin verilen Joanne Young BBC'ye konuştu. 
+ 
+Newsnight programına özel bir röportaj veren Joanne, uzun süre devam eden cinsel istismara ilişkin hiçbir şey hatırlamadığını söyledi.
+
+Joanne, istismarın gerçek boyutunu ancak eşinin gözaltına alınmasından bir gün sonra polisin kendisine anlatmasıyla öğrendiğini açıkladı.
+
+#istismar #ingiltere 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="119" average="5.00" min="1" max="5"/>
+    <media:statistics views="11055"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:11lXCnV5d20</id>
+  <yt:videoId>11lXCnV5d20</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>&quot;Gençlere iş istiyoruz&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/11lXCnV5d20"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-14T08:30:59+00:00</published>
+  <updated>2026-12-17T21:29:55+00:00</updated>
+  <media:group>
+   <media:title>&quot;Gençlere iş istiyoruz&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/11lXCnV5d20?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/11lXCnV5d20/hqdefault.jpg" width="480" height="360"/>
+   <media:description>12 Aralık'ta Ankara Tandoğan Meydanı'nda binlerce kişi, artan hayat pahalılığına, düşük ücretlere, işsizliğe ve güvencesiz çalışmaya karşı bir araya geldi. Sendikalar ve meslek örgütlerinin çağrısıyla düzenlenen mitingde emekçiler, emekliler, öğretmenler ve öğrenciler insanca yaşam koşulları, adil gelir dağılımı ve gençlere iş imkanı talep etti.
+
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="170" average="5.00" min="1" max="5"/>
+    <media:statistics views="6787"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:zywioR5LBBI</id>
+  <yt:videoId>zywioR5LBBI</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Fon mağduru: &quot;19 milyonum uçtu gitti&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/zywioR5LBBI"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-13T17:00:04+00:00</published>
+  <updated>2026-12-16T22:10:05+00:00</updated>
+  <media:group>
+   <media:title>Fon mağduru: &quot;19 milyonum uçtu gitti&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/zywioR5LBBI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/zywioR5LBBI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Mersin'de ikamet eden iş insanı Kasım İçli, eylül ayında patlak veren fon krizinde milyonlarca lirasını kaybetti.
+
+İçli, artık umudunun kalmadığını, sağlığının zarar gördüğünü ve hayatının tamamen değiştiğini anlatıyor.
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="2873" average="5.00" min="1" max="5"/>
+    <media:statistics views="203188"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:91olbLQjhDk</id>
+  <yt:videoId>91olbLQjhDk</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Baldıran otu: Maydanoz zannedilen bu ot neden ölümcül?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/91olbLQjhDk"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-13T15:00:34+00:00</published>
+  <updated>2026-12-16T22:10:28+00:00</updated>
+  <media:group>
+   <media:title>Baldıran otu: Maydanoz zannedilen bu ot neden ölümcül?</media:title>
+   <media:content url="https://www.youtube.com/v/91olbLQjhDk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/91olbLQjhDk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Maydanoza benzeyen baldıran otu, yanlışlıkla tüketildiğinde ciddi zehirlenmelere, hatta ölüme yol açabiliyor. Türkiye’de de zaman zaman maydanoz sanılarak tüketilen yabani otlar nedeniyle zehirlenme vakaları yaşanıyor. Antik Yunan’da Sokrates’in ölümüne neden olan bu bitki, bugün hala maydanozla karıştırılabiliyor.
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="258" average="5.00" min="1" max="5"/>
+    <media:statistics views="13240"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

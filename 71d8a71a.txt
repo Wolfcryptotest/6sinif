@@ -1,0 +1,663 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC5avms4sytWlJ5HEpMLNXWg"/>
+ <id>yt:channel:5avms4sytWlJ5HEpMLNXWg</id>
+ <yt:channelId>5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+ <title>HalkTelevizyonu</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg"/>
+ <author>
+  <name>HalkTelevizyonu</name>
+  <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+ </author>
+ <published>2026-11-02T20:36:57+00:00</published>
+ <entry>
+  <id>yt:video:JkshcoNm1AI</id>
+  <yt:videoId>JkshcoNm1AI</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>YENİ Parti Lideri Özgür Özel, Ümraniye–Ataşehir–Göztepe Metro Hattı açılış töreninde konuşuyor |</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=JkshcoNm1AI"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-19T10:17:57+00:00</published>
+  <updated>2026-12-19T10:21:36+00:00</updated>
+  <media:group>
+   <media:title>YENİ Parti Lideri Özgür Özel, Ümraniye–Ataşehir–Göztepe Metro Hattı açılış töreninde konuşuyor |</media:title>
+   <media:content url="https://www.youtube.com/v/JkshcoNm1AI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/JkshcoNm1AI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="98" average="5.00" min="1" max="5"/>
+    <media:statistics views="462"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:5e-nsQyH4AQ</id>
+  <yt:videoId>5e-nsQyH4AQ</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>Serhan Asker ile Görkemli Hatıralar, Halk Televizyonu’nda devam ediyor.</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=5e-nsQyH4AQ"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-19T10:14:46+00:00</published>
+  <updated>2026-12-19T10:22:44+00:00</updated>
+  <media:group>
+   <media:title>Serhan Asker ile Görkemli Hatıralar, Halk Televizyonu’nda devam ediyor.</media:title>
+   <media:content url="https://www.youtube.com/v/5e-nsQyH4AQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/5e-nsQyH4AQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 HALK TELEVİZYONU İLK CANLI YAYINI!
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu, gazetecilikten ve halkın haber alma hakkından yana yayıncılık anlayışıyla ilk canlı yayınıyla izleyici karşısına çıkıyor.
+
+Türkiye ve dünyadan gelişmeler, gündemin öne çıkan başlıkları, siyasetin nabzı, ekonomi, toplum, medya ve gazetecilik gündemi; haber, yorum ve analizleriyle Halk Televizyonu ekranlarında.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook: https://facebook.com/halktelevizyonu  
+👉 Instagram: https://www.instagram.com/halktelevizyonu/
+
+#HalkTelevizyonu #görkemlihatıralar #serhanasker #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="3553" average="5.00" min="1" max="5"/>
+    <media:statistics views="32445"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:dTyywCDASWc</id>
+  <yt:videoId>dTyywCDASWc</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=dTyywCDASWc"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-18T15:09:09+00:00</published>
+  <updated>2026-12-19T05:29:34+00:00</updated>
+  <media:group>
+   <media:title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/dTyywCDASWc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/dTyywCDASWc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 HALK TELEVİZYONU İLK CANLI YAYINI!
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu, gazetecilikten ve halkın haber alma hakkından yana yayıncılık anlayışıyla ilk canlı yayınıyla izleyici karşısına çıkıyor.
+
+Türkiye ve dünyadan gelişmeler, gündemin öne çıkan başlıkları, siyasetin nabzı, ekonomi, toplum, medya ve gazetecilik gündemi; haber, yorum ve analizleriyle Halk Televizyonu ekranlarında.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook: https://facebook.com/halktelevizyonu  
+👉 Instagram: https://www.instagram.com/halktelevizyonu/
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="1292" average="5.00" min="1" max="5"/>
+    <media:statistics views="15645"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:lnO5Vl4LdBc</id>
+  <yt:videoId>lnO5Vl4LdBc</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=lnO5Vl4LdBc"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-18T14:03:42+00:00</published>
+  <updated>2026-12-19T07:27:11+00:00</updated>
+  <media:group>
+   <media:title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/lnO5Vl4LdBc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/lnO5Vl4LdBc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="556" average="5.00" min="1" max="5"/>
+    <media:statistics views="5401"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:jMlwOhapkcs</id>
+  <yt:videoId>jMlwOhapkcs</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>İKTİDAR DEMİRTAŞ’TAN NEDEN ÇEKİNİYOR? Ecevit Kılıç’tan Çok Çarpıcı Değerlendirme...</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=jMlwOhapkcs"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-18T13:38:56+00:00</published>
+  <updated>2026-12-19T07:46:54+00:00</updated>
+  <media:group>
+   <media:title>İKTİDAR DEMİRTAŞ’TAN NEDEN ÇEKİNİYOR? Ecevit Kılıç’tan Çok Çarpıcı Değerlendirme...</media:title>
+   <media:content url="https://www.youtube.com/v/jMlwOhapkcs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/jMlwOhapkcs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Selahattin Demirtaş tahliye edilecek mi? Yeni yılda cezaevinden çıkması bekleniyor mu? Gazeteci Ecevit Kılıç, Halk Televizyonu’nda Demirtaş’ın durumuna ilişkin dikkat çeken değerlendirmelerde bulundu.
+
+10 yılı aşkın süredir cezaevinde bulunan Selahattin Demirtaş’ın tahliyesine ilişkin beklentiler yeniden gündemde. Anayasa Mahkemesi kararları, yargı süreci ve devam eden çözüm süreci tartışmaları sürerken gözler iktidarın atacağı adımlara çevrildi.
+
+Gazeteci Ecevit Kılıç, Demirtaş’ın toplum üzerindeki güçlü etkisine dikkat çekerek iktidarın onu siyasi bir rakip ve risk olarak değerlendirebileceğini söyledi.
+
+Kılıç, erken tahliye beklentisine ilişkin ise oldukça net konuştu:
+
+“Erken zamanda beklememek lazım.”
+
+Peki Demirtaş neden hâlâ cezaevinde? Çözüm süreci ilerlerken tahliye neden gerçekleşmiyor? İktidar açısından Demirtaş’ın siyasi etkisi nasıl değerlendiriliyor?
+
+Ecevit Kılıç, kulis bilgileri ve siyasi değerlendirmeleriyle bu sorulara yanıt veriyor.
+
+📌 Videoyu beğenmeyi ve paylaşmayı unutmayın.
+💬 Sizce Selahattin Demirtaş tahliye edilmeli mi? Görüşlerinizi yorumlarda paylaşın.
+🔔 Halk Televizyonu’na abone olun, bildirimleri açın.
+
+#SelahattinDemirtaş #EcevitKılıç #HalkTelevizyonu #Demirtaş #ÇözümSüreci #Tahliye #Siyaset #Kulis #TürkiyeGündemi #SonDakika</media:description>
+   <media:community>
+    <media:starRating count="194" average="5.00" min="1" max="5"/>
+    <media:statistics views="3345"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:AvMAtGvdqv4</id>
+  <yt:videoId>AvMAtGvdqv4</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=AvMAtGvdqv4"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-18T01:13:33+00:00</published>
+  <updated>2026-12-18T07:23:17+00:00</updated>
+  <media:group>
+   <media:title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/AvMAtGvdqv4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/AvMAtGvdqv4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="299" average="5.00" min="1" max="5"/>
+    <media:statistics views="8117"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:zRpMgCvjabQ</id>
+  <yt:videoId>zRpMgCvjabQ</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>BAKIN AKP VEKİLLERİ FON MAĞDURLARINA NE DEMİŞ? Fon Mağduru Halk Televizyonu'nda Tek Tek Anlattı...</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=zRpMgCvjabQ"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-17T18:29:36+00:00</published>
+  <updated>2026-12-18T07:39:41+00:00</updated>
+  <media:group>
+   <media:title>BAKIN AKP VEKİLLERİ FON MAĞDURLARINA NE DEMİŞ? Fon Mağduru Halk Televizyonu'nda Tek Tek Anlattı...</media:title>
+   <media:content url="https://www.youtube.com/v/zRpMgCvjabQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/zRpMgCvjabQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>“AK Parti milletvekilleri halkın arasına inemiyor. İnsanlara açıklayamıyoruz, çok utanıyoruz.”
+
+Fon mağduru Kaan Akdoğan, Halk Televizyonu’nda yaptığı açıklamalarda fon krizinin yarattığı öfkeyi ve siyasi yansımalarını anlattı.
+
+Akdoğan’a göre mağduriyet yalnızca parasını kaybeden yatırımcıların meselesi değil. AK Parti tabanında da ciddi bir tepki var. Akdoğan, milletvekillerinin vatandaşların karşısına çıkmakta zorlandığını, kendilerine yöneltilen sorulara yanıt vermekte güçlük çektiklerini söyledi.
+
+Akdoğan, Fon Mağdurları Mücadele Platformu tarafından gerçekleştirilen ankette 2.027 kişinin katıldığını, 2.949 fon üzerinden toplam 10,2 milyar TL’lik bir kayıp beyan edildiğini aktardı. Ankete göre tahsil edilebildiği belirtilen tutar yaklaşık 1,21 milyar TL. Bu rakamlar platformun anket verileri ve Akdoğan’ın yayındaki açıklamalarıdır.
+
+🔴 Haberin daha fazla kişiye ulaşması için videoyu beğenin ve paylaşın.
+💬 Siz de görüşlerinizi yorumlarda yazın.
+🔔 Halk Televizyonu’na abone olun, bildirimleri açın.
+
+#HalkTelevizyonu #FonMağdurları #KaanAkdoğan #FonSkandalı #FonKrizi #YatırımcıMağdurları #AKP #AKParti #Ekonomi #Borsa #Tera #AnaPara #Mağduriyet #Gündem #Türkiye</media:description>
+   <media:community>
+    <media:starRating count="717" average="5.00" min="1" max="5"/>
+    <media:statistics views="11961"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:UW6au9lH-Fw</id>
+  <yt:videoId>UW6au9lH-Fw</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>KURTLAR VADİSİ OYUNCULARINA GÖZALTI! Kozinoğlu Soruşturmasında Neler Oluyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=UW6au9lH-Fw"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-17T18:04:51+00:00</published>
+  <updated>2026-12-18T08:28:04+00:00</updated>
+  <media:group>
+   <media:title>KURTLAR VADİSİ OYUNCULARINA GÖZALTI! Kozinoğlu Soruşturmasında Neler Oluyor?</media:title>
+   <media:content url="https://www.youtube.com/v/UW6au9lH-Fw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/UW6au9lH-Fw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kurtlar Vadisi Pusu oyuncuları neden gözaltına alındı? Kaşif Kozinoğlu’nun şüpheli ölümüne ilişkin yürütülen soruşturmada iki dikkat çekici gözaltı yaşandı.
+
+Kurtlar Vadisi Pusu dizisinde Deli Hikmet karakterini canlandıran Erdem Ergüney ile Deli Hüsnü karakterini canlandıran Adnan Erdoğan gözaltına alındı.
+
+Eski MİT mensubu Kaşif Kozinoğlu, tutuklu bulunduğu Silivri Cezaevi’nde yaşamını yitirmişti. Ölümünün şüpheli olduğu değerlendirmesiyle yürütülen soruşturmada daha önce dizinin yapımcısı Raci Şaşmaz ve senaristlerin de bilgisine başvurulmuştu.
+
+Soruşturma kapsamında dikkat çeken bir diğer isim ise gazeteci Selahattin Günday. Kozinoğlu’nun adliyeye getirildiği gün çekilen görüntülerle ilgili dosyada tutuklu bulunan Günday’ın tutukluluğu üç ayı aşkın süredir devam ediyor. Avukatlarının itirazlarının reddedildiği aktarılıyor.
+
+Kurtlar Vadisi, Kaşif Kozinoğlu ve yıllardır tartışılan o dosya…Yeni gözaltılar ne anlama geliyor? Soruşturmanın geçmişinde neler var?
+
+📌 Haberin daha fazla kişiye ulaşması için videoyu beğenmeyi ve paylaşmayı unutmayın.
+💬 Görüşlerinizi yorumlarda paylaşın.
+🔔 Yeni haberleri kaçırmamak için Halk Televizyonu’na abone olun.
+
+#HalkTelevizyonu #KaşifKozinoğlu #KurtlarVadisi #KurtlarVadisiPusu #ErdemErgüney #AdnanErdoğan #SelahattinGünday #KozinoğluDosyası #Gözaltı #MİT #Gündem #Türkiye</media:description>
+   <media:community>
+    <media:starRating count="57" average="5.00" min="1" max="5"/>
+    <media:statistics views="1378"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:IT-Q6owThTg</id>
+  <yt:videoId>IT-Q6owThTg</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>MERCİMEK KANADA'DANMIŞ... Günaydın Bakan'ın Yüzüne Yüzüne Konuştu: Meclis'te Alkış Tufanı...</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=IT-Q6owThTg"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-17T17:56:21+00:00</published>
+  <updated>2026-12-17T17:56:22+00:00</updated>
+  <media:group>
+   <media:title>MERCİMEK KANADA'DANMIŞ... Günaydın Bakan'ın Yüzüne Yüzüne Konuştu: Meclis'te Alkış Tufanı...</media:title>
+   <media:content url="https://www.youtube.com/v/IT-Q6owThTg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/IT-Q6owThTg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>MERCİMEK KANADA'DAN, ÇİFTÇİ YOZGAT'TA ÜRÜNÜNÜ SATAMIYOR! 
+
+Meclis kürsüsünde gösterilen bir paket mercimek, Türkiye'nin tarım politikasına ilişkin tartışmayı yeniden gündeme taşıdı.
+
+Yeni Parti Grup Başkanvekili Gökhan Günaydın, Tarım ve Orman Bakanı İbrahim Yumaklı'nın da bulunduğu Meclis oturumunda eline aldığı yeşil ve kırmızı mercimek paketleriyle ithalat rakamlarını açıkladı.
+
+Günaydın, 99 liraya aldığını söylediği yeşil mercimek paketinin Kanada'dan geldiğini gösterdi. Yozgat'taki üreticinin ürününü elinde tuttuğunu, buna karşılık Kanada'dan ithalat yapıldığını anlattı.
+
+Gökhan Günaydın'ın Meclis konuşmasında öne çıkan rakamlar:
+
+🔴 Yeşil mercimekte 2003 yılında 55 bin ton üretim ve 17 bin ton ithalat olduğunu, bugün ise 50 bin ton üretime karşılık 115 bin ton ithalat yapıldığını söyledi.
+
+🔴 AKP iktidarı döneminde yeşil mercimek ithalatı için 42 milyar lira ödendiğini açıkladı.
+
+🔴 Kırmızı mercimekte üretimin 485 bin tondan 405 bin tona gerilediğini, ithalatın ise 546 bin tona çıktığını belirtti.
+
+🔴 Kırmızı mercimek ithalatı için 230 milyar lira ödendiğini söyledi.
+
+🔴 Nohutun Meksika'dan ithal edilmesini de gündeme taşıdı.
+
+📌 HABERİ BEĞENİN, PAYLAŞIN, YORUMLARINIZI YAZIN.
+🔔 HALK TELEVİZYONU'NA ABONE OLUN VE BİLDİRİMLERİ AÇIN.
+
+#GökhanGünaydın #Mercimekİthalatı #Tarım #Çiftçi #Yozgat #Kanada #TarımPolitikası #HalkTelevizyonu</media:description>
+   <media:community>
+    <media:starRating count="184" average="5.00" min="1" max="5"/>
+    <media:statistics views="2472"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Prt5TIAj3tg</id>
+  <yt:videoId>Prt5TIAj3tg</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Prt5TIAj3tg"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-17T15:11:29+00:00</published>
+  <updated>2026-12-18T00:33:10+00:00</updated>
+  <media:group>
+   <media:title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/Prt5TIAj3tg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/Prt5TIAj3tg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 HALK TELEVİZYONU İLK CANLI YAYINI!
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu, gazetecilikten ve halkın haber alma hakkından yana yayıncılık anlayışıyla ilk canlı yayınıyla izleyici karşısına çıkıyor.
+
+Türkiye ve dünyadan gelişmeler, gündemin öne çıkan başlıkları, siyasetin nabzı, ekonomi, toplum, medya ve gazetecilik gündemi; haber, yorum ve analizleriyle Halk Televizyonu ekranlarında.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook: https://facebook.com/halktelevizyonu  
+👉 Instagram: https://www.instagram.com/halktelevizyonu/
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="1544" average="5.00" min="1" max="5"/>
+    <media:statistics views="24777"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:LwjrMbxRUcs</id>
+  <yt:videoId>LwjrMbxRUcs</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=LwjrMbxRUcs"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-17T12:18:17+00:00</published>
+  <updated>2026-12-17T19:23:32+00:00</updated>
+  <media:group>
+   <media:title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/LwjrMbxRUcs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/LwjrMbxRUcs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="703" average="5.00" min="1" max="5"/>
+    <media:statistics views="8200"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:3v2j_iW3M9w</id>
+  <yt:videoId>3v2j_iW3M9w</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=3v2j_iW3M9w"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-16T17:17:29+00:00</published>
+  <updated>2026-12-17T00:24:55+00:00</updated>
+  <media:group>
+   <media:title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/3v2j_iW3M9w?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/3v2j_iW3M9w/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="659" average="5.00" min="1" max="5"/>
+    <media:statistics views="8372"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:dRC2uxNn0MI</id>
+  <yt:videoId>dRC2uxNn0MI</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=dRC2uxNn0MI"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-16T15:21:50+00:00</published>
+  <updated>2026-12-18T12:47:31+00:00</updated>
+  <media:group>
+   <media:title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/dRC2uxNn0MI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/dRC2uxNn0MI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="1761" average="5.00" min="1" max="5"/>
+    <media:statistics views="22966"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:NvvE9WeYGbg</id>
+  <yt:videoId>NvvE9WeYGbg</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=NvvE9WeYGbg"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-16T11:38:59+00:00</published>
+  <updated>2026-12-16T16:54:03+00:00</updated>
+  <media:group>
+   <media:title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/NvvE9WeYGbg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/NvvE9WeYGbg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="1231" average="5.00" min="1" max="5"/>
+    <media:statistics views="18482"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:siWlrcxVLZQ</id>
+  <yt:videoId>siWlrcxVLZQ</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>YENİ Parti Lideri Özgür Özel, Mardin Büyükşehir Belediye Eş Başkanı Ahmet Türk açıklama yapıyor</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=siWlrcxVLZQ"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-15T18:42:51+00:00</published>
+  <updated>2026-12-16T06:55:39+00:00</updated>
+  <media:group>
+   <media:title>YENİ Parti Lideri Özgür Özel, Mardin Büyükşehir Belediye Eş Başkanı Ahmet Türk açıklama yapıyor</media:title>
+   <media:content url="https://www.youtube.com/v/siWlrcxVLZQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/siWlrcxVLZQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="575" average="5.00" min="1" max="5"/>
+    <media:statistics views="12861"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

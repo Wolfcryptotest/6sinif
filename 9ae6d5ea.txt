@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel xmlns:atom="http://www.w3.org/2005/Atom">
+    <title>Anadolu Ajansı Güncel Haberler</title>
+    <link>https://www.aa.com.tr/</link>
+    <description>Türkiye'den ve Dünya'dan Güncel Haberler</description>
+    <language>tr</language>
+    <image>
+      <url>https://www.aa.com.tr/images/meta-photo.png</url>
+      <title>Anadolu Ajansı Güncel Haberler</title>
+      <link>https://www.aa.com.tr/</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">4164493</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/posta-aglarinin-kuresel-e-ticarette-guclendirilmesi-icin-astana-mutabakatina-imza-atildi-/4164493</link>
+      <title>Posta ağlarının küresel e-ticarette güçlendirilmesi için Astana Mutabakatı'na imza atıldı  </title>
+      <description>Ulaştırma ve Altyapı Bakanlığı, posta ağlarının küresel e-ticaretteki rolünün güçlendirilmesi hedefiyle 16 kuruluşun taraf olduğu Astana Mutabakatı'nın imzalandığını bildirdi.</description>
+      <pubDate>Sat, 19 Dec 2026 12:23:30 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_a2405edd99acd6d6a19baca31a088f00.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164522</guid>
+      <link>https://www.aa.com.tr/tr/gundem/trafige-acilan-sivas-geminbeli-tuneli-suruculeri-mutlu-etti/4164522</link>
+      <title>Trafiğe açılan Sivas Geminbeli Tüneli sürücüleri mutlu etti</title>
+      <description>Sivas'ın Karadeniz'e açılan kapısı Geminbeli Tüneli'nin trafiğe açılmasının ardından sürücüler memnuniyetlerini dile getirdi.
+</description>
+      <pubDate>Sat, 19 Dec 2026 13:07:00 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_8edb33cf916812dc9d8b8ca1685a3b0b.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164401</guid>
+      <link>https://www.aa.com.tr/tr/kultur/11-balkan-panorama-film-festivali-istanbulda-basladi/4164401</link>
+      <title>"11. Balkan Panorama Film Festivali" İstanbul'da başladı</title>
+      <description>Rumeli Kültür, Sanat ve Eğitim Derneği tarafından düzenlenen 11. Balkan Panorama Film Festivali, İzmir'de geçen 10 yılın ardından taşındığı İstanbul'da, 100'ü aşkın filmin gösterimiyle sinemaseverlerle buluşuyor.</description>
+      <pubDate>Sat, 19 Dec 2026 10:29:05 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_b12f4c9ccd663fb52e350e9c7062a9c9.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164497</guid>
+      <link>https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-gonullu-guvenli-ve-onurlu-geri-donusleri-desteklemeye-devam-ediyoruz/4164497</link>
+      <title>İçişleri Bakanı Çiftçi: Gönüllü, güvenli ve onurlu geri dönüşleri desteklemeye devam ediyoruz</title>
+      <description>İçişleri Bakanı Mustafa Çiftçi, göç yönetiminde insan onurunu gözetmenin temel sorumluluklarından biri olduğunu belirterek, Suriyelilerin gönüllü, güvenli ve onurlu geri dönüşlerini desteklemeyi sürdürdüklerini söyledi.</description>
+      <pubDate>Sat, 19 Dec 2026 12:32:43 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_20354d7828a34573c9208202049465cc.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164495</guid>
+      <link>https://www.aa.com.tr/tr/gundem/yolcu-tasimada-kullanilan-taksi-minibus-ve-otobuslerde-kamera-zorunlulugunda-takvim-degisti/4164495</link>
+      <title>Yolcu taşımada kullanılan taksi, minibüs ve otobüslerde kamera zorunluluğunda takvim değişti</title>
+      <description>Taksi, taksi dolmuş, ticari yolcu taşımacılığında kullanılan minibüs ve otobüsler ile belediye toplu taşıma araçlarında kamera sistemi ve görüntü kayıt cihazı bulundurma şartının uygulanacağı takvimde değişikliğe gidildi.</description>
+      <pubDate>Sat, 19 Dec 2026 12:30:01 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_dcd79cbfe10a7e1953d2ed46d529aef4.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164494</guid>
+      <link>https://www.aa.com.tr/tr/dunya/maduronun-alikonuldugu-operasyona-katilan-abdli-asker-elektronik-dolandiricilikla-suclandi/4164494</link>
+      <title>Maduro'nun alıkonulduğu operasyona katılan ABD'li asker elektronik dolandırıcılıkla suçlandı</title>
+      <description>Venezuela Devlet Başkanı Nicolas Maduro'nun ABD'nin müdahalesiyle alıkonulduğu operasyona katılan ve gizli bilgileri bahis sitesinden 400 bin dolar kazanmak için kullandığı öne sürülen ABD'li asker, elektronik dolandırıcılıkla suçlandı.</description>
+      <pubDate>Sat, 19 Dec 2026 12:29:59 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_321691ae39a4855856f27706916b3dcb.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164391</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/epdk-konutlarda-dogal-gazda-serbest-tuketici-limitinde-degisiklige-gitmedi/4164391</link>
+      <title>EPDK, konutlarda doğal gazda serbest tüketici limitinde değişikliğe gitmedi</title>
+      <description>Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.</description>
+      <pubDate>Sat, 19 Dec 2026 10:08:11 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_11cd1a5c6a22283d8eedbfffdf8ec537.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164442</guid>
+      <link>https://www.aa.com.tr/tr/bilim-teknoloji/aselsanin-akilli-muhimmati-tolun-f-f-16dan-dortlu-salvo-atisla-hedefleri-tek-sortide-vurdu/4164442</link>
+      <title>ASELSAN'ın akıllı mühimmatı TOLUN F, F-16'dan dörtlü salvo atışla hedefleri tek sortide vurdu</title>
+      <description>ASELSAN tarafından havadan karaya görevler için geliştirilen yeni nesil akıllı mühimmat ailesi TOLUN'un parçacık tesirli harp başlığına sahip varyantı TOLUN F, F-16 savaş uçağından dörtlü salvo atışını başarıyla gerçekleştirdi.</description>
+      <pubDate>Sat, 19 Dec 2026 11:17:24 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_11f3b6e5b8fb29e2a7e6bf04ddbdeac2.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164482</guid>
+      <link>https://www.aa.com.tr/tr/spor/besiktas-ile-caykur-rizespor-ligde-49-randevuda/4164482</link>
+      <title>Beşiktaş ile Çaykur Rizespor, ligde 49. randevuda</title>
+      <description>Beşiktaş ile Çaykur Rizespor, Süper Lig'de yarın 49. kez karşı karşıya gelecek.</description>
+      <pubDate>Sat, 19 Dec 2026 12:00:29 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_c63a6bf28a62e4f4a310a32f5c029c5e.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164440</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/turkiyenin-uretim-gucunun-kuresel-marka-degerine-donusmesinde-made-in-turkiye-etkisi/4164440</link>
+      <title>Türkiye'nin üretim gücünün küresel marka değerine dönüşmesinde "Made in Türkiye" etkisi</title>
+      <description>Uzmanlar "Made in Türkiye" etiketinin küresel ölçekte daha güçlü bir marka kimliği kazanması için üretim kabiliyetlerinin tüketici algısına ve marka itibarına da yansıtılması gerektiğini vurguluyor.</description>
+      <pubDate>Sat, 19 Dec 2026 11:15:40 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_27fc85524cbdcbae9e5e5a3acec6877a.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164441</guid>
+      <link>https://www.aa.com.tr/tr/bilim-teknoloji/yandex-turkiyedeki-buyumesini-kurumsal-yapay-zeka-cozumleriyle-hizlandiracak/4164441</link>
+      <title>Yandex Türkiye'deki büyümesini kurumsal yapay zeka çözümleriyle hızlandıracak</title>
+      <description>Yandex Arama Uluslararası Üst Yöneticisi (CEO) Alexander Popovskiy, şirketin 2027'de Türkiye'de işletmelere yönelik yapay zeka çözümlerine odaklanacağını söyledi.</description>
+      <pubDate>Sat, 19 Dec 2026 11:16:06 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_4573fbd46a13b32bbad9536b40d448c6.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164444</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/kuveyt-turk-calisanlarinin-fikirleri-yapay-zeka-laboratuvari-ile-degere-donusuyor/4164444</link>
+      <title>Kuveyt Türk çalışanlarının fikirleri Yapay Zeka Laboratuvarı ile değere dönüşüyor</title>
+      <description>Kuveyt Türk, çalışanların yapay zeka alanında yeni yetkinlikler kazanmasına ve yapay zeka teknolojilerinin bankacılık süreçlerine güvenli ve kontrollü şekilde entegre edilmesine yönelik Yapay Zeka Laboratuvarı'nı geçen ekim ayında hizmete aldı. </description>
+      <pubDate>Sat, 19 Dec 2026 11:18:20 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_52db2a32cdcaffa75328f754a9db77d3.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164471</guid>
+      <link>https://www.aa.com.tr/tr/gundem/turkiye-savaslardan-etkilenen-ulkelere-yuksekogretim-destegi-sunuyor/4164471</link>
+      <title>Türkiye savaşlardan etkilenen ülkelere yükseköğretim desteği sunuyor</title>
+      <description>Türkiye, savaş ve insani krizler nedeniyle eğitimleri yarım kalan öğrencilere, bilimsel çalışmaları kesintiye uğrayan akademisyenlere ve eğitim altyapıları zarar gören üniversitelere destek sağlıyor.</description>
+      <pubDate>Sat, 19 Dec 2026 11:44:10 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_f31eb6a6feed45b0b8c61dfe196fcc6b.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164427</guid>
+      <link>https://www.aa.com.tr/tr/gundem/kalp-masajinda-dogru-ve-zamaninda-mudahale-hayat-kurtariyor/4164427</link>
+      <title>Kalp masajında doğru ve zamanında müdahale hayat kurtarıyor</title>
+      <description>Kalp durması gibi hayati tehlike oluşturan durumlarda sağlık ekipleri ulaşana kadar yapılan ilk yardım müdahalesi, kişinin yaşama tutunmasında belirleyici olabiliyor.
+ </description>
+      <pubDate>Sat, 19 Dec 2026 11:03:06 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_bbe20814c5251e9e653c7b7a6ff64b94.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164463</guid>
+      <link>https://www.aa.com.tr/tr/gundem/kirmizi-bultenle-aranan-suc-orgutu-elebasi-camgoz-arjantinden-turkiyeye-getiriliyor/4164463</link>
+      <title>Kırmızı bültenle aranan suç örgütü elebaşı Camgöz, Arjantin'den Türkiye'ye getiriliyor</title>
+      <description>İçişleri Bakanlığı, kırmızı bültenle ve 16 ayrı yakalama emriyle aranan suç örgütü elebaşı Lider Camgöz'ün Arjantin'de yakalandığını ve Türkiye'ye iade sürecinin başladığını bildirdi.
+</description>
+      <pubDate>Sat, 19 Dec 2026 11:33:26 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_a7eb7091b1f7eb6391c29f79871207ad.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164465</guid>
+      <link>https://www.aa.com.tr/tr/gundem/alzheimer-ve-parkinsonda-erken-tani-icin-yapay-zeka-destegi/4164465</link>
+      <title>Alzheimer ve Parkinson'da erken tanı için yapay zeka desteği</title>
+      <description> Prof. Dr. Murat Terzi, yapay zeka destekli sistemlerle Alzheimer, Parkinson ve multipl skleroz (MS) gibi nörolojik hastalıkların belirtiler ortaya çıkmadan tespit edilmesine yönelik çalışmalar yürüttüklerini bildirdi.</description>
+      <pubDate>Sat, 19 Dec 2026 11:34:38 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_ac489c69ca2468a15dec83a2c4f95ddb.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164464</guid>
+      <link>https://www.aa.com.tr/tr/gundem/vanda-deprem-riski-tasiyan-fay-hatti-hendeklerle-incelenecek/4164464</link>
+      <title>Van'da deprem riski taşıyan fay hattı hendeklerle incelenecek</title>
+      <description>Van Yüzüncü Yıl Üniversitesi (YYÜ) Afet Yönetimi ve Deprem Araştırma Merkezi Müdürü Dr. Öğr. Üyesi Sacit Mutlu öncülüğündeki 4 akademisyen, Özalp ilçesindeki fay hattında hendekler açarak geçmiş depremlerin izlerini araştıracak.</description>
+      <pubDate>Sat, 19 Dec 2026 11:34:18 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_53d4fe2a6927ac608c9b1f7575a56035.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164460</guid>
+      <link>https://www.aa.com.tr/tr/gundem/tbmm-baskanliginca-milli-egemenligin-hafizasi-anayasa-ve-parlamentonun-150-yili-programi-duzenlenecek/4164460</link>
+      <title>TBMM Başkanlığınca "Milli Egemenliğin Hafızası: Anayasa ve Parlamentonun 150. Yılı" programı düzenlenecek</title>
+      <description>Kanun-i Esasi'nin kabulü ve ilk parlamentonun kuruluşunun 150. yılı dolayısıyla Cumhurbaşkanı Erdoğan'ın ev sahipliğinde "Milli Egemenliğin Hafızası: Anayasa ve Parlamentonun 150. Yılı" programı düzenleneceği bildirildi.</description>
+      <pubDate>Sat, 19 Dec 2026 11:30:30 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_fdc90c3838bda400e554f4a8a08b879d.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164454</guid>
+      <link>https://www.aa.com.tr/tr/gundem/turkiyede-cevre-koruma-harcamalari-5-yilda-9-katina-cikti/4164454</link>
+      <title>Türkiye'de çevre koruma harcamaları 5 yılda 9 katına çıktı</title>
+      <description>Türkiye'de çevre koruma harcamaları, 2021-2025 döneminde 9 katına çıkarak 66,4 milyardan 603,9 milyar liraya çıktı.</description>
+      <pubDate>Sat, 19 Dec 2026 11:23:06 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_bbd02af9accd4479734b6e9e54fd38d2.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164431</guid>
+      <link>https://www.aa.com.tr/tr/gundem/car-t-hucre-tedavisi-15-kanser-hastasina-umut-oldu/4164431</link>
+      <title>CAR-T hücre tedavisi 15 kanser hastasına umut oldu</title>
+      <description>Türkiye Sağlık Enstitüleri Başkanı (TÜSEB) Prof. Dr. Ümit Kervan, bu yıl 15 kan kanseri hastasına CAR-T hücre tedavisinin başarıyla uygulandığını bildirdi.</description>
+      <pubDate>Sat, 19 Dec 2026 11:06:59 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_8ea8979c5af47972be8e1a1def96b7be.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164424</guid>
+      <link>https://www.aa.com.tr/tr/gundem/kentsel-donusum-riski-bulunan-konutlari-kiralarken-dikkat-edin-uyarisi/4164424</link>
+      <title>"Kentsel dönüşüm riski bulunan konutları kiralarken dikkat edin" uyarısı</title>
+      <description>Kentsel dönüşümün yoğun yaşandığı bölgelerde bazı emlakçıların binaların dönüşüm sürecini kiracılardan gizleyebildiğini belirten uzmanlar, vatandaşların mağduriyet yaşamamak için binaların durumunu araştırmaları gerektiğini ifade etti.</description>
+      <pubDate>Sat, 19 Dec 2026 11:00:56 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_3d6916eda7711eafe5be41653c5dfe65.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164428</guid>
+      <link>https://www.aa.com.tr/tr/gundem/yargitaydan-kres-acma-zorunluluguna-uymayan-is-yerinden-istifa-eden-isciye-iliskin-karar/4164428</link>
+      <title>Yargıtay'dan kreş açma zorunluluğuna uymayan iş yerinden istifa eden işçiye ilişkin karar</title>
+      <description>Yargıtay 9. Hukuk Dairesi, kreş açma yükümlülüğü bulunan işverenine önceden kreş ihtiyacını bildirmeyen işçinin, bu gerekçeyle iş sözleşmesini feshedemeyeceğine hükmetti.</description>
+      <pubDate>Sat, 19 Dec 2026 11:03:42 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_6bbf15e3a4d3b7cea612f7eee0dc9496.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164449</guid>
+      <link>https://www.aa.com.tr/tr/gundem/ucus-performans-muhendisleri-ucus-oncesi-kritik-verileri-hesapliyor/4164449</link>
+      <title>Uçuş performans mühendisleri uçuş öncesi kritik verileri hesaplıyor</title>
+      <description>Havacılığın perde arkasında kritik bir rol üstlenen "uçuş performans mühendisleri", ağırlık, denge ve yakıt verimliliği gibi uçağın performansına etki edebilecek birçok konuda hesaplama yapıyor.</description>
+      <pubDate>Sat, 19 Dec 2026 11:21:26 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_5d8832e4a2e9762793fbe2bb4666547d.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164452</guid>
+      <link>https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nda-2-petrol-tankeri-mayina-carparak-patladi/4164452</link>
+      <title>İran: Hürmüz Boğazı’nda 2 petrol tankeri mayına çarparak patladı</title>
+      <description>İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda "izinsiz güzergahı" kullanan 2 petrol tankerinin deniz mayınına çarparak patladığını duyurdu.</description>
+      <pubDate>Sat, 19 Dec 2026 11:22:11 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_33dd35cb3a10c39b70d95324d3b5c7e6.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164448</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/enerji-verimliliginde-2027de-dijitallesme-ve-atik-isi-yatirimlari-one-cikacak/4164448</link>
+      <title>Enerji verimliliğinde 2027'de dijitalleşme ve atık ısı yatırımları öne çıkacak</title>
+      <description>Enerji Verimliliği Derneği Başkanı Ahmet Erdem, 2027'de enerji verimliliği alanında dijitalleşme, atık ısı geri kazanımı ve yüksek verimli teknolojilere yönelik yatırımların öne çıkacağını bildirdi.</description>
+      <pubDate>Sat, 19 Dec 2026 11:21:16 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_3958f9cee304a00c2778664f47063184.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164445</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/bakan-kacir-islam-kalkinma-bankasi-ile-yesil-sanayilesme-alaninda-250-milyon-dolarlik-finansman-anlasmasi-imzaladik/4164445</link>
+      <title>Bakan Kacır: İslam Kalkınma Bankası ile yeşil sanayileşme alanında 250 milyon dolarlık finansman anlaşması imzaladık</title>
+      <description>Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır,"İslam Kalkınma Bankası ile son dönemde Türkiye'de yeşil sanayileşme alanında 250 milyon dolarlık finansman anlaşması imzaladık." dedi.</description>
+      <pubDate>Sat, 19 Dec 2026 11:18:43 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_fdb03ac02d5b702f0cb695397228ff69.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164446</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/imalat-sanayisinde-yuksek-teknolojili-yeni-girisim-sayisi-10-yilda-yaklasik-iki-katina-cikti/4164446</link>
+      <title>İmalat sanayisinde yüksek teknolojili yeni girişim sayısı 10 yılda yaklaşık iki katına çıktı</title>
+      <description>Türkiye'de imalat sanayisi alanında faaliyet gösteren yüksek teknolojili yeni girişim sayısı 2016-2025 döneminde yüzde 91,7 artışla 277'den 531'e yükseldi.</description>
+      <pubDate>Sat, 19 Dec 2026 11:19:39 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_875b78e76ed10cc75f80ccd948b96ccd.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164439</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/calisanlara-yonelik-yan-hak-cozumlerinin-2027-yatirim-gundemi-yapay-zeka-olacak/4164439</link>
+      <title>Çalışanlara yönelik yan hak çözümlerinin 2027 yatırım gündemi yapay zeka olacak</title>
+      <description>Multinet Üst Yöneticisi (CEO) Ali Emre Sever, çalışanlara yönelik kişiselleştirilmiş yan hak çözümlerinde 2027 yatırım gündemini yapay zeka ve finansal teknolojilerin belirleyeceğini belirtti.</description>
+      <pubDate>Sat, 19 Dec 2026 11:14:07 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_154d87bdf5e7a1bdf2183231c83abe89.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164438</guid>
+      <link>https://www.aa.com.tr/tr/gundem/kasimda-yagislar-gecen-yila-gore-yuzde-100un-uzerinde-artti/4164438</link>
+      <title>Kasımda yağışlar geçen yıla göre yüzde 100'ün üzerinde arttı</title>
+      <description> Türkiye genelinde bu yıl kasımda kaydedilen yağış miktarı, normaline göre yüzde 36, geçen yıla göre yüzde 100'den fazla arttı.</description>
+      <pubDate>Sat, 19 Dec 2026 11:14:00 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_c8ef44018b2d16cdf2348ab0f226c48d.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4164433</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-noel-haftasina-giriyor/4164433</link>
+      <title>Küresel piyasalar Noel haftasına giriyor</title>
+      <description>Küresel piyasalar bu hafta önde gelen merkez bankalarının faiz kararları, G20 toplantıları eksenindeki diplomatik temaslarla karışık seyrederken, gelecek hafta için gözler ABD'de açıklanacak kişisel tüketim harcamaları ile büyüme verilerine çevrildi.</description>
+      <pubDate>Sat, 19 Dec 2026 11:11:11 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_88bf8a4a180eaa1563ba4b18f6f27ff8.jpg</image>
+    </item>
+  </channel>
+</rss>

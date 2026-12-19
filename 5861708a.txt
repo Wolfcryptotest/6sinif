@@ -1,0 +1,714 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title><![CDATA[Gaziantep Postası]]></title>
+    <link>https://www.gazianteppostasi.com</link>
+    <description><![CDATA[Haber yazılımımız, sektörün tüm ihtiyaçlarını karşılayacak şekilde tasarlanmıştır. Yenilenen altyapısı ve modern temalarıyla okuyucularınıza çağdaş bir deneyim sunar.
+
+
+Sistemimiz, haber sitesinde gerekli tüm modülleri içerir. Siz içerik üretmeye odaklanırken, yazılımımız zamandan tasarruf sağlar ve süreçlerinizi kolaylaştırır. Etkili arayüzü sayesinde ziyaretçileriniz haberleri hızlı ve keyifle takip edebilir.]]></description>
+    <language>tr</language>
+    <lastBuildDate>Sat, 19 Dec 2026 13:38:47 +0300</lastBuildDate>
+    <managingEditor>tayfun_antep@hotmail.com</managingEditor>
+    <item>
+      <title><![CDATA[GAİB, İhracatın Yıldızlarını Ödüllendirdi]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gai-b-i-hracatin-yildizlarini-odullendirdi</link>
+      <guid>https://www.gazianteppostasi.com/haber/gai-b-i-hracatin-yildizlarini-odullendirdi</guid>
+      <pubDate>Fri, 18 Dec 2026 22:36:00 +0300</pubDate>
+      <description><![CDATA[Güneydoğu Anadolu İhracatçı Birlikleri (GAİB), 2025 yılında en fazla ihracat gerçekleştiren 100 firmayı ödüllendirdi.]]></description>
+      <image>
+        <url>news/2026/12/6b258bf0c3c3c_1797622768.jpg</url>
+        <title><![CDATA[GAİB, İhracatın Yıldızlarını Ödüllendirdi]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gai-b-i-hracatin-yildizlarini-odullendirdi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[YUKARI ARIL CAMİİ YENİDEN İBADETE AÇILDI!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/yukari-aril-cami-i-yeni-den-i-badete-acildi</link>
+      <guid>https://www.gazianteppostasi.com/haber/yukari-aril-cami-i-yeni-den-i-badete-acildi</guid>
+      <pubDate>Fri, 18 Dec 2026 19:07:00 +0300</pubDate>
+      <description><![CDATA[Şehitkamil Belediye Başkanı Umut Yılmaz’ın Yukarı Arıl Mahallesi sakinlerine verdiği söz yerine getirildi. 6 Şubat depremlerinde ağır hasar görerek ibadete kapatılan Yukarı Arıl Camii, özgün mimari özellikleri korunarak aslına uygun şekilde restore edildi ve yıllar sonra ibadete açıldı.]]></description>
+      <image>
+        <url>news/2026/12/6b255b0e85564_1797610254.jpg</url>
+        <title><![CDATA[YUKARI ARIL CAMİİ YENİDEN İBADETE AÇILDI!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/yukari-aril-cami-i-yeni-den-i-badete-acildi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep’te 6 İlçeye Elektrik Kesintisi Uyarısı! 19 Aralık 2026]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-te-6-i-lceye-elektrik-kesintisi-uyarisi-19-aralik-2026</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-te-6-i-lceye-elektrik-kesintisi-uyarisi-19-aralik-2026</guid>
+      <pubDate>Fri, 18 Dec 2026 18:54:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep'te 19 Aralık 2026 Cumartesi günü şebeke iyileştirme çalışmaları nedeniyle birçok ilçede planlı elektrik kesintisi uygulanacak. Şehitkamil, Şahinbey ve diğer ilçelerde kesintilerin yaşanacağı cadde ve sokaklar ile elektriklerin kesileceği saatler belli oldu.]]></description>
+      <image>
+        <url>news/2026/12/6b25576e2e7b7_1797609326.jpg</url>
+        <title><![CDATA[Gaziantep’te 6 İlçeye Elektrik Kesintisi Uyarısı! 19 Aralık 2026]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-te-6-i-lceye-elektrik-kesintisi-uyarisi-19-aralik-2026</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep FK’da Memik Yılmaz dönemi sona erdi]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-fk-da-memik-yilmaz-donemi-sona-erdi</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-fk-da-memik-yilmaz-donemi-sona-erdi</guid>
+      <pubDate>Fri, 18 Dec 2026 18:50:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep FK Başkanı Memik Yılmaz, görevinden ayrılma kararını kamuoyuna duyurdu. Yılmaz, yaptığı açıklamada, kulübün geleceği için başkanlığı bırakma kararı aldığını ifade etti.]]></description>
+      <image>
+        <url>news/2026/12/6b2556f116d17_1797609201.jpg</url>
+        <title><![CDATA[Gaziantep FK’da Memik Yılmaz dönemi sona erdi]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-fk-da-memik-yilmaz-donemi-sona-erdi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[İL EMNİYET MÜDÜRÜ SERDAR BÜYÜKLEBLEBİCİ’DEN REKTÖR DOĞAN’A ZİYARET]]></title>
+      <link>https://www.gazianteppostasi.com/haber/i-l-emni-yet-muduru-serdar-buyukleblebi-ci-den-rektor-dogan-a-zi-yaret</link>
+      <guid>https://www.gazianteppostasi.com/haber/i-l-emni-yet-muduru-serdar-buyukleblebi-ci-den-rektor-dogan-a-zi-yaret</guid>
+      <pubDate>Fri, 18 Dec 2026 18:48:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep İl Emniyet Müdürü Serdar Büyükleblebici, Gaziantep Üniversitesi (GAÜN) Rektörü Prof. Dr. Sait Mesut Doğan’ı makamında ziyaret etti.]]></description>
+      <image>
+        <url>news/2026/12/6b2555e0c4bad_1797608928.jpg</url>
+        <title><![CDATA[İL EMNİYET MÜDÜRÜ SERDAR BÜYÜKLEBLEBİCİ’DEN REKTÖR DOĞAN’A ZİYARET]]></title>
+        <link>https://www.gazianteppostasi.com/haber/i-l-emni-yet-muduru-serdar-buyukleblebi-ci-den-rektor-dogan-a-zi-yaret</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[SANKO Üniversitesi dünya sıralamasında yerini aldı.]]></title>
+      <link>https://www.gazianteppostasi.com/haber/sanko-universitesi-dunya-siralamasinda-yerini-aldi</link>
+      <guid>https://www.gazianteppostasi.com/haber/sanko-universitesi-dunya-siralamasinda-yerini-aldi</guid>
+      <pubDate>Fri, 18 Dec 2026 18:43:00 +0300</pubDate>
+      <description><![CDATA[SANKO Üniversitesi, Üniversite Araştırmaları Laboratuvarı’nın (UniAR) dünya çapında ilk kez gerçekleştirdiği SCOPE Küresel Üniversite Deneyimi Sıralamasında (Global University Experience Rankings) önemli bir başarı elde etti.]]></description>
+      <image>
+        <url>news/2026/12/6b25553c97b8d_1797608764.jpg</url>
+        <title><![CDATA[SANKO Üniversitesi dünya sıralamasında yerini aldı.]]></title>
+        <link>https://www.gazianteppostasi.com/haber/sanko-universitesi-dunya-siralamasinda-yerini-aldi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SAĞLIK]]></category>
+    </item>
+    <item>
+      <title><![CDATA[GAÜN Hastanesi’nde 18 Aralık Sağlık Yöneticileri Günü Kutlandı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaun-hastanesi-nde-18-aralik-saglik-yoneticileri-gunu-kutland</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaun-hastanesi-nde-18-aralik-saglik-yoneticileri-gunu-kutland</guid>
+      <pubDate>Fri, 18 Dec 2026 18:39:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Üniversitesi (GAÜN) Hastanesi’nde 18 Aralık Sağlık Yöneticileri Günü dolayısıyla kutlama etkinliği gerçekleştirildi.]]></description>
+      <image>
+        <url>news/2026/12/6b25548961cb6_1797608585.jpg</url>
+        <title><![CDATA[GAÜN Hastanesi’nde 18 Aralık Sağlık Yöneticileri Günü Kutlandı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaun-hastanesi-nde-18-aralik-saglik-yoneticileri-gunu-kutland</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SAĞLIK]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep'te sanayide korkunç son! İşyerinde silahla vurulmuş halde bulundular]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-te-sanayide-korkunc-son-i-syerinde-silahla-vurulmus-halde-bulundular</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-te-sanayide-korkunc-son-i-syerinde-silahla-vurulmus-halde-bulundular</guid>
+      <pubDate>Fri, 18 Dec 2026 18:36:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep'te biri kadın 2 kişi Sanayi Mahallesi'ndeki iş yerinde silahla vurulmuş halde ölü olarak bulundu.]]></description>
+      <image>
+        <url>news/2026/12/6b2553902a74c_1797608336.jpg</url>
+        <title><![CDATA[Gaziantep'te sanayide korkunç son! İşyerinde silahla vurulmuş halde bulundular]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-te-sanayide-korkunc-son-i-syerinde-silahla-vurulmus-halde-bulundular</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[ASAYİŞ]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep'te skandal! İşte o anlar]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-te-skandal-i-ste-o-anlar</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-te-skandal-i-ste-o-anlar</guid>
+      <pubDate>Fri, 18 Dec 2026 18:34:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep’te Hasan Süzer Anadolu Lisesi önünde meydana geldiği öne sürülen olayda, bir öğrencinin yaklaşık 15 kişilik bir grubun saldırısına uğrayarak darp edildiği iddia edildi.]]></description>
+      <image>
+        <url>news/2026/12/6b25530b17c60_1797608203.jpg</url>
+        <title><![CDATA[Gaziantep'te skandal! İşte o anlar]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-te-skandal-i-ste-o-anlar</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep'te kontrolden çıkan otomobil takla attı: 3 yaralı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-te-kontrolden-cikan-otomobil-takla-atti-3-yarali</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-te-kontrolden-cikan-otomobil-takla-atti-3-yarali</guid>
+      <pubDate>Fri, 18 Dec 2026 18:32:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep’te kontrolden çıkan otomobil, yolun karşı tarafına geçmeye çalışan yayaya çarptıktan sonra takla attı. Meydana gelen kazada 1’i ağır 3 kişi yaralandı.]]></description>
+      <image>
+        <url>news/2026/12/6b2552799c8c7_1797608057.jpg</url>
+        <title><![CDATA[Gaziantep'te kontrolden çıkan otomobil takla attı: 3 yaralı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-te-kontrolden-cikan-otomobil-takla-atti-3-yarali</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[ASAYİŞ]]></category>
+    </item>
+    <item>
+      <title><![CDATA[SON DAKİKA Gaziantep FK’ya kötü haber]]></title>
+      <link>https://www.gazianteppostasi.com/haber/son-daki-ka-gaziantep-fk-ya-kotu-haber</link>
+      <guid>https://www.gazianteppostasi.com/haber/son-daki-ka-gaziantep-fk-ya-kotu-haber</guid>
+      <pubDate>Fri, 18 Dec 2026 18:29:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Futbol Kulübünde başkanlık tartışmaları devam ederken bir de kötü haber geldi]]></description>
+      <image>
+        <url>news/2026/12/6b2551ebc3afc_1797607915.png</url>
+        <title><![CDATA[SON DAKİKA Gaziantep FK’ya kötü haber]]></title>
+        <link>https://www.gazianteppostasi.com/haber/son-daki-ka-gaziantep-fk-ya-kotu-haber</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SPOR]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep'te Gündem Olan Liste: Abdulhamit Gül 2026 Enlerinde İkinci]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-te-gundem-olan-liste-abdulhamit-gul-2026-enlerinde-i-kinci</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-te-gundem-olan-liste-abdulhamit-gul-2026-enlerinde-i-kinci</guid>
+      <pubDate>Fri, 18 Dec 2026 18:26:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep'te de gündem olan "2026 Enleri" listesi yayımlandı. ORC Araştırma Eğitim Danışmanlık'ın hazırladığı çalışmada, hukuk, adalet ve anayasal çalışmalarda öne çıkan 10 milletvekili başarı puanlarıyla sıralandı. Listenin zirvesinde 9.5 puanla MHP Milletvekili Feti Yıldız yer aldı.]]></description>
+      <image>
+        <url>news/2026/12/6b25512f1745c_1797607727.png</url>
+        <title><![CDATA[Gaziantep'te Gündem Olan Liste: Abdulhamit Gül 2026 Enlerinde İkinci]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-te-gundem-olan-liste-abdulhamit-gul-2026-enlerinde-i-kinci</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep FK'da işler karıştı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-fk-da-isler-karisti</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-fk-da-isler-karisti</guid>
+      <pubDate>Fri, 18 Dec 2026 18:17:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Futbol Kulübünde işler iyice karışırken taraftar ise ne olacağını merakla bekliyor]]></description>
+      <image>
+        <url>news/2026/12/6b25507cb9acb_1797607548.png</url>
+        <title><![CDATA[Gaziantep FK'da işler karıştı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-fk-da-isler-karisti</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SPOR]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep'te ev yangını: 10 kişi dumandan zehirlendi]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-te-ev-yangini-10-kisi-dumandan-zehirlendi</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-te-ev-yangini-10-kisi-dumandan-zehirlendi</guid>
+      <pubDate>Fri, 18 Dec 2026 15:52:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep'te bir evde çıkan yangında dumandan etkilenerek zehirlenen 10 kişi hastaneye kaldırıldı.]]></description>
+      <image>
+        <url>news/2026/12/6b252ce29b499_1797598434.jpg</url>
+        <title><![CDATA[Gaziantep'te ev yangını: 10 kişi dumandan zehirlendi]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-te-ev-yangini-10-kisi-dumandan-zehirlendi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[ASAYİŞ]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Ersin Tatar’dan, MHP Gaziantep’e Ziyaret]]></title>
+      <link>https://www.gazianteppostasi.com/haber/ersin-tatar-dan-mhp-gaziantep-e-ziyaret</link>
+      <guid>https://www.gazianteppostasi.com/haber/ersin-tatar-dan-mhp-gaziantep-e-ziyaret</guid>
+      <pubDate>Fri, 18 Dec 2026 15:50:00 +0300</pubDate>
+      <description><![CDATA[Önceki Dönem Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) Cumhurbaşkanı Ersin Tatar, çeşitli temaslarda bulunmak üzere geldiği Gaziantep’te Milliyetçi Hareket Partisi (MHP) Gaziantep İl Başkanlığını ziyaret etti.]]></description>
+      <image>
+        <url>news/2026/12/6b252c7feca2f_1797598335.jpg</url>
+        <title><![CDATA[Ersin Tatar’dan, MHP Gaziantep’e Ziyaret]]></title>
+        <link>https://www.gazianteppostasi.com/haber/ersin-tatar-dan-mhp-gaziantep-e-ziyaret</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Şehitkamil’in projeleri masaya yatırıldı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/sehitkamil-in-projeleri-masaya-yatirildi</link>
+      <guid>https://www.gazianteppostasi.com/haber/sehitkamil-in-projeleri-masaya-yatirildi</guid>
+      <pubDate>Fri, 18 Dec 2026 15:42:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Valisi Sayın Tuncay Akkoyun, Şehitkamil Belediye Başkanı Umut Yılmaz’a iadeiziyarette bulundu. Şehitkamil Belediyesi’nde gerçekleşen ziyarette, karşılıklı görüş alışverişinde bulunuldu.]]></description>
+      <image>
+        <url>news/2026/12/6b252aa9083bb_1797597865.jpg</url>
+        <title><![CDATA[Şehitkamil’in projeleri masaya yatırıldı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/sehitkamil-in-projeleri-masaya-yatirildi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep'in komşusunda deprem oldu]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-in-komsusunda-deprem-oldu</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-in-komsusunda-deprem-oldu</guid>
+      <pubDate>Fri, 18 Dec 2026 15:40:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep’e komşu İl Kahramanmaraş’ın Nurhak ilçesinde 3,9 büyüklüğünde deprem meydana geldiği bildirildi.]]></description>
+      <image>
+        <url>news/2026/12/6b252a350762d_1797597749.jpg</url>
+        <title><![CDATA[Gaziantep'in komşusunda deprem oldu]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-in-komsusunda-deprem-oldu</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep sanayisinin geleceği görüşüldü!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-sanayisinin-gelecegi-gorusuldu</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-sanayisinin-gelecegi-gorusuldu</guid>
+      <pubDate>Fri, 18 Dec 2026 15:33:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Organize Sanayi Bölgesi (OSB) Yönetim Kurulu Başkanı Cengiz Şimşek, Gaziantep Valisi Tuncay Akkoyun’u ziyaret etti.]]></description>
+      <image>
+        <url>news/2026/12/6b2529b9bb1f5_1797597625.jpg</url>
+        <title><![CDATA[Gaziantep sanayisinin geleceği görüşüldü!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-sanayisinin-gelecegi-gorusuldu</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[KKTC 5. Cumhurbaşkanı Ersin Tatar’dan İletişim Bölge Başkanı Çivi’ye ziyaret]]></title>
+      <link>https://www.gazianteppostasi.com/haber/kktc-5-cumhurbaskani-ersin-tatar-dan-i-letisim-bolge-baskani-civi-ye-ziyaret</link>
+      <guid>https://www.gazianteppostasi.com/haber/kktc-5-cumhurbaskani-ersin-tatar-dan-i-letisim-bolge-baskani-civi-ye-ziyaret</guid>
+      <pubDate>Fri, 18 Dec 2026 15:30:00 +0300</pubDate>
+      <description><![CDATA[Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) 5. Cumhurbaşkanı Ersin Tatar, İletişim Bölge Başkanı Mehmet Gökhan Çivi’yi ziyaret etti.]]></description>
+      <image>
+        <url>news/2026/12/6b2528215279d_1797597217.png</url>
+        <title><![CDATA[KKTC 5. Cumhurbaşkanı Ersin Tatar’dan İletişim Bölge Başkanı Çivi’ye ziyaret]]></title>
+        <link>https://www.gazianteppostasi.com/haber/kktc-5-cumhurbaskani-ersin-tatar-dan-i-letisim-bolge-baskani-civi-ye-ziyaret</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep'te korku dolu anlar! Yolcu otobüsü alev aldı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-te-korku-dolu-anlar-yolcu-otobusu-alev-aldi</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-te-korku-dolu-anlar-yolcu-otobusu-alev-aldi</guid>
+      <pubDate>Fri, 18 Dec 2026 15:29:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep’te Güneyşehir ve Serinevler hattında çalışan otobüste henüz belirlenemeyen bir nedenle yangın çıktı.]]></description>
+      <image>
+        <url>news/2026/12/6b2527577cf40_1797597015.png</url>
+        <title><![CDATA[Gaziantep'te korku dolu anlar! Yolcu otobüsü alev aldı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-te-korku-dolu-anlar-yolcu-otobusu-alev-aldi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[ASAYİŞ]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep'e 1 Aralık Uyarısı: Kapanıyor]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-e-1-aralik-uyarisi-kapaniyor</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-e-1-aralik-uyarisi-kapaniyor</guid>
+      <pubDate>Fri, 18 Dec 2026 15:24:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep'te yedek telefonlarını çekmecelerde ve dolaplarda bekleten binlerce vatandaşı ilgilendiren kritik süre daralıyor.]]></description>
+      <image>
+        <url>news/2026/12/6b25266614600_1797596774.png</url>
+        <title><![CDATA[Gaziantep'e 1 Aralık Uyarısı: Kapanıyor]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-e-1-aralik-uyarisi-kapaniyor</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep Dahil 10 İlde Kamu İhalesi Operasyonu: 48 Şüpheli Gözaltında]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-dahil-10-i-lde-kamu-i-halesi-operasyonu-48-supheli-gozaltinda</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-dahil-10-i-lde-kamu-i-halesi-operasyonu-48-supheli-gozaltinda</guid>
+      <pubDate>Fri, 18 Dec 2026 15:22:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Dahil 10 İlde Kamu İhalesi Operasyonu: 48 Şüpheli Gözaltında]]></description>
+      <image>
+        <url>news/2026/12/6b25260231341_1797596674.png</url>
+        <title><![CDATA[Gaziantep Dahil 10 İlde Kamu İhalesi Operasyonu: 48 Şüpheli Gözaltında]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-dahil-10-i-lde-kamu-i-halesi-operasyonu-48-supheli-gozaltinda</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[ASAYİŞ]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep OSB yolunda panikleten anlar]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-osb-yolunda-panikleten-anlar</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-osb-yolunda-panikleten-anlar</guid>
+      <pubDate>Fri, 18 Dec 2026 15:17:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Organize Sanayi Bölgesi (OSB) girişinde meydana gelen tır kazası, bölgede büyük paniğe neden oldu.]]></description>
+      <image>
+        <url>news/2026/12/6b25259e14a67_1797596574.png</url>
+        <title><![CDATA[Gaziantep OSB yolunda panikleten anlar]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-osb-yolunda-panikleten-anlar</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[ASAYİŞ]]></category>
+    </item>
+    <item>
+      <title><![CDATA[NTO HEYETİNDEN GAZİANTEP SANAYİ ODASINA ZİYARET]]></title>
+      <link>https://www.gazianteppostasi.com/haber/nto-heyeti-nden-gazi-antep-sanayi-odasina-zi-yaret</link>
+      <guid>https://www.gazianteppostasi.com/haber/nto-heyeti-nden-gazi-antep-sanayi-odasina-zi-yaret</guid>
+      <pubDate>Fri, 18 Dec 2026 15:13:00 +0300</pubDate>
+      <description><![CDATA[Nizip Ticaret Odası (NTO) Yönetim Kurulu Başkanı S. Ali Alkan, Meclis Başkanı Mustafa Kaya ile Yönetim Kurulu ve Meclis Başkanlık Divanı üyeleri, organ seçimlerinin ardından başlayan yeni çalışma dönemi dolayısıyla Gaziantep Sanayi Odasını (GSO) ziyaret etti.]]></description>
+      <image>
+        <url>news/2026/12/6b2524393ee46_1797596217.jpg</url>
+        <title><![CDATA[NTO HEYETİNDEN GAZİANTEP SANAYİ ODASINA ZİYARET]]></title>
+        <link>https://www.gazianteppostasi.com/haber/nto-heyeti-nden-gazi-antep-sanayi-odasina-zi-yaret</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep’te Öğrenci Ulaşımına Büyük Avantaj: Biniş Ücreti 1 TL’nin Altında!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-te-ogrenci-ulasimina-buyuk-avantaj-binis-ucreti-1-tl-nin-altinda</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-te-ogrenci-ulasimina-buyuk-avantaj-binis-ucreti-1-tl-nin-altinda</guid>
+      <pubDate>Fri, 18 Dec 2026 15:09:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Büyükşehir Belediyesi’nin 1 yıldan fazladır uyguladığı öğrenci abonman kart sistemi sayesinde öğrenciler, bir biniş için 1 TL’nin altında ücret ödüyor.]]></description>
+      <image>
+        <url>news/2026/12/6b25233d8cf5a_1797595965.jpg</url>
+        <title><![CDATA[Gaziantep’te Öğrenci Ulaşımına Büyük Avantaj: Biniş Ücreti 1 TL’nin Altında!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-te-ogrenci-ulasimina-buyuk-avantaj-binis-ucreti-1-tl-nin-altinda</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Ünverdi: "AB girdiği yanlış yoldan geri dönmelidir"]]></title>
+      <link>https://www.gazianteppostasi.com/haber/unverdi-ab-girdigi-yanlis-yoldan-geri-donmelidir</link>
+      <guid>https://www.gazianteppostasi.com/haber/unverdi-ab-girdigi-yanlis-yoldan-geri-donmelidir</guid>
+      <pubDate>Fri, 18 Dec 2026 15:08:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Sanayi Odası (GSO) Yönetim Kurulu Başkanı Adnan Ünverdi, Avrupa Birliği’nin (AB) "Made in Europe" düzenlemesine ilişkin yaptığı açıklamada AB’nin kendi sanayisine de zarar verecek şekilde girdiği bu yanlış yolda ısrar etmemesi ve nihai karar aşamasında Türkiye’nin olması gerektiği gibi kapsam dahiline alınması gerektiğini söyledi.]]></description>
+      <image>
+        <url>news/2026/12/6b252284af87c_1797595780.jpg</url>
+        <title><![CDATA[Ünverdi: "AB girdiği yanlış yoldan geri dönmelidir"]]></title>
+        <link>https://www.gazianteppostasi.com/haber/unverdi-ab-girdigi-yanlis-yoldan-geri-donmelidir</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Şahinbeyli Öğrenciler Umre Yolculuğu İçin Yarıştı!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/sahi-nbeyli-ogrenci-ler-umre-i-ci-n-ter-doktu</link>
+      <guid>https://www.gazianteppostasi.com/haber/sahi-nbeyli-ogrenci-ler-umre-i-ci-n-ter-doktu</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 +0300</pubDate>
+      <description><![CDATA[Şahinbey Belediyesi tarafından 9 yıldır düzenlenen “Umre Ödüllü Kitap Okuma Yarışması”nda kutsal topraklara gitmek isteyen öğrenciler düzenlenen sınavda ter döktü.]]></description>
+      <image>
+        <url>news/2026/12/6b2521e6d6189_1797595622.jpg</url>
+        <title><![CDATA[Şahinbeyli Öğrenciler Umre Yolculuğu İçin Yarıştı!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/sahi-nbeyli-ogrenci-ler-umre-i-ci-n-ter-doktu</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep’te Bebek Dostu Sağlık Kuruluşlarının Sayısı Artıyor]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-te-bebek-dostu-saglik-kuruluslarinin-sayisi-artiyor</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-te-bebek-dostu-saglik-kuruluslarinin-sayisi-artiyor</guid>
+      <pubDate>Fri, 18 Dec 2026 14:56:00 +0300</pubDate>
+      <description><![CDATA[Altın Bebek Dostu İl unvanına sahip Gaziantep’te, anne ve bebek sağlığı alanında yürütülen çalışmalarla kamu hastanelerinde Bebek Dostu Hastane oranı yüzde 100’e ulaştı.]]></description>
+      <image>
+        <url>news/2026/12/6b252002ee44e_1797595138.jpg</url>
+        <title><![CDATA[Gaziantep’te Bebek Dostu Sağlık Kuruluşlarının Sayısı Artıyor]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-te-bebek-dostu-saglik-kuruluslarinin-sayisi-artiyor</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SAĞLIK]]></category>
+    </item>
+    <item>
+      <title><![CDATA[GAÜN Hastanesi iki önemli unvanı birden kazandı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaun-hastanesi-iki-onemli-unvani-birden-kazandi</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaun-hastanesi-iki-onemli-unvani-birden-kazandi</guid>
+      <pubDate>Fri, 18 Dec 2026 14:49:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Üniversitesi (GAÜN) Hastanesi, anne ve bebek sağlığı alanında yürüttüğü başarılı çalışmalar sonucunda iki önemli unvana birden layık görüldü.]]></description>
+      <image>
+        <url>news/2026/12/6b251e00c1e4e_1797594624.jpg</url>
+        <title><![CDATA[GAÜN Hastanesi iki önemli unvanı birden kazandı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaun-hastanesi-iki-onemli-unvani-birden-kazandi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SAĞLIK]]></category>
+    </item>
+    <item>
+      <title><![CDATA[HKÜ‘de 'Girişimde Güç Birliği' eğitim programı belge takdim töreni yapıldı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/hku-de-girisimde-guc-birligi-egitim-programi-belge-takdim-toreni-yapildi</link>
+      <guid>https://www.gazianteppostasi.com/haber/hku-de-girisimde-guc-birligi-egitim-programi-belge-takdim-toreni-yapildi</guid>
+      <pubDate>Fri, 18 Dec 2026 14:44:00 +0300</pubDate>
+      <description><![CDATA[Hasan Kalyoncu Üniversitesi (HKÜ) ve Girişimci Kadınları Destekleme Derneği (GİKAD) iş birliğiyle kadınların girişimcilik becerilerini geliştirmek, ekonomik ve sosyal hayata katılımlarını desteklemek amacıyla hayata geçirilen 'Girişimde Güç Birliği' Girişimcilik Eğitim Programı'nı başarıyla tamamlayan 39 kadına düzenlenen törenle katılım belgeleri takdim edildi.]]></description>
+      <image>
+        <url>news/2026/12/6b251d5a8f205_1797594458.jpg</url>
+        <title><![CDATA[HKÜ‘de 'Girişimde Güç Birliği' eğitim programı belge takdim töreni yapıldı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/hku-de-girisimde-guc-birligi-egitim-programi-belge-takdim-toreni-yapildi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Kuru Meyve İhracatçısından "Katma Değer" ve "Yeni Pazar" Atağı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/kuru-meyve-i-hracatcisindan-katma-deger-ve-yeni-pazar-atagi</link>
+      <guid>https://www.gazianteppostasi.com/haber/kuru-meyve-i-hracatcisindan-katma-deger-ve-yeni-pazar-atagi</guid>
+      <pubDate>Fri, 18 Dec 2026 14:42:00 +0300</pubDate>
+      <description><![CDATA[Güneydoğu Anadolu Kuru Meyve ve Mamulleri İhracatçıları Birliği Yönetim Kurulu Başkanı Murat Bakır, küresel fiyat baskılarına rağmen Türkiye’nin 11 ayda 1 milyar 517 milyon dolarlık kuru meyve ihraç ettiğini açıkladı.]]></description>
+      <image>
+        <url>news/2026/12/6b251c9d38868_1797594269.jpg</url>
+        <title><![CDATA[Kuru Meyve İhracatçısından "Katma Değer" ve "Yeni Pazar" Atağı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/kuru-meyve-i-hracatcisindan-katma-deger-ve-yeni-pazar-atagi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[EKONOMİ]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Uzm. Dr. Çakır: "Sürekli üşüyorsanız vücudunuz bir sinyal veriyor olabilir"]]></title>
+      <link>https://www.gazianteppostasi.com/haber/uzm-dr-cakir-surekli-usuyorsaniz-vucudunuz-bir-sinyal-veriyor-olabilir</link>
+      <guid>https://www.gazianteppostasi.com/haber/uzm-dr-cakir-surekli-usuyorsaniz-vucudunuz-bir-sinyal-veriyor-olabilir</guid>
+      <pubDate>Fri, 18 Dec 2026 14:41:00 +0300</pubDate>
+      <description><![CDATA[Medical Point Gaziantep Hastanesi İç Hastalıkları Uzmanı Dr. Mehmet Çakır, özellikle kış aylarında sık karşılaşılan üşüme şikâyetinin her zaman soğuk havayla açıklanamayacağını belirterek, kansızlık, demir eksikliği ve tiroit bezinin yavaş çalışması gibi sağlık sorunlarının da sürekli üşümeye neden olabileceğine dikkat çekti.]]></description>
+      <image>
+        <url>news/2026/12/6b251c2c7fe48_1797594156.jpg</url>
+        <title><![CDATA[Uzm. Dr. Çakır: "Sürekli üşüyorsanız vücudunuz bir sinyal veriyor olabilir"]]></title>
+        <link>https://www.gazianteppostasi.com/haber/uzm-dr-cakir-surekli-usuyorsaniz-vucudunuz-bir-sinyal-veriyor-olabilir</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SAĞLIK]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Irak’ın Gaziantep Başkonsolosu Dr. Botan Dizayee, Ortadoğu Business İmtiyaz Sahibi Mustafa Osanmaz’ı kabul etti]]></title>
+      <link>https://www.gazianteppostasi.com/haber/irak-in-gaziantep-baskonsolosu-dr-botan-dizayee-ortadogu-business-i-mtiyaz-sahibi-mustafa-osanmaz-i-kabul-etti</link>
+      <guid>https://www.gazianteppostasi.com/haber/irak-in-gaziantep-baskonsolosu-dr-botan-dizayee-ortadogu-business-i-mtiyaz-sahibi-mustafa-osanmaz-i-kabul-etti</guid>
+      <pubDate>Fri, 18 Dec 2026 01:44:00 +0300</pubDate>
+      <description><![CDATA[Irak Cumhuriyeti Gaziantep Başkonsolosu Dr. Botan Dizayee, 17 Aralık 2026 Perşembe günü, Ortadoğu Business dergisinin yazarı, İmtiyaz Sahibi ve Yazı İşleri Müdürü Mustafa Osanmaz’ı Başkonsolosluk yerleşkesinde kabul etti.]]></description>
+      <image>
+        <url>news/2026/12/6b2465f986b57_1797547513.png</url>
+        <title><![CDATA[Irak’ın Gaziantep Başkonsolosu Dr. Botan Dizayee, Ortadoğu Business İmtiyaz Sahibi Mustafa Osanmaz’ı kabul etti]]></title>
+        <link>https://www.gazianteppostasi.com/haber/irak-in-gaziantep-baskonsolosu-dr-botan-dizayee-ortadogu-business-i-mtiyaz-sahibi-mustafa-osanmaz-i-kabul-etti</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep’in Yıldızları Arasında Köksan Holding]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-in-yildizlari-arasinda-koksan-holding</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-in-yildizlari-arasinda-koksan-holding</guid>
+      <pubDate>Thu, 17 Dec 2026 22:42:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Sanayi Odası (GSO) tarafından düzenlenen “Gaziantep’in Yıldızları 2026” ödül töreninde Köksan Holding olarak, Türkiye’nin İlk 500 Büyük Sanayi Kuruluşu kategorisinde ödüle layık görüldük.]]></description>
+      <image>
+        <url>news/2026/12/6b243becbfcda_1797536748.jpg</url>
+        <title><![CDATA[Gaziantep’in Yıldızları Arasında Köksan Holding]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-in-yildizlari-arasinda-koksan-holding</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[NTO HEYETİNDEN GAZİANTEP BÜYÜKŞEHİR BELEDİYE BAŞKANI SN. FATMA ŞAHİN’E ZİYARET]]></title>
+      <link>https://www.gazianteppostasi.com/haber/nto-heyeti-nden-gazi-antep-buyuksehi-r-beledi-ye-baskani-sn-fatma-sahi-n-e-zi-yaret</link>
+      <guid>https://www.gazianteppostasi.com/haber/nto-heyeti-nden-gazi-antep-buyuksehi-r-beledi-ye-baskani-sn-fatma-sahi-n-e-zi-yaret</guid>
+      <pubDate>Thu, 17 Dec 2026 22:38:00 +0300</pubDate>
+      <description><![CDATA[Nizip Ticaret Odası (NTO) Yönetim Kurulu Başkanı S. Ali Alkan, Meclis Başkanı Mustafa Kaya ile Yönetim Kurulu ve Meclis Başkanlık Divanı üyeleri, organ seçimlerinin ardından başlayan yeni çalışma dönemi dolayısıyla Gaziantep Büyükşehir Belediye Başkanı Sn. Fatma Şahin’i makamında ziyaret etti.]]></description>
+      <image>
+        <url>news/2026/12/6b243a9937130_1797536409.jpg</url>
+        <title><![CDATA[NTO HEYETİNDEN GAZİANTEP BÜYÜKŞEHİR BELEDİYE BAŞKANI SN. FATMA ŞAHİN’E ZİYARET]]></title>
+        <link>https://www.gazianteppostasi.com/haber/nto-heyeti-nden-gazi-antep-buyuksehi-r-beledi-ye-baskani-sn-fatma-sahi-n-e-zi-yaret</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Nizip Belediyesi halk sağlığı için sahada]]></title>
+      <link>https://www.gazianteppostasi.com/haber/nizip-belediyesi-halk-sagligi-icin-sahada</link>
+      <guid>https://www.gazianteppostasi.com/haber/nizip-belediyesi-halk-sagligi-icin-sahada</guid>
+      <pubDate>Thu, 17 Dec 2026 22:36:00 +0300</pubDate>
+      <description><![CDATA[Nizip Belediyesi, halk sağlığının korunması ve vatandaşların güvenli alışveriş yapabilmesi amacıyla ilçe genelindeki yerel ve zincir marketlere yönelik denetimlerini sürdürüyor.]]></description>
+      <image>
+        <url>news/2026/12/6b243a2539d16_1797536293.jpg</url>
+        <title><![CDATA[Nizip Belediyesi halk sağlığı için sahada]]></title>
+        <link>https://www.gazianteppostasi.com/haber/nizip-belediyesi-halk-sagligi-icin-sahada</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[SANKO’nun 4 Şirketine Gaziantep’in Yıldızları Ödülü]]></title>
+      <link>https://www.gazianteppostasi.com/haber/sanko-nun-4-sirketine-gaziantep-in-yildizlari-odulu</link>
+      <guid>https://www.gazianteppostasi.com/haber/sanko-nun-4-sirketine-gaziantep-in-yildizlari-odulu</guid>
+      <pubDate>Thu, 17 Dec 2026 22:33:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Sanayi Odası (GSO) tarafından düzenlenen Gaziantep'in Yıldızları Ödül Töreninde Türkiye’nin 500 Büyük Sanayi Kuruluşu arasına giren 4 SANKO şirketine başarı plaketi takdim edildi.]]></description>
+      <image>
+        <url>news/2026/12/6b2439ab31b59_1797536171.jpg</url>
+        <title><![CDATA[SANKO’nun 4 Şirketine Gaziantep’in Yıldızları Ödülü]]></title>
+        <link>https://www.gazianteppostasi.com/haber/sanko-nun-4-sirketine-gaziantep-in-yildizlari-odulu</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Yılmaz'dan Batıkent Mahallesi'ne ziyaret]]></title>
+      <link>https://www.gazianteppostasi.com/haber/yilmaz-dan-batikent-mahallesi-ne-ziyaret</link>
+      <guid>https://www.gazianteppostasi.com/haber/yilmaz-dan-batikent-mahallesi-ne-ziyaret</guid>
+      <pubDate>Thu, 17 Dec 2026 22:30:00 +0300</pubDate>
+      <description><![CDATA[Şehitkamil Belediye Başkanı Umut Yılmaz, Batıkent Mahallesi'nde vatandaşlarla bir araya gelerek mahalle sakinlerinin talep ve beklentilerini dinledi.]]></description>
+      <image>
+        <url>news/2026/12/6b24388b445d8_1797535883.jpg</url>
+        <title><![CDATA[Yılmaz'dan Batıkent Mahallesi'ne ziyaret]]></title>
+        <link>https://www.gazianteppostasi.com/haber/yilmaz-dan-batikent-mahallesi-ne-ziyaret</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Şahinbey Belediyesi'nden gençlere ücretsiz fiziki yeterlilik kursu]]></title>
+      <link>https://www.gazianteppostasi.com/haber/v-1797535743</link>
+      <guid>https://www.gazianteppostasi.com/haber/v-1797535743</guid>
+      <pubDate>Thu, 17 Dec 2026 22:26:00 +0300</pubDate>
+      <description><![CDATA[Şahinbey Belediyesi, polislik, askerlik, jandarma ve beden eğitimi alanlarında kariyer hedefleyen gençleri ücretsiz fiziki yeterlilik kurslarıyla geleceğe hazırlıyor.]]></description>
+      <image>
+        <url>news/2026/12/6b2437ff523c8_1797535743.jpg</url>
+        <title><![CDATA[Şahinbey Belediyesi'nden gençlere ücretsiz fiziki yeterlilik kursu]]></title>
+        <link>https://www.gazianteppostasi.com/haber/v-1797535743</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SPOR]]></category>
+    </item>
+    <item>
+      <title><![CDATA[AK Parti Gaziantep Heyeti: Sağlık Bakanı ile görüştü]]></title>
+      <link>https://www.gazianteppostasi.com/haber/ak-parti-gaziantep-heyeti-saglik-bakani-ile-gorustu</link>
+      <guid>https://www.gazianteppostasi.com/haber/ak-parti-gaziantep-heyeti-saglik-bakani-ile-gorustu</guid>
+      <pubDate>Thu, 17 Dec 2026 22:25:00 +0300</pubDate>
+      <description><![CDATA[AK Parti Gaziantep milletvekilleri kente yaşanan sağlık sorunlarının çözümü için Sağlık Bakanı Prof. Dr Kemal Memişoğlu ile görüşerek mevcut sorunları ve çözüm önerilerini içeren taleplerini iletti.]]></description>
+      <image>
+        <url>news/2026/12/6b24377533d38_1797535605.jpg</url>
+        <title><![CDATA[AK Parti Gaziantep Heyeti: Sağlık Bakanı ile görüştü]]></title>
+        <link>https://www.gazianteppostasi.com/haber/ak-parti-gaziantep-heyeti-saglik-bakani-ile-gorustu</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Mahbuba, Worldfood İstanbul 2026’da ilgi odağı oldu]]></title>
+      <link>https://www.gazianteppostasi.com/haber/mahbuba-worldfood-i-stanbul-2026-da-ilgi-odagi-oldu</link>
+      <guid>https://www.gazianteppostasi.com/haber/mahbuba-worldfood-i-stanbul-2026-da-ilgi-odagi-oldu</guid>
+      <pubDate>Thu, 17 Dec 2026 22:24:00 +0300</pubDate>
+      <description><![CDATA[WorldFood İstanbul 2026 Fuarı’na katılan Mahbuba, yeni ürün gruplarını sektör temsilcileri ve ziyaretçilerin beğenisine sundu. Mahbuba yetkilisi Suzan Algünerhan, "Ube krem şanti, özellikle Türkiye’de, hatta dünyada eşi benzeri olmayan, patentimize ait bir ürün. Tüm ürünlerimizde iddialıyız ancak kapsül kahvede ciddi anlamda iddialıyız. Bu iddianın karşılığını tüketici beğenisi olarak alıyoruz. 2027 yılına kapsül kahve konusunda çok iddialı gireceğimizi belirtebilirim" dedi.]]></description>
+      <image>
+        <url>news/2026/12/6b24372184b33_1797535521.png</url>
+        <title><![CDATA[Mahbuba, Worldfood İstanbul 2026’da ilgi odağı oldu]]></title>
+        <link>https://www.gazianteppostasi.com/haber/mahbuba-worldfood-i-stanbul-2026-da-ilgi-odagi-oldu</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep'te bu geceye dikkat! Valilik uyardı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-te-bu-geceye-dikkat-valilik-uyardi</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-te-bu-geceye-dikkat-valilik-uyardi</guid>
+      <pubDate>Thu, 17 Dec 2026 22:22:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep'te üreticiler zirai don riskine karşı uyarıldı. Valiliğe göre bu gece başlayacak orta kuvvetteki don, cumartesi öğle saatlerine kadar il genelinde beklenecek.]]></description>
+      <image>
+        <url>news/2026/12/6b2436cfd8d2c_1797535439.png</url>
+        <title><![CDATA[Gaziantep'te bu geceye dikkat! Valilik uyardı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-te-bu-geceye-dikkat-valilik-uyardi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep'te Amatör Spor İçin Tesis Çağrısı: Meriç Bakanlıktan Adım Bekliyor]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-te-amator-spor-i-cin-tesis-cagrisi-meric-bakanliktan-adim-bekliyor</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-te-amator-spor-i-cin-tesis-cagrisi-meric-bakanliktan-adim-bekliyor</guid>
+      <pubDate>Thu, 17 Dec 2026 22:21:00 +0300</pubDate>
+      <description><![CDATA[YENİ Parti Gaziantep Milletvekili Melih Meriç, Gaziantep'teki amatör spor kulüplerinin tesis sorununa dikkat çekti. Konuyu iki soru önergesi ve Meclis'te düzenlediği basın toplantısıyla gündeme getirdiğini belirten Meriç, Bakanlığın sessizliğini sürdürdüğünü savundu.]]></description>
+      <image>
+        <url>news/2026/12/6b243671c9b33_1797535345.png</url>
+        <title><![CDATA[Gaziantep'te Amatör Spor İçin Tesis Çağrısı: Meriç Bakanlıktan Adım Bekliyor]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-te-amator-spor-i-cin-tesis-cagrisi-meric-bakanliktan-adim-bekliyor</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[18 Aralık 2026 Gaziantep'te Elektrikler Kesilecek]]></title>
+      <link>https://www.gazianteppostasi.com/haber/18-aralik-2026-gaziantep-te-elektrikler-kesilecek</link>
+      <guid>https://www.gazianteppostasi.com/haber/18-aralik-2026-gaziantep-te-elektrikler-kesilecek</guid>
+      <pubDate>Thu, 17 Dec 2026 22:19:00 +0300</pubDate>
+      <description><![CDATA[Toroslar Elektrik Dağıtım A.Ş, (Toroslar EDAŞ) Gaziantep Şehitkamil'de planlı elektrik kesintileri uygulanacak ilçe, mahalle ve sokakları açıkladı. İşte elektrikten mahrum kalacak noktalar.]]></description>
+      <image>
+        <url>news/2026/12/6b24362b49d0c_1797535275.jpg</url>
+        <title><![CDATA[18 Aralık 2026 Gaziantep'te Elektrikler Kesilecek]]></title>
+        <link>https://www.gazianteppostasi.com/haber/18-aralik-2026-gaziantep-te-elektrikler-kesilecek</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[SON DAKİKA Gaziantep FK'da Memik Yılmaz'la ilgili flaş gelişme]]></title>
+      <link>https://www.gazianteppostasi.com/haber/son-daki-ka-gaziantep-fk-da-memik-yilmaz-la-ilgili-flas-gelisme</link>
+      <guid>https://www.gazianteppostasi.com/haber/son-daki-ka-gaziantep-fk-da-memik-yilmaz-la-ilgili-flas-gelisme</guid>
+      <pubDate>Thu, 17 Dec 2026 22:18:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Futbol Kulübünde başkan Memik Yılmaz görevini bıraktı. Henüz bir açıklama yapılmasa da Yılmaz'ın bıraktığı belirtildi]]></description>
+      <image>
+        <url>news/2026/12/6b2435d4c2bf8_1797535188.png</url>
+        <title><![CDATA[SON DAKİKA Gaziantep FK'da Memik Yılmaz'la ilgili flaş gelişme]]></title>
+        <link>https://www.gazianteppostasi.com/haber/son-daki-ka-gaziantep-fk-da-memik-yilmaz-la-ilgili-flas-gelisme</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SPOR]]></category>
+    </item>
+    <item>
+      <title><![CDATA[SON DAKİKA: Gaziantep FK'da geçici başkan belli oldu!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/son-daki-ka-gaziantep-fk-da-gecici-baskan-belli-oldu</link>
+      <guid>https://www.gazianteppostasi.com/haber/son-daki-ka-gaziantep-fk-da-gecici-baskan-belli-oldu</guid>
+      <pubDate>Thu, 17 Dec 2026 22:16:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep FK da yaşanan gelişmeler hareket kazandı. Memik Yılmaz'ın görevi bırakacak olması nedeniyle kulüp genel kurula kadar geçici bir başkanla yürütülecek.]]></description>
+      <image>
+        <url>news/2026/12/6b2435699047e_1797535081.jpg</url>
+        <title><![CDATA[SON DAKİKA: Gaziantep FK'da geçici başkan belli oldu!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/son-daki-ka-gaziantep-fk-da-gecici-baskan-belli-oldu</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SPOR]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep FK başkanlığı için iki sürpriz isim]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-fk-baskanligi-icin-iki-surpriz-isim</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-fk-baskanligi-icin-iki-surpriz-isim</guid>
+      <pubDate>Thu, 17 Dec 2026 22:15:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep FK'da kongreye kadar başkanlık yapması için Mustafa Kara'nın görevlendirildiği haberinin ardından yeni başkan kim olacak tartışması başladı.]]></description>
+      <image>
+        <url>news/2026/12/6b24351d5b6bb_1797535005.png</url>
+        <title><![CDATA[Gaziantep FK başkanlığı için iki sürpriz isim]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-fk-baskanligi-icin-iki-surpriz-isim</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SPOR]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Öğretmen adaylarının beklediği liste açıklandı! Kayıt tarihleri belli oldu]]></title>
+      <link>https://www.gazianteppostasi.com/haber/ogretmen-adaylarinin-bekledigi-liste-aciklandi-kayit-tarihleri-belli-oldu</link>
+      <guid>https://www.gazianteppostasi.com/haber/ogretmen-adaylarinin-bekledigi-liste-aciklandi-kayit-tarihleri-belli-oldu</guid>
+      <pubDate>Thu, 17 Dec 2026 14:52:00 +0300</pubDate>
+      <description><![CDATA[Millî Eğitim Bakanlığı, Millî Eğitim Akademisinde verilecek öğretmenlik mesleğine hazırlık eğitimine alınacak 15 bin öğretmen adayının asıl ve yedek listesini personel.meb.gov.tr adresinden ilan etti. Adaylar, 2026 MEB AGS puan üstünlüğü ve tercihlerine göre yerleştirildi. Kayıt hakkı kazanan asıl adaylar 4 Şubat, yedek adaylar 15 Şubat 2027'de açıklanacak. Hazırlık eğitimi 22 Şubat 2027'de başlayacak.]]></description>
+      <image>
+        <url>news/2026/12/6b23cd30cdc58_1797508400.jpg</url>
+        <title><![CDATA[Öğretmen adaylarının beklediği liste açıklandı! Kayıt tarihleri belli oldu]]></title>
+        <link>https://www.gazianteppostasi.com/haber/ogretmen-adaylarinin-bekledigi-liste-aciklandi-kayit-tarihleri-belli-oldu</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[TÜRK EDEBİYATININ BİLİNEN İLK ŞEHRENGİZİ RUMKALE’Yİ ANLATIYOR]]></title>
+      <link>https://www.gazianteppostasi.com/haber/turk-edebi-yatinin-bi-li-nen-i-lk-sehrengi-zi-rumkale-yi-anlatiyor</link>
+      <guid>https://www.gazianteppostasi.com/haber/turk-edebi-yatinin-bi-li-nen-i-lk-sehrengi-zi-rumkale-yi-anlatiyor</guid>
+      <pubDate>Thu, 17 Dec 2026 14:28:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Büyükşehir Belediyesi Gazikültür Yayınları, Türk edebiyatı tarihine ışık tutan önemli bir eseri okuyucuyla buluşturdu. Dr. Arif Edip Aksoy tarafından yayına hazırlanan Türk Edebiyatının İlk Şehrengizi: Seyyid Cafer Kemali’nin Munisü’l-Uşşak/Rumkale Güzellernamesi olan beş asırlık eseri günümüze taşıdı.]]></description>
+      <image>
+        <url>news/2026/12/6b23c7da99f15_1797507034.jpg</url>
+        <title><![CDATA[TÜRK EDEBİYATININ BİLİNEN İLK ŞEHRENGİZİ RUMKALE’Yİ ANLATIYOR]]></title>
+        <link>https://www.gazianteppostasi.com/haber/turk-edebi-yatinin-bi-li-nen-i-lk-sehrengi-zi-rumkale-yi-anlatiyor</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep Milletvekili Ali Şahin, 2026'nın En'leri Listesinde 8. Sırada]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-milletvekili-ali-sahin-2026-nin-en-leri-listesinde-8-sirada</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-milletvekili-ali-sahin-2026-nin-en-leri-listesinde-8-sirada</guid>
+      <pubDate>Thu, 17 Dec 2026 14:27:00 +0300</pubDate>
+      <description><![CDATA[ORC Araştırma'nın diplomasi, uluslararası ilişkiler ve bilim-teknoloji alanında hazırladığı listede AK Parti Gaziantep Milletvekili Ali Şahin, 6,8 puanla ilk 10'a girdi.]]></description>
+      <image>
+        <url>news/2026/12/6b23c7651e01b_1797506917.png</url>
+        <title><![CDATA[Gaziantep Milletvekili Ali Şahin, 2026'nın En'leri Listesinde 8. Sırada]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-milletvekili-ali-sahin-2026-nin-en-leri-listesinde-8-sirada</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+  </channel>
+</rss>

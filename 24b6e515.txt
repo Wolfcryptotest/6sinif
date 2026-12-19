@@ -1,0 +1,670 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCOulx_rep5O4i9y6AyDqVvw"/>
+ <id>yt:channel:Oulx_rep5O4i9y6AyDqVvw</id>
+ <yt:channelId>Oulx_rep5O4i9y6AyDqVvw</yt:channelId>
+ <title>SÖZCÜ Televizyonu</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw"/>
+ <author>
+  <name>SÖZCÜ Televizyonu</name>
+  <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+ </author>
+ <published>2016-08-19T09:01:38+00:00</published>
+ <entry>
+  <id>yt:video:lyo7yGef6T8</id>
+  <yt:videoId>lyo7yGef6T8</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Evini Yenileyene 1,3 Milyon TL! İBB ve İzmir’den Kentsel Dönüşüm Paketi! İşte Şartlar ve İlçeler</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=lyo7yGef6T8"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-19T10:00:35+00:00</published>
+  <updated>2026-12-19T10:00:36+00:00</updated>
+  <media:group>
+   <media:title>Evini Yenileyene 1,3 Milyon TL! İBB ve İzmir’den Kentsel Dönüşüm Paketi! İşte Şartlar ve İlçeler</media:title>
+   <media:content url="https://www.youtube.com/v/lyo7yGef6T8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/lyo7yGef6T8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İstanbul ve İzmir Büyükşehir Belediye Meclislerinde kentsel dönüşüme yönelik destek paketleri oybirliğiyle kabul edildi. İstanbul’da ilk etapta 8 ilçeyi kapsayan düzenlemeyle evini yenileyenlere 1 milyon 300 bin TL, iş yerini yenileyenlere 650 bin TL destek verilecek; İzmir’de ise 759 yapıdaki yaklaşık 14 bin bağımsız bölüm için kira ve taşınma yardımı sağlanacak. Başvuru takvimi, ilçe listesi ve şartların detayları Sözcü Televizyonu Haber Bülteni’nde.
+
+00:00 İstanbul ve İzmir'de Kentsel Dönüşüme Dev Destek Kararı
+
+01:02 İBB 1.3 Milyon TL Kentsel Dönüşüm Desteği Hangi 8 İlçede Geçerli, Şartları Neler?
+
+02:03 İzmir'de 759 Yapıya Kira ve Taşınma Desteği
+
+02:33 İstanbul'da Öğrencilere Müjde: Aylık Abonman 200 TL'ye Düştü!
+
+03:29 Kocaeli'de &quot;Komşu Çocuğuna 100 Bin TL Ceza&quot; İddiasında Valilik Açıklaması
+
+05:37 Dolandırıcılardan Sanal Kart Tuzağı: 4 Yıldır Kullanmadığı Kartla 160 Bin TL Borçlandırıldı!
+
+07:39 Malatya'da Boşaltılan Konteynerkenti Yağmalayan 6 Kişi Tutuklandı
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="125"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:PywIVeUH2T4</id>
+  <yt:videoId>PywIVeUH2T4</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Kredi Kartı Olanlar Dikkat! Dolandırıcıların Yeni Tuzağı! Sanal Kart Açıp SSK Borçlarını Ödediler</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=PywIVeUH2T4"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-19T09:00:20+00:00</published>
+  <updated>2026-12-19T09:08:56+00:00</updated>
+  <media:group>
+   <media:title>Kredi Kartı Olanlar Dikkat! Dolandırıcıların Yeni Tuzağı! Sanal Kart Açıp SSK Borçlarını Ödediler</media:title>
+   <media:content url="https://www.youtube.com/v/PywIVeUH2T4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/PywIVeUH2T4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Antalya'da yaşayan 52 yaşındaki emekli asker Orhan Coşkun, yaklaşık 4 yıldır hiç kullanmadığı kredi kartı üzerinden dolandırıcıların hedefi oldu. Sisteme kendi telefon numaralarını &quot;güvenilir telefon&quot; olarak tanımlayan şüpheliler, Coşkun'un bilgisi dışında sanal kredi kartı oluşturarak 37 ayrı işlemde 160 bin liranın üzerinde harcama yaptı. 96 bin liralık telefon kontörü alan ve 3 ayrı kişinin SSK prim borcunu bile ödeyen dolandırıcıların işlemleri sırasında bankadan hiçbir güvenlik araması yapılmadığını belirten Coşkun, Antalya Cumhuriyet Başsavcılığı'na suç duyurusunda bulundu. Kredi kartı ve sanal kart dolandırıcılığında dikkat edilmesi gereken yeni yöntem Sözcü Televizyonu'nda.
+
+00:00 Dolandırıcılardan Sanal Kart Tuzağı: 160 Bin TL Borçlandırıldı!
+02:01 Malatya'da Boşaltılan Konteyner Kenti Yağmalayanlar Yakalandı
+03:02 İstanbul ve İzmir'de Kentsel Dönüşüm Desteği: Ev Yenileyene 1,3 Milyon TL!
+05:35 İBB'den Öğrencilere Müjde: Aylık Abonman 200 TL Oldu!
+06:35 Kocaeli'de &quot;100 Bin Liralık Ceza&quot; Tartışmasında Gerçek Ortaya Çıktı
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="181"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:PxuVZDEB-Gc</id>
+  <yt:videoId>PxuVZDEB-Gc</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>İnfaz Yasası Sil Baştan! Feti Yıldız Açıkladı! Denetimli Serbestlik ve Cezaevi Süreleri Değişiyor</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=PxuVZDEB-Gc"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-19T08:13:46+00:00</published>
+  <updated>2026-12-19T09:11:32+00:00</updated>
+  <media:group>
+   <media:title>İnfaz Yasası Sil Baştan! Feti Yıldız Açıkladı! Denetimli Serbestlik ve Cezaevi Süreleri Değişiyor</media:title>
+   <media:content url="https://www.youtube.com/v/PxuVZDEB-Gc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/PxuVZDEB-Gc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cezaevlerindeki yüz binlerce hükümlü ve yakınının merakla beklediği yeni infaz düzenlemesinde kritik detaylar netleşiyor. 13. Yargı Paketi'nden ayrı bir kanun teklifi olarak TBMM'ye sunulması planlanan düzenlemede, 2023 yılında uygulanan 'Covid izni' modelinin esas alınması gündemde. MHP Genel Başkan Yardımcısı Feti Yıldız'ın &quot;Söz veriyorum, bir ay sonra sıfır bir infaz kanunu getireceğim&quot; sözleriyle işaret ettiği çalışma kapsamında; açık cezaevine ayrılma süresinin 2 yıl, denetimli serbestliğe geçiş süresinin ise 3 yıl öne çekilmesi değerlendiriliyor. Peki yeni infaz yasasından kimler yararlanabilecek, hangi suçlar kapsam dışı kalacak? İşte Meclis kulislerindeki son detaylar.
+
+00:00 Yeni İnfaz Düzenlemesi Yolda: 2023 'Covid Modeli' Gündemde
+
+01:39 Yeni İnfaz Yasasında Hangi Suçlar Kapsam Dışı Kalacak?
+
+02:21 Dorukhan Büyükışık Davasında 16 Saatlik Duruşma: 8 Sanığa Tahliye!
+
+04:04 TFF'ye Yasa Dışı Bahis Operasyonu: 700 Milyon TL'lik MASAK Raporu ve Gözaltı
+
+05:39 MHK Soruşturmasında 6 Gözaltı: Eski Hakemler ve Derbi İncelemesi
+
+07:07 TBMM'de 2027 Bütçe Maratonu: Emekli Maaşı, Asgari Ücret ve Yolsuzluk Tartışması
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="23" average="5.00" min="1" max="5"/>
+    <media:statistics views="1243"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:XmGd6vpUAQs</id>
+  <yt:videoId>XmGd6vpUAQs</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>EMEKLİNİN GÖZÜ O TARİHTE! Refah Payı Formülü Ortaya Çıktı! Herkese Aynı Zam Verilmeyecek Mi?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=XmGd6vpUAQs"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-19T07:15:25+00:00</published>
+  <updated>2026-12-19T08:11:58+00:00</updated>
+  <media:group>
+   <media:title>EMEKLİNİN GÖZÜ O TARİHTE! Refah Payı Formülü Ortaya Çıktı! Herkese Aynı Zam Verilmeyecek Mi?</media:title>
+   <media:content url="https://www.youtube.com/v/XmGd6vpUAQs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/XmGd6vpUAQs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Milyonlarca emeklinin merakla beklediği yeni düzenlemenin takvimi netleşti. 6 aylık enflasyon farkının belli olacağı 4 Ocak'ta TBMM'ye sunulması beklenen kanun teklifinin, 7 Ocak'ta Plan ve Bütçe Komisyonu'nda görüşülüp en geç 12 Ocak'ta yasalaşması öngörülüyor. Enflasyon farkına ek olarak gündemde olan refah payında ise yeni kriterler konuşuluyor. AK Parti kaynaklarına göre refah payının prim gün sayısına, 65 yaş altı ve 65 yaş üstü olmasına göre farklı oranlarda verilmesi planlanıyor. Tüm detaylar Sözcü Televizyonu Haber Bülteni'nde.
+
+00:00 Giriş ve Emekli Düzenlemesi Takvimi
+01:15 DEM Parti'den &quot;Sosyal Adalet Paketi&quot; ve Kademeli Emeklilik Önerisi
+02:51 Asgari Ücret İçin 65 Bin TL ve Sosyal Kiralık Konut Önerisi
+03:32 Öğrencilere Her Gün Ücretsiz Yemek Teklifi
+03:56 Mahkemeden Tayfun Kahraman Kararı: Cezaevinde Kalsın
+06:28 FETÖ Kumpaslarında 11 Yıl Sonra Yargılama Başlıyor
+08:08 Ali Tatar'ın Ölümü de Dava Dosyasında
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#emeklimaaşı #maaşzammı #sondakika</media:description>
+   <media:community>
+    <media:starRating count="47" average="5.00" min="1" max="5"/>
+    <media:statistics views="2773"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ITZnI6HdPFU</id>
+  <yt:videoId>ITZnI6HdPFU</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>#CANLI Gülinay Selçuk ile Haber Bülteni</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=ITZnI6HdPFU"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-18T19:06:12+00:00</published>
+  <updated>2026-12-19T08:08:47+00:00</updated>
+  <media:group>
+   <media:title>#CANLI Gülinay Selçuk ile Haber Bülteni</media:title>
+   <media:content url="https://www.youtube.com/v/ITZnI6HdPFU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/ITZnI6HdPFU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Gülinay Selçuk ile Haber Bülteni | 19 Aralık
+
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#canlı #sözcütv #canlıyayın</media:description>
+   <media:community>
+    <media:starRating count="24" average="5.00" min="1" max="5"/>
+    <media:statistics views="4678"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Use82xPBhqc</id>
+  <yt:videoId>Use82xPBhqc</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Pınar Erbaş ile Haber Bülteni  | 18 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Use82xPBhqc"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-18T22:24:41+00:00</published>
+  <updated>2026-12-19T04:06:01+00:00</updated>
+  <media:group>
+   <media:title>Pınar Erbaş ile Haber Bülteni  | 18 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/Use82xPBhqc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/Use82xPBhqc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Pınar Erbaş ile Haber Bülteni  | 18 Aralık
+
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#canlı #sözcütv #canlıyayın</media:description>
+   <media:community>
+    <media:starRating count="23" average="5.00" min="1" max="5"/>
+    <media:statistics views="8556"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:QjGNM1OEZgo</id>
+  <yt:videoId>QjGNM1OEZgo</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Türkiye Doğu Akdeniz Ülkesi Sayılmadı! ABD ve AB'nin Türkiye Planını Uzman İsim Anlattı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=QjGNM1OEZgo"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-18T21:30:08+00:00</published>
+  <updated>2026-12-19T06:34:13+00:00</updated>
+  <media:group>
+   <media:title>Türkiye Doğu Akdeniz Ülkesi Sayılmadı! ABD ve AB'nin Türkiye Planını Uzman İsim Anlattı</media:title>
+   <media:content url="https://www.youtube.com/v/QjGNM1OEZgo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/QjGNM1OEZgo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Pınar Erbaş'ın sunduğu Haber Bülteni'ne konuk olan Beykoz Üniversitesi Rektör Yardımcısı Prof. Dr. Aylin Ünver Noi, Avrupa Birliği'nin askıya alınan &quot;Made in Europe&quot; (Made in EU) sanayi düzenlemesini ve ABD'de Türkiye'nin kapsam dışı bırakıldığı &quot;Doğu Akdeniz Geçidi&quot; yasa tasarısını değerlendirdi. Gümrük Birliği'nin Türkiye'yi korumakta neden yetersiz kaldığını, AB'nin Çin'e karşı başlattığı korumacı ticaret politikalarını ve çok kutuplu dünyada kurulan yeni ittifakları çarpıcı tespitlerle anlattı.
+
+00:00 &quot;Made in Europe&quot; askıya alındı: Türkiye neden dışarıda bırakılmak isteniyor?
+
+00:33 Gümrük Birliği ve Türkiye'nin AB sanayisine entegrasyonu
+
+01:30 AB'nin değişen stratejisi: Savunmadan otomotive korumacı politikalar
+
+03:45 &quot;Made in Europe&quot; yasasının asıl hedefi Türkiye mi, Çin mi?
+
+05:35 AB'de yeni dönem: Ucuz üretim değil, &quot;dost ve güvenilir müttefik&quot; kriteri
+
+08:15 Gümrük Birliği neden yetmedi? Türkiye'nin elindeki kozlar ve güven sorunu
+
+12:57 ABD'nin Doğu Akdeniz tasarısı: En uzun kıyıya sahip Türkiye neden yok sayıldı?
+
+16:53 Yunanistan, GKRY ve İsrail lobilerinin ABD Kongresi'ndeki etkisi
+
+18:01 Dünyada kartlar yeniden dağıtılıyor: Yeni ittifaklar ve G20'deki &quot;Trump Yolu&quot; anlaşması
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="25" average="5.00" min="1" max="5"/>
+    <media:statistics views="2433"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:RSatuNAGggE</id>
+  <yt:videoId>RSatuNAGggE</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>AMAN DİKKAT! Dolandırıcıların Pes Dedirten Yöntemi! Akılalmaz Sanal Kart Tuzağı İfşa Oldu</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=RSatuNAGggE"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-18T20:30:01+00:00</published>
+  <updated>2026-12-19T06:36:44+00:00</updated>
+  <media:group>
+   <media:title>AMAN DİKKAT! Dolandırıcıların Pes Dedirten Yöntemi! Akılalmaz Sanal Kart Tuzağı İfşa Oldu</media:title>
+   <media:content url="https://www.youtube.com/v/RSatuNAGggE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/RSatuNAGggE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="40" average="5.00" min="1" max="5"/>
+    <media:statistics views="10564"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:hA0W3Ta0mb8</id>
+  <yt:videoId>hA0W3Ta0mb8</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Nedim Bayhan ile Haber Bülteni</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=hA0W3Ta0mb8"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-18T19:39:01+00:00</published>
+  <updated>2026-12-19T06:56:23+00:00</updated>
+  <media:group>
+   <media:title>Nedim Bayhan ile Haber Bülteni</media:title>
+   <media:content url="https://www.youtube.com/v/hA0W3Ta0mb8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/hA0W3Ta0mb8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Nedim Bayhan ile Haber Bülteni | 19 Aralık
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#canlı #sözcütv #canlıyayın</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="0"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:V6vQGWRx8jY</id>
+  <yt:videoId>V6vQGWRx8jY</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Nagihan Turhan ile Haber Bülteni</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=V6vQGWRx8jY"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-18T19:37:51+00:00</published>
+  <updated>2026-12-19T06:35:29+00:00</updated>
+  <media:group>
+   <media:title>Nagihan Turhan ile Haber Bülteni</media:title>
+   <media:content url="https://www.youtube.com/v/V6vQGWRx8jY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/V6vQGWRx8jY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Nagihan Turhan ile Haber Bülteni  | 19 Aralık
+
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#canlı #sözcütv #canlıyayın</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="0"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:2bUgX4KzhwI</id>
+  <yt:videoId>2bUgX4KzhwI</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>ABD Küba'ya Saldıracak mı? Trump'ın Masasındaki Askeri Operasyon Planı Sızdı!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=2bUgX4KzhwI"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-18T19:30:09+00:00</published>
+  <updated>2026-12-19T07:40:58+00:00</updated>
+  <media:group>
+   <media:title>ABD Küba'ya Saldıracak mı? Trump'ın Masasındaki Askeri Operasyon Planı Sızdı!</media:title>
+   <media:content url="https://www.youtube.com/v/2bUgX4KzhwI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/2bUgX4KzhwI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD Başkanı Donald Trump'ın görevden ayrılmadan önce Küba'ya yönelik askeri operasyon hazırlığında olduğu iddiası ve Epstein dosyaları nedeniyle Temsilciler Meclisi'nde sıkışması dünya gündemini sarstı. Dışişleri Bakanı Hakan Fidan 8 ülkeyi buluşturan kritik R4+E4 zirvesi için Berlin'de temaslarda bulunurken, Rusya Devlet Başkanı Vladimir Putin NATO'nun genişlemesine karşı tehdit altındaki bölgelere asker konuşlandıracaklarını açıkladı. Dünyanın Sesi'nde ayrıca Rusya'da Şikotan Adası açıklarında meydana gelen 7,1 büyüklüğündeki deprem, Hürmüz Boğazı'nda 167 saldırıya ulaşan krizin faturası, The Economist'in çarpıcı 2027 senaryoları ve New York Times Meydanı'ndaki yeni yıl hazırlıkları mercek altına alınıyor.
+00:00 Trump'tan Küba'ya Saldırı Hazırlığı: &quot;Maduro Formülü&quot; Küba'da mı?
+
+00:42 ABD'de Epstein Krizi: Trump Temsilciler Meclisi Kıskacında
+
+01:06 Hakan Fidan Berlin'de: 8 Ülkeli R4+E4 Diplomasi Zirvesi
+
+02:14 Rusya - Avrupa Gerilimi ve Putin'den NATO'ya Asker Resti
+
+04:05 Rusya'da Şikotan Adası Açıklarında 7,1 Büyüklüğünde Deprem
+
+04:49 Hürmüz Boğazı'nda İran Ablukası ve 167 Saldırının Faturası
+
+06:34 The Economist'in 2027 Senaryoları: Savaş ve Ekonomik Çöküş Endişesi
+
+08:15 New York Times Meydanı'nda 2027 Yılbaşı Hazırlıkları
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="1659"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:9dPNQ_gZMis</id>
+  <yt:videoId>9dPNQ_gZMis</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Avrupa Birliği Neden Türkiye'yi 'Made in Europe' Dışında Bırakıyor? Ankara Bunu Yapabilir!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=9dPNQ_gZMis"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-18T18:30:08+00:00</published>
+  <updated>2026-12-19T06:20:05+00:00</updated>
+  <media:group>
+   <media:title>Avrupa Birliği Neden Türkiye'yi 'Made in Europe' Dışında Bırakıyor? Ankara Bunu Yapabilir!</media:title>
+   <media:content url="https://www.youtube.com/v/9dPNQ_gZMis?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/9dPNQ_gZMis/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Dünyanın Sesi programında Burak Tatari'nin konuğu olan EDAM Direktörü Sinan Ülgen, Avrupa Birliği'nin (AB) &quot;Made in EU&quot; (Made in Europe) düzenlemesinde tıkanan müzakereleri ve Türkiye'nin dışlanma riskini değerlendirdi. Gümrük Birliği'ne rağmen Türk otomotiv ve sanayi sektörünün karşı karşıya kaldığı tehlikeleri, Ankara'nın olası misilleme adımlarını, Çin rekabetini ve AB-Hindistan serbest ticaret anlaşmasının Türkiye ekonomisine etkilerini rakamlarla anlattı.
+
+00:00 &quot;Made in EU&quot; Krizinde Son Durum: AB Konseyi'nde Görüşmeler Tıkandı!
+03:13 Siyaseten Dışlanırsak Ne Olacak? Türkiye'nin Gümrük Birliği ve Hukuk Kozu
+04:46 Haritada &quot;Made in Europe&quot;: Hangi Ülkeler Var, Türkiye Neden Yok?
+06:00 Otomotiv Devlerinin Gücü Yetmedi mi? Renault ve Volkswagen Gerçeği
+08:00 Avrupa Otomotiv Haritası ve Financial Times'ın &quot;Misilleme&quot; Haberi
+09:56 Türkiye AB'ye Misilleme mi Yapacak? Ankara'nın Yeni Yol Haritası
+14:46 Rakamlarla AB ve Çin Gerçeği: Avrupa Pazarı Neden Vazgeçilmez?
+18:27 AB'den 30 Yıllık Ortağa Duvar, Hindistan'a Ticaret Anlaşması!
+21:50 Siyasi Yakınlaşma Olmadan Ekonomik Entegrasyon Mümkün mü?
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="19" average="5.00" min="1" max="5"/>
+    <media:statistics views="4204"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:du9n0ppLagk</id>
+  <yt:videoId>du9n0ppLagk</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Burak Tatari ile Dünyanın Sesi | 18 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=du9n0ppLagk"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-18T18:28:19+00:00</published>
+  <updated>2026-12-19T00:12:36+00:00</updated>
+  <media:group>
+   <media:title>Burak Tatari ile Dünyanın Sesi | 18 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/du9n0ppLagk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/du9n0ppLagk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Burak Tatari ile Dünyanın Sesi | 18 Aralık
+
+Dünya hızla değişiyor, küresel gündem asla durmuyor. Sınırların ötesindeki en sıcak gelişmeler, dengeleri değiştiren olaylar ve haftaya damga vuran uluslararası haberler &quot;Dünyanın Sesi&quot;nde masaya yatırılıyor. Dünyanın nabzını tutan program, Burak Tatari’nin yalın ve çarpıcı sunumuyla ekranlarınıza geliyor. Gözünüz dünyada, kulağınız bizde olsun! Burak Tatari ile Dünyanın Sesi, her hafta sonu saat 17.00’de sizlerle.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#buraktatari #canlıyayın #sözcütv</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="1648"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:XvqNqtRAduw</id>
+  <yt:videoId>XvqNqtRAduw</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Türkiye Üretiyor, AB Dışlıyor! &quot;Made in EU&quot; Krizinde Misilleme Masada mı? Çarpıcı Hamle!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=XvqNqtRAduw"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-18T17:30:10+00:00</published>
+  <updated>2026-12-19T06:49:02+00:00</updated>
+  <media:group>
+   <media:title>Türkiye Üretiyor, AB Dışlıyor! &quot;Made in EU&quot; Krizinde Misilleme Masada mı? Çarpıcı Hamle!</media:title>
+   <media:content url="https://www.youtube.com/v/XvqNqtRAduw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/XvqNqtRAduw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Burak Tatari ile Dünyanın Sesi'ne konuk olan EDAM Direktörü Sinan Ülgen, Avrupa Birliği'nin Türkiye'yi dışarıda bırakan &quot;Made in EU&quot; (Made in Europe) düzenlemesinde tıkanan müzakereleri değerlendirdi. Gümrük Birliği anlaşmasına rağmen Türk sanayisini ve otomotiv sektörünü tehdit eden taslağa karşı Türkiye'nin elindeki hukuki kozlar, Avrupa otomotiv devlerinin lobi gücü ve Financial Times'ın gündeme taşıdığı olası misilleme senaryoları tüm detaylarıyla masaya yatırıldı.   
+
+
+00:00 &quot;Made in EU&quot; Düzenlemesinde Son Durum
+
+00:32 AB'de Müzakereler Neden Tıkandı? Kritik Tarih: 21 Aralık
+
+02:48 AB Masasında Türkiye'yi Kaç Ülke Savundu?
+
+04:08 Gümrük Birliği Kozu ve Hukuki Mücadele Şansı
+
+05:01 Haritada &quot;Made in Europe&quot;: Kimler Var, Kimler Dışlandı?
+
+06:12 Otomotiv Devlerinin Lobi Gücü Hükümetlere Neden Yetmedi?
+
+08:18 Avrupa Otomotiv Haritası: Yatırımlar Nereye Kayabilir?
+
+09:35 Financial Times Yazdı: Türkiye'den AB'ye Misilleme Uyarısı
+
+10:26 Türkiye Nasıl Bir Misilleme ve Yol Haritası İzlemeli?
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="89" average="5.00" min="1" max="5"/>
+    <media:statistics views="13990"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:mbQkNAOWNQY</id>
+  <yt:videoId>mbQkNAOWNQY</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>S-400'ler Endonezya'ya mı Gidiyor? F-35'LERDE 2027 TARİHİ! İlk Sevkiyat Ne Zaman?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=mbQkNAOWNQY"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-18T17:00:07+00:00</published>
+  <updated>2026-12-19T06:59:11+00:00</updated>
+  <media:group>
+   <media:title>S-400'ler Endonezya'ya mı Gidiyor? F-35'LERDE 2027 TARİHİ! İlk Sevkiyat Ne Zaman?</media:title>
+   <media:content url="https://www.youtube.com/v/mbQkNAOWNQY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/mbQkNAOWNQY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Sözcü Televizyonu'nda Burak Tatari'nin sunduğu Dünyanın Sesi programına konuk olan EDAM Direktörü Sinan Ülgen; Türkiye-AB ilişkilerini, &quot;Made in Europe&quot; düzenlemesini, AB-Hindistan ticaret anlaşmasının Türk ihracatçısına etkilerini, ABD'nin Türkiye'yi dışlayan Doğu Akdeniz yasa tasarısını ve F-35/S-400 sürecindeki son gelişmeleri değerlendirdi.
+Türkiye'nin Avrupa pazarına alternatifi var mı? Gümrük Birliği neden güncellenmeli? S-400'lerin üçüncü bir ülkeye devri ve 6 adet F-35 uçağının 2027 yılındaki olası teslimat takvimi nasıl işleyecek? Tüm detaylar Dünyanın Sesi'nde!
+
+00:00 Türkiye'siz Avrupa Sanayisi Mümkün mü?
+
+01:30 Avrupa Pazarının Alternatifi Var mı? Çin ve Afrika Gerçeği
+
+03:45 AB-Hindistan Ticaret Anlaşması Türkiye'yi Nasıl Etkileyecek?
+
+07:03 Siyasi Yakınlaşma Olmadan Ekonomik Entegrasyon Olur mu?
+
+09:23 ABD'den Türkiye'siz Doğu Akdeniz Yasa Tasarısı!
+
+12:25 MSB'den F-35 ve S-400 Açıklaması
+
+14:13 Sinan Ülgen'den Doğu Akdeniz Tasarısı Yorumu
+
+15:18 F-35'lerde İlk Sevkiyat Ne Zaman? 2027 Tarihi ve S-400 Şartı
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="1898"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

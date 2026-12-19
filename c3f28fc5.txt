@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<channel>
+<title>CNN TÜRK</title>
+<link>https://www.cnnturk.com</link>
+<description><![CDATA[Son Haberler]]></description>
+<language>tr</language>
+<managingEditor>internet@cnnturk.com (Internet CNN Türk)</managingEditor>
+<category>Haber</category>
+<image>
+<title>CNN TÜRK</title>
+<link>https://www.cnnturk.com</link>
+<url>https://static.cnnturk.com/images/favicon/cnnturk-logo.png</url>
+</image>
+<item>
+<guid isPermaLink="true">6b265b5ff653c0ca525fbf3d</guid>
+<link>https://www.cnnturk.com/video/ekonomi/merkez-bankasi-2027-yol-haritasi-3509272</link>
+<title><![CDATA[Merkez Bankası 2027 yol haritası]]></title>
+<description><![CDATA[Merkez Bankası, 2027 yılı para politikası yol haritasını açıkladı. Enflasyon hedefi yüzde 5 olarak korunurken, Para Politikası Kurulu gelecek yıl 8 toplantı gerçekleştirecek. Merkez Bankası'ndan paylaşılan metinde, faiz kararlarının enflasyon görünümüne göre alınacağı ve sıkı para politikası duruşunun sürdürüleceği belirtildi.]]></description>
+<pubDate>Sat, 19 Dec 2026 13:27:06 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/ekonomi/merkez-bankasi-2027-yol-haritasi-3509272"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b265bc8f653c0ca525fbf41.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b265aabca61aabc4554b474</guid>
+<link>https://www.cnnturk.com/turkiye/turistik-dogu-ekspresi-21-aralikta-yeniden-raylarda-3509270</link>
+<title><![CDATA[Turistik Doğu Ekspresi 21 Aralık’ta yeniden raylarda]]></title>
+<description><![CDATA[Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Turistik Doğu Ekspresi'nin 2026-2027 kış sezonu seferlerine 21 Aralık Pazartesi günü başlayacağını bildirdi. Bakan Uraloğlu, “Ankara-Kars güzergâhında yeni sezon boyunca karşılıklı toplam 70 sefer düzenleyeceğiz.” dedi.
+]]></description>
+<pubDate>Sat, 19 Dec 2026 13:23:14 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/turistik-dogu-ekspresi-21-aralikta-yeniden-raylarda-3509270"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b265ad8ca61aabc4554b476.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b26566df653c0ca525fbf27</guid>
+<link>https://www.cnnturk.com/video/turkiye/cnn-turk-mkede-iste-milli-silahlar-3509264</link>
+<title><![CDATA[CNN TÜRK MKE'de: İşte millî silahlar!]]></title>
+<description><![CDATA[Türkiye, son zamanlarda savunma alanında silah gücünün gelişimiyle dikkat çekiyor. Millî Savunma Bakanlığı'na bağlı Makine ve Kimya Endüstrisi'nin Kırıkkale'deki silah fabrikasında ise birbirinden önemli ve sahada oyun bozucu silahların üretimi gerçekleştiriliyor. CNN TÜRK ekibi ise o üretim yolculuğu sonrasında Türk Silahlı Kuvvetleri'nin envanterine giren silahların sergisini görüntüledi.
+]]></description>
+<pubDate>Sat, 19 Dec 2026 13:10:14 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/cnn-turk-mkede-iste-milli-silahlar-3509264"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b2656a8f653c0ca525fbf29.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b2655a1f653c0ca525fbf23</guid>
+<link>https://www.cnnturk.com/ekonomi/tcmb-2027-toplanti-takvimini-acikladi-para-politikasi-kurulu-8-kez-toplanacak-3509263</link>
+<title><![CDATA[TCMB 2027 toplantı takvimini açıkladı: Para Politikası Kurulu 8 kez toplanacak]]></title>
+<description><![CDATA[Türkiye Cumhuriyet Merkez Bankası (TCMB), 2027 yılında izleyeceği para politikalarına ilişkin yol haritasını yayımladı. Açıklamaya göre Para Politikası Kurulu (PPK), önceden duyurulacak takvim kapsamında gelecek yıl 8 toplantı gerçekleştirecek.]]></description>
+<pubDate>Sat, 19 Dec 2026 13:04:45 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/ekonomi/tcmb-2027-toplanti-takvimini-acikladi-para-politikasi-kurulu-8-kez-toplanacak-3509263"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b2656b9f653c0ca525fbf2b.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b264e2cf653c0ca525fbf11</guid>
+<link>https://www.cnnturk.com/video/turkiye/kademden-kadinlara-teknoloji-destegi-30-girisimci-8-gun-boyunca-projelerini-gelistirdi-3509258</link>
+<title><![CDATA[KADEM'den kadınlara teknoloji desteği: 30 girişimci 8 gün boyunca projelerini geliştirdi]]></title>
+<description><![CDATA[KADEM, 10 yıldır sürdürdüğü İnovasyonda Kadın Programı'nı bu yıl ilk kez uluslararası boyuta taşıdı. 22 ülkeden seçilen 30 kadın girişimci, geliştirdikleri projelerle teknolojide sınırları aştı. Projelerini uluslararası pazara taşıdı.]]></description>
+<pubDate>Sat, 19 Dec 2026 12:58:26 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/kademden-kadinlara-teknoloji-destegi-30-girisimci-8-gun-boyunca-projelerini-gelistirdi-3509258"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b2653e0f653c0ca525fbf16.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b2652027c5d4a2d17ae00d4</guid>
+<link>https://www.cnnturk.com/spor/bugun-hangi-maclar-var-19-aralik-2026-cumartesi-gunu-mac-programi-karsilasma-saatleri-ve-canli-yayin-bilgileri-3509262</link>
+<title><![CDATA[BUGÜN HANGİ MAÇLAR VAR? 19 Aralık 2026 Cumartesi Günü Maç Programı, Karşılaşma Saatleri ve Canlı Yayın Bilgileri]]></title>
+<description><![CDATA[19 Aralık 2026 Cumartesi günü futbolseverleri heyecan dolu karşılaşmalar bekliyor. Trendyol Süper Lig'de Galatasaray, sahasında Alanyaspor ile karşı karşıya gelecek. Avrupa liglerinde ise Liverpool-Tottenham, Roma-Juventus, RB Leipzig-Borussia Dortmund ve Barcelona-Real Sociedad mücadeleleri dikkat çekiyor. Günün maç programı, futbol tutkunları tarafından yakından takip edilirken karşılaşmaların başlama saatleri ve canlı yayınlanacağı kanallar da merak ediliyor. Peki, bugün hangi maçlar var? Galatasaray maçı saat kaçta, hangi kanalda yayınlanacak? Liverpool, Juventus ve Barcelona'nın maçları ne zaman? İşte 19 Aralık 2026 Cumartesi gününün maç programı, karşılaşma saatleri ve canlı yayın bilgileri.]]></description>
+<pubDate>Sat, 19 Dec 2026 12:49:48 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/bugun-hangi-maclar-var-19-aralik-2026-cumartesi-gunu-mac-programi-karsilasma-saatleri-ve-canli-yayin-bilgileri-3509262"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b2652c37c5d4a2d17ae00dd.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b265097ca61aabc4554b463</guid>
+<link>https://www.cnnturk.com/turkiye/bahceli-acikladi-mhp-kongresi-7-subatta-yapilacak-3509260</link>
+<title><![CDATA[Bahçeli açıkladı! MHP Kongresi 7 Şubat'ta yapılacak]]></title>
+<description><![CDATA[Milliyetçi Hareket Partisi Genel Başkanı Devlet Bahçeli, partisinin 15’inci Olağan Kurultay Sürecine” ilişkin yazılı bir açıklamada bulundu. ​Bahçeli "Parti olarak önümüzdeki dönemde program, politika, proje ve kadrolarımızla Türkiye’nin önünde açılacak huzur ve refah sayfalarının irfan mürekkebi, hakikat kalemi olacağımıza inanıyor; “Terörsüz Türkiye ve Terörsüz Bölge” hedeflerinin huzurlu, güvenli ve müreffeh bir dünyanın inşasına vesile olacağından şüphe duymuyorum." ifadelerini kullandı.]]></description>
+<pubDate>Sat, 19 Dec 2026 12:42:52 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/bahceli-acikladi-mhp-kongresi-7-subatta-yapilacak-3509260"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b265129ca61aabc4554b465.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b2650aa9d0a5877d1f78c1b</guid>
+<link>https://www.cnnturk.com/spor/arjantinde-muhtesem-kapisma-belgrano-river-plate-finali-d-smart-ekranlarinda-3509261</link>
+<title><![CDATA[Arjantin'de muhteşem kapışma: Belgrano - River Plate finali D-Smart ekranlarında]]></title>
+<description><![CDATA[Arjantin futbolunda sezonun en çekişmeli kapışmalarından olan Arjantin Şampiyonlar Kupası’nda (Trofeo de Campeones) Apertura şampiyonu Belgrano ile Clausura’yı kazanan River Plate karşı karşıya gelecek. Cordoba kentindeki Mario Alberto Kempes Stadı’nda oynanacak muhteşem final, bu gece saat 01.30’da D-Smart’tan canlı olarak yayınlanacak.]]></description>
+<pubDate>Sat, 19 Dec 2026 12:40:07 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/arjantinde-muhtesem-kapisma-belgrano-river-plate-finali-d-smart-ekranlarinda-3509261"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b2650f19d0a5877d1f78c1d.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b264adbf653c0ca525fbf01</guid>
+<link>https://www.cnnturk.com/spor/basketbol/galatasarayda-isil-alben-donemi-sona-erdi-ayriligin-perde-arkasini-acikladi-3509255</link>
+<title><![CDATA[Galatasaray'da Işıl Alben dönemi sona erdi! Ayrılığın perde arkasını açıkladı]]></title>
+<description><![CDATA[Galatasaray Kadın Basketbol Takımı'nda önemli bir ayrılık yaşandı. Sarı-kırmızılı kulüp, Genel Koordinatörlük görevini yürüten Işıl Alben ile karşılıklı anlaşarak yolların ayrıldığını duyurdu. Alben ise veda mesajında ayrılık sürecine ilişkin dikkat çeken açıklamalarda bulundu.]]></description>
+<pubDate>Sat, 19 Dec 2026 12:18:12 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/basketbol/galatasarayda-isil-alben-donemi-sona-erdi-ayriligin-perde-arkasini-acikladi-3509255"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b264b86f653c0ca525fbf03.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b2648567c5d4a2d17ae00c1</guid>
+<link>https://www.cnnturk.com/kultur-sanat/kadem-uluslararasi-kadin-girisimcileri-odullendirdi-3509254</link>
+<title><![CDATA[KADEM, uluslararası kadın girişimcileri ödüllendirdi]]></title>
+<description><![CDATA[Kadın ve Demokrasi Vakfı'nın (KADEM) bu yıl ilk kez uluslararası ölçekte düzenlediği 10. İnovasyonda Kadın Girişimcilik Kampı’nın birincisi, 'Bionic Soul' projesiyle Tunuslu girişimci Oumayma Jouini oldu. İthal ürünlerin yaklaşık yarı fiyatına protez üreten projesiyle birincilik ödülüne layık görülen Jouini’yi, AlgBio projesiyle Türkiye ve ABD’den Selen Şenal, SmartWTI projesiyle Ürdün’den Heba Asaad takip etti. 22 ülkeden 430 başvurunun yapıldığı ve 30 kadın girişimcinin katıldığı programda, dereceye giren üç girişimciye toplam 17 bin 500 dolar ödül verildi.]]></description>
+<pubDate>Sat, 19 Dec 2026 12:16:34 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/kultur-sanat/kadem-uluslararasi-kadin-girisimcileri-odullendirdi-3509254"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b264ac77c5d4a2d17ae00c8.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b2621717c5d4a2d17ae0094</guid>
+<link>https://www.cnnturk.com/turkiye/m12-metro-hatti-acildi-mi-ne-zaman-acilacak-umraniye-atasehir-goztepe-metro-hatti-duraklari-ve-guzergahi-3509169</link>
+<title><![CDATA[M12 METRO HATTI AÇILDI MI, NE ZAMAN AÇILACAK? Ümraniye-Ataşehir-Göztepe Metro Hattı Durakları ve Güzergahı!]]></title>
+<description><![CDATA[İstanbul Anadolu Yakası'nda ulaşımı kolaylaştıracak M12 Ümraniye-Ataşehir-Göztepe Metro Hattı için beklenen tarih belli oldu. Hizmete girecek metro hattı, üç ilçeyi 21 dakikada birbirine bağlayacak. İlk etapta 9 istasyonun açılacağı hatta iki durak ise 2027'nin ilk yarısında yolcu kabul etmeye başlayacak. Peki, M12 metrosu ne zaman açılacak? Ümraniye-Ataşehir-Göztepe metro hattının durakları hangileri ve güzergâhı nereden geçiyor? İşte merak edilen tüm detaylar.]]></description>
+<pubDate>Sat, 19 Dec 2026 12:16:36 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/m12-metro-hatti-acildi-mi-ne-zaman-acilacak-umraniye-atasehir-goztepe-metro-hatti-duraklari-ve-guzergahi-3509169"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b2621837c5d4a2d17ae0096.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b262e6a7c5d4a2d17ae00a9</guid>
+<link>https://www.cnnturk.com/magazin/dizi/18-aralik-2026-reyting-sonuclari-kizilcik-serbeti-tasacak-bu-deniz-total-ab-ve-abc1-siralamasi-3509187</link>
+<title><![CDATA[18 ARALIK 2026 REYTİNG SONUÇLARI: Kızılcık Şerbeti, Taşacak Bu Deniz Total, AB ve ABC1 Sıralaması]]></title>
+<description><![CDATA[18 Aralık 2026 Cuma akşamı televizyon kanallarında yayınlanan dizi, yarışma ve filmler izleyicilerin gündeminde yer aldı. Show TV'nin sevilen dizisi Kızılcık Şerbeti ve TRT 1 ekranlarının Taşacak Bu Deniz yapımı yeni bölümleriyle seyirci karşısına çıktı. Kanal D'de Beyaz'la Joker, TV8'de ise MasterChef Türkiye izleyicilerle buluştu. ATV'de Dayı: Bir Adamın Hikayesi, Star TV'de Hababam Sınıfı filmi yayınlandı. Peki, 18 Aralık 2026 Cuma günü en çok hangi yapım izlendi? Reyting birincisi hangi program oldu? Total, AB ve ABC1 kategorilerinde zirveye yerleşen yapım belli oldu mu? İşte 18 Aralık 2026 reyting sonuçları ve günün merak edilen sıralaması.]]></description>
+<pubDate>Sat, 19 Dec 2026 12:09:56 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/dizi/18-aralik-2026-reyting-sonuclari-kizilcik-serbeti-tasacak-bu-deniz-total-ab-ve-abc1-siralamasi-3509187"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b262eb57c5d4a2d17ae00ab.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b264836f653c0ca525fbef4</guid>
+<link>https://www.cnnturk.com/spor/nba/stephen-curry-nba-tarihinde-ilk-15e-girdi-3509253</link>
+<title><![CDATA[Stephen Curry, NBA tarihinde ilk 15'e girdi]]></title>
+<description><![CDATA[NBA'de Golden State Warriors forması giyen Stephen Curry, Toronto Raptors karşısında elde ettiği 19 sayıyla önemli bir başarıya imza attı. ABD'li yıldız, lig tarihinin en skorer oyuncuları listesinde iki basamak yükselerek 15. sıraya yerleşti.]]></description>
+<pubDate>Sat, 19 Dec 2026 12:06:43 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/nba/stephen-curry-nba-tarihinde-ilk-15e-girdi-3509253"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b26487af653c0ca525fbef7.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b2647ddf653c0ca525fbeef</guid>
+<link>https://www.cnnturk.com/video/dunya/yunan-basinindan-atinaya-f-35-tepkisi-turkiyeyi-engellemek-cikmaz-sokak-3509252</link>
+<title><![CDATA[Yunan basınından Atina'ya f-35 tepkisi: "Türkiye'yi engellemek çıkmaz sokak"]]></title>
+<description><![CDATA[ABD Başkanı Trump'ın Türkiye'ye F-35 satışının önünü açan açıklaması Atina'da rahatsızlık yarattı. Yunanistan'da Türkiye'yi engelleme politikası tartışmaya açıldı. Yunan basınında, Türkiye'yi engelleme politikasının başarısızlığı tartışılırken Atina'ya strateji değişikliği çağrısı yapıldı.]]></description>
+<pubDate>Sat, 19 Dec 2026 12:04:37 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/dunya/yunan-basinindan-atinaya-f-35-tepkisi-turkiyeyi-engellemek-cikmaz-sokak-3509252"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b26485ef653c0ca525fbef6.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b26472bf653c0ca525fbeea</guid>
+<link>https://www.cnnturk.com/finans-haberler/bu-hafta-yatirim-araclari-ne-kazandirdi-borsa-yukseldi-altin-geriledi-3509251</link>
+<title><![CDATA[Bu hafta yatırım araçları ne kazandırdı? Borsa yükseldi, altın geriledi]]></title>
+<description><![CDATA[Borsa İstanbul'da işlem gören hisse senetleri haftayı yüzde 2,17 yükselişle tamamlarken dolar/TL de yüzde 0,40 değer kazandı. Avro/TL yüzde 0,49, gram altın ise yüzde 1,32 geriledi.]]></description>
+<pubDate>Sat, 19 Dec 2026 12:00:30 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/finans-haberler/bu-hafta-yatirim-araclari-ne-kazandirdi-borsa-yukseldi-altin-geriledi-3509251"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b264792f653c0ca525fbeec.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b264674f653c0ca525fbee3</guid>
+<link>https://www.cnnturk.com/spor/futbol/besiktasin-borcu-aciklandi-iste-siyah-beyazli-kulubun-son-mali-tablosu-3509250</link>
+<title><![CDATA[Beşiktaş'ın borcu açıklandı! İşte siyah-beyazlı kulübün son mali tablosu]]></title>
+<description><![CDATA[Beşiktaş Kulübünün gerçekleştirilen divan kurulu toplantısında güncel borç miktarı kamuoyuyla paylaşıldı. Siyah-beyazlıların toplam borcunun 32 milyar 957 milyon 557 bin 917 liraya ulaştığı açıklandı.]]></description>
+<pubDate>Sat, 19 Dec 2026 11:56:59 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/besiktasin-borcu-aciklandi-iste-siyah-beyazli-kulubun-son-mali-tablosu-3509250"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/69da0fe36439ca6a0cc76269.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b26449f9d0a5877d1f78c0b</guid>
+<link>https://www.cnnturk.com/magazin/merve-nur-bengi-smart-sahneye-konuk-oldu-3509249</link>
+<title><![CDATA[Merve Nur Bengi ‘Smart Sahne’ye konuk oldu]]></title>
+<description><![CDATA[Kanal D’nin sevilen dizisi “Güller ve Günahlar”da Sedef karakterine hayat veren Merve Nur Bengi, anne olmayı çok istediği belirterek “Kendinden bir parça doğurmak mucizevi bir şey.” dedi.]]></description>
+<pubDate>Sat, 19 Dec 2026 11:48:28 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/merve-nur-bengi-smart-sahneye-konuk-oldu-3509249"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b2644d59d0a5877d1f78c0d.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b264159f653c0ca525fbedb</guid>
+<link>https://www.cnnturk.com/ekonomi/turkiyede-yuksek-teknolojili-girisim-sayisi-10-yilda-yuzde-91-7-artti-3509248</link>
+<title><![CDATA[Türkiye'de yüksek teknolojili girişim sayısı 10 yılda yüzde 91,7 arttı]]></title>
+<description><![CDATA[Türkiye imalat sanayisinde yüksek teknoloji alanında faaliyet gösteren yeni girişimlerin sayısı son 10 yılda önemli ölçüde yükseldi. TÜİK verilerine göre 2016'da 277 olan yüksek teknolojili yeni girişim sayısı, 2025 yılında 531'e ulaştı. Böylece 10 yıllık dönemde yüzde 91,7'lik artış kaydedildi.]]></description>
+<pubDate>Sat, 19 Dec 2026 11:35:38 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/ekonomi/turkiyede-yuksek-teknolojili-girisim-sayisi-10-yilda-yuzde-91-7-artti-3509248"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b2641d3f653c0ca525fbedd.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b263395f653c0ca525fbeab</guid>
+<link>https://www.cnnturk.com/video/turkiye/2027de-kac-gun-resmi-tatil-var-hangi-tatiller-hafta-sonuyla-birlesecek-3509190</link>
+<title><![CDATA[2027'de kaç gün resmî tatil var? Hangi tatiller hafta sonuyla birleşecek?]]></title>
+<description><![CDATA[Yeni yıla sayılı günler kaldı. 2027’nin resmî tatil takvimi belli oldu. Yeni yılda bazı resmî tatiller hafta sonuyla birleşiyor. 19 Mayıs ise Kurban Bayramı’nın son gününe denk geliyor. Peki, 2027’de hangi günler tatil olacak? Ayrıntıları Ayşe Efe aktardı.
+
+]]></description>
+<pubDate>Sat, 19 Dec 2026 11:28:38 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/2027de-kac-gun-resmi-tatil-var-hangi-tatiller-hafta-sonuyla-birlesecek-3509190"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b2633fdf653c0ca525fbeb0.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b263ecfca61aabc4554b44b</guid>
+<link>https://www.cnnturk.com/turkiye/kirmizi-bultenle-araniyordu-suc-orgutu-yoneticisi-camgoz-yakalandi-3509246</link>
+<title><![CDATA[Kırmızı bültenle aranıyordu: Suç örgütü yöneticisi Camgöz yakalandı]]></title>
+<description><![CDATA[İçişleri Bakanlığı, çeşitli suçlardan kırmızı bültenle uluslararası seviyede ve 16 ayrı yakalama emriyle ulusal seviyede aranan organize suç örgütü yöneticisi Lider Camgöz'ün Arjantin'de yakalandığını ve Türkiye'ye getirileceğini açıkladı.
+]]></description>
+<pubDate>Sat, 19 Dec 2026 11:27:03 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/kirmizi-bultenle-araniyordu-suc-orgutu-yoneticisi-camgoz-yakalandi-3509246"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b263f26ca61aabc4554b44d.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b263dcb9d0a5877d1f78c04</guid>
+<link>https://www.cnnturk.com/teknoloji/astra-dudak-okuyor-3509245</link>
+<title><![CDATA[Astra dudak okuyor]]></title>
+<description><![CDATA[OpenAI’ın yeni amiral gemisi GPT-6.3 Astra’nın marifetleri bir bir ortaya çıkıyor. Sosyal medyada paylaşılan bazı örnekler “Bu kadar da olmaz artık” tepkilerine neden oldu.]]></description>
+<pubDate>Sat, 19 Dec 2026 11:19:06 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/teknoloji/astra-dudak-okuyor-3509245"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b263df19d0a5877d1f78c06.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b263b6f9d0a5877d1f78bf6</guid>
+<link>https://www.cnnturk.com/kultur-sanat/bakan-ersoy-duyurdu-555-yillik-hat-sanati-mirasi-dijital-dunyada-bulustu-3509243</link>
+<title><![CDATA[Bakan Ersoy duyurdu! 555 yıllık hat sanatı mirası dijital dünyada buluştu]]></title>
+<description><![CDATA[Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, en eski tarihli örneği 1471 yılına uzanan 253 murakka'nın ilk kez toplu bir katalog hâlinde dijital erişime açıldığını duyurdu. Hat sanatının büyük ustalarının eserlerini, tezhip, ebru ve cilt gibi kitap sanatlarının seçkin örneklerini ve Fatih Sultan Mehmed ile Kanuni Sultan Süleyman’a atfedilen tuğraları bir araya getiren katalogda yaklaşık 200 hattatın imzası bulunuyor.]]></description>
+<pubDate>Sat, 19 Dec 2026 11:14:18 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/kultur-sanat/bakan-ersoy-duyurdu-555-yillik-hat-sanati-mirasi-dijital-dunyada-bulustu-3509243"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b263ca09d0a5877d1f78bf8.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b263b67f653c0ca525fbebc</guid>
+<link>https://www.cnnturk.com/ekonomi/aselsan-tolun-f-ile-tek-sortide-dort-hedefi-vurdu-3509242</link>
+<title><![CDATA[ASELSAN TOLUN F ile tek sortide dört hedefi vurdu]]></title>
+<description><![CDATA[ASELSAN tarafından geliştirilen TOLUN akıllı mühimmat ailesinin parçacık tesirli harp başlığına sahip yeni varyantı TOLUN F, F-16 savaş uçağından gerçekleştirilen dörtlü salvo atışında hedefleri başarıyla vurdu. Test kapsamında 100 metre aralıklarla yan yana konumlandırılan hedefler, tek sortide hassas şekilde imha edildi.]]></description>
+<pubDate>Sat, 19 Dec 2026 13:15:16 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/ekonomi/aselsan-tolun-f-ile-tek-sortide-dort-hedefi-vurdu-3509242"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b263c07f653c0ca525fbec4.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b263b76f653c0ca525fbebe</guid>
+<link>https://www.cnnturk.com/spor/futbol/galatasarayda-alanyaspor-oncesi-surpriz-kadro-okan-buruk-rotasyona-gidiyor-3509244</link>
+<title><![CDATA[Galatasaray’da Alanyaspor öncesi sürpriz kadro! Okan Buruk rotasyona gidiyor]]></title>
+<description><![CDATA[Galatasaray, Süper Lig’in 16. haftasında RAMS Park’ta Alanyaspor’u ağırlamaya hazırlanırken Teknik Direktör Okan Buruk, geçen haftaki Eyüpspor maçına göre farklı bir ilk 11’le sahaya çıkmayı planlıyor.]]></description>
+<pubDate>Sat, 19 Dec 2026 11:10:12 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/galatasarayda-alanyaspor-oncesi-surpriz-kadro-okan-buruk-rotasyona-gidiyor-3509244"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b263bdff653c0ca525fbec0.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b263b279d0a5877d1f78bf0</guid>
+<link>https://www.cnnturk.com/teknoloji/nvidia-hisseleri-cakildi-3509241</link>
+<title><![CDATA[Nvidia hisseleri çakıldı]]></title>
+<description><![CDATA[Nvidia CEO’su Jensen Huang’ın özel hayatıyla ilgili iddialar manşetlerden düşmek bilmiyor. Bu arada teknoloji devinin hisseleri ekim ayından bu yana değerinin yarısını da kaybetti.]]></description>
+<pubDate>Sat, 19 Dec 2026 11:07:57 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/teknoloji/nvidia-hisseleri-cakildi-3509241"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b263b549d0a5877d1f78bf2.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b263ae89d0a5877d1f78be7</guid>
+<link>https://www.cnnturk.com/teknoloji/efsane-gtx-10un-ensesine-yapisti-3509239</link>
+<title><![CDATA[Efsane GTX 10’un ensesine yapıştı]]></title>
+<description><![CDATA[Nvidia’nın yeni ekran kartları piyasaya çıktığında epey eleştiri almıştı. Üstüne bir de stok sıkıntısı ve yüksek fiyatlar eklenmişti. Gelin görün ki RTX 50 serisi Steam’de önceki üç nesli neredeyse ikiye katladı.]]></description>
+<pubDate>Sat, 19 Dec 2026 11:06:32 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/teknoloji/efsane-gtx-10un-ensesine-yapisti-3509239"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b263b039d0a5877d1f78be9.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b263ab69d0a5877d1f78bde</guid>
+<link>https://www.cnnturk.com/teknoloji/yeni-islemci-eski-islemcinin-gerisinde-kaldi-3509238</link>
+<title><![CDATA[Yeni işlemci eski işlemcinin gerisinde kaldı]]></title>
+<description><![CDATA[Intel’in merakla beklenen Nova Lake işlemcilerinin yeni test sonuçları ortaya çıktı. Core Ultra 7 her iki testte de selefine fark atarken Core Ultra 5’in karnesi biraz karışık.]]></description>
+<pubDate>Sat, 19 Dec 2026 11:05:43 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/teknoloji/yeni-islemci-eski-islemcinin-gerisinde-kaldi-3509238"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b263ac19d0a5877d1f78be0.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b263a5af653c0ca525fbeb5</guid>
+<link>https://www.cnnturk.com/spor/futbol/kanaryanin-en-buyuk-silahi-cezali-greenwood-amedsporda-forma-giyemeyecek-3509235</link>
+<title><![CDATA[Kanarya’nın en büyük silahı cezalı: Greenwood Amedspor’a karşı forma giyemeyecek]]></title>
+<description><![CDATA[Fenerbahçe, Süper Lig’in 16. haftasında deplasmanda Kasımpaşa ile 0-0 berabere kalarak 2 puan bıraktı ve devre arasına puan kaybıyla girdi. Ancak maçın en kritik gelişmesi sahadaki skor değil, Mason Greenwood’un gördüğü sarı kart oldu.]]></description>
+<pubDate>Sat, 19 Dec 2026 11:05:39 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/spor/futbol/kanaryanin-en-buyuk-silahi-cezali-greenwood-amedsporda-forma-giyemeyecek-3509235"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b263a5df653c0ca525fbeb7.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b263a6b9d0a5877d1f78bd5</guid>
+<link>https://www.cnnturk.com/teknoloji/fiziksel-sim-yuvasi-tamamen-kalkabilir-3509236</link>
+<title><![CDATA[Fiziksel SIM yuvası tamamen kalkabilir]]></title>
+<description><![CDATA[Önümüzdeki yıl iPhone’un 20. yıl dönümünü kutlamaya hazırlanan Apple’ın, bu özel kilometre taşı için dört yeni üst segment model üzerinde çalıştığı bir süredir teknoloji gündemini meşgul ediyor.]]></description>
+<pubDate>Sat, 19 Dec 2026 11:04:54 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/teknoloji/fiziksel-sim-yuvasi-tamamen-kalkabilir-3509236"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b263a9e9d0a5877d1f78bd7.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b263a179d0a5877d1f78bcf</guid>
+<link>https://www.cnnturk.com/teknoloji/yapay-zeka-ozelliklerini-erteledi-3509234</link>
+<title><![CDATA[Yapay zekâ özelliklerini erteledi]]></title>
+<description><![CDATA[Apple, yeni nesil akıllı saatleri Apple Watch Series 12 ve Apple Watch Ultra 4 modelleri için duyurduğu ve "Ses Zekâsı" paketi kapsamında yer alan Siri Recap ve Live Rewind özelliklerinin genel kullanıma sunulma takvimini erteledi.]]></description>
+<pubDate>Sat, 19 Dec 2026 11:03:29 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/teknoloji/yapay-zeka-ozelliklerini-erteledi-3509234"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b263a4b9d0a5877d1f78bd1.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b263885ca61aabc4554b43e</guid>
+<link>https://www.cnnturk.com/ekonomi/bakan-kacir-duyurdu-250-milyon-dolarlik-bir-finansman-anlasmasi-imzaladik-3509233</link>
+<title><![CDATA[Bakan Kacır duyurdu: 250 milyon dolarlık bir finansman anlaşması imzaladık]]></title>
+<description><![CDATA[Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, İslam Kalkınma Bankası ile son dönemde Türkiye'de yeşil sanayileşme alanında son dönemde 250 milyon dolarlık bir finansman anlaşması imzaladıklarını hatırlatarak, “Türkiye'de KOBİ'lerin finansmanına yönelik ortak projeler yürütmek ve yeni nesil teknoparkların kuruluşunda İslam Kalkınma Bankası kaynaklarından yararlanmak üzere çok daha sıkı iş birliklerine imza atacağız.” dedi.
+]]></description>
+<pubDate>Sat, 19 Dec 2026 10:57:50 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/ekonomi/bakan-kacir-duyurdu-250-milyon-dolarlik-bir-finansman-anlasmasi-imzaladik-3509233"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b26389dca61aabc4554b440.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b2632caf653c0ca525fbea1</guid>
+<link>https://www.cnnturk.com/turkiye/hakkaride-kaya-bali-toplarken-ucurumdan-dustu-8-saat-sonra-aci-haber-geldi-3509189</link>
+<title><![CDATA[Hakkari'de kaya balı toplarken uçurumdan düştü! 8 saat sonra acı haber geldi]]></title>
+<description><![CDATA[Hakkari'nin Yüksekova ilçesinde kaya balı toplamak için dağlık bölgeye giden 45 yaşındaki Yakup Şedal, yaklaşık 300 metrelik uçurumdan düşerek yaşamını yitirdi. Yakınlarının ihbarı üzerine bölgeye sevk edilen ekipler, zorlu arazi koşullarında başlattıkları arama kurtarma çalışmalarını yaklaşık 8 saatte tamamladı. Şedal'ın cansız bedenine ulaşan ekipler, cenazeyi bulunduğu bölgeden çıkardı.]]></description>
+<pubDate>Sat, 19 Dec 2026 10:33:57 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/hakkaride-kaya-bali-toplarken-ucurumdan-dustu-8-saat-sonra-aci-haber-geldi-3509189"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b263352f653c0ca525fbea7.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b2633c01343c5c5d3c81d66</guid>
+<link>https://www.cnnturk.com/yerel-haberler/hakkari/yuksekova/kaya-bali-toplarken-300-metrelik-ucuruma-dusup-oldu-3509228</link>
+<title><![CDATA[Kaya balı toplarken 300 metrelik uçuruma düşüp öldü]]></title>
+<description><![CDATA[Kaya balı toplarken 300 metrelik uçuruma düşüp öldü]]></description>
+<pubDate>Sat, 19 Dec 2026 10:30:41 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/yerel-haberler/hakkari/yuksekova/kaya-bali-toplarken-300-metrelik-ucuruma-dusup-oldu-3509228"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b2633be1343c5c5d3c81d5f.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b2633c91343c5c5d3c81d74</guid>
+<link>https://www.cnnturk.com/yerel-haberler/kirikkale/kirikkalede-kudus-benim-projesi-kapsaminda-etkinlik-duzenlendi-3509231</link>
+<title><![CDATA[Kırıkkale'de Kudüs Ben'im Projesi kapsamında etkinlik düzenlendi]]></title>
+<description><![CDATA[Kırıkkale'de Kudüs Ben'im Projesi kapsamında etkinlik düzenlendi]]></description>
+<pubDate>Sat, 19 Dec 2026 10:30:41 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/yerel-haberler/kirikkale/kirikkalede-kudus-benim-projesi-kapsaminda-etkinlik-duzenlendi-3509231"/>
+</item>
+<item>
+<guid isPermaLink="true">6b2633bd1343c5c5d3c81d5e</guid>
+<link>https://www.cnnturk.com/yerel-haberler/eskisehir/eskisehirde-ogretmenlere-cocuklar-icin-felsefe-atolyesi-duzenlendi-3509227</link>
+<title><![CDATA[Eskişehir'de öğretmenlere çocuklar için felsefe atölyesi düzenlendi]]></title>
+<description><![CDATA[Eskişehir'de öğretmenlere çocuklar için felsefe atölyesi düzenlendi]]></description>
+<pubDate>Sat, 19 Dec 2026 10:30:41 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/yerel-haberler/eskisehir/eskisehirde-ogretmenlere-cocuklar-icin-felsefe-atolyesi-duzenlendi-3509227"/>
+</item>
+</channel>
+</rss>

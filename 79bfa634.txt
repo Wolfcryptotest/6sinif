@@ -1,0 +1,733 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCn6dNfiRE_Xunu7iMyvD7AA"/>
+ <id>yt:channel:n6dNfiRE_Xunu7iMyvD7AA</id>
+ <yt:channelId>n6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+ <title>Habertürk TV</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA"/>
+ <author>
+  <name>Habertürk TV</name>
+  <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+ </author>
+ <published>2012-04-05T07:48:26+00:00</published>
+ <entry>
+  <id>yt:video:SLcd6DuoCJI</id>
+  <yt:videoId>SLcd6DuoCJI</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>New York'ta Cadde Ortadan İkiye Ayrıldı! 49. Sokak'ta Dev Yol Çökmesi Kamerada #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/SLcd6DuoCJI"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-19T10:30:35+00:00</published>
+  <updated>2026-12-19T10:30:36+00:00</updated>
+  <media:group>
+   <media:title>New York'ta Cadde Ortadan İkiye Ayrıldı! 49. Sokak'ta Dev Yol Çökmesi Kamerada #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/SLcd6DuoCJI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/SLcd6DuoCJI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD'nin New York kentinde, 49. Sokak (49 St) üzerindeki işlek bir kavşakta meydana gelen dev yol çökmesi paniğe yol açtı. Asfaltın büyük bir bölümünün çökerek parçalanması sonucu caddenin ortasında metrelerce genişliğinde derin bir çukur oluştu. Olayın ardından bölgeye sevk edilen New York Çevre Koruma Departmanı (DEP) ve belediye ekipleri, kavşağı güvenlik şeridi ve dubalarla trafiğe kapattı.
+
+Yüksek açıdan kaydedilen görüntülerde, parçalanmış asfalt blokları, dev çukurun etrafında inceleme yapan baretli ekipler ve bölgede çalışma başlatan iş makineleri yer aldı. Ekiplerin çökmenin nedenini belirlemek ve yolu onarmak için başlattığı çalışmalar kameralara yansıdı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="18"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:fcuybgqcLLg</id>
+  <yt:videoId>fcuybgqcLLg</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Para Gönderirken Şaka Yapanlar Dikkat: Banka Hesabınız Bloke Olabilir!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=fcuybgqcLLg"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-19T10:30:09+00:00</published>
+  <updated>2026-12-19T10:30:10+00:00</updated>
+  <media:group>
+   <media:title>Para Gönderirken Şaka Yapanlar Dikkat: Banka Hesabınız Bloke Olabilir!</media:title>
+   <media:content url="https://www.youtube.com/v/fcuybgqcLLg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/fcuybgqcLLg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Para transferlerinde açıklama bölümüne arkadaş çevresi arasında şaka amacıyla yazılan &quot;fidye&quot;, &quot;silah&quot;, &quot;rüşvet&quot;, &quot;haraç&quot;, &quot;bomba&quot; veya &quot;kara para&quot; gibi ifadeler ciddi hukuki sonuçlara yol açabiliyor. Habertürk TV ekranlarında yayınlanan Burası Hafta Sonu programında Murat Güloğlu'nun sorularını yanıtlayan Hukukçu Avukat Çağrı Cangır, EFT ve havale açıklamalarının ciddiyetini ve bankaların yasal yükümlülüklerini değerlendirdi.
+
+Vatandaşların IBAN ve tutar kontrolüne gösterdiği özeni açıklama kısmına da göstermesi gerektiğini vurgulayan Cangır, bu tür ifadelerin banka hesaplarında geçici blokelere neden olabileceğini belirtti. &quot;Banka vatandaşlarımızın arkadaşı değildir&quot; uyarısında bulunan Cangır, 5549 sayılı Kanun'un 4. maddesi uyarınca bankaların herhangi bir parasal alt sınır gözetmeksizin ve suçun kesin ispatını aramaksızın, şüphe uyandıran her işlemi Mali Suçları Araştırma Kurulu'na (MASAK) bildirmekle yükümlü olduğunu hatırlattı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="8"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:-23AZm3HNfI</id>
+  <yt:videoId>-23AZm3HNfI</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Yapay Zeka &quot;En Ucuz&quot; Dediğinizde Bile Gelirinize Göre Fiyat Öneriyor! İşte Alışverişte Yeni Dönem</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=-23AZm3HNfI"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-19T10:00:34+00:00</published>
+  <updated>2026-12-19T10:00:34+00:00</updated>
+  <media:group>
+   <media:title>Yapay Zeka &quot;En Ucuz&quot; Dediğinizde Bile Gelirinize Göre Fiyat Öneriyor! İşte Alışverişte Yeni Dönem</media:title>
+   <media:content url="https://www.youtube.com/v/-23AZm3HNfI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/-23AZm3HNfI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Alışveriş alışkanlıkları hızla dönüşürken, yapay zeka artık yalnızca ürün araştırmasında değil, doğrudan satın alma kararlarında da belirleyici bir rol üstleniyor. Habertürk TV ekranlarında yayınlanan Burası Hafta Sonu programında Murat Güloğlu'nun sorularını yanıtlayan İktisatçı, Akademisyen ve Yazar Prof. Dr. Behçet Yalın Özkara, yapay zeka destekli alışveriş dönemini ve gelecekteki olası riskleri değerlendirdi.
+
+Üç yıl önce kredi kartı bilgilerini uygulamalara tanımlamaktan çekinen tüketicilerin bugün yaklaşık %70'inin tek tuşla alışveriş yaptığını hatırlatan Özkara, benzer bir güven sürecinin yapay zeka için de yaşanacağını belirtti. Yapay zekanın kullanıcıyı tanıdıkça &quot;en ucuz kulaklık&quot; gibi net bir talepte bile farklı gelir gruplarına farklı fiyatlı ürünler önerebildiğine dikkat çeken Özkara, yapay zekanın tıpkı bir esnaf gibi kişiye özel fiyat aralığı belirlediğini vurguladı. Programda ayrıca, yapay zekanın yanlış bir ürün satın alması halinde hukuki ve maddi sorumluluğun &quot;okudum, anladım, kabul ediyorum&quot; sözleşmeleri aracılığıyla yine son onayı veren tüketicide kalacağı değerlendirildi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="15"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:a23bzrJHYoY</id>
+  <yt:videoId>a23bzrJHYoY</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Son 16-17 Yılın En Yağışlı Dönemi! Barajlar Doldu, Gözler Yeni Haftadaki Hava Durumunda!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=a23bzrJHYoY"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-19T09:30:11+00:00</published>
+  <updated>2026-12-19T09:30:11+00:00</updated>
+  <media:group>
+   <media:title>Son 16-17 Yılın En Yağışlı Dönemi! Barajlar Doldu, Gözler Yeni Haftadaki Hava Durumunda!</media:title>
+   <media:content url="https://www.youtube.com/v/a23bzrJHYoY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/a23bzrJHYoY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Geçtiğimiz hafta etkili olan soğuk havanın ardından İstanbul ve batı bölgelerde sıcaklıklar yeniden yükselişe geçti. Habertürk TV ekranlarında yayınlanan Burası Hafta Sonu programında Murat Güloğlu'nun sorularını yanıtlayan Habertürk Meteoroloji Mühendisi Hüseyin Öztel, hafta sonu, yeni hafta ve yılbaşı dönemine ilişkin güncel hava tahminlerini paylaştı.
+
+İstanbul'da bugün ve önümüzdeki üç gün boyunca sıcaklıkların 14-15 derecelere kadar çıkacağını belirten Öztel, salı günü Trakya, Marmara ve Ege Bölgesi'nde yağış beklendiğini, Edremit Körfezi çevresinde ise yağmurun yer yer kuvvetlenebileceğini aktardı. Doğu Anadolu ve İç Anadolu'nun doğusunda şehirler arası yollarda gizli buzlanma, Kocaeli, Sakarya ve Bolu çevrelerinde ise sis ve pus uyarısında bulunan Öztel, 29-30 Aralık'tan itibaren yaklaşan yağışlı sisteme rağmen İstanbul'da yılbaşı için kar ihtimalinin şimdilik düşük olduğunu, iç ve doğu kesimlerde ise kar olasılığının bulunduğunu ifade etti. Öztel ayrıca, bu tarih itibarıyla son 16-17 yılın en yağışlı döneminin geçirildiğini ve barajlarla su havzalarının dolduğunu vurguladı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="57" average="5.00" min="1" max="5"/>
+    <media:statistics views="1089"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:MVOzzGBMfoo</id>
+  <yt:videoId>MVOzzGBMfoo</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Pezeşkiyan ve Arakçı'dan ABD'ye Kritik Uyarı: &quot;Yaptırımlar Artarsa Şartlarımız Ağırlaşır&quot; #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/MVOzzGBMfoo"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-19T09:30:01+00:00</published>
+  <updated>2026-12-19T09:30:02+00:00</updated>
+  <media:group>
+   <media:title>Pezeşkiyan ve Arakçı'dan ABD'ye Kritik Uyarı: &quot;Yaptırımlar Artarsa Şartlarımız Ağırlaşır&quot; #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/MVOzzGBMfoo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/MVOzzGBMfoo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İran, &quot;ne savaş ne barış&quot; durumundan çıkmak isterken ABD ile müzakere için belirlediği 7 şartın yerine getirilmesinde ısrar ediyor. Şiraz kentinde konuşan İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkeyi bu belirsizlikten çıkarmak istediklerini ancak ülke içinde ve dışında bazı kesimlerin diplomatik çabaları engellemeye çalıştığını savundu. Pezeşkiyan, komşu ülkelerle ilişkilerin güçlendirilmesi ve ulusal birliğin korunması çağrısı yaptı.
+
+Devlet televizyonuna konuşan İran Dışişleri Bakanı Abbas Arakçı ise ABD ile sınırlı mesaj alışverişinin sürdüğünü ancak ciddi bir müzakere sürecinin bulunmadığını belirtti. Washington yaptırımları artırdıkça Tahran'ın müzakere şartlarının da ağırlaşacağını vurgulayan Arakçı, Hürmüz Boğazı'nın yeniden açılmasının İran'ın taleplerinin karşılanmasına bağlı olduğunu ifade etti. Öte yandan İran Devrim Muhafızları'ndan bir komutan, savaş öncesinde günde 130 ila 140 geminin geçtiği Hürmüz Boğazı'nda geçişlerin 2-3'e gerilediğini, Basra Körfezi'nde binden fazla gemi ve yaklaşık 3 bin denizcinin mahsur kaldığını öne sürdü. İran'ın ABD'ye ilettiği şartlar arasında deniz ablukasının ve yaptırımların kaldırılması, dondurulan varlıkların serbest bırakılması ve savaşın tüm cephelerde sona ermesi yer alıyor.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="318"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:-Of6Ab1nkk0</id>
+  <yt:videoId>-Of6Ab1nkk0</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Bakan Göktaş'tan YENİ Parti'ye &quot;Fon Soruşturması&quot; Tepkisi!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=-Of6Ab1nkk0"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-19T09:00:30+00:00</published>
+  <updated>2026-12-19T09:00:30+00:00</updated>
+  <media:group>
+   <media:title>Bakan Göktaş'tan YENİ Parti'ye &quot;Fon Soruşturması&quot; Tepkisi!</media:title>
+   <media:content url="https://www.youtube.com/v/-Of6Ab1nkk0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/-Of6Ab1nkk0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, TBMM Genel Kurulu'nda devam eden bütçe görüşmelerinde milletvekillerinin sorularını yanıtladı. Yeni Parti Gaziantep Milletvekili Melih Meriç'in fon soruşturması üzerinden yönelttiği eleştirilere tepki gösteren Göktaş, Ekim ayında şahsı ve ailesi hakkında ortaya atılan iddiaları hatırlatarak &quot;Bir istifa bekledim, gelmedi. Hadi onu yapmadınız, hiç değilse bir mahcubiyet duymanızı beklerdik&quot; ifadelerini kullandı.
+
+Muhalefetin Ekrem İmamoğlu ile aynı üniversiteden diploma sahibi olduğuna yönelik iddialarına da yanıt veren Bakan Göktaş, söz konusu açıklamaları kınadığını belirtti. Mezun olduğu üniversite ile tartışmaya konu olan üniversitenin birbirinden farklı olduğunu vurgulayan Göktaş, &quot;Diplomayı almak için fiilen 5 yıl boyunca üniversiteye gittim, çalıştım, diplomamı emeğimle aldım. Asıl konuşulması gereken diploma benim diplomam değil, söz konusu diplomanın hangi şartlarda alındığıdır&quot; dedi. Konuşmasında bağımlılıkla mücadele çalışmalarına da değinen Göktaş, aile bireylerinin tamamını kapsayan bütünleşik bir destek modeli yürüttüklerini ve Batman'da uygulanan sosyal risk haritalarının benzerini 7 ilde daha hayata geçireceklerini açıkladı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="140"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:KNXC8XJ39u8</id>
+  <yt:videoId>KNXC8XJ39u8</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Kırmızı Bültenle Aranan Organize Suç Örgütü Yöneticisi Arjantin'de Yakalandı!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=KNXC8XJ39u8"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-19T08:30:38+00:00</published>
+  <updated>2026-12-19T08:30:38+00:00</updated>
+  <media:group>
+   <media:title>Kırmızı Bültenle Aranan Organize Suç Örgütü Yöneticisi Arjantin'de Yakalandı!</media:title>
+   <media:content url="https://www.youtube.com/v/KNXC8XJ39u8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/KNXC8XJ39u8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kırmızı bültenle uluslararası seviyede ve 16 ayrı yakalama emriyle ulusal seviyede aranan organize suç örgütü yöneticisi Lider Camgöz, Arjantin'de yakalanarak Türkiye'ye getirilmek üzere teslim alındı. Emniyet Genel Müdürlüğü İnterpol-Europol Daire Başkanlığı, Dışişleri Bakanlığı ve Adalet Bakanlığı koordinesinde; Brezilya ve Arjantin güvenlik birimleriyle yürütülen iş birliği sonucunda yakalanan Camgöz'ün &quot;kasten öldürme&quot; ve &quot;kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak ve kullanmak&quot; suçlarından arandığı bildirildi.
+
+İçişleri Bakanı Mustafa Çiftçi, operasyona ilişkin sosyal medya hesabından &quot;Kıtalar değişir, akıbet değişmez!&quot; başlığıyla yaptığı paylaşımda, &quot;Vatandaşımızın canına ve malına kasteden çetelerin defterini dürmeye, elebaşlarını saklandıkları yerlerden çıkarıp adalete teslim etmeye kararlıyız&quot; ifadelerini kullandı. Habertürk TV ekranlarında yayınlanan Burası Hafta Sonu programında, Habertürk Muhabiri Emre Aytekin operasyonun ve iade sürecinin detaylarını aktardı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="280"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:mClgmP7y2o8</id>
+  <yt:videoId>mClgmP7y2o8</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Gazze'deki Yıkımı Flört Profili Yaptılar! Londra'daki Sergiye Ziyaretçilerden Büyük Tepki! #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/mClgmP7y2o8"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-19T08:30:20+00:00</published>
+  <updated>2026-12-19T08:30:21+00:00</updated>
+  <media:group>
+   <media:title>Gazze'deki Yıkımı Flört Profili Yaptılar! Londra'daki Sergiye Ziyaretçilerden Büyük Tepki! #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/mClgmP7y2o8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/mClgmP7y2o8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İsrailli askerlerin Gazze'de harabeye dönen binaların önünde ve Filistinlilerin evlerinde poz vererek flört uygulamalarında paylaştığı fotoğraflar, İngiltere'nin başkenti Londra'da sergiye dönüştürüldü. İtalyan fotoğrafçı Federico Vespignani, &quot;Kısa Süreli Ama Uzun Vadeli&quot; adını verdiği çalışması kapsamında bu fotoğraflardan 20'sini Londra'daki Trams galerisinde ziyaretçilerle buluşturdu. Sergi, İsrail ordusunun 2024 yılında Gazze'de düzenlediği saldırılar sırasında askerlerin kişisel profillerinde paylaştığı 300'den fazla fotoğraftan derlendi.
+
+Çalışması nedeniyle İsrailli askerlerden yüzlerce tehdit mesajı aldığını açıklayan Vespignani, güvenlik gerekçesiyle fotoğraflardaki askerlerin yüzlerini gizlediğini belirtti. Sergiyi gezen ziyaretçiler, askerlerin Gazze'de yol açtıkları yıkımı kendilerini çekici göstermek için arka plan olarak kullanmalarına ve bir askerin profilinde ilgi alanları arasına &quot;dünya barışı&quot; ifadesini yazmasına tepki gösterdi. Sergide ayrıca 7 Kasım 2023'te Gazze'deki Şifa Hastanesi önünde dünyaya seslenerek saldırıların durdurulmasını isteyen Filistinli çocukların görüntülerine de yer veriliyor.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="53" average="5.00" min="1" max="5"/>
+    <media:statistics views="1154"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:bNYX6sd2RbQ</id>
+  <yt:videoId>bNYX6sd2RbQ</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Taksilerde Kartla Komisyon Çilesi Bitiyor! Taksimetrede Ne Yazarsa Artık O Ödenecek</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=bNYX6sd2RbQ"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-19T08:00:14+00:00</published>
+  <updated>2026-12-19T08:00:15+00:00</updated>
+  <media:group>
+   <media:title>Taksilerde Kartla Komisyon Çilesi Bitiyor! Taksimetrede Ne Yazarsa Artık O Ödenecek</media:title>
+   <media:content url="https://www.youtube.com/v/bNYX6sd2RbQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/bNYX6sd2RbQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Taksilerde kredi kartıyla yapılan ödemelerde vatandaşlardan alınan ve %14-15 seviyelerine kadar çıkan fahiş POS komisyonu dönemi sona eriyor. Habertürk TV ekranlarında yayınlanan Burası Hafta Sonu programına canlı bağlantıyla katılan İstanbul Taksiciler Esnaf Odası Başkanı İsmet Dalcı, yeni ödeme sisteminin tüm detaylarını aktardı.
+
+Mevcut sistemde komisyon gelirinin taksi esnafına değil, aracı firmalara gittiğini belirten Dalcı, Merkez Bankası'nın müdahalesiyle yeni bir döneme geçildiğini açıkladı. Ocak ayı itibarıyla devreye girmesi planlanan uygulamada taksicilerin hasılat usulü vergiye geçmesinin ardından araçlardaki eski POS cihazları sökülecek ve yerine taksimetreyle birebir entegre çalışan yeni nesil &quot;taksi mali cihazlar&quot; takılacak. Yeni sistemde şoförün elle tutar girmesi mümkün olmayacak; taksimetrede ne yazıyorsa kredi kartından da ek komisyon olmadan doğrudan o tutar tahsil edilecek.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="893"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:NPu4KVXn5Vk</id>
+  <yt:videoId>NPu4KVXn5Vk</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Kılıçdaroğlu'ndan Siyasette &quot;Arınma&quot; ve &quot;Siyasi Ahlak Kanunu&quot; Çağrısı!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=NPu4KVXn5Vk"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-19T07:30:30+00:00</published>
+  <updated>2026-12-19T07:30:30+00:00</updated>
+  <media:group>
+   <media:title>Kılıçdaroğlu'ndan Siyasette &quot;Arınma&quot; ve &quot;Siyasi Ahlak Kanunu&quot; Çağrısı!</media:title>
+   <media:content url="https://www.youtube.com/v/NPu4KVXn5Vk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/NPu4KVXn5Vk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>CHP Genel Başkanı Kemal Kılıçdaroğlu, partisinin İstanbul İl Başkanlığı tarafından düzenlenen &quot;İnanç Toplulukları ve Hukukçular Buluşması&quot; etkinliğinde önemli açıklamalarda bulundu. Konuşmasında diyalog, helalleşme ve siyasette arınma vurgusu yapan Kılıçdaroğlu, &quot;Elbette hatalarımız oldu, elbette kusurlarımız oldu, elbette bazı insanları kırdık. Ama helalleşme zamanı. Oturalım, konuşalım ve helalleşelim. Siyaset kirlilikten arınmalı&quot; ifadelerini kullandı.
+
+Siyaset kurumunun ahlaki temeller üzerine yeniden inşa edilmediği sürece Türkiye'nin belini doğrultamayacağını savunan Kılıçdaroğlu, Siyasi Ahlak Kanunu'nun mutlaka çıkarılması gerektiğini belirtti. Arınmanın yalnızca belli bir kesimi değil, parti ve kimlik ayrımı gözetmeksizin tüm toplumu kapsaması gerektiğini söyleyen CHP lideri, çıkarılacak Siyasi Ahlak Kanunu'na yalnızca milletvekillerinin değil, belediye başkanları ve yerel yönetimlerin de dahil olacağını kaydetti.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="738"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:84kI8zVkado</id>
+  <yt:videoId>84kI8zVkado</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Trump'tan 2028 Başkanlık Seçimleri İçin Dikkat Çeken Öneri: &quot;Vance ve Rubio Birlikte Yarışmalı&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/84kI8zVkado"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-19T07:30:19+00:00</published>
+  <updated>2026-12-19T10:15:59+00:00</updated>
+  <media:group>
+   <media:title>Trump'tan 2028 Başkanlık Seçimleri İçin Dikkat Çeken Öneri: &quot;Vance ve Rubio Birlikte Yarışmalı&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/84kI8zVkado?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/84kI8zVkado/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Amerika Birleşik Devletleri'nde ara seçimlerin ardından gözler 2028 başkanlık seçimlerine çevrildi. Demokratların zaferiyle önemli bir oy kaybı yaşayan Cumhuriyetçi Parti, bir sonraki yarışa güçlü bir adayla girmeyi hedefliyor. Miami'de düzenlenen America Business Forum ekonomi zirvesine telefonla katılan ABD Başkanı Donald Trump, 2028 seçimleri için dikkat çeken bir öneride bulundu.
+
+Trump, Başkan Yardımcısı JD Vance ile Dışişleri Bakanı Marco Rubio'nun başkanlık yarışına birlikte girmesi gerektiğini söyledi. &quot;Henüz çok erken ama ikisi birlikte yarışsaydı harika olurdu. Bu ikiliyi kim yenebilir ki? Açıkçası yenilebileceklerini sanmıyorum&quot; ifadelerini kullanan Trump, anayasadaki iki dönem yasağına rağmen yeniden aday olma isteğini de sık sık dile getiriyor. Cumhuriyetçi Parti'nin en güçlü aday adayları arasında gösterilen ikiliden Marco Rubio'nun, son anketlerde başkan adaylığı yarışında JD Vance'in önünde yer aldığı belirtiliyor.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="22" average="5.00" min="1" max="5"/>
+    <media:statistics views="1437"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:uVlrLkdihFY</id>
+  <yt:videoId>uVlrLkdihFY</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Almanya'da Aşırı Sağın Yükselişi: AfD'nin 100 Günlük Planı Ne?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=uVlrLkdihFY"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-19T07:00:23+00:00</published>
+  <updated>2026-12-19T07:00:23+00:00</updated>
+  <media:group>
+   <media:title>Almanya'da Aşırı Sağın Yükselişi: AfD'nin 100 Günlük Planı Ne?</media:title>
+   <media:content url="https://www.youtube.com/v/uVlrLkdihFY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/uVlrLkdihFY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Almanya'da aşırı sağcı Almanya için Alternatif (AfD) partisinin yükselişi Avrupa siyasetinde geniş yankı uyandırıyor. II. Dünya Savaşı'ndan bu yana ilk kez Saksonya-Anhalt eyaletinde başbakanlığı kazanan AfD, göçmenleri topluca sınır dışı etmeyi hedefleyen &quot;Remigrasyon Ofisi&quot; kurma adımı ve ilk 100 günlük eylem planıyla tepkilerin odağında. Öte yandan Almanya Parlamentosu'nun üst kanadı, AfD'nin kapatılmasını mümkün kılacak bir araştırma komisyonu kurulması yönünde karar aldı.
+
+Habertürk TV ekranlarında yayınlanan Burası Hafta Sonu programına konuk olan İstanbul Aydın Üniversitesi Öğretim Üyesi Prof. Dr. Tarık Oğuzlu, Almanya'daki siyasi tabloyu değerlendirdi. Oğuzlu; AfD'nin 2013'ten bu yana süren yükselişinin nedenlerini, olası bir kapatma davasının partiye etkisini, 2029 parlamento seçimlerinde AfD iktidarı ihtimalini ve Almanya'da yaşayan 4,5 milyonluk Türk toplumunun siyaset içindeki konumunu analiz etti.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="1693"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:pgfMKmOwAbE</id>
+  <yt:videoId>pgfMKmOwAbE</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Kosova'da Bütçe Görüşmeleri Karıştı! Su Şişesi Fırlatıldı, Eski Başbakan Gözaltına Alındı #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/pgfMKmOwAbE"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-19T06:30:02+00:00</published>
+  <updated>2026-12-19T09:36:33+00:00</updated>
+  <media:group>
+   <media:title>Kosova'da Bütçe Görüşmeleri Karıştı! Su Şişesi Fırlatıldı, Eski Başbakan Gözaltına Alındı #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/pgfMKmOwAbE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/pgfMKmOwAbE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kosova Meclis Genel Kurulu'nda gelecek yılın bütçesinin görüşüldüğü oturumda siyasi tartışma arbedeye dönüştü. Muhalefet milletvekili ve eski Başbakan Ramuş Haradinay'ın kürsüde hükümetin enerji politikalarını eleştirmesinin ardından iktidar milletvekilleriyle sözlü tartışma başladı. Haradinay'ın partisinden milletvekili Time Kadrijay'ın Başbakan Albin Kurti'nin bulunduğu yöne su dolu pet şişe fırlatmasıyla tansiyon daha da yükseldi. Yaşanan kargaşada Ramuş Haradinay, iktidar milletvekili Salih Ziba'ya tokat attı.
+
+Olayların ardından Meclis Başkanı polise haber verirken, Haradinay ve muhalefet milletvekilleri genel kurul salonunu terk etti. Priştine Savcılığı, fiziksel saldırı nedeniyle eski Başbakan Haradinay hakkında 48 saatlik gözaltı kararı verdi. Karara tepki gösteren ve aralarında muhalefet temsilcilerinin de bulunduğu yüzlerce kişi, başkent Priştine'deki Başbakanlık binası önünde toplanarak Haradinay'ın tutulduğu polis merkezine yürüdü. Polisle göstericiler arasında arbede çıkarken, polis merkezinin camları taşlarla kırıldı ve olaylarda 7 kişinin hafif yaralandığı açıklandı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="636"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ifjZNMa8axA</id>
+  <yt:videoId>ifjZNMa8axA</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Üç Farklı Fayda Peş Peşe Depremler Ne Anlama Geliyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=ifjZNMa8axA"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-19T06:30:00+00:00</published>
+  <updated>2026-12-19T06:30:01+00:00</updated>
+  <media:group>
+   <media:title>Üç Farklı Fayda Peş Peşe Depremler Ne Anlama Geliyor?</media:title>
+   <media:content url="https://www.youtube.com/v/ifjZNMa8axA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/ifjZNMa8axA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>16-17 Aralık tarihlerinde Türkiye'nin farklı noktalarında 3,4 ile 4,8 büyüklükleri arasında değişen depremler meydana geldi. Malatya, Balıkesir ve Çorum başta olmak üzere üç farklı fay sisteminde peş peşe yaşanan sarsıntılar, gözleri bir kez daha Türkiye'nin aktif fay hatlarına çevirdi. Vatandaşların aklındaki en önemli soru ise bu depremlerin birbirini tetikleyip tetiklemediği ve büyük bir depremin habercisi olup olmadığı oldu.
+
+Habertürk ekibinden Gülçin Hacıevliyagil Ayçe'nin sorularını yanıtlayan Jeofizik Yüksek Mühendisi Sinan Özçer, son günlerde artan sismik hareketliliği değerlendirdi. Kuzey Anadolu Fay Hattı, Güney Anadolu Fay Hattı ve Ege Bölgesi'nin tamamen farklı mekanizmalarla hareket ettiğini belirten Özçer, yaşanan sarsıntıların birbirinden bağımsız ve münferit olduğunu vurguladı. Bu büyüklükteki depremlerden yola çıkarak büyük bir depremin yaklaştığını söylemenin mümkün olmadığını ifade eden Özçer, belli bir büyüklüğe kadar yaşanan sarsıntıların enerji boşalımı ve rahatlaması açısından normal hatta pozitif değerlendirilebileceğini aktardı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="19" average="5.00" min="1" max="5"/>
+    <media:statistics views="5740"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:QnIRFcAN0G8</id>
+  <yt:videoId>QnIRFcAN0G8</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Washington-Havana Hattında Kritik İddia: ABD Küba İçin Askeri Planlama mı Yapıyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=QnIRFcAN0G8"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-19T06:00:39+00:00</published>
+  <updated>2026-12-19T06:00:40+00:00</updated>
+  <media:group>
+   <media:title>Washington-Havana Hattında Kritik İddia: ABD Küba İçin Askeri Planlama mı Yapıyor?</media:title>
+   <media:content url="https://www.youtube.com/v/QnIRFcAN0G8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/QnIRFcAN0G8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Venezuela ve İran'ın ardından ABD'nin Küba'ya yönelik olası bir askeri operasyon için üst düzey planlama yürüttüğü öne sürüldü. Washington-Havana hattında tansiyonun yüksek olduğu bir dönemde CNN International'ın konuya yakın kaynaklara dayandırdığı habere göre, ABD Savunma Bakanı Pete Hegseth'in özel kalem müdürü Rick Buria liderliğinde Pentagon'da kritik bir toplantı düzenlendi. ABD Güney Komutanlığı ve Müşterek Özel Harekat Komutanlığı yetkililerinin de katıldığı toplantıda, olası bir harekatta özel kuvvetlerin kullanılmasının en güçlü seçenek olarak değerlendirildiği belirtildi.
+
+Operasyonun hedefleri ve zamanlaması belirsizliğini korurken, kaynaklar Washington yönetiminin eski Venezuela Devlet Başkanı Nicolas Maduro'ya düzenlenen operasyondaki kadar büyük bir güce ihtiyaç duymayabileceğini aktardı. Öte yandan ABD yönetiminin Ekim ayında Küba hükümeti üyeleriyle güvenlik, ekonomi ve siyasi değişim konularında görüşmeler gerçekleştirdiği, son 3 ayda Guantanamo Körfezi'ne inen Amerikan askeri kargo uçaklarında ise dikkat çekici bir artış yaşandığı bildirildi. ABD Başkanı Donald Trump da daha önce ada ülkesine yönelik müdahale ihtimalini gündeme getirerek &quot;İran'dan dönerken Küba meselesini halledeceğiz&quot; ifadelerini kullanmıştı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="12" average="5.00" min="1" max="5"/>
+    <media:statistics views="1289"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

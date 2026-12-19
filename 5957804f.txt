@@ -1,0 +1,525 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCtTiOaItUMyfD2G3PA5eXDg"/>
+ <id>yt:channel:tTiOaItUMyfD2G3PA5eXDg</id>
+ <yt:channelId>tTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+ <title>Habertürk Shorts</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg"/>
+ <author>
+  <name>Habertürk Shorts</name>
+  <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+ </author>
+ <published>2023-10-03T12:33:56+00:00</published>
+ <entry>
+  <id>yt:video:bhTzHNt8MQ4</id>
+  <yt:videoId>bhTzHNt8MQ4</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Cübbeli Ahmet’in eşinden kendisine eleştiri: “Doğru söylüyor bana”</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/bhTzHNt8MQ4"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-19T09:45:03+00:00</published>
+  <updated>2026-12-19T09:45:03+00:00</updated>
+  <media:group>
+   <media:title>Cübbeli Ahmet’in eşinden kendisine eleştiri: “Doğru söylüyor bana”</media:title>
+   <media:content url="https://www.youtube.com/v/bhTzHNt8MQ4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/bhTzHNt8MQ4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cübbeli Ahmet, eşinin kendisine yönelttiği eleştiriyi anlatıyor ve “Doğru söylüyor bana” diyerek karşılık veriyor. Konuşmanın odağında insanın kendi hatasına yaklaşımı ve eleştiriyi kabul edebilmesi var. Doğu Batı’dan, aile içindeki bir konuşmayla başlayan dikkat çekici bir öz eleştiri.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="228"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:sDeas3-21Hk</id>
+  <yt:videoId>sDeas3-21Hk</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Rize'de Ayder Yaylası beyaza büründü: Kar kalınlığı 50 santimetreye ulaştı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/sDeas3-21Hk"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-19T06:30:35+00:00</published>
+  <updated>2026-12-19T08:58:29+00:00</updated>
+  <media:group>
+   <media:title>Rize'de Ayder Yaylası beyaza büründü: Kar kalınlığı 50 santimetreye ulaştı</media:title>
+   <media:content url="https://www.youtube.com/v/sDeas3-21Hk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/sDeas3-21Hk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Rize'nin Çamlıhemşin ilçesinde bulunan Ayder Yaylası'nda etkili olan kar yağışı ve sonrasında oluşan kış manzarası dron ile görüntülendi. Doğu Karadeniz'in turizm merkezlerinden Ayder Yaylası'nda kar yağışı aralıklarla etkisini sürdürüyor. Yağışla birlikte yayladaki kar kalınlığı yer yer 50 santimetreye ulaştı. Kar yağışının ardından yayladaki orman alanlarının yanı sıra bölgedeki otel, pansiyon ve evlerin çatıları beyaz örtüyle kaplandı. Çamlıhemşin ilçesine bağlı Ayder Yaylası'nda yağış sonrası oluşan görüntüler dron kamerası tarafından kaydedildi. Yaylada kar yağışının aralıklarla devam ettiği bildirildi.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="810"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:0Dabip79B0Q</id>
+  <yt:videoId>0Dabip79B0Q</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>“Ol der, hemen olur” ifadesi nasıl yorumlanıyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/0Dabip79B0Q"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-18T20:00:31+00:00</published>
+  <updated>2026-12-18T23:05:15+00:00</updated>
+  <media:group>
+   <media:title>“Ol der, hemen olur” ifadesi nasıl yorumlanıyor?</media:title>
+   <media:content url="https://www.youtube.com/v/0Dabip79B0Q?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/0Dabip79B0Q/hqdefault.jpg" width="480" height="360"/>
+   <media:description>“Kün feyekün” ifadesi bir anda oluşu mu, bir sürecin başlamasını mı anlatıyor? Konuşmacı, yaratılışta süreç konusunu ayetlerin dili üzerinden yorumluyor.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="32" average="5.00" min="1" max="5"/>
+    <media:statistics views="1264"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:_Uxg8m2v3XY</id>
+  <yt:videoId>_Uxg8m2v3XY</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Rüyalar ne anlatıyor? Sinan Canan ve Agah Aydın yorumluyor.</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=_Uxg8m2v3XY"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-18T18:00:08+00:00</published>
+  <updated>2026-12-18T18:00:09+00:00</updated>
+  <media:group>
+   <media:title>Rüyalar ne anlatıyor? Sinan Canan ve Agah Aydın yorumluyor.</media:title>
+   <media:content url="https://www.youtube.com/v/_Uxg8m2v3XY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/_Uxg8m2v3XY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Rüyalardaki semboller, kabuslar ve günlük yaşantımız arasındaki ilişki ne? Agah Aydın ve Sinan Canan, rüyaları psikanaliz ve sinir bilim açısından ele alıyor; uyku ve öğrenme ilişkisini tartışıyor.
+
+#sinancanan #agahaydın #rüya 
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="45"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:xLMiMQYiMaU</id>
+  <yt:videoId>xLMiMQYiMaU</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Şanlıurfa otoyolunda ters yönde ilerleyen sürücüye 90 bin lira ceza kesildi</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/xLMiMQYiMaU"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-18T16:00:24+00:00</published>
+  <updated>2026-12-19T07:36:59+00:00</updated>
+  <media:group>
+   <media:title>Şanlıurfa otoyolunda ters yönde ilerleyen sürücüye 90 bin lira ceza kesildi</media:title>
+   <media:content url="https://www.youtube.com/v/xLMiMQYiMaU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/xLMiMQYiMaU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Şanlıurfa'da otoyolda ters yönde ilerleyen bir otomobil sürücüsü, İl Jandarma Komutanlığı ekipleri tarafından tespit edilerek güvenli şekilde durduruldu. Şanlıurfa Valiliğinden yapılan açıklamaya göre, İl Jandarma Komutanlığı ekiplerince otoyolda ters yönde ilerlediği belirlenen otomobilin sürücüsü H.G'ye, 2918 sayılı Karayolları Trafik Kanunu'nun ilgili maddesi kapsamında 90 bin lira idari para cezası kesildi. İdari cezanın yanı sıra sürücü H.G'nin ehliyetine 60 gün süreyle el konuldu ve kullandığı araç da 60 gün süreyle trafikten menedildi. Ayrıca Cumhuriyet savcısının talimatıyla sürücü hakkında Türk Ceza Kanunu'nun ilgili maddesi uyarınca 'trafik güvenliğini tehlikeye sokma' suçundan adli işlem başlatıldı. Jandarma tarafından paylaşılan görüntülerde otomobilin otoyolda ters yönde ilerlediği anlar yer aldı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+➤ YouTube http://youtube.com/HaberturkTV DAHA FAZLASI İÇİN ABONE OL
+➤ Web Site https://www.haberturk.com
+➤ X http://twitter.com/HaberturkTV
+➤ Facebook http://facebook.com/HaberturkTV
+➤ Instagram http://instagram.com/HaberturkTV
+➤ TikTok http://www.tiktok.com/@haberturktv
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="1108"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:P3YEck2PIdg</id>
+  <yt:videoId>P3YEck2PIdg</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Cem Yılmaz: &quot;Sahne bitti, teyze uyanmıyor! 😀 #cemyılmaz</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/P3YEck2PIdg"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-17T20:00:18+00:00</published>
+  <updated>2026-12-18T15:37:00+00:00</updated>
+  <media:group>
+   <media:title>Cem Yılmaz: &quot;Sahne bitti, teyze uyanmıyor! 😀 #cemyılmaz</media:title>
+   <media:content url="https://www.youtube.com/v/P3YEck2PIdg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/P3YEck2PIdg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cem Yılmaz, filmde bayılma sahnesini oynayan teyzenin gerçekten uyanmaması üzerine sette yaşanan komik paniği anlatıyor.
+
+#cemyılmaz #film #sinema 
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="113"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:f5yU7hyfQHQ</id>
+  <yt:videoId>f5yU7hyfQHQ</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Cübbeli Ahmet kendini nasıl tanımlıyor? Ulusal Kanal’a neden çıktı?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=f5yU7hyfQHQ"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-17T18:15:27+00:00</published>
+  <updated>2026-12-17T18:15:28+00:00</updated>
+  <media:group>
+   <media:title>Cübbeli Ahmet kendini nasıl tanımlıyor? Ulusal Kanal’a neden çıktı?</media:title>
+   <media:content url="https://www.youtube.com/v/f5yU7hyfQHQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/f5yU7hyfQHQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="251"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:tZGzlFEUc7E</id>
+  <yt:videoId>tZGzlFEUc7E</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Mersin'de kar ve tipi nedeniyle yolda mahsur kalan 12 kişi kurtarıldı!</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/tZGzlFEUc7E"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-17T08:04:27+00:00</published>
+  <updated>2026-12-18T06:56:53+00:00</updated>
+  <media:group>
+   <media:title>Mersin'de kar ve tipi nedeniyle yolda mahsur kalan 12 kişi kurtarıldı!</media:title>
+   <media:content url="https://www.youtube.com/v/tZGzlFEUc7E?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/tZGzlFEUc7E/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="1040"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Fi4Pls8JPmo</id>
+  <yt:videoId>Fi4Pls8JPmo</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Tek parti döneminde din nasıl takip edildi?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Fi4Pls8JPmo"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-16T19:00:39+00:00</published>
+  <updated>2026-12-18T04:19:29+00:00</updated>
+  <media:group>
+   <media:title>Tek parti döneminde din nasıl takip edildi?</media:title>
+   <media:content url="https://www.youtube.com/v/Fi4Pls8JPmo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/Fi4Pls8JPmo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Tek parti döneminde din nasıl takip edildi? Murat Bardakçı anlatıyor
+Murat Bardakçı rapordan okudu: Arapça tekbire adli işlem
+
+#TekPartiDönemi #CumhuriyetTarihi
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="847"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:7z5k4YV9d78</id>
+  <yt:videoId>7z5k4YV9d78</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Cem Yılmaz'dan Şahan Gökbakar ve Ata Demirer açıklaması!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=7z5k4YV9d78"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-16T18:00:10+00:00</published>
+  <updated>2026-12-17T06:31:39+00:00</updated>
+  <media:group>
+   <media:title>Cem Yılmaz'dan Şahan Gökbakar ve Ata Demirer açıklaması!</media:title>
+   <media:content url="https://www.youtube.com/v/7z5k4YV9d78?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/7z5k4YV9d78/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cem Yılmaz, Fatih Altaylı'nın sunduğu Teke Tek programında Türkiye'deki komedyenler arasındaki tartışmaları değerlendirdi. Şahan Gökbakar ve Ata Demirer hakkında konuşan Cem Yılmaz, farklı mizah anlayışlarına nasıl yaklaştığını anlattı. Türk komedi dünyası, komedyenler arasındaki ilişkiler ve mizahın değişen yapısı üzerine dikkat çekici bir sohbet.
+
+Teke Tek Özel - 13 Ekim 2019
+
+#cemyılmaz #şahangökbakar #atademirer 
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="785" average="5.00" min="1" max="5"/>
+    <media:statistics views="127158"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:g7RqNAxgSjs</id>
+  <yt:videoId>g7RqNAxgSjs</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Soluk borusuna fıstık kaçan kişi Heimlich manevrasıyla kurtarıldı #heimlich #sağlık #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/g7RqNAxgSjs"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-16T07:45:31+00:00</published>
+  <updated>2026-12-17T08:29:04+00:00</updated>
+  <media:group>
+   <media:title>Soluk borusuna fıstık kaçan kişi Heimlich manevrasıyla kurtarıldı #heimlich #sağlık #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/g7RqNAxgSjs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/g7RqNAxgSjs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Osmaniye'de soluk borusuna fıstık kaçan kişi Heimlich manevrasıyla kurtarıldı
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="1521"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Yfc4QZifz5A</id>
+  <yt:videoId>Yfc4QZifz5A</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>İnsan bütün varlıklardan üstün mü? Yaşar Nuri Öztürk ayetteki ayrımı anlatıyor</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Yfc4QZifz5A"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-15T20:00:09+00:00</published>
+  <updated>2026-12-15T21:34:07+00:00</updated>
+  <media:group>
+   <media:title>İnsan bütün varlıklardan üstün mü? Yaşar Nuri Öztürk ayetteki ayrımı anlatıyor</media:title>
+   <media:content url="https://www.youtube.com/v/Yfc4QZifz5A?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/Yfc4QZifz5A/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İnsan, yaratılmış bütün varlıklardan üstün mü? Prof. Dr. Yaşar Nuri Öztürk, İsra suresindeki ifadeden hareketle bu düşünceyi sorguluyor. İnsanın “yaratılanların birçoğundan üstün kılınması” ile “hepsinden üstün olması” arasındaki farkı kendi yorumuyla açıklıyor.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="217" average="5.00" min="1" max="5"/>
+    <media:statistics views="14631"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:KBvE3Oeq0bY</id>
+  <yt:videoId>KBvE3Oeq0bY</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Adana'da kuyuya düşen kuzu itfaiye ekipleri tarafından kurtarıldı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/KBvE3Oeq0bY"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-15T16:00:39+00:00</published>
+  <updated>2026-12-16T06:54:57+00:00</updated>
+  <media:group>
+   <media:title>Adana'da kuyuya düşen kuzu itfaiye ekipleri tarafından kurtarıldı</media:title>
+   <media:content url="https://www.youtube.com/v/KBvE3Oeq0bY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/KBvE3Oeq0bY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Adana'nın Yüreğir ilçesinde boş kuyuya düşen kuzu, itfaiye ekiplerinin müdahalesiyle kurtarıldı. Akarcalı Mahallesi'nde meydana gelen olayda bir kişi, evinin bahçesinde bulunan boş kuyuya kuzusunun düştüğünü fark etti. Olayın ardından kuzu sahibi 112 Acil Çağrı Merkezini arayarak yardım talebinde bulundu. İhbar üzerine adrese itfaiye ekipleri yönlendirildi. Adrese ulaşan itfaiye ekipleri, kuyu içerisindeki metan riskine karşı önlem aldı. Oksijen maskesi takan itfaiye personeli, halat yardımıyla kuyunun içerisine indi. Kuyuda mahsur kalan kuzu, personelin çalışması sonucunda dışarı çıkarıldı. İtfaiye ekipleri tarafından kuyudan çıkarılan kuzu sahibine teslim edildi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+➤ YouTube http://youtube.com/HaberturkTV DAHA FAZLASI İÇİN ABONE OL
+➤ Web Site https://www.haberturk.com
+➤ X http://twitter.com/HaberturkTV
+➤ Facebook http://facebook.com/HaberturkTV
+➤ Instagram http://instagram.com/HaberturkTV
+➤ TikTok http://www.tiktok.com/@haberturktv
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="1397"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:9AaJDvu5Pss</id>
+  <yt:videoId>9AaJDvu5Pss</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Balıkesir'de eski halıların inanılmaz dönüşümü! #balıkesir #kilim</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/9AaJDvu5Pss"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-15T12:00:04+00:00</published>
+  <updated>2026-12-16T06:58:50+00:00</updated>
+  <media:group>
+   <media:title>Balıkesir'de eski halıların inanılmaz dönüşümü! #balıkesir #kilim</media:title>
+   <media:content url="https://www.youtube.com/v/9AaJDvu5Pss?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/9AaJDvu5Pss/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Anadolu'nun çeşitli bölgelerinde dokunan ve zamanla kullanııma uygun olmayan halı ve kilimler, Balıkesir'in Sındırgı ilçesinde &quot;kırkyama&quot; yöntemiyle yeniden hayat buluyor.
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="1082"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:vA0SYXqVD24</id>
+  <yt:videoId>vA0SYXqVD24</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Kontrolden çıkan araç kafeye daldı! #trafikkazası #sondakika #kaza</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/vA0SYXqVD24"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-15T07:30:26+00:00</published>
+  <updated>2026-12-17T21:29:52+00:00</updated>
+  <media:group>
+   <media:title>Kontrolden çıkan araç kafeye daldı! #trafikkazası #sondakika #kaza</media:title>
+   <media:content url="https://www.youtube.com/v/vA0SYXqVD24?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/vA0SYXqVD24/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Sakarya'da kontrolden çıkan otomobilin kafeye girmesi kamerada
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="1086"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

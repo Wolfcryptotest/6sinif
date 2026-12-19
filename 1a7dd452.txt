@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[BBC Turkish]]></title>
+        <description><![CDATA[BBC Turkish - Haberler - BBC News Türkçe]]></description>
+        <link>https://www.bbc.co.uk/turkce</link>
+        <image>
+            <url>http://www.bbc.co.uk/turkce/images/gel/rss_logo.gif</url>
+            <title>BBC Turkish</title>
+            <link>https://www.bbc.co.uk/turkce</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sat, 19 Dec 2026 10:38:38 GMT</lastBuildDate>
+        <atom:link href="https://feeds.bbci.co.uk/turkce/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Telif Hakları BBC'ye aittir ]]></copyright>
+        <language><![CDATA[tr]]></language>
+        <ttl>15</ttl>
+        <item>
+            <title><![CDATA[20 çocuklu aileden uluslararası ödül listesine: Diyarbakırlı öğretmen Ferda Salık'ın hikayesi]]></title>
+            <description><![CDATA[Diyarbakır'da görev yapan tarih öğretmeni Ferda Salık, dünyanın farklı ülkelerinden öğretmenlerin başvurduğu Küresel Öğretmen Ödülü'nün (Global Teacher Prize) 50 kişilik listesine seçildi. Çocukluğunda eğitimine ara vermek zorunda kalan Salık, bugün özellikle kız öğrencilerin özgüven kazanmalarını ve toplumsal hayata katılmalarını amaçlayan projeler yürütüyor.]]></description>
+            <link>https://www.bbc.com/turkce/articles/c8r4gy229qv4o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/c8r4gy229qv4o#0</guid>
+            <pubDate>Sat, 19 Dec 2026 08:08:41 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/096a/live/d4b66870-f88c-11f1-a177-cdd300155b36.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Konut piyasasında neler oluyor, uzmanlar gelişmeleri nasıl yorumluyor?]]></title>
+            <description><![CDATA[Türkiye Cumhuriyeti Merkez Bankası'nın (TCMB) açıkladığı verilere göre Konut Fiyat Endeksi, kasımda bir önceki aya kıyasla %1,3 artış gösterirken, geçen yılın aynı dönemine göre nominal artış % 19,5 olarak kaydedildi. Öte yandan enflasyondan arındırılmış reel değişim ise % 8,1 düştü.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cqdj147x9ljwo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cqdj147x9ljwo#0</guid>
+            <pubDate>Sat, 19 Dec 2026 08:05:27 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/58f7/live/b4d685f0-f7c2-11f1-9602-df1e2a6c7f07.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Almanya'da Sol Parti'nin cumhurbaşkanı adayı Seda Başay-Yıldız kimdir?]]></title>
+            <description><![CDATA[Almanya'da aşırı sağcı teröre karşı mücadele eden Türkiye kökenli avukat Seda Başay-Yıldız cumhurbaşkanlığına aday gösterildi. Yıldız, AfD'nin güçlenmesinden endişe duyduğunu ama bunun onu cumhurbaşkanlığını üstlenmek için daha da motive ettiğini söyledi.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cqn700345y3ko?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cqn700345y3ko#0</guid>
+            <pubDate>Sat, 19 Dec 2026 08:32:39 GMT</pubDate>
+            <media:thumbnail width="240" height="160" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d868/live/fcae2ad0-fac5-11f1-83aa-1be806eb3ef7.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AKP, LGBTİ+ düzenlemesini 13. Yargı Paketi'ne taşıyor: Hangi seçenekler tartışılıyor?]]></title>
+            <description><![CDATA[Adalet ve Kalkınma Partisi (AKP) daha önce 11. ve 12. Yargı paketlerinin hazırlık sürecinde tartışılan ancak ancak tepkiler üzerine Meclis gündemine taşımadığı LGBTİ+ bireylere yönelik yasal düzenlemeleri yeniden gündemine aldı. Ankara'dan Ayşe Sayın'ın haberi. ]]></description>
+            <link>https://www.bbc.com/turkce/articles/c6x292895zkgo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/c6x292895zkgo#0</guid>
+            <pubDate>Sat, 19 Dec 2026 08:06:53 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2e08/live/2d892450-faf5-11f1-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['İnsan hayvanat bahçeleri': Eğlence ve eğitim kisvesi altında ırkçılık nasıl meşrulaştı?]]></title>
+            <description><![CDATA[Bir yüzyılı aşkın süre boyunca yerli halklar, Afrikalılar, Asyalılar ve sömürgeleştirilmiş diğer toplulukların üyeleri, Avrupa ve Kuzey Amerika'da ücret ödeyerek gelen kalabalıklara canlı sergi nesneleri olarak gösterildi. ]]></description>
+            <link>https://www.bbc.com/turkce/articles/c9rkgke23xxmo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/c9rkgke23xxmo#0</guid>
+            <pubDate>Sat, 19 Dec 2026 00:03:25 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/06d5/live/8e0c2cb0-fb3f-11f1-a096-a738c34967b6.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[ABD'de sigorta şirketi CEO'su cinayetinin zanlısı Luigi Mangione'ye 35 yıl hapis cezası]]></title>
+            <description><![CDATA[Luigi Mangione, UnitedHealthcare yöneticisi Brian Thompson'ı takip ederek öldürmekten 35 yıldan fazla hapis cezasına çarptırıldı. 28 yaşındaki Mangione, ABD'de artan sağlık hizmetleri maliyetlerine ilişkin tartışmaların odak noktası haline gelen 2024'teki cinayetle bağlantılı suçlamaları Ağustos ayında kabul etmişti.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cknv4vzry8pmo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cknv4vzry8pmo#1</guid>
+            <pubDate>Fri, 18 Dec 2026 23:20:02 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4fc3/live/dc891360-fb37-11f1-92f7-d98120b0a54f.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Ukrayna'dan Kırım'ı Rusya'ya bağlayan stratejik köprüye yeni saldırı]]></title>
+            <description><![CDATA[Rusya'yı işgal ettiği Kırım'a bağlayan stratejik öneme sahip Kerç Köprüsü'ne Ukrayna'nın yeni bir saldırı düzenlediği bildirildi.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cvwy0yp2kr0yo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cvwy0yp2kr0yo#1</guid>
+            <pubDate>Fri, 18 Dec 2026 21:44:35 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/886a/live/b59fe830-fb2a-11f1-8cff-032d5705a4e0.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['Made in EU'da anlaşmazlık sürüyor: AB ülkeleri yine uzlaşamadı]]></title>
+            <description><![CDATA[AB'nin sanayi politikasını belirgin şekilde değiştirecek Sanayi Hızlandırma Yasası  ve onun odağındaki "Made in EU" konusunda son viraja yaklaşılıyor. Gelinen aşamada bu yasadan doğrudan etkilenecek Türkiye açısından tablo hala olumsuz. AP geçtiğimiz günlerde müzakere pozisyonunu belirleyip onaylarken üye devletler arasındaki anlaşmazlık sürüyor.]]></description>
+            <link>https://www.bbc.com/turkce/articles/ckx28qv33z8qo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/ckx28qv33z8qo#1</guid>
+            <pubDate>Fri, 18 Dec 2026 15:14:13 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9425/live/a70bf410-f97e-11f1-be5f-ddde268a644a.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[BBC'nin viral 'eşitlik' videosundaki kız öğrenciler bugün ne yapıyorlar? ]]></title>
+            <description><![CDATA[Polly Weitzman'ın yer aldığı 1971 tarihli bir video, kendisi ve Vivienne Cole'un cinsiyet eşitliği hakkındaki yanıtlarının ardından viral oldu. ]]></description>
+            <link>https://www.bbc.com/turkce/articles/c3zxvxlp0vrgo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/c3zxvxlp0vrgo#1</guid>
+            <pubDate>Fri, 18 Dec 2026 15:09:23 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b93b/live/1ddea2e0-fac4-11f1-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[ABD nüfus artışında tarihi düşüş: Göç edenlerin sayısı arttı]]></title>
+            <description><![CDATA[ABD nüfusunun, kayıtların tutulmaya başlandığı tarihten bu yana en düşük büyüme hızını kaydettiği açıklandı. ABD Nüfus Sayım Bürosu'nun perşembe günü yayımladığı tahmine göre ülke nüfusu, Temmuz 2025 ile Temmuz 2026 arasında yaklaşık 507 bin kişi arttı. Bu, "oldukça düşük bir artış" olarak kayıtlara geçti.
+]]></description>
+            <link>https://www.bbc.com/turkce/articles/c6ly555252z5o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/c6ly555252z5o#1</guid>
+            <pubDate>Fri, 18 Dec 2026 13:21:16 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/71cd/live/62cecb90-facf-11f1-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Birleşmiş Milletler 2027'ye genel sekreter olmadan mı girecek?]]></title>
+            <description><![CDATA[Birleşmiş Milletler (BM), görev süresi 31 Aralık 2026'da sona erecek Antonio Guterres'in yerine geçecek adaylar konusunda yaşanan anlaşmazlıklar nedeniyle yeni yıla genel sekretersiz girme ihtimaliyle karşı karşıya.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cw62pp2rge67o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cw62pp2rge67o#3</guid>
+            <pubDate>Fri, 18 Dec 2026 12:21:15 GMT</pubDate>
+            <media:thumbnail width="240" height="131" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/41f0/live/e0ed1920-f86b-11f1-a177-cdd300155b36.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Gazze'de görev yapacak polislerin eğitimi için Barış Kurulu ve Mısır arasında anlaşma imzalandı]]></title>
+            <description><![CDATA[Mısır, ABD Başkanı Donald Trump'ın kurduğu Barış Kurulu ve ABD destekli Filistin yönetimiyle imzalanan anlaşma kapsamında Gazze'de görev yapacak yeni sivil polis gücünü eğitecek.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cx7v224qydd7o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cx7v224qydd7o#3</guid>
+            <pubDate>Fri, 18 Dec 2026 07:37:08 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/548d/live/5764bb80-fab5-11f1-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Almanya'da aşırı sağcı AfD'nin 'tersine göç' politikası kimleri hedef alıyor?]]></title>
+            <description><![CDATA[Aşırı sağcı Almanya için Alternatif (AfD) partisinin ilk kez iktidara geldiği Saksonya-Anhalt eyaletinde "tersine göç" politikası için harekete geçilmesi, göçmenlerin geleceğine ilişkin endişeleri artırdı. AfD'li başbakan Ulrich Siegmund'un kurmayı planladığı koordinasyon ofisinin kimleri hedef alacağı ve uygulamaların anayasal sınırları aşıp aşmayacağı tartışılıyor.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cwe8551k5d2go?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cwe8551k5d2go#3</guid>
+            <pubDate>Thu, 17 Dec 2026 14:14:34 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/858c/live/82b95760-fa23-11f1-91c1-c7d81c9d339a.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tarih öncesindeki dev eklembacaklılar ne kadar büyüktü?]]></title>
+            <description><![CDATA[İlk dinozorun ortaya çıkmasından milyonlarca yıl önce, Dünya'ya kutup ayıları kadar büyük dev eklembacaklılar hükmediyordu. Peki bu canlılar neye benziyordu?]]></description>
+            <link>https://www.bbc.com/turkce/articles/c3pw44jnxknvo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/c3pw44jnxknvo#3</guid>
+            <pubDate>Fri, 18 Dec 2026 00:51:32 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee0e/live/e4314d70-fa75-11f1-b462-6bbda1ac84cb.png"/>
+        </item>
+        <item>
+            <title><![CDATA[1972'de And Dağları'na düşen uçaktan sağ çıkanların hayat kurtaran kararları]]></title>
+            <description><![CDATA[Ekim 1972'de Uruguaylı bir rugby takımı, And Dağları'nın ücra bir bölgesinde mahsur kaldı. Kurtulanlar yardım bulmak için yola çıkmadan önce dondurucu soğuğa ve açlık sınırındaki koşullara nasıl dayandıklarını BBC'ye anlattı.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cv5y11rw5j9ro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cv5y11rw5j9ro#3</guid>
+            <pubDate>Thu, 17 Dec 2026 11:05:53 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f74d/live/49ba7950-f9f4-11f1-8fa1-a54610e984de.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Abone olmak için tıklayın]]></title>
+            <description><![CDATA[BBC Türkçe'nin Türkiye ve dünyadaki gelişmelerle ilgili haberleri artık telefonunuzda]]></description>
+            <link>https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i#4</guid>
+            <pubDate>Mon, 15 Apr 2024 11:20:59 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45da/live/56e64420-2264-11ef-80aa-699d54c46324.png"/>
+        </item>
+    </channel>
+</rss>
