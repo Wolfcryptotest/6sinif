@@ -831,7 +831,7 @@ function videoModal(m,i){
 /* ============ Gezinme ============ */
 /* Altta 5 sekme. Ara sıra gereken her şey (ilerleme, puan hesabı, takvim, ayarlar, yedek) Menü'nün içindedir. */
 const VIEWS=[["panel","Bugün","M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"],["dersler","Dersler","M4 5a2 2 0 0 1 2-2h5v18H6a2 2 0 0 1-2-2zM13 3h5a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-5z"],["deneme","Soru Çöz","M8 3h8l3 3v15H5V3zM9 10h6M9 14h6"],["defter","Yanlışlar","M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"],["menu","Menü","M4 7h16M4 12h16M4 17h16"]];
-const UST_SEKME={cikmis:"deneme",analiz:"menu",takvim:"menu",puan:"menu",pomodoro:"menu",ayar:"menu",yedek:"menu",bilge:"panel",ozel:"panel"};
+const UST_SEKME={cikmis:"deneme",analiz:"menu",takvim:"menu",puan:"menu",taban:"menu",pomodoro:"menu",ayar:"menu",yedek:"menu",bilge:"panel",ozel:"panel"};
 const ESKI_ADRES={araclar:"menu"};
 let view="panel";
 let Z=null; /* aktif sınav */
@@ -876,9 +876,10 @@ function render(){
   tabs();
   const app=document.getElementById("app");
   if(Z){app.innerHTML=Z.done?resultView():quizView();sinavSakla();return}
-  app.innerHTML=`<div class="wrap${["panel","dersler","deneme","menu"].includes(view)?"":" dar"}">${({panel,dersler,deneme,defter,menu,cikmis,analiz,takvim,puan,pomodoro,ayar,yedek,bilge:()=>window.YKS_BILGE?YKS_BILGE.gorunum():"",ozel:()=>window.YKS_OZEL?YKS_OZEL.gorunum():""})[view]()}</div>`;
+  app.innerHTML=`<div class="wrap${["panel","dersler","deneme","menu"].includes(view)?"":" dar"}">${({panel,dersler,deneme,defter,menu,cikmis,analiz,takvim,puan,taban,pomodoro,ayar,yedek,bilge:()=>window.YKS_BILGE?YKS_BILGE.gorunum():"",ozel:()=>window.YKS_OZEL?YKS_OZEL.gorunum():""})[view]()}</div>`;
   if(view==="pomodoro")pomoPaint();
   if(view==="puan")A.calc();
+  if(view==="taban")A.tbAra();
   if(view==="dersler"&&konuSel!==null)ozetYukle(MUF.find(x=>x.id===dersSel),konuSel);
 }
 
@@ -1043,7 +1044,7 @@ function yukTarif(){
 function menu(){
   return ust("Menü")+`<div class="iki">
   <div class="sec"><h2>Çalışma</h2><div class="lst">${satir("A.go('analiz')","İlerlemem","Başarı oranların, zayıf konuların, netlerin")}${satir("A.go('pomodoro')","Pomodoro","Süreli odaklanma ve mola")}</div></div>
-  <div class="sec"><h2>Sınav</h2><div class="lst">${satir("A.go('takvim')","Sınav takvimi ve soru dağılımı","TYT, AYT ve YDT",)}${satir("A.go('puan')","TYT puanı hesapla","Netlerinden tahmini puan")}</div></div>
+  <div class="sec"><h2>Sınav</h2><div class="lst">${satir("A.go('takvim')","Sınav takvimi ve soru dağılımı","TYT, AYT ve YDT",)}${satir("A.go('puan')","TYT puanı hesapla","Netlerinden tahmini puan")}${satir("A.go('taban')","Taban puanları ve hedef bölüm",S.hedefProg?"Hedefin seçili · gereken net":"2026 ÖSYM verisi, gereken net")}</div></div>
   <div class="sec"><h2>Ayarlar</h2><div class="lst">${satir("A.go('ayar')","Hedefin ve günlük soru sayısı",`${ALAN_AD[S.alan]} · günde ${S.goal} soru`)}${satir("A.go('yedek')","Yedekle ve taşı","İlerlemeni başka cihaza aktar")}</div></div>
   <div class="sec"><h2>Uygulama</h2><div class="lst">${yuklu()?"":satir("A.yukle()","Uygulamayı yükle","Ana ekranına ekle, internetsiz de açılsın")}${satir("A.paylas()","Arkadaşına gönder","Bağlantıyı paylaş")}</div></div></div>`;
 }
@@ -1099,6 +1100,37 @@ function puan(){
    <div id="hedefOut"></div>
    <div class="note">Örnek netlerle açılır; kendi netlerini yaz. Yaklaşık katsayılar kullanılır (1 net ≈ 3,28–3,38 puan, taban 100). ÖSYM puanı her yıl tüm adayların ortalaması ve standart sapmasıyla hesapladığı için gerçek puan sapabilir.</div>
   </div>`;
+}
+/* ============ Taban puanları (ÖSYM 2026 TABLO-3/4, yks/taban.js gerektiğinde yüklenir) ============ */
+let tbF={q:"",pt:null,tr:""},tbAnah=null,tbYuk=false;
+const TB_PT={SAY:"SAY",EA:"EA",SOZ:"SÖZ",TYT:"TYT"};
+const kucuk=t=>String(t).toLocaleLowerCase("tr").replace(/[^a-z0-9çğıöşüâîû%]+/g," ");
+const tbSat=r=>{const T=YKS_TABAN;return{kod:r[0],u:T.u[r[1]],f:T.f[r[2]],p:T.p[r[3]],pt:T.pt[r[4]],tr:T.tr[r[5]],kont:r[6],yer:r[7],min:r[8],max:r[9],ol:r[10]}};
+const tbPuan=v=>v==null?"Dolmadı":tr(+v.toFixed(2));
+function tbYukle(){if(window.YKS_TABAN||tbYuk)return;tbYuk=true;const s=document.createElement("script");s.src="taban.js";s.onload=()=>{tbYuk=false;if(view==="taban")render()};s.onerror=()=>{tbYuk=false;const o=document.getElementById("tbSonuc");if(o)o.innerHTML=`<div class="note">Veri yüklenemedi. İnternet bağlantını kontrol edip sayfayı yenile.</div>`};document.head.appendChild(s)}
+/* Gereken net: yerleştirme puanı ≈ 100 + TYT (%40) + alan testi (%60) + OBP × 0,12. Testlerde aynı başarı oranı (b) varsayılır: puan ≈ 100 + 400·b + OBP·0,12 */
+function tbGerek(x,dip){const obp=Math.min(100,Math.max(50,dip||80))*5*.12,b=(x.min-100-obp)/400;
+  if(x.min==null)return`<div class="note">Bu program 2026’da dolmadı; taban puanı oluşmadı.</div>`;
+  if(b>1)return`<div class="note">Bu puana tam netle bile ancak çok yüksek OBP ile ulaşılır.</div>`;
+  const yb=Math.max(0,b),ay={SAY:"AYT Matematik + Fen",EA:"AYT Matematik + Edebiyat-Sosyal 1",SÖZ:"AYT Edebiyat-Sosyal 1 + Sosyal 2",DİL:"YDT (yabancı dil)"}[x.pt];
+  return`<div class="grid2"><div class="sheet" style="padding:12px"><span class="eyebrow">TYT neti</span><div class="mono" style="font-size:1.5rem;font-weight:700">≈ ${tr(Math.ceil(120*yb))}<small style="font-size:.9rem"> / 120</small></div></div>${ay?`<div class="sheet" style="padding:12px"><span class="eyebrow">${ay}</span><div class="mono" style="font-size:1.5rem;font-weight:700">≈ ${tr(Math.ceil(80*yb))}<small style="font-size:.9rem"> / 80</small></div></div>`:""}</div>
+  <div class="note">Yaklaşık hesaptır: TYT ve ${ay?"alan testlerinde":"testlerde"} aynı başarıyı (%${Math.round(yb*100)}) gösterdiğin varsayılır, OBP ${tr(Math.round(obp*10)/10)} puan eklenir (geçen yıl bir programa yerleştiysen OBP katkısı yarıya iner). ÖSYM puanı her yıl adayların ortalamasına göre değiştiği için gerçek ihtiyaç birkaç net sapabilir.</div>`}
+function taban(){
+  tbYukle();const T=window.YKS_TABAN;if(tbF.pt===null)tbF.pt=TB_PT[S.alan]||"";
+  const h=T&&S.hedefProg&&T.r.find(r=>r[0]===S.hedefProg),x=h&&tbSat(h);
+  return ust("Taban puanları","menu","Menü")+`
+  ${x?`<div class="sheet stack" style="margin-top:14px;border-color:var(--form)"><span class="eyebrow">Hedef programın</span><div><b>${x.p}</b><div class="note">${x.u} · ${x.f}</div></div>
+   <div class="row" style="gap:16px"><span>Taban <b class="mono">${tbPuan(x.min)}</b></span><span>Puan türü <b>${x.pt}</b></span><span>Kontenjan <b class="mono">${x.kont}</b></span></div>
+   <label class="fld">Diploma notun (50–100)<input id="tbDip" type="number" inputmode="decimal" min="50" max="100" step="0.01" value="${S.dip||80}" oninput="A.tbDip(this.value)"></label>
+   <div id="tbGerek">${tbGerek(x,S.dip)}</div>
+   <button class="btn" onclick="A.tbHedef(0)">Hedefi kaldır</button></div>`:""}
+  <div class="sheet stack" style="margin-top:14px">
+   <label class="fld">Bölüm, üniversite ya da şehir<input id="tbAra" type="search" placeholder="ör. bilgisayar mühendisliği ankara" value="${tbF.q.replace(/"/g,"&quot;")}" oninput="A.tbF('q',this.value)"></label>
+   <div class="fld" role="group" aria-label="Puan türü"><span>Puan türü</span><div class="seg ic">${[["","Tümü"],["SAY","SAY"],["EA","EA"],["SÖZ","SÖZ"],["DİL","DİL"],["TYT","TYT"]].map(([v,a])=>`<button class="${tbF.pt===v?"on":""}" aria-pressed="${tbF.pt===v}" onclick="A.tbF('pt','${v}')">${a}</button>`).join("")}</div></div>
+   <div class="fld" role="group" aria-label="Üniversite türü"><span>Üniversite</span><div class="seg ic">${[["","Hepsi"],["DEVLET","Devlet"],["VAKIF","Vakıf"]].map(([v,a])=>`<button class="${tbF.tr===v?"on":""}" aria-pressed="${tbF.tr===v}" onclick="A.tbF('tr','${v}')">${a}</button>`).join("")}</div></div>
+  </div>
+  <div id="tbSonuc" style="margin-top:10px">${T?"":`<div class="note">Taban puanları yükleniyor…</div>`}</div>
+  <div class="note" style="margin-top:10px">Kaynak: ${T?T.kaynak:"ÖSYM 2026-YKS"}. Tablolarda başarı sırası yoktur; sıralama için YÖK Atlas’a bakabilirsin.</div>`;
 }
 function pomodoro(){
   const fm=S.focus[todayKey()]||0;
@@ -1329,6 +1361,21 @@ const A={
   hedef(){const h=parseFloat((document.getElementById("pc_hedef")||{}).value),o=document.getElementById("hedefOut");if(!o)return;
     if(!(h>100&&h<=500)){o.innerHTML="";return}const k=3.33,top=(h-100)/k;
     o.innerHTML=top>120?`<div class="note">Bu puan için 120 netin üzerinde gerekir; hedefi biraz düşür.</div>`:`<div class="sheet" style="padding:12px"><span class="eyebrow">Hedef için gereken toplam net</span><div class="mono" style="font-size:1.5rem;font-weight:700">≈ ${tr(Math.ceil(top))}</div><div class="note">Örnek dağılım: Türkçe ${tr(Math.min(40,Math.round(top*.36)))}, Matematik ${tr(Math.min(40,Math.round(top*.33)))}, Sosyal ${tr(Math.min(20,Math.round(top*.16)))}, Fen ${tr(Math.min(20,Math.round(top*.15)))}. Bölümlerin taban puanları için YÖK Atlas’a bak.</div></div>`},
+  tbF(k,v){tbF[k]=v;if(k==="q"){clearTimeout(tbF.t);tbF.t=setTimeout(A.tbAra,180)}else render()},
+  tbAra(){const o=document.getElementById("tbSonuc"),T=window.YKS_TABAN;if(!o||!T)return;
+    if(!tbAnah)tbAnah=T.r.map(r=>kucuk(`${T.p[r[3]]} ${T.u[r[1]]} ${T.f[r[2]]}`));
+    const s=kucuk(tbF.q).split(" ").filter(Boolean);
+    if(!s.length){o.innerHTML=`<div class="note">Aramak için bölüm ya da üniversite adı yaz. Türkiye’de ${tr(T.r.length)} program var.</div>`;return}
+    const l=[];T.r.forEach((r,i)=>{if(tbF.pt&&T.pt[r[4]]!==tbF.pt)return;if(tbF.tr&&T.tr[r[5]]!==tbF.tr)return;const a=tbAnah[i];if(s.every(w=>a.includes(w)))l.push(r)});
+    l.sort((a,b)=>(b[8]??0)-(a[8]??0));
+    o.innerHTML=l.length?`<div class="note" style="margin-bottom:6px">${tr(l.length)} program${l.length>60?", ilk 60’ı (taban puanı yüksekten düşüğe)":""}</div><div class="lst">${l.slice(0,60).map(r=>{const x=tbSat(r);return satir(`A.tbAc(${x.kod})`,x.p,`${x.u}${x.tr!=="DEVLET"?" ("+x.tr.toLocaleLowerCase("tr")+")":""} · ${x.pt} · taban ${tbPuan(x.min)}`)}).join("")}</div>`:`<div class="note">Bu aramaya uyan program yok. Daha kısa yazmayı ya da puan türünü “Tümü” yapmayı dene.</div>`},
+  tbAc(kod){const r=YKS_TABAN.r.find(r=>r[0]===kod);if(!r)return;const x=tbSat(r);
+    modal(`<h2 style="margin-bottom:2px">${x.p}</h2><div class="note">${x.u} · ${x.f} · ${x.ol?"Ön lisans":"Lisans"} · ÖSYM kodu ${x.kod}</div>
+    <div class="kv" style="margin:12px 0"><div><b class="mono">${tbPuan(x.min)}</b><span>taban (en küçük)</span></div><div><b class="mono">${tbPuan(x.max)}</b><span>tavan (en büyük)</span></div><div><b class="mono">${x.yer}/${x.kont}</b><span>yerleşen / kontenjan</span></div></div>
+    <div class="note" style="margin-bottom:8px">Puan türü ${x.pt}. 2026 genel kontenjan sonuçları.</div>${tbGerek(x,S.dip)}
+    <div class="row" style="margin-top:12px"><button class="btn pri" onclick="A.tbHedef(${x.kod})">Hedefim yap</button><button class="btn" onclick="A.close()">Kapat</button></div>`)},
+  tbHedef(kod){S.hedefProg=kod||null;save();A.close();render();if(kod)toast("Hedef programın kaydedildi")},
+  tbDip(v){const d=parseFloat(v);if(d>=50&&d<=100){S.dip=d;save()}const T=window.YKS_TABAN,h=T&&T.r.find(r=>r[0]===S.hedefProg),o=document.getElementById("tbGerek");if(h&&o)o.innerHTML=tbGerek(tbSat(h),S.dip)},
   pomo(){if(pomo.run){pomo.left=Math.max(0,Math.round((pomo.end-Date.now())/1000));pomo.run=false}else{pomo.end=Date.now()+pomo.left*1000;pomo.run=true}pomoPaint()},
   pomoReset(){pomo.run=false;pomo.phase="Odak";pomo.left=pomo.len;pomoPaint()},
   pomoLen(m){pomo.len=m*60;if(!pomo.run&&pomo.phase==="Odak")pomo.left=pomo.len;pomoPaint()},
