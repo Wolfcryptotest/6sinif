@@ -526,7 +526,7 @@
     ...Object.entries(YEREL).map(([t, e]) => [t, e.yazar, e.tur, e.sinif]),
     ["Parayı Veren Düdüğü Çalar", "Nasreddin Hoca", "Fıkra", 5], ["O Konuşursa Bu da Düşünür", "Nasreddin Hoca", "Fıkra", 5], ["Beni Baş Aşağı Gömün", "Nasreddin Hoca", "Fıkra", 5],
     ["Çok Gezseydi Bizim Eve de Uğrardı", "Nasreddin Hoca", "Fıkra", 5], ["Allah Versin", "Nasreddin Hoca", "Fıkra", 5],
-    ["Küfe", "Mehmet Âkif Ersoy", "Şiir", 6], ["Seyfi Baba", "Mehmet Âkif Ersoy", "Şiir", 8], ["Küçük Asker", "Tevfik Fikret", "Şiir", 5], ["Ağustos Böceği ile Karınca", "Tevfik Fikret", "Şiir", 5],
+    ["Küfe", "Mehmet Âkif Ersoy", "Şiir", 7], ["Seyfi Baba", "Mehmet Âkif Ersoy", "Şiir", 8], ["Küçük Asker", "Tevfik Fikret", "Şiir", 5], ["Ağustos Böceği ile Karınca", "Tevfik Fikret", "Şiir", 5],
     ["Han-ı Yağma", "Tevfik Fikret", "Şiir", 9], ["Anlatamıyorum", "Orhan Veli Kanık", "Şiir", 7], ["Bedava", "Orhan Veli Kanık", "Şiir", 6], ["Gemilerim", "Orhan Veli Kanık", "Şiir", 6], ["Deniz", "Orhan Veli Kanık", "Şiir", 6]
   ].filter((x) => LISE || x[3] <= 8);
   const RAFLAR = [
@@ -964,6 +964,49 @@
       ["Ağustos böceği karıncadan ne istedi?", "Bir lokma yiyecek", ["Kışı geçirecek bir yuva", "Yeni bir saz", "Yaz için bir iş"]],
       ["Karınca, yardım isteyen ağustos böceğine nasıl davrandı?", "Sert davrandı, onunla alay edip yardım etmedi.", ["Acıyıp yiyeceğini onunla paylaştı.", "Onu çalışması için öğüt verip evine aldı.", "Hiçbir şey söylemeden kapıyı kapattı."]],
       ["Karıncanın son sözü olan \"Yazın çalan kışın oynar.\" ne anlatır?", "Zamanında çalışmayıp eğlenen, sonra sıkıntı çeker.", ["Yazın müzik öğrenen, kışın dans etmeyi de öğrenir.", "Her mevsimin kendine göre bir eğlencesi vardır.", "Çok çalışan, kışın dinlenmeyi de hak eder."]]
+    ],
+    // Mehmet Âkif Ersoy (öl. 1936) ve Orhan Veli Kanık (öl. 1950) şiirleri; sorular Vikikaynak metni okunarak yazıldı (2026-12-19).
+    "Küfe": [
+      ["Hasan, sokaktaki küfeye neden tekme attı?", "Babası o küfenin altında çalışırken öldüğü için", ["Küfe yolunu kapatıp onu düşürdüğü için", "Annesi küfe yüzünden onu azarladığı için", "Küfe çok eskiyip kırıldığı için"]],
+      ["Annesi, Hasan'ın küfeyle ne yapmasını istiyordu?", "Çalışıp annesine ve kardeşine bakmasını", ["Küfeyi satıp okul parası bulmasını", "Küfeyi babasının hatırası diye saklamasını", "Küfeyi komşunun geline vermesini"]],
+      ["Anlatıcıya göre asıl ayıp olan hangisidir?", "Eli ayağı tutarken dilencilik etmek", ["Küçük yaşta yük taşımak", "Hamallık yapıp para kazanmak", "Babasının işini sürdürmek"]],
+      ["Hasan, hamal olmak yerine ne yapmak istiyordu?", "Okula gitmek", ["Asker olmak", "Dayısının yanında çalışmak", "Başka bir şehre gitmek"]],
+      ["Şiirin sonunda, okuldan çıkan çocukların yanından küfesiyle geçen Hasan'ı görmek anlatıcıya ne hissettirir?", "Okuyamayan yetim çocuk için derin bir acıma", ["Hasan'ın çalışkanlığı için büyük bir sevinç", "Okuldan çıkan çocuklara karşı bir öfke", "Sözünü dinlemeyen Hasan'a karşı kızgınlık"]]
+    ],
+    "Seyfi Baba": [
+      ["Anlatıcı, Seyfi Baba'nın hasta olduğunu nasıl öğrendi?", "Oğlu sabah geçerken eve haber vermişti.", ["Komşu kadın akşam kapıya gelip söyledi.", "Yolda karşılaştığı bekçiden duydu.", "Seyfi Baba ona bir mektup yollamıştı."]],
+      ["Anlatıcının Seyfi Baba'ya gittiği gece hava ve yol nasıldı?", "Yağmur yağıyordu, yol çamurlu ve karanlıktı.", ["Kar yağıyordu, bütün yollar buz tutmuş ve kaygandı.", "Hava açıktı, ay yolu aydınlatıyordu.", "Rüzgâr esiyordu ama yol kupkuruydu."]],
+      ["Seyfi Baba nasıl hastalanmıştı?", "Mehmed Ağa'nın akan damını aktarırken soğuk alarak", ["Pazardan ağır yük taşırken düşüp yaralanarak", "Oğlunu ararken gece yağmurda yolda kalıp üşüyerek", "Komşusunun evinde bozuk yemek yiyerek"]],
+      ["Seyfi Baba, yetmiş beşini geçtiği hâlde neden çalışmak istiyor?", "Kimseye el açmadan ekmeğini kendisi kazanmak için", ["Doktor ona çalışmasını söylediği için", "Evde oturmaktan çok sıkıldığı için", "Mehmed Ağa'ya olan borcunu ödemek için"]],
+      ["Şiirin son dizesi \"Ya hamiyyetsiz olaydım, ya param olsa idi!\" ne anlatır?", "Yardım etmek isteyip de parası olmamanın acısını", ["Para biriktirmediği için yaşlılığında kendine kızdığını", "Seyfi Baba'nın ona teşekkür etmediğine kırıldığını", "Bir daha kimseye yardım etmeyeceğini"]]
+    ],
+    "Bedava": [
+      ["Şiire göre aşağıdakilerden hangisi bedava DEĞİLDİR?", "Peynir ekmek", ["Hava", "Bulut", "Yağmur çamur"]],
+      ["Şiir hangi dizeyle başlayıp aynı dizeyle biter?", "Bedava yaşıyoruz, bedava.", ["Hava bedava, bulut bedava;", "Dere tepe bedava;", "Esirlik bedava;"]],
+      ["\"Otomobillerin dışı, / Sinemaların kapısı, / Camekânlar bedava\" dizeleri neyi anlatır?", "Yoksul insan bunlara ancak dışarıdan bakabilir.", ["Otomobiller ve sinemalar şehirde herkese ücretsizdir.", "Camekânlardaki her şey çok ucuza satılır.", "Şehirde gezmek için para gerekmez."]],
+      ["\"Peynir ekmek değil ama / Acı su bedava\" dizeleriyle ne vurgulanıyor?", "En temel yiyecek bile parayla alınır.", ["Peynir ekmek sağlığa zararlıdır.", "Su içmek, peynir ekmek yemekten daha sağlıklıdır.", "Herkesin evinde peynir ekmek vardır."]],
+      ["\"Kelle fiyatına hürriyet, / Esirlik bedava\" dizeleri ne anlatır?", "Özgürlük çok pahalıya, esaret kolayca gelir.", ["Hürriyet her yerde ucuza satılır.", "Esir olmak insana kolayca para ve rahatlık kazandırır.", "Hayvan pazarında fiyatlar yüksektir."]]
+    ],
+    "Gemilerim": [
+      ["Şairin gemileri nerededir?", "Elifbasının yapraklarında", ["Boğaz'da, Kız Kulesi'nin hemen önünde", "Limanda, demir atmış", "Bir resim çerçevesinde"]],
+      ["Gemiler neyle çizilmiştir?", "Kurşun kalemle", ["Sulu boyayla", "Mürekkepli kalemle", "Tebeşirle"]],
+      ["Şiire göre gemiler nereye gider?", "Yamyamların memleketlerine", ["Kız Kulesi'ne", "Okyanusun ortasındaki ıssız bir adaya", "Kuzey kutbuna"]],
+      ["Şiirdeki \"elifba\" sözcüğü ne demektir?", "Okumayı öğreten alfabe kitabı", ["Gemilerin yük boşalttığı büyük bir liman", "Yelkenli bir gemi türü", "Bir çeşit kırmızı bayrak"]],
+      ["Bu şiir en çok neyi anlatır?", "Bir çocuğun defterine çizdiği gemilerle hayal kurmasını", ["Bir denizcinin uzak ülkelere yaptığı uzun ve zor yolculuğu", "Kız Kulesi'nin nasıl yapıldığını", "Savaşa giden gemilerin hikâyesini"]]
+    ],
+    "Deniz": [
+      ["Şair, geçen kayıkların ne yüklü olduğunu söylüyor?", "Karpuz", ["Balık", "Odun", "Kavun"]],
+      ["Şairin kayıklara \"pencereye hiç bakmadan\" ne taşıdıklarını bilmesi neyi gösterir?", "Bu yeri ve oradaki hayatı çok iyi tanıdığını", ["Kayıkçılarla her sabah iskelede uzun uzun konuştuğunu", "Gözlerinin iyi görmediğini", "Denizi hiç sevmediğini"]],
+      ["Denizin \"aynasını odamın tavanında dolaştırması\" aslında nedir?", "Sudan yansıyan ışığın tavanda oynaşması", ["Odadaki aynanın düşüp kırılması", "Tavandan yağmur suyu damlaması", "Kayıkların gölgesinin odanın duvarına vurması"]],
+      ["Şiirde denize insana ait hangi özellik verilmiştir?", "Birini kızdırmaktan hoşlanması", ["Kayıklara karpuz yükleyip kıyıya taşıması", "Yosun gibi kokması", "Sahile dalyan direkleri çekmesi"]],
+      ["Yosun kokusu ve dalyan direkleri sahilde yaşayan çocuklara neden hiçbir şey hatırlatmaz?", "Bunların içinde yaşadıkları için onlara alışkındırlar.", ["Çocuklar o sahile ilk kez geldikleri için denizi tanımazlar.", "Yosun kokusu çocuklara hoş gelmez.", "Dalyan direkleri çok uzaktadır."]]
+    ],
+    "Anlatamıyorum": [
+      ["Şair, ağlarsa sesinin nerede duyulup duyulmayacağını soruyor?", "Mısralarında", ["Şarkılarında", "Mektuplarında", "Odasında"]],
+      ["Şiirdeki \"kifayetsiz\" sözcüğü ne demektir?", "Yetersiz", ["Güzel", "Gereksiz", "Sessiz"]],
+      ["Şair, \"bu derde düşmeden önce\" neyi bilmiyordu?", "Şarkıların güzel, kelimelerin yetersiz olduğunu", ["Gözyaşlarının ellerle silinebildiğini", "Mısra yazmanın şarkı söylemekten kolay olduğunu", "Kimsenin onu dinlemediğini"]],
+      ["\"Bir yer var, biliyorum; / Her şeyi söylemek mümkün; / Epeyce yaklaşmışım\" dizeleri neyi anlatır?", "Söylemek istediğine çok yaklaştığını ama varamadığını", ["Aradığı yeri sonunda bulup oraya vardığını", "Artık her şeyi anlatabildiğini", "Bir yolculuğa çıkmaya karar verdiğini"]],
+      ["Şiirin ana duygusu hangisidir?", "Duygularını sözle tam anlatamamanın çaresizliği", ["Yeni bir şarkı öğrenmenin verdiği büyük sevinç ve coşku", "Uzak bir yere duyulan merak", "Haksızlığa uğramanın verdiği öfke"]]
     ]
   };
   const KITAP_SORU = Object.assign({}, YEREL_SORU, VK_SORU, window.KITAP_SORU || {});
