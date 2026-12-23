@@ -566,6 +566,10 @@
     "Zeytin Ekmek": { agir: true, not: "Bu hikâye, savaş yıllarında yoksul bir kadının kandırılıp kötüye kullanılmak istenmesini ve çaresizliğini anlatıyor. Konusu ağırdır; okurken üzülürsen güvendiğin bir yetişkinle konuş." },
     "Dünyanın Düzeni": { agir: true, not: "Bu hikâyenin anlatıcısı, kadınların ezilmesini doğal gösteren düşünceler söylüyor. Bunlar bugünkü eşitlik ve insan hakları anlayışına aykırıdır; hikâyeyi eleştirel bir gözle oku. Şiddet hiçbir ilişkide kabul edilemez." },
     "Korkunç Bir Ceza": { agir: true, not: "Yetişkinler arasında geçen bir gülmece hikâyesidir; kaba sözler ve kadınlar için küçümseyici ifadeler içerir." },
+    "Aleko": { agir: true, not: "Bu hikâyede savaş yıllarında küçük bir çocuğun üzerindeki bombayla kendini ve başkalarını öldürmesi kahramanlık gibi anlatılıyor, bir milletin bütün insanları düşman gösteriliyor. Dönemin savaş koşullarını düşünerek eleştirel bir gözle oku: şiddet hiçbir amaçla haklı gösterilemez." },
+    "Yüksek Ökçeler": { not: "Hikâyenin kahramanı on üç yaşında yaşlı bir adamla evlendirilmiş; hikâyede yetişkinlere yönelik imalar da var. Çocuk yaşta evlilik çocuğun haklarına aykırıdır; hikâyeyi dönemin koşullarını düşünerek oku." },
+    "Üç Nasihat": { not: "Hikâyenin bir bölümünde kılık değiştiren bir koca geceleyin karısının odasına giriyor, kadın korkup bağırıyor; öfke ve tehdit içeren gergin bir sahnedir. Yetişkinler arasında geçtiği için liseye önerilir." },
+    "Bahar ve Kelebekler": { not: "Hikâyede yetişkinlere yönelik tasvirler var; bu yüzden lise öğrencilerine önerilir." },
     "Primo Türk Çocuğu": { agir: true, not: "Vikikaynak'taki bu metin hikâyenin özgün hâli değil, özetidir. Ayrıca Trablusgarp Savaşı günlerinde yazıldığı için başka milletler hakkında öfkeli sözler içerir; dönemin koşullarını düşünerek oku." }
   };
   const agirKonu = (t) => !!(ESER_NOTU[t] && ESER_NOTU[t].agir);
@@ -1007,6 +1011,14 @@
       ["Şair, \"bu derde düşmeden önce\" neyi bilmiyordu?", "Şarkıların güzel, kelimelerin yetersiz olduğunu", ["Gözyaşlarının ellerle silinebildiğini", "Mısra yazmanın şarkı söylemekten kolay olduğunu", "Kimsenin onu dinlemediğini"]],
       ["\"Bir yer var, biliyorum; / Her şeyi söylemek mümkün; / Epeyce yaklaşmışım\" dizeleri neyi anlatır?", "Söylemek istediğine çok yaklaştığını ama varamadığını", ["Aradığı yeri sonunda bulup oraya vardığını", "Artık her şeyi anlatabildiğini", "Bir yolculuğa çıkmaya karar verdiğini"]],
       ["Şiirin ana duygusu hangisidir?", "Duygularını sözle tam anlatamamanın çaresizliği", ["Yeni bir şarkı öğrenmenin verdiği büyük sevinç ve coşku", "Uzak bir yere duyulan merak", "Haksızlığa uğramanın verdiği öfke"]]
+    ],
+    // Tevfik Fikret (öl. 1915); sorular Vikikaynak metni okunarak yazıldı (2026-12-23).
+    "Han-ı Yağma": [
+      ["Şiirin başlığındaki \"Han-ı Yağma\" sözüne en yakın anlam hangisidir?", "Yağma sofrası", ["Yolcu hanı", "Bayram yemeği", "Hasat zamanı"]],
+      ["Şair, \"Yiyin efendiler yiyin\" diye kimlere sesleniyor?", "Ülkenin varlığını kendi çıkarı için tüketenlere", ["Sofraya davet ettiği aç ve yoksul insanlara", "Düğüne gelen konuklara", "Çalışıp emeğiyle kazananlara"]],
+      ["Şair \"Yiyin, doyunca, tıksırınca, çatlayıncaya kadar yiyin!\" derken ne yapıyor?", "Alay ederek onları eleştiriyor.", ["Onlara gerçekten afiyet diliyor.", "Onları cömertlikleri için övüyor.", "Kendisini de sofraya çağırmalarını istiyor."]],
+      ["\"Hemen yutun düşünmeyin haramını, helalini\" dizesinde eleştirilen davranış hangisidir?", "Hak hukuk gözetmeden her şeye el koymak", ["Yemeği çok hızlı yemek", "Sofrada konuşmadan oturmak", "Misafire yemek ikram etmemek"]],
+      ["\"Yarın bakarsınız söner bugün çıtırdayan ocak!\" dizesi neyi anlatır?", "Bu yağma düzeninin sonsuza dek sürmeyeceğini", ["Kışın odunun hızla tükendiğini", "Yemeğin soğumadan yenmesi gerektiğini", "Ocağı yakmanın tehlikeli olduğunu"]]
     ]
   };
   const KITAP_SORU = Object.assign({}, YEREL_SORU, VK_SORU, window.KITAP_SORU || {});
