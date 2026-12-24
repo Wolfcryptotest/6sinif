@@ -463,6 +463,25 @@
       "Dirse Han oğlunun yaşadığını görünce çok sevindi; yalanlara inanıp ona kıydığı için derin bir pişmanlık duydu. Bayındır Han, Boğaç'a beylik ve taht verdi.",
       "Dedem Korkut gelip bu hikâyeyi anlattı. Hikâye bize şunu öğretir: Duyduğun her söze hemen inanma; iyilik eden iyilik bulur."
     ] },
+    "Dede Korkut: Uşun Koca Oğlu Segrek": { ad: "Uşun Koca Oğlu Segrek", yazar: "Dede Korkut (sadeleştirilmiş)", tur: "Hikâye", sinif: 5, kaynak: DK_KAYNAK, par: [
+      "Oğuzlar zamanında Uşun Koca adında bir bey vardı. Uşun Koca'nın iki oğlu vardı. Büyüğünün adı Eğrek, küçüğünün adı Segrek'ti.",
+      "Eğrek yiğit bir delikanlıydı. Bir gün arkadaşlarıyla akına çıktı. Ama Kara Tekür adlı düşman beyi bir koruda onlara tuzak kurmuştu. Eğrek tuzağa düştü, tutsak alındı ve Alınca Kalesi'ne götürüldü. Orada zindana atıldı.",
+      "Eğrek zindanda yıllarca kaldı. Bu sırada kardeşi Segrek büyüdü, güçlü bir delikanlı oldu. Ama anası babası, ağabeyinin tutsak olduğunu ona hiç söylemediler. \"Duyarsa onu kurtarmaya gider, o da başına bir iş açar\" diye korkuyorlardı.",
+      "Bir gün Segrek, çocukların arasında bir çocukla tartıştı. Çocuk ona şöyle dedi: \"Sen kendini yiğit mi sanıyorsun? Ağabeyin yıllardır düşmanın elinde tutsak. Git, önce onu kurtar!\"",
+      "Segrek bu sözü duyunca çok şaşırdı ve üzüldü. Bir ağabeyi olduğunu ilk kez öğreniyordu. Hemen evine koştu, anasına babasına sordu. Onlar da gerçeği daha fazla saklayamadılar.",
+      "Segrek kararını verdi: \"Ağabeyimi bulmaya gideceğim!\" Anası babası çok korktu. \"Bir oğlumuzu kaybettik, ikincisini de mi kaybedelim?\" diye düşündüler.",
+      "Onu yolundan döndürmek için bir çare aradılar: \"Evlenirse gitmekten vazgeçer\" dediler ve Segrek'i nişanlısıyla evlendirdiler. Ama Segrek sözünden dönmedi: \"Ağabeyimi görmeden düğün sevinci yaşamam\" dedi.",
+      "Segrek anasının babasının elini öptü, onların gönlünü aldı. Atına binip yola çıktı. Gece gündüz demeden at sürdü ve sonunda Alınca Kalesi'nin yakınına vardı.",
+      "Kalenin yanındaki korulukta düşman askerleriyle karşılaştı. Segrek yiğitçe dövüştü; düşman askerleri onu yenemedi, kaleye kaçtı. Yorulan Segrek atının yanına uzanıp bir süre dinlendi.",
+      "Kara Tekür çok kızdı: \"Bu yiğidi kim durdurur?\" Sonunda aklına bir oyun geldi: \"Zindandaki tutsak Oğuz yiğidini çıkarın. Bu yiğidi yenerse onu serbest bırakırım\" dedi. Böylece Eğrek, kendi kardeşiyle dövüşmek üzere zindandan çıkarıldı.",
+      "Eğrek koruya geldi. İki kardeş birbirini hiç görmemişti; birbirlerini tanımadılar. Az kalsın iki kardeş birbirine kılıç çekecekti!",
+      "Eğrek, delikanlının belinde bir kopuz gördü. Kopuzu eline alıp türkü söyleyerek ona sordu: \"Yiğit, söyle bakalım; sen kimin oğlusun, kimlerdensin?\"",
+      "Segrek de türküyle cevap verdi: \"Babamın adı Uşun Koca'dır. Benim adım Segrek'tir. Bir ağabeyim varmış, adı Eğrek'tir. Ben onu kurtarmaya geldim.\"",
+      "Eğrek bu sözleri duyunca gözleri doldu. \"Ağabeyin Eğrek benim!\" dedi. İki kardeş birbirine sarıldı, sevinçten ağladılar.",
+      "Sonra iki kardeş omuz omuza verip düşmanın üstüne yürüdü. Kara Tekür'ün askerleri onlara dayanamadı. Kardeşler yurtlarına doğru yola çıktı.",
+      "Uşun Koca ile eşi, iki oğlunu birlikte görünce sevinçten ne yapacaklarını bilemediler. Büyük bir şölen verdiler. Eğrek'e de gelin alındı, düğünler yapıldı.",
+      "Dedem Korkut gelip bu hikâyeyi anlattı. Hikâye bize şunu öğretir: Kardeş kardeşin dayanağıdır; vefalı insan sevdiğini zor günde bırakmaz."
+    ] },
     "Dede Korkut: Bamsı Beyrek": { ad: "Kam Püre Oğlu Bamsı Beyrek", yazar: "Dede Korkut (sadeleştirilmiş)", tur: "Hikâye", sinif: 7, kaynak: DK_KAYNAK, par: [
       "Bir gün Bayındır Han, Oğuz beylerine büyük bir şölen verdi. Beylerden Kam Püre'nin hiç oğlu yoktu. Öbür beylerin oğullarını görünce boynu büküldü, gözleri doldu. Beyler ellerini kaldırıp onun için dua ettiler: \"Allah sana bir oğul versin!\"",
       "Bay Bican Bey de ayağa kalktı: \"Allah bana da bir kız versin. Kızım olursa onu Kam Püre'nin oğluna beşik kertmesi nişanlı olarak veririm\" dedi. Beylerin duası kabul oldu: Kam Püre'nin bir oğlu, Bay Bican'ın da bir kızı oldu. Kıza Banu Çiçek adını verdiler.",
@@ -500,6 +519,13 @@
       ["Oğlana \"Boğaç\" adını kim, neden verdi?", "Dede Korkut; meydanda boğayı yendiği için", ["Bayındır Han; şölende ilk o konuştuğu için", "Dirse Han; doğduğu gün boğa doğduğu için", "Anası; Hızır öyle söylediği için"]],
       ["Hızır'a göre Boğaç'ın yarasına ne merhem olacaktı?", "Dağ çiçeği ile ana sütü", ["Kara koyun yahnisi", "Pınar suyu ile bal", "Kırk kızın duası"]],
       ["Dirse Han oğlunu neden okla vurdu?", "Kırk namerdin oğlu hakkındaki yalanlarına inandığı için", ["Oğlu boğayı öldürdüğü için kızdığı için", "Avda onu geyik sandığı için", "Bayındır Han öyle emrettiği için"]]
+    ],
+    "Dede Korkut: Uşun Koca Oğlu Segrek": [
+      ["Eğrek nasıl tutsak düştü?", "Akına çıktığında düşmanın kurduğu tuzağa düştü.", ["Kardeşiyle kavga edip yurdunu bırakınca yolda yakalandı.", "Avda yolunu kaybedip bilmeden düşman kalesine girdi.", "Kara Tekür'e konuk olarak gitti."]],
+      ["Segrek, ağabeyinin tutsak olduğunu kimden öğrendi?", "Tartıştığı bir çocuktan", ["Anasından", "Dedem Korkut'tan", "Kara Tekür'ün askerlerinden"]],
+      ["Anası babası, Segrek'i yolundan döndürmek için ne yaptı?", "Onu nişanlısıyla evlendirdiler.", ["Atını sakladılar.", "Onu Bayındır Han'a gönderdiler.", "Kopuzunu elinden aldılar."]],
+      ["İki kardeş birbirini neyle tanıdı?", "Kopuz çalınarak söylenen türküdeki sorular ve cevaplarla", ["Babalarından kalıp ikisinde de bulunan yüzükle", "Eğrek'in zindanda giydiği eski gömlekle", "Atlarının eyerindeki işaretlerden"]],
+      ["Bu hikâyenin ana düşüncesi hangisidir?", "Kardeşler zor günde birbirine sahip çıkar; vefa çok değerlidir.", ["Düşmana hiçbir zaman güvenilmez.", "Evlenen kişi uzun yola çıkmamalıdır.", "Kale duvarları her zaman korur."]]
     ],
     "Dede Korkut: Bamsı Beyrek": [
       ["Kam Püre'nin oğluna neden uzun süre ad konmamıştı?", "Oğuzlarda yiğitlik göstermeyen oğlana ad konmadığı için", ["Babası ona ad vermek istemediği için", "Dedem Korkut uzak bir yerde olduğu için", "Beşik kertmesi nişanlısı henüz doğmadığı için"]],
