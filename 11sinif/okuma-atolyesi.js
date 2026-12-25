@@ -482,6 +482,23 @@
       "Uşun Koca ile eşi, iki oğlunu birlikte görünce sevinçten ne yapacaklarını bilemediler. Büyük bir şölen verdiler. Eğrek'e de gelin alındı, düğünler yapıldı.",
       "Dedem Korkut gelip bu hikâyeyi anlattı. Hikâye bize şunu öğretir: Kardeş kardeşin dayanağıdır; vefalı insan sevdiğini zor günde bırakmaz."
     ] },
+    "Dede Korkut: Kazılık Koca Oğlu Yigenek": { ad: "Kazılık Koca Oğlu Yigenek", yazar: "Dede Korkut (sadeleştirilmiş)", tur: "Hikâye", sinif: 5, kaynak: DK_KAYNAK, par: [
+      "Oğuzlar zamanında Bayındır Han'ın Kazılık Koca adında bir veziri vardı. Kazılık Koca yaşlıydı ama gönlü hâlâ bir delikanlı gibi yiğitti.",
+      "Bir gün Kazılık Koca, Bayındır Han'ın önünde diz çöktü: \"Hanım, izin ver; Karadeniz kıyısındaki Düzmürd Kalesi'ne akın edeyim\" dedi. Bayındır Han izin verdi.",
+      "Kazılık Koca yanına güvendiği yiğitleri aldı. Silahlarını kuşandı; nice dağlar, dereler, tepeler aşıp Düzmürd Kalesi'ne vardı.",
+      "Kalenin beyi Arşun oğlu Direk Tekür'dü. Çok güçlü, iri yarı bir savaşçıydı. Kaleden çıktı, meydana girdi ve kendisiyle teke tek dövüşecek bir er istedi.",
+      "Kazılık Koca'nın yanındakiler Direk Tekür'ün karşısında duramadı, dağılıp kaçtılar. Kazılık Koca yalnız kaldı. Direk Tekür onu yakaladı ve kaleye tutsak etti.",
+      "Kazılık Koca yurdundan ayrılırken eşi bir çocuk bekliyordu. Kazılık Koca tam on altı yıl kalede tutsak kaldı. Bu sırada bir oğlu doğdu; adını Yigenek koydular.",
+      "Yigenek büyüdü, güçlü ve cesur bir delikanlı oldu. Bir gün babasının sağ olduğunu, on altı yıldır Düzmürd Kalesi'nde tutsak bulunduğunu öğrendi. Bu haberi duyunca yüreği yerinden oynadı.",
+      "Yigenek hemen Bayındır Han'ın huzuruna çıktı: \"Devletli Hanım, bana yardım et, bana asker ver. Babamı kurtarmaya gideceğim\" dedi.",
+      "Bayındır Han, Yigenek'in kararlılığını beğendi. Yanına yirmi dört yiğit sancak beyini yoldaş olarak verdi. Oğuz beyleri Yigenek'in yanında yola çıktı.",
+      "Uzun bir yolculuktan sonra Düzmürd Kalesi'ne vardılar. Daha önce bu kaleyi almaya çalışan Oğuz beyleri başaramamıştı. Herkes Direk Tekür'ün gücünü biliyordu.",
+      "Direk Tekür yine kaleden çıktı, meydana girdi ve er diledi. Bu kez karşısına genç Yigenek çıktı. Direk Tekür ondan hem daha güçlü hem daha deneyimliydi.",
+      "Ama Yigenek korkmadı. Atını Direk Tekür'ün üstüne sürdü, kılıcını savurdu ve onu yendi. Oğuz beyleri de onun ardından saldırdı; kale Oğuzların eline geçti.",
+      "Kaleden tutsak Kazılık Koca'yı çıkarıp getirdiler. Baba ile oğul ilk kez yüz yüze geldi. Kazılık Koca, yurdundan ayrıldığında doğmamış olan oğlunu karşısında görünce ona sarıldı; ikisi de sevinçten ağladı.",
+      "Oğuz beyleri yurda döndü. Yigenek kazandıklarından Bayındır Han'a armağanlar sundu. Herkes, babasını kurtaran yiğidi kutladı.",
+      "Dedem Korkut gelip bu hikâyeyi anlattı. Hikâye bize şunu öğretir: Cesaret yaşa bakmaz; anne babasına vefalı olan evlat, onları zor günde yalnız bırakmaz."
+    ] },
     "Dede Korkut: Bamsı Beyrek": { ad: "Kam Püre Oğlu Bamsı Beyrek", yazar: "Dede Korkut (sadeleştirilmiş)", tur: "Hikâye", sinif: 7, kaynak: DK_KAYNAK, par: [
       "Bir gün Bayındır Han, Oğuz beylerine büyük bir şölen verdi. Beylerden Kam Püre'nin hiç oğlu yoktu. Öbür beylerin oğullarını görünce boynu büküldü, gözleri doldu. Beyler ellerini kaldırıp onun için dua ettiler: \"Allah sana bir oğul versin!\"",
       "Bay Bican Bey de ayağa kalktı: \"Allah bana da bir kız versin. Kızım olursa onu Kam Püre'nin oğluna beşik kertmesi nişanlı olarak veririm\" dedi. Beylerin duası kabul oldu: Kam Püre'nin bir oğlu, Bay Bican'ın da bir kızı oldu. Kıza Banu Çiçek adını verdiler.",
@@ -526,6 +543,13 @@
       ["Anası babası, Segrek'i yolundan döndürmek için ne yaptı?", "Onu nişanlısıyla evlendirdiler.", ["Atını sakladılar.", "Onu Bayındır Han'a gönderdiler.", "Kopuzunu elinden aldılar."]],
       ["İki kardeş birbirini neyle tanıdı?", "Kopuz çalınarak söylenen türküdeki sorular ve cevaplarla", ["Babalarından kalıp ikisinde de bulunan yüzükle", "Eğrek'in zindanda giydiği eski gömlekle", "Atlarının eyerindeki işaretlerden"]],
       ["Bu hikâyenin ana düşüncesi hangisidir?", "Kardeşler zor günde birbirine sahip çıkar; vefa çok değerlidir.", ["Düşmana hiçbir zaman güvenilmez.", "Evlenen kişi uzun yola çıkmamalıdır.", "Kale duvarları her zaman korur."]]
+    ],
+    "Dede Korkut: Kazılık Koca Oğlu Yigenek": [
+      ["Kazılık Koca, Bayındır Han'dan ne için izin istedi?", "Düzmürd Kalesi'ne akın etmek için", ["Oğlunu evlendirmek için", "Uzak bir ülkeye göç etmek için", "Bayındır Han'ın şölenine gitmek için"]],
+      ["Kazılık Koca neden yalnız kalıp tutsak düştü?", "Yanındakiler Direk Tekür'den korkup kaçtığı için", ["Yolda kaybolup kaleye tek başına vardığı için", "Bayındır Han ona hiç asker vermediği için", "Atı yorulup yolda kaldığı için"]],
+      ["Kazılık Koca kalede kaç yıl tutsak kaldı?", "On altı yıl", ["Yedi yıl", "Kırk yıl", "Bir yıl"]],
+      ["Bayındır Han, Yigenek'e yardım etmek için ne yaptı?", "Yanına yirmi dört sancak beyini yoldaş olarak verdi.", ["Direk Tekür'e barış için elçi gönderdi.", "Kazılık Koca'yı kurtarmak için kaleye fidye yolladı.", "Yigenek'i kaleye gitmekten vazgeçirdi."]],
+      ["Bu hikâyenin ana düşüncesi hangisidir?", "Cesaret yaşa bakmaz; vefalı evlat anne babasını zor günde yalnız bırakmaz.", ["Yaşlı insanlar akına çıkmamalı, işi gençlere bırakmalıdır.", "Kaleler her zaman kolayca alınır.", "Güçlü olan her dövüşü mutlaka kazanır."]]
     ],
     "Dede Korkut: Bamsı Beyrek": [
       ["Kam Püre'nin oğluna neden uzun süre ad konmamıştı?", "Oğuzlarda yiğitlik göstermeyen oğlana ad konmadığı için", ["Babası ona ad vermek istemediği için", "Dedem Korkut uzak bir yerde olduğu için", "Beşik kertmesi nişanlısı henüz doğmadığı için"]],
