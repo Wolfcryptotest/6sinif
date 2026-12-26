@@ -177,6 +177,26 @@ window.ICERIK.matematik = {
             { soru: "Elif okula her gün 850 m yürüyor. Gidiş-dönüş 5 günde kaç km yürür?", secenekler: ["4,25", "85", "17", "8,5"], dogru: 3, cozum: "Bir gün: 850 × 2 = 1700 m. 5 gün: 8500 m = 8,5 km." },
             { soru: "7 cm 4 mm kaç mm eder?", secenekler: ["74", "704", "47", "740"], dogru: 0, cozum: "7 cm = 70 mm. 70 + 4 = 74 mm." }
           ]
+        },
+        {
+          id: "t3k5", ad: "Kesir, Ondalık ve Yüzde Problemleri",
+          ozet: ["Kesir, ondalık gösterim ve yüzde aynı sayıyı gösterebilir: 1/4 = 0,25 = %25", "Kesirleri toplarken ve çıkarırken önce paydalar eşitlenir: 1/4 + 2/5 = 5/20 + 8/20 = 13/20", "Bir çokluğun a/b'si: çokluk ÷ b × a → 40'ın 3/4'ü = 40 ÷ 4 × 3 = 30", "%a = a/100 → 200'ün %15'i = 200 × 15 ÷ 100 = 30", "Ondalık gösterimlerle toplama-çıkarmada virgüller alt alta yazılır", "Kalanı bulmak için bütünden (1 ya da %100) kullanılan kısım çıkarılır"],
+          anlatim: [
+            "Günlük hayatta aynı miktarı farklı biçimlerde görürüz: \"Suyun dörtte biri\", \"0,25 litre\" ve \"%25 indirim\" aynı oranı anlatır. Problemde farklı gösterimler bir aradaysa önce hepsini aynı gösterime çeviririz. Paydası 100 olan kesir yüzdeye ve ondalık gösterime en kolay çevrilen biçimdir: 7/20 = 35/100 = 0,35 = %35.",
+            "Kesirleri toplarken ya da çıkarırken paydaları eşitleriz; çünkü yalnızca aynı büyüklükteki parçalar toplanabilir. 1/4 ile 2/5'i toplamak için ikisini de 20'lik parçalara böleriz: 5/20 + 8/20 = 13/20. Payları ve paydaları ayrı ayrı toplamak (3/9) sık yapılan bir hatadır.",
+            "Bir çokluğun kesir ya da yüzde kadarını bulmak için çokluğu paydaya bölüp payla çarparız. 32 öğrencinin 3/8'i: 32 ÷ 8 = 4, 4 × 3 = 12 öğrenci. 240 TL'nin %25'i: 240 ÷ 100 × 25 = 60 TL. İndirimli fiyat için bu miktarı fiyattan çıkarırız: 240 − 60 = 180 TL.",
+            "Ondalık gösterimlerle toplama ve çıkarma yaparken virgülleri alt alta getiririz: 2,75 + 1,4 = 2,75 + 1,40 = 4,15. Bir miktarı eş parçalara bölmek için bölme yaparız: 3,6 m kurdele 4 eş parçaya bölünürse 3,6 ÷ 4 = 0,9 m olur. Son adımda cevabın mantıklı olup olmadığını kontrol ederiz: kalan kısım bütünden büyük olamaz."
+          ],
+          sorular: [
+            { soru: "Bir bidondaki suyun önce 1/4'ü, sonra 2/5'i kullanılıyor. Suyun ne kadarı kullanılmıştır?", secenekler: ["3/9", "13/20", "3/20", "7/20"], dogru: 1, cozum: "Paydalar 20'de eşitlenir: 1/4 = 5/20, 2/5 = 8/20. 5/20 + 8/20 = 13/20." },
+            { soru: "32 kişilik bir sınıftaki öğrencilerin 3/8'i satranç kulübüne katılıyor. Satranç kulübünde kaç öğrenci vardır?", secenekler: ["12", "24", "4", "11"], dogru: 0, cozum: "32 ÷ 8 = 4; 4 × 3 = 12 öğrenci." },
+            { soru: "Fiyatı 240 TL olan bir ayakkabıya %25 indirim yapılıyor. Ayakkabının indirimli fiyatı kaç TL'dir?", secenekler: ["215", "60", "180", "200"], dogru: 2, cozum: "İndirim: 240 × 25 ÷ 100 = 60 TL. İndirimli fiyat: 240 − 60 = 180 TL." },
+            { soru: "Ali 2,75 kg elma ve 1,4 kg armut alıyor. Ali toplam kaç kg meyve almıştır?", secenekler: ["3,79", "4,15", "2,89", "4,79"], dogru: 1, cozum: "Virgüller alt alta: 2,75 + 1,40 = 4,15 kg." },
+            { soru: "Bir işin 7/20'si birinci gün, %40'ı ikinci gün yapılıyor. İşin yüzde kaçı yapılmadan kalmıştır?", secenekler: ["%25", "%75", "%35", "%60"], dogru: 0, cozum: "7/20 = 35/100 = %35. Yapılan: %35 + %40 = %75. Kalan: %100 − %75 = %25." },
+            { soru: "Uzunluğu 3,6 m olan bir kurdele 4 eş parçaya bölünüyor. Her parça kaç m'dir?", secenekler: ["9", "1,4", "0,9", "0,09"], dogru: 2, cozum: "3,6 ÷ 4 = 0,9 m (36 onda birlik ÷ 4 = 9 onda birlik)." },
+            { soru: "120 sayfalık bir kitabın %35'ini okuyan Zeynep'in okuması gereken kaç sayfa kalmıştır?", secenekler: ["42", "78", "85", "35"], dogru: 1, cozum: "Okunan: 120 × 35 ÷ 100 = 42 sayfa. Kalan: 120 − 42 = 78 sayfa." },
+            { soru: "Bir mağazada A ürününe %20, B ürününe 1/4 oranında indirim yapılıyor. İndirim oranları için hangisi doğrudur?", secenekler: ["B ürününün indirim oranı daha büyüktür.", "A ürününün indirim oranı daha büyüktür.", "İki ürünün indirim oranı eşittir.", "Fiyatlar bilinmeden oranlar karşılaştırılamaz."], dogru: 0, cozum: "1/4 = 25/100 = %25. %25 > %20 olduğundan B'nin indirim oranı daha büyüktür." }
+          ]
         }
       ]
     },

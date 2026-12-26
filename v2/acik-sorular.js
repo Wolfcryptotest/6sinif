@@ -69,3 +69,18 @@ window.ACIK = Object.assign(window.ACIK || {}, {
   tr6k1: [["\"Bende yarın sinemaya gelicem, sende gelirmisin?\" cümlesindeki yazım yanlışlarını bulup doğrusunu yazınız.", "Doğrusu: 'Ben de yarın sinemaya geleceğim, sen de gelir misin?' — bağlaç olan 'de' ayrı yazılır; 'gelicem' yerine 'geleceğim'; soru eki 'mi' ayrı yazılır."]],
   tr6k2: [["\"Pazardan elma armut ve muz aldık sonra eve döndük\" cümlesini gerekli noktalama işaretlerini koyarak yeniden yazınız ve kullandığınız işaretlerin görevini açıklayınız.", "'Pazardan elma, armut ve muz aldık; sonra eve döndük.' Virgül eş görevli sözcükleri ayırır; noktalı virgül (ya da virgül) sıralı cümleleri ayırır; nokta cümle sonuna konur."]]
 });
+
+// ===== 1. dönem 2. yazılı için eklenen konular (MEB 2026-2027 konu soru dağılım tablosu: MAT.6.1.7, T.O.6.18, T.O.6.19) =====
+Object.assign(window.ACIK, {
+  t3k5: [
+    ["Bir bahçenin 2/5'ine domates, 0,3'üne biber ekilmiştir. Kalan kısma çiçek ekilecektir. a) Domates ve biber ekilen kısım bahçenin yüzde kaçıdır? b) Bahçe 200 m² ise çiçek ekilecek alan kaç m²'dir? İşlemlerinizi gösteriniz.", "a) 2/5 = 4/10 = 0,4 = %40; 0,3 = %30. Toplam %40 + %30 = %70. b) Kalan %100 − %70 = %30. 200 × 30 ÷ 100 = 60 m²."],
+    ["Efe'nin 150 TL'si var. Fiyatı 80 TL olan bir çantayı %15 indirimle ve tanesi 12,50 TL olan defterden 2 tane alıyor. a) Efe çantayı kaç TL'ye almıştır? b) Alışverişten sonra Efe'nin kaç TL'si kalmıştır? İşlemlerinizi gösteriniz.", "a) İndirim: 80 × 15 ÷ 100 = 12 TL; çanta 80 − 12 = 68 TL. b) Defterler: 2 × 12,50 = 25 TL. Harcanan: 68 + 25 = 93 TL. Kalan: 150 − 93 = 57 TL."]
+  ],
+  tr4k5: [
+    ["\"Arılar, doğadaki bitkilerin çoğalmasına yardım eden çalışkan böceklerdir. Bir arı kovanı, her bireyin görevini bildiği küçük bir şehir gibidir.\" Bu metinde kullanılan iki düşünceyi geliştirme yolunu yazınız ve her birini metinden bir bölümle gösteriniz.", "Tanımlama: \"Arılar, … çalışkan böceklerdir.\" (Arıların ne olduğu açıklanıyor.) Benzetme: \"Bir arı kovanı, … küçük bir şehir gibidir.\" (Kovan, düzeni bakımından şehre benzetiliyor.)"],
+    ["\"Teknolojinin hayatımıza katkısı\" konusunda, en az iki farklı düşünceyi geliştirme yolu (örneğin karşılaştırma ve örneklendirme) kullanarak 3-4 cümlelik bir paragraf yazınız. Kullandığınız yolların adlarını yazınız.", "Örnek: \"Teknoloji işlerimizi kolaylaştırır. Örneğin eskiden günler süren yazışmalar artık birkaç saniyede yapılıyor. Mektupla haberleşmek yavaş ve zahmetliydi, oysa e-posta hızlı ve kolaydır.\" Kullanılan yollar: örneklendirme (\"Örneğin…\"), karşılaştırma (mektup ile e-posta)."]
+  ],
+  tr4k6: [
+    ["Aşağıdaki dörtlüğü inceleyiniz: \"Kırda koşan bir tay gördüm / Yelesini rüzgâr tarar / Gün batarken yola döndüm / Gökyüzünü yıldız sarar\" a) Bu bölüm kaç dizeden oluşur ve bu bölüme ne ad verilir? b) Dizeler kaçar hecelidir? Bir dizeyi hecelerine ayırarak gösteriniz. c) Hece sayılarının eşit olması şiire ne kazandırır?", "a) 4 dize; dörtlük. b) 8'er hece: Kır-da ko-şan bir tay gör-düm (8). c) Dizelerin eşit heceli olması şiire düzenli bir ritim (ahenk) kazandırır; şiir hece ölçüsüyle yazılmıştır."]
+  ]
+});

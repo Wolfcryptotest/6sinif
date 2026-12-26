@@ -48,8 +48,8 @@ window.SINIF = {
 (function () {
   const K = (window.SINIF.kapsam = window.SINIF.kapsam || {});
   const Y = {
-    matematik: ["t3k1", "t3k2", "t3k3", "t3k4", "t4k1", "t4k2", "t2k1"],
-    turkce: ["tr1k1", "tr1k2", "tr1k3", "tr4k1", "tr4k2", "tr4k3", "tr4k4", "tr5k1", "tr6k1", "tr6k2"],
+    matematik: ["t3k1", "t3k2", "t3k3", "t3k4", "t3k5", "t4k1", "t4k2", "t2k1"],
+    turkce: ["tr1k1", "tr1k2", "tr1k3", "tr4k1", "tr4k2", "tr4k3", "tr4k4", "tr4k5", "tr4k6", "tr5k1", "tr6k1", "tr6k2"],
     fen: ["f1k1", "f1k3", "f2k1", "f2k3", "f3k1", "f3k2", "f3k3", "f3k4", "f4k1", "f4k2"],
     sosyal: ["s1k1", "s1k2", "s1k3", "s2k1", "s2k2", "s2k3", "s2k4", "s3k1", "s3k2", "s3k3"],
     din: ["d1k2", "d1k3", "d2k1", "d2k2", "d3k1"],

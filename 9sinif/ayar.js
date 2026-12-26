@@ -46,7 +46,7 @@ window.SINIF = {
   const K = (window.SINIF.kapsam = window.SINIF.kapsam || {});
   const Y = {
     fizik: ["fiz1k1", "fiz2k1"],
-    kimya: ["kim2k1", "kim2k2", "kim3k1"],
+    kimya: ["kim2k1", "kim2k2", "kim3k1", "kim9m"],
     biyoloji: ["bio1k1"],
     tarih: ["tar1k1", "tar2k1"],
     cografya: ["cog2k1"],

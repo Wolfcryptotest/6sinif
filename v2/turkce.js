@@ -228,6 +228,44 @@ window.ICERIK.turkce = {
             S("Hikâyede olayın geçtiği yere ne denir?", ["Mekân", "Zaman", "Olay", "Anlatıcı"], "Yer unsuruna mekân da denir."),
             S("Hikâyenin hangi bölümünde olay çözüme kavuşur?", ["Sonuç", "Giriş", "Gelişme", "Başlık"], "Sonuç bölümünde olay tamamlanır.")
           ]
+        },
+        {
+          id: "tr4k5", ad: "Düşünceyi Geliştirme Yolları",
+          ozet: ["Yazar düşüncesini açık ve inandırıcı kılmak için düşünceyi geliştirme yollarına başvurur", "Tanımlama: \"… nedir?\" sorusunun cevabı verilir (Fotosentez, … üretmesidir.)", "Karşılaştırma: iki varlığın benzer ya da farklı yönleri gösterilir (… ise …)", "Benzetme: bir varlık özelliği güçlü başka bir varlığa benzetilir (… gibi)", "Örneklendirme: düşünce somut örnekle açıklanır (örneğin, mesela)", "Tanık gösterme: tanınmış bir kişinin sözüne başvurulur", "Sayısal verilerden yararlanma: sayı, oran, istatistik kullanılır"],
+          anlatim: [
+            "Bilgilendirici bir metin yazan kişi yalnızca düşüncesini söylemekle kalmaz; onu okurun kolayca anlayacağı ve inanacağı biçimde geliştirir. Bunun için kullandığı yollara düşünceyi geliştirme yolları denir.",
+            "Tanımlamada bir kavramın ne olduğu açıklanır: \"Fotosentez, yeşil bitkilerin güneş ışığını kullanarak kendi besinini üretmesidir.\" Karşılaştırmada iki varlığın benzer ya da farklı yönleri ortaya konur; \"ise, oysa, daha, en\" gibi sözcükler ipucu verir. Benzetmede bir varlık, bir özelliği bakımından daha güçlü bir varlığa benzetilir: \"Kitaplar bizi uzak diyarlara götüren gemiler gibidir.\"",
+            "Örneklendirmede düşünce somut bir örnekle açıklanır; \"örneğin, mesela\" sözcükleri ipucudur: \"Bazı hayvanlar kışı uyuyarak geçirir. Örneğin kirpiler kış uykusuna yatar.\" Tanık göstermede düşünceyi güçlendirmek için alanında tanınmış birinin sözüne başvurulur. Sayısal verilerden yararlanmada ise sayı, oran ve istatistik kullanılır: \"Ankete katılan öğrencilerin yüzde altmışı kahvaltı yapmadan okula geliyor.\"",
+            "Bir metinde birden fazla yol bir arada kullanılabilir. Soruyu çözerken cümlenin ne yaptığına bakarız: Bir şeyi açıklıyorsa tanımlama, iki şeyi kıyaslıyorsa karşılaştırma, \"gibi\" ile benzetiyorsa benzetme, örnek veriyorsa örneklendirme, birinin sözünü aktarıyorsa tanık gösterme, sayı veriyorsa sayısal verilerden yararlanmadır."
+          ],
+          sorular: [
+            S("\"Fotosentez, yeşil bitkilerin güneş ışığını kullanarak kendi besinini üretmesidir.\" cümlesinde hangi düşünceyi geliştirme yolu kullanılmıştır?", ["Tanımlama", "Karşılaştırma", "Tanık gösterme", "Sayısal verilerden yararlanma"], "Cümle \"Fotosentez nedir?\" sorusunun cevabını veriyor."),
+            S("\"Kitaplar, bizi hiç bilmediğimiz diyarlara götüren birer gemi gibidir.\" cümlesinde hangi düşünceyi geliştirme yolu kullanılmıştır?", ["Benzetme", "Tanımlama", "Örneklendirme", "Karşılaştırma"], "Kitaplar, insanı uzaklara götürme özelliği bakımından gemiye benzetilmiştir (\"gibi\")."),
+            S("\"Köpekler sahiplerine çok bağlıdır; kediler ise daha bağımsız yaşamayı sever.\" cümlesinde hangi düşünceyi geliştirme yolu kullanılmıştır?", ["Karşılaştırma", "Benzetme", "Tanık gösterme", "Tanımlama"], "İki hayvanın farklı yönleri \"ise\" ile kıyaslanmıştır."),
+            S("\"Okulumuzda yapılan ankete göre öğrencilerin yüzde altmışı sabahları kahvaltı yapmadan okula geliyor.\" cümlesinde hangi düşünceyi geliştirme yolu kullanılmıştır?", ["Sayısal verilerden yararlanma", "Örneklendirme", "Benzetme", "Tanımlama"], "Düşünce bir oranla (yüzde altmış) desteklenmiştir."),
+            S("\"Bilime önem vermeyen toplumlar geri kalır. Atatürk de 'Hayatta en hakiki mürşit ilimdir.' diyerek bilimin yol gösterici olduğunu vurgulamıştır.\" Bu metinde hangi düşünceyi geliştirme yolu kullanılmıştır?", ["Tanık gösterme", "Karşılaştırma", "Sayısal verilerden yararlanma", "Benzetme"], "Düşünceyi güçlendirmek için tanınmış bir kişinin sözüne başvurulmuştur."),
+            S("\"Bazı hayvanlar kışı uyuyarak geçirir. Örneğin kirpiler kış uykusuna yatar.\" Bu metinde hangi düşünceyi geliştirme yolu kullanılmıştır?", ["Örneklendirme", "Tanık gösterme", "Tanımlama", "Karşılaştırma"], "\"Örneğin\" sözcüğüyle düşünce somut bir örnekle açıklanmıştır."),
+            S("Yazarın bir metinde düşünceyi geliştirme yollarına başvurmasının temel amacı hangisidir?", ["Düşüncesini daha anlaşılır ve inandırıcı kılmak", "Metni daha uzun göstermek", "Okurun dikkatini konudan uzaklaştırmak", "Metne kafiye ve ritim kazandırmak"], "Bu yollar düşünceyi açıklamak ve desteklemek için kullanılır.")
+          ]
+        },
+        {
+          id: "tr4k6", ad: "Şiirin Biçim Özellikleri",
+          ozet: ["Dize (mısra): şiirin her bir satırı", "Dörtlük: dört dizeden oluşan şiir bölümü", "Şiirdeki bölümlere kıta (bent) da denir", "Hece ölçüsü: dizelerdeki hece sayısının eşit olması", "Heceleri sayarken her ünlü bir hece oluşturur: Sa-bah ol-du = 4 hece", "Eşit heceli dizeler şiire ahenk (ritim) kazandırır"],
+          anlatim: [
+            "Şiir, düzyazıdan farklı olarak satırlar hâlinde yazılır. Şiirin her bir satırına dize ya da mısra denir. Dizeler bir araya gelerek şiirin bölümlerini oluşturur; dört dizeden oluşan bölüme dörtlük denir. Şiirin bölümlerine genel olarak kıta (bent) da denir.",
+            "Birçok şiirde dizelerin hece sayısı birbirine eşittir. Dizelerdeki hece sayısının eşitliğine dayanan ölçüye hece ölçüsü denir. Heceleri sayarken her ünlünün bir hece oluşturduğunu hatırlarız: \"Kuş-lar dal-da şar-kı söy-ler\" dizesi 8 hecedir.",
+            "Örnek dörtlük: \"Sabah oldu, güneş doğdu / Kuşlar dalda şarkı söyler / Rüzgâr eser tatlı tatlı / Çiçekler açar her yerde\" Bu dörtlük 4 dizeden oluşur ve her dizesi 8 hecelidir; yani 8'li hece ölçüsüyle yazılmıştır.",
+            "Biçim özellikleri şiirin anlamıyla da ilişkilidir. Eşit heceli dizeler şiir okunurken düzenli bir ritim (ahenk) oluşturur; dörtlükler ise şiirin düşüncelerini bölümlere ayırır. Her dörtlükte genellikle bir duygu ya da görüntü işlenir."
+          ],
+          sorular: [
+            S("Şiirin her bir satırına ne ad verilir?", ["Dize (mısra)", "Dörtlük", "Paragraf", "Hece"], "Şiirin her satırı bir dizedir."),
+            S("Dört dizeden oluşan şiir bölümüne ne ad verilir?", ["Dörtlük", "Dize", "Hece", "Cümle"], "Dört dizelik bölüm dörtlüktür."),
+            S("\"Sabah oldu, güneş doğdu / Kuşlar dalda şarkı söyler / Rüzgâr eser tatlı tatlı / Çiçekler açar her yerde\" dörtlüğünün dizeleri kaçar hecelidir?", ["8", "7", "9", "4"], "Sa-bah ol-du gü-neş doğ-du: 8 hece. Diğer dizeler de 8 hecedir."),
+            S("Bir şiirin dizelerindeki hece sayılarının eşit olmasına dayanan ölçüye ne ad verilir?", ["Hece ölçüsü", "Uzunluk ölçüsü", "Ünlü uyumu", "Noktalama"], "Dizelerdeki hece sayısının eşitliği hece ölçüsüdür."),
+            S("Aşağıdaki dizelerden hangisi 7 hecelidir?", ["Gökte bulutlar akar", "Yağmur yağdı", "Çocuklar bahçede oynar", "Ağaçlar açmış"], "Gök-te bu-lut-lar a-kar: 7 hece. Diğerleri 4, 8 ve 5 hecedir."),
+            S("Üç dörtlükten oluşan bir şiirde kaç dize vardır?", ["12", "3", "7", "16"], "Her dörtlükte 4 dize vardır: 3 × 4 = 12."),
+            S("Bir şiirde dizelerin eşit sayıda heceden oluşması şiire ne kazandırır?", ["Okunurken düzenli bir ritim (ahenk)", "Daha fazla kişi (karakter)", "Olay ve zaman unsuru", "Bilimsel bir anlatım"], "Eşit heceler düzenli bir ritim oluşturur.")
+          ]
         }
       ]
     },

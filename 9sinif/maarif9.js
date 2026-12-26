@@ -60,6 +60,28 @@
     acik: [["Saf suya konan alyuvar hücresinde ne olacağını nedeniyle açıklayınız.", "Saf su hipotoniktir; alyuvar ozmozla su alır, şişer ve patlayabilir (hemoliz)."],
       ["Difüzyon ile aktif taşımayı enerji ve yoğunluk farkı bakımından karşılaştırınız.", "Difüzyonda ATP harcanmaz, madde çok yoğundan az yoğuna geçer. Aktif taşımada ATP harcanır, madde yoğunluk farkına karşı da taşınabilir."]] });
 
+  // ---------- KİMYA 9 (Maarif, KİM.9.2.1): Metalik Bağ — "Kimyasal Türler Arası Etkileşimler" ünitesine, İyonik ve Kovalent Bağ'dan sonra eklenir ----------
+  K({ id: "kim9m", ad: "Metalik Bağ",
+    ozet: ["Metal atomları değerlik elektronlarını ortaklaşa bir 'elektron denizi'ne bırakır ve katyon hâline gelir",
+      "Metalik bağ: metal katyonları ile serbest (değerlik) elektronları arasındaki elektrostatik çekim",
+      "Serbest elektronlar → metaller elektriği ve ısıyı iyi iletir",
+      "Katyon katmanları kaysa da elektron denizi onları bir arada tutar → metaller tel ve levha hâline getirilebilir",
+      "Aynı periyotta değerlik elektron sayısı arttıkça metalik bağ güçlenir: Na < Mg < Al",
+      "Aynı grupta aşağı inildikçe atom büyür, metalik bağ zayıflar: Li > Na > K"],
+    anlatim: ["Metal atomlarının değerlik elektron sayısı azdır ve bu elektronları kolayca verirler. Bir metal örgüsünde atomlar değerlik elektronlarını tek bir atoma değil, bütün örgüye bırakır. Böylece düzenli dizilmiş pozitif yüklü metal iyonları (katyonlar) ve aralarında serbestçe dolaşan elektronlardan oluşan bir yapı ortaya çıkar. Bu serbest elektronlara 'elektron denizi' denir.",
+      "Katyonlar ile elektron denizi arasındaki elektrostatik çekime metalik bağ denir. Örneğin ₁₁Na (2, 8, 1) bir elektronunu elektron denizine verip Na⁺ olur; ₁₂Mg (2, 8, 2) iki elektron verip Mg²⁺ olur; ₁₃Al (2, 8, 3) üç elektron verip Al³⁺ olur. Değerlik elektron sayısı = katyonun yükü = denize verilen elektron sayısı.",
+      "Metallerin pek çok özelliği bu modelle açıklanır. Serbest elektronlar hareket edebildiği için metaller elektriği ve ısıyı iyi iletir. Katyon katmanları birbiri üzerinde kaysa bile elektron denizi onları bir arada tuttuğu için metaller kırılmadan tel ve levha hâline getirilebilir (işlenebilirlik). Serbest elektronlar ışığı yansıttığı için metal yüzeyleri parlaktır.",
+      "Metalik bağın kuvveti, denize verilen elektron sayısı arttıkça ve atom küçüldükçe artar. Aynı periyottaki Na, Mg ve Al'da değerlik elektron sayısı 1, 2, 3 olduğundan bağ kuvveti Na < Mg < Al sırasıyla artar; erime noktaları da bu sırayla yükselir. Aynı gruptaki Li, Na ve K'da aşağı inildikçe atom büyür, katyon ile elektronlar arasındaki çekim zayıflar; erime noktası Li > Na > K olur. Cıva ise metalik bağı zayıf olduğundan oda sıcaklığında sıvıdır."],
+    sorular: [["Metalik bağ hangi tanecikler arasındaki çekim kuvvetidir?", "Metal katyonları ile serbest (değerlik) elektronları arasında", "Metal ve ametal iyonları arasında", "İki ametal atomunun ortak kullandığı elektronlar arasında", "Moleküller arasında", "Metal atomları değerlik elektronlarını elektron denizine bırakır; katyonlar ile bu elektronlar arasındaki çekim metalik bağdır."],
+      ["Metallerin kırılmadan tel ve levha hâline getirilebilmesi nasıl açıklanır?", "Katyon katmanları kaysa da elektron denizinin onları bir arada tutmaya devam etmesiyle", "Metal atomlarının elektron almaya yatkın olmasıyla", "Metallerde serbest elektron bulunmamasıyla", "Metallerin iyonik bağ yapmasıyla", "Elektron denizi bütün örgüye yayıldığı için katmanlar kaydığında bağ kopmaz."],
+      ["₁₂Mg atomu metal örgüsünde elektron denizine kaç elektron verir ve hangi iyon hâline gelir?", "2 elektron verir, Mg²⁺ olur", "1 elektron verir, Mg⁺ olur", "2 elektron alır, Mg²⁻ olur", "12 elektron verir, Mg¹²⁺ olur", "Mg: 2, 8, 2 → 2 değerlik elektronunu verir, Mg²⁺ olur."],
+      ["₁₁Na, ₁₂Mg ve ₁₃Al aynı periyottadır. Metalik bağ kuvvetlerinin büyükten küçüğe sıralanışı hangisidir?", "Al > Mg > Na", "Na > Mg > Al", "Mg > Al > Na", "Üçünde de eşittir", "Değerlik elektron sayısı Na'da 1, Mg'da 2, Al'da 3'tür; elektron denizine verilen elektron arttıkça bağ güçlenir."],
+      ["Li, Na ve K aynı grupta yukarıdan aşağıya sıralanır. Bu metallerin erime noktaları için hangisi doğrudur?", "Li > Na > K", "K > Na > Li", "Na > Li > K", "Üçünün erime noktası eşittir", "Grupta aşağı inildikçe atom büyür, katyon ile elektron denizi arasındaki çekim zayıflar; erime noktası düşer."],
+      ["Metallerin elektriği iyi iletmesinin nedeni hangisidir?", "Örgüde serbestçe hareket edebilen elektronların bulunması", "Metallerin molekül yapılı olması", "Metal atomlarının elektron alarak anyon oluşturması", "Metallerde hidrojen bağı bulunması", "Elektron denizindeki serbest elektronlar elektrik yükünü taşır."],
+      ["Oda sıcaklığında sıvı hâlde bulunan metal hangisidir?", "Cıva", "Demir", "Bakır", "Alüminyum", "Cıvanın metalik bağı zayıftır; oda sıcaklığında sıvıdır."]],
+    acik: [["Elektron denizi modelini kullanarak metallerin a) elektriği iletmesini b) tel ve levha hâline getirilebilmesini açıklayınız.", "a) Metal atomları değerlik elektronlarını örgüye bırakır; bu serbest elektronlar hareket edebildiği için elektrik yükünü taşır. b) Katyon katmanları birbirinin üzerinden kaydığında da elektron denizi katyonları bir arada tutar; bağ kopmadığı için metal kırılmaz, biçim değiştirir."],
+      ["₁₁Na ve ₁₃Al metallerinin elektron dizilimlerini yazınız. Hangisinin metalik bağının daha güçlü olduğunu gerekçesiyle açıklayınız.", "Na: 2, 8, 1; Al: 2, 8, 3. Al elektron denizine 3, Na 1 elektron verir; Al³⁺ katyonu ile daha çok sayıdaki serbest elektron arasındaki çekim daha güçlüdür. Bu yüzden Al'un metalik bağı daha güçlüdür (erime noktası da daha yüksektir)."]] });
+
   const DUZEN = {
     fizik: [
       ["f9u1", "1. Ünite: Fizik Bilimi ve Kariyer Keşfi", 1, ["fiz1k1"]],
@@ -88,5 +110,7 @@
       if (yeniAd) k.ad = yeniAd; kul.add(kid); return k; }).filter(Boolean) })).filter((u) => u.konular.length);
     for (const kid of Object.keys(eski)) if (!kul.has(kid)) cikan.push(kid);
   }
+  // Metalik Bağ (kim9m), İyonik ve Kovalent Bağ konusunun hemen arkasına
+  if (I.kimya) for (const u of I.kimya.uniteler || []) { const i = u.konular.findIndex((k) => k.id === "kim3k1"); if (i >= 0 && !u.konular.some((k) => k.id === "kim9m")) u.konular.splice(i + 1, 0, Y.kim9m); }
   window.MAARIF_DUZEN = { cikan, yeni: Object.keys(Y) };
 })();

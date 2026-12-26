@@ -11,6 +11,7 @@ window.SINIF = {
     { key: "tarih", ad: "Tarih", ikon: "🏛️", renk: "#b45309" },
     { key: "cografya", ad: "Coğrafya", ikon: "🗺️", renk: "#0891b2" },
     { key: "felsefe", ad: "Felsefe", ikon: "🤔", renk: "#64748b" },
+    { key: "din", ad: "Din Kültürü", ikon: "🕌", renk: "#0ea5a4" },
     { key: "ingilizce", ad: "İngilizce", ikon: "🔤", renk: "#8b5cf6" }
   ],
   // Okul geneli ortak yazılılar (MEB Ortak Yazılı Sınav Sistemi, 2026-2027 1. dönem 1. ve 2. yazılı takvimi; 2. yazılı: MEB duyurusu 22.12.2026)
@@ -62,7 +63,8 @@ window.SINIF = {
     edebiyat: ["ede11a2", "ede11b1", "ede11b2"],
     tarih: ["tar11a1", "tar11a2", "tar11a3", "tar11b1", "tar11b2", "tar3k1"],
     cografya: ["cog11d", "cog3k1"],
-    felsefe: ["fel11a", "fel11b", "fel11c"]
+    felsefe: ["fel11a", "fel11b", "fel11c"],
+    din: ["din11a", "din11b", "din11c"]
   };
   Object.keys(Y).forEach((d) => { (K[d] = K[d] || {})["1-2"] = Y[d]; });
 })();
