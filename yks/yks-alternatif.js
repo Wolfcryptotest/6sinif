@@ -1,7 +1,7 @@
 // Konuların alternatif videoları (YouTube aramasından, 2026-12-17). Ana konu anlatımı yks-video.js'dedir.
 // YKS_ALT["ders/konu sırası"] = ["başka hocadan konu anlatımı", "soru çözümü videoları"]; video = "kimlik dakika kanal sırası[ y]", aralarında ";".
 // "y": sahibi siteye gömmeyi kapatmış, YouTube'da açılır. Hepsi oEmbed ile denendi. Başlığa göre eşleştirildi, içerikleri izlenmedi.
-window.YKS_KANAL = ["Deniz Hoca", "Benim Hocam", "Türkçe Saati", "Eyüp Hoca'yla Türkçe ve Edebiyat", "Emek TAŞTAN", "Retro Yayıncılık", "Cansu Bolat", "OĞUZHAN HOCA'M", "Türkçenin Matematiği", "Rüştü Hoca ile Türkçe", "Mert Hoca", "Rehber Matematik", "İlyas Güneş", "Bıyıklı Matematik", "3D Yayınları", "Matematiğin Yıldızı - Süleyman Yıldız", "SML Matematik", "Pakodemy", "Soner Akıncı MATEMATİK", "ŞÜKRÜ AKKOYUN MATEMATİK", "Tunç Kurt Matematik", "Cuma Matematik", "Eyüp B. Matematik Geometri", "Matematiğin Güler Yüzü", "Aydın Hoca", "Buğra Ünses Matematik", "Aslan İlhan", "Kenan Kara ile Geometri", "MathBurger", "Ortaöğretim Genel Müdürlüğü", "Erol Dönmez Geometri", "Sosyal Kale", "Ardıç Tarih", "Sosyal Hocam", "Sedat Tekin Tarih", "Tarihocan", "Tarihin Kodları", "Sosyal Vadi", "Ali Hoca Tarih", "Coğrafya Gurmesi", "Coğrafyanın Kodları", "YAVUZ TUNA COĞRAFYA", "Hocalara Geldik", "Mehmet Eğit", "Yusuf Mert Arslan", "AKIN AKIN COĞRAFYA", "Coğrafya Cepte", "ÇALIŞKAN AKADEMİ", "Hızlı Coğrafya", "İBRAHİM ÇETİNKAYA COĞRAFYA", "ilerikoç", "Coğrafyanın Şifreleri", "Melis Hocayla Felsefe", "Felsefe Atölyesi", "Umut Öncül Akademi", "Aplus Akademi", "Dersdeo -YKS-TYT-KPSS Video Dersler", "tonguç 10. SINIF", "Emre Yürük", "Adem ÜNAL Dhbt-Mbsts-Dkab", "Hoca Kafası", "KTO 9.Sınıflar Online Eğitim Kanalı", "Seyhan Öğretmen", "e akademi tv", "Oğuz Usta ve Baykuş Ders", "Cebrail Hocam", "VIP FİZİK", "Özcan Aykın FİZİK", "Fizikfinito", "FİZİK EVİM", "Fizikle Barış", "Meschemy Kimya", "Kimya Dersleri - Sinan İHTİYAROĞLU", "Celal Hoca ile Kimya", "Biosem Biyoloji", "Selin Hoca Biyoloji", "iboloji biyoloji", "BETÜL BİYOLOJİ", "Biyoizm", "Orhan hoca ile biyoloji", "Biyoloji Bebesi", "Seda Hoca Biyoloji", "Senin Biyolojin", "Emre Hoca Mathouse", "Matematiğin Merti", "tonguç 7. SINIF", "Aranıp Bulunamayan Matematik Soruları", "Yektug Mat YKS DGS ALES KPSS", "Ertan Köz FİZİK", "Ertan Sinan Şahin", "Quanta Akademi", "GÖRKEM ŞAHİN", "Simyacı Kimya Akademisi", "kimyabilen", "BuraKimya", "Temelden Ders", "kimya özel", "Ferrum", "Paraksilen Kimya", "KİMYAvuz Hoca", "BioGlobe Biyoloji", "Dr. Biyoloji", "EDEBİYAT DEFTERİ", "AYARLI EDEBİYAT", "ŞAPKALI EDEBİYAT", "Uzaktan Hoca", "Edebiyatın Gerçekleri", "Kadir Gümüş", "tonguç KAMPÜS", "Murat Kesmen ile Tarih", "Hız Yayınları Lise", "Tarih Hocam", "Cemografya", "tonguç KAMPÜS SÖZEL", "COĞRAFYA KADERDİR", "Soralım Soruyu", "Taykut Hocam", "GÜVEN'Lİ COĞRAFYA", "Açık Lise TV", "Felsefe Derslerim", "SERKAN", "Felsefe Perisi", "İSTEM KOLEJİ LİSE FELSEFE ZÜMRESİ", "Aytekin Hoca", "Başkent Akademik Eğitim Kanalı", "Felsefe Grubu", "Ceren İkizler", "Açıköğretim Fakültesi - Anadolu Üniversitesi", "Erdal Hoca'yla Felsefe Grubu", "FELSEFE MASASI", "Eylem Hoca ile Felsefe", "Dikab Tube"];
+window.YKS_KANAL = ["Deniz Hoca","Benim Hocam","Türkçe Saati","Eyüp Hoca'yla Türkçe ve Edebiyat","Emek TAŞTAN","Retro Yayıncılık","Cansu Bolat","OĞUZHAN HOCA'M","Türkçenin Matematiği","Rüştü Hoca ile Türkçe","Mert Hoca","Rehber Matematik","İlyas Güneş","Bıyıklı Matematik","3D Yayınları","Matematiğin Yıldızı - Süleyman Yıldız","SML Matematik","Pakodemy","Soner Akıncı MATEMATİK","ŞÜKRÜ AKKOYUN MATEMATİK","Tunç Kurt Matematik","Cuma Matematik","Eyüp B. Matematik Geometri","Matematiğin Güler Yüzü","Aydın Hoca","Buğra Ünses Matematik","Aslan İlhan","Kenan Kara ile Geometri","MathBurger","Ortaöğretim Genel Müdürlüğü","Erol Dönmez Geometri","Sosyal Kale","Ardıç Tarih","Sosyal Hocam","Sedat Tekin Tarih","Tarihocan","Tarihin Kodları","Sosyal Vadi","Ali Hoca Tarih","Coğrafya Gurmesi","Coğrafyanın Kodları","YAVUZ TUNA COĞRAFYA","Hocalara Geldik","Mehmet Eğit","Yusuf Mert Arslan","AKIN AKIN COĞRAFYA","Coğrafya Cepte","ÇALIŞKAN AKADEMİ","Hızlı Coğrafya","İBRAHİM ÇETİNKAYA COĞRAFYA","ilerikoç","Coğrafyanın Şifreleri","Melis Hocayla Felsefe","Felsefe Atölyesi","Umut Öncül Akademi","Aplus Akademi","Dersdeo -YKS-TYT-KPSS Video Dersler","tonguç 10. SINIF","Emre Yürük","Adem ÜNAL Dhbt-Mbsts-Dkab","Hoca Kafası","KTO 9.Sınıflar Online Eğitim Kanalı","Seyhan Öğretmen","e akademi tv","Oğuz Usta ve Baykuş Ders","Cebrail Hocam","VIP FİZİK","Özcan Aykın FİZİK","Fizikfinito","FİZİK EVİM","Fizikle Barış","Meschemy Kimya","Kimya Dersleri - Sinan İHTİYAROĞLU","Celal Hoca ile Kimya","Biosem Biyoloji","Selin Hoca Biyoloji","iboloji biyoloji","BETÜL BİYOLOJİ","Biyoizm","Orhan hoca ile biyoloji","Biyoloji Bebesi","Seda Hoca Biyoloji","Senin Biyolojin","Emre Hoca Mathouse","Matematiğin Merti","tonguç 7. SINIF","Aranıp Bulunamayan Matematik Soruları","Yektug Mat YKS DGS ALES KPSS","Ertan Köz FİZİK","Ertan Sinan Şahin","Quanta Akademi","GÖRKEM ŞAHİN","Simyacı Kimya Akademisi","kimyabilen","BuraKimya","Temelden Ders","kimya özel","Ferrum","Paraksilen Kimya","KİMYAvuz Hoca","BioGlobe Biyoloji","Dr. Biyoloji","EDEBİYAT DEFTERİ","AYARLI EDEBİYAT","ŞAPKALI EDEBİYAT","Uzaktan Hoca","Edebiyatın Gerçekleri","Kadir Gümüş","tonguç KAMPÜS","Murat Kesmen ile Tarih","Hız Yayınları Lise","Tarih Hocam","Cemografya","tonguç KAMPÜS SÖZEL","COĞRAFYA KADERDİR","Soralım Soruyu","Taykut Hocam","GÜVEN'Lİ COĞRAFYA","Açık Lise TV","Felsefe Derslerim","SERKAN","Felsefe Perisi","İSTEM KOLEJİ LİSE FELSEFE ZÜMRESİ","Aytekin Hoca","Başkent Akademik Eğitim Kanalı","Felsefe Grubu","Ceren İkizler","Açıköğretim Fakültesi - Anadolu Üniversitesi","Erdal Hoca'yla Felsefe Grubu","FELSEFE MASASI","Eylem Hoca ile Felsefe","Dikab Tube","KPSS TARİH Sanal Eğitim","Sinavio"];
 window.YKS_ALT = {
 "tyt-tur/0":["1BL7vo531y4 27 0","Osec2x8-sMg 55 1;BLb-fa8on5I 44 0"],
 "tyt-tur/1":["oW0dMlp1Ezw 34 0","ollESqp93kY 56 0;xlvA1HLGz3k 63 1"],
@@ -250,7 +250,7 @@ window.YKS_ALT = {
 "ayt-cog/0":["_NScmXoPeiI 51 112","e-KiD8hO8t8 6 42;s3GyZl9Qvn0 24 40"],
 "ayt-cog/1":["uetDBy9QfPU 29 1","3F2LSxF0e7Y 7 42;_Ao4MR0r4PA 22 29"],
 "ayt-cog/2":["LQFX6f4i3ng 21 39","bHLU20mhZsg 21 40 y;KslbsJv9wCo 7 42"],
-"ayt-cog/3":["","s8rhALpXrto 18 40 y"],
+"ayt-cog/3":["msTCghoEPQE 14 43","s8rhALpXrto 18 40 y"],
 "ayt-cog/4":["Xz1PwSp4EE8 30 113","ZwO10ARqMMc 10 114;BEoD9X9jVqA 38 40 y"],
 "ayt-cog/5":["Nn0NFggaXSc 33 1 y","Khev85gW03A 18 40;ZbkN7F3_5o8 12 115"],
 "ayt-cog/6":["IGYzVEv6XkI 11 43","ViC8uNcE5XA 21 33"],
@@ -268,14 +268,14 @@ window.YKS_ALT = {
 "ayt-fel/7":["nZcYrlQXMsk 20 126","KAPofXAHHDo 39 53 y;bYN9hGhgW_M 49 53 y"],
 "ayt-fel/8":["Df3vMAzUQXs 12 126","vsT7eq6wB60 20 53 y;yyoeAg7pDPc 18 53 y"],
 "ayt-fel/9":["-ZhyArKbTCs 10 127","zYzaeE5Bhx8 38 53 y;9jk0RpWrMOk 21 53 y"],
-"ayt-fel/10":["","X2EWbfxeh1s 36 53 y;JdtJitfTzpc 25 53 y"],
-"ayt-fel/11":["","sZRRg8tp_DI 38 53 y;h1_J23xntMY 41 53 y"],
+"ayt-fel/10":["DYiXr4gGDFU 24 132","X2EWbfxeh1s 36 53 y;JdtJitfTzpc 25 53 y"],
+"ayt-fel/11":["5ueCqbWPnKY 37 1","sZRRg8tp_DI 38 53 y;h1_J23xntMY 41 53 y"],
 "ayt-fel/12":["Gr7IvB3mFRo 23 128","XFjXzvEuyvs 12 128"],
-"ayt-fel/13":["","KGKWkPF8wUY 40 53 y;XwLs3mpFCpU 32 53 y"],
-"ayt-fel/14":["","qgZOoGdjuUM 39 53 y;MzZLWgpFzAw 34 53 y"],
+"ayt-fel/13":["wkM8mKoN3r0 18 53 y","KGKWkPF8wUY 40 53 y;XwLs3mpFCpU 32 53 y"],
+"ayt-fel/14":["y_ucJLqwsAM 46 1","qgZOoGdjuUM 39 53 y;MzZLWgpFzAw 34 53 y"],
 "ayt-fel/15":["fFJZSOiyiH0 25 129","nKBjY-ypJkY 35 53 y;kHa0rLEKGbw 33 53 y"],
 "ayt-fel/16":["grqci5cJSN4 13 119","S5G9KAEkBBU 43 53 y;jzfgqMTq0Xs 16 53 y"],
-"ayt-fel/17":["","cKHdAthqeIE 42 53 y;IIrCPhZCFe0 15 53 y"],
+"ayt-fel/17":["_snzZH3xtfk 16 1","cKHdAthqeIE 42 53 y;IIrCPhZCFe0 15 53 y"],
 "ayt-fel/18":["Q2_aObEWI34 35 125","6_BYIego91I 24 130"],
 "ayt-din/0":["3MJutOvbt48 31 65","HNJkFjB8wdI 22 29"],
 "ayt-din/1":["Izhu4hn943M 17 5","oPWWJniyXmE 21 29"],
@@ -286,5 +286,6 @@ window.YKS_ALT = {
 "ayt-din/6":["zyq2bOjVOYo 22 65","g41s6ez8zDQ 33 32"],
 "ayt-din/7":["Mi7gn7Q7IdY 15 60","4xRlrx55Buc 15 29"],
 "ayt-din/8":["aWc_ioLKprw 26 65","aLRWPJ49ujo 12 131"],
-"ayt-din/9":["JBOTrjH5Vu4 26 65",""]
+"ayt-din/9":["JBOTrjH5Vu4 26 65",""],
+"tyt-din/7":["mR3aLIq7JyA 8 133",""]
 };
