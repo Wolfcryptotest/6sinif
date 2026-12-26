@@ -1,0 +1,673 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC9TDTjbOjFB9jADmPhSAPsw"/>
+ <id>yt:channel:9TDTjbOjFB9jADmPhSAPsw</id>
+ <yt:channelId>9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+ <title>NTV</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw"/>
+ <author>
+  <name>NTV</name>
+  <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+ </author>
+ <published>2006-03-23T06:24:02+00:00</published>
+ <entry>
+  <id>yt:video:2KJ0mkLIXdA</id>
+  <yt:videoId>2KJ0mkLIXdA</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Sert Bir Bakışın Ardındaki Zarif Deha: Clint Eastwood’un Büyük Sinema Mirası! | NTV Parantez</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=2KJ0mkLIXdA"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-26T20:15:04+00:00</published>
+  <updated>2026-12-26T20:15:04+00:00</updated>
+  <media:group>
+   <media:title>Sert Bir Bakışın Ardındaki Zarif Deha: Clint Eastwood’un Büyük Sinema Mirası! | NTV Parantez</media:title>
+   <media:content url="https://www.youtube.com/v/2KJ0mkLIXdA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/2KJ0mkLIXdA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Amerikan sinema tarihinin 65 yılına damga vuran ünlü aktör, Oscar ödüllü yönetmen, yapımcı ve müzisyen Clint Eastwood, 96 yaşında hayata gözlerini yumdu.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #ClintEastwood #Sinema</media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="44"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:lyCg07-4gOw</id>
+  <yt:videoId>lyCg07-4gOw</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Sadece Restoranlar Değil! Anadolu'nun Gerçek Lezzet Haritası Çıkarılıyor | Zincirleme Reaksiyon</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=lyCg07-4gOw"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-26T19:25:22+00:00</published>
+  <updated>2026-12-26T20:43:40+00:00</updated>
+  <media:group>
+   <media:title>Sadece Restoranlar Değil! Anadolu'nun Gerçek Lezzet Haritası Çıkarılıyor | Zincirleme Reaksiyon</media:title>
+   <media:content url="https://www.youtube.com/v/lyCg07-4gOw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/lyCg07-4gOw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye Kültür Yolu Festivali kapsamında belirlenen lezzet noktaları, esnaf lokantalarından kadın kooperatiflerine kadar uzanan geniş bir yelpazeyle Anadolu mutfağının tüm üretim zincirini görünür kılıyor.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #AnadoluMutfağı #Gastronomi</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="77"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:jSXI05tR6VU</id>
+  <yt:videoId>jSXI05tR6VU</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Rum ve Yunan Basınından Tarihi Manşet: KAAN P1'in Uçuşu Dönüm Noktası | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=jSXI05tR6VU"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-26T16:45:03+00:00</published>
+  <updated>2026-12-26T17:29:57+00:00</updated>
+  <media:group>
+   <media:title>Rum ve Yunan Basınından Tarihi Manşet: KAAN P1'in Uçuşu Dönüm Noktası | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/jSXI05tR6VU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/jSXI05tR6VU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye'nin 5. nesil Milli Muharip Uçağı KAAN'ın yeni prototipi P1'in ilk uçuşunu başarıyla gerçekleştirmesi, Rum ve Yunan basınında geniş yer buldu.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #KAAN #SavunmaSanayii</media:description>
+   <media:community>
+    <media:starRating count="130" average="5.00" min="1" max="5"/>
+    <media:statistics views="10072"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:IR5VhqkVslQ</id>
+  <yt:videoId>IR5VhqkVslQ</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Cumhurbaşkanı Erdoğan İzmir İş Dünyası Toplantısı'nda 'Türkiye İstikrarını Koruyor' | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=IR5VhqkVslQ"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-26T15:39:41+00:00</published>
+  <updated>2026-12-26T19:43:01+00:00</updated>
+  <media:group>
+   <media:title>Cumhurbaşkanı Erdoğan İzmir İş Dünyası Toplantısı'nda 'Türkiye İstikrarını Koruyor' | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/IR5VhqkVslQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/IR5VhqkVslQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İzmir'de iş dünyası ve oda temsilcileriyle bir araya gelen Cumhurbaşkanı Recep Tayyip Erdoğan, 2026 yılı Ocak-Kasım döneminde ihracatın yüzde 5,9 artışla 261,4 milyar dolara ulaştığını ve yıllıklandırılmış mal ve hizmet ihracatında 415 milyar dolarlık rekor öngörüldüğünü açıkladı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #Ekonomi #İzmir</media:description>
+   <media:community>
+    <media:starRating count="13" average="5.00" min="1" max="5"/>
+    <media:statistics views="2081"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:DJLcGFEeHO0</id>
+  <yt:videoId>DJLcGFEeHO0</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: MİT 10'dan Fazla Ödeme Altyapısını Deşifre Etti | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=DJLcGFEeHO0"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-26T14:22:37+00:00</published>
+  <updated>2026-12-26T14:44:55+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: MİT 10'dan Fazla Ödeme Altyapısını Deşifre Etti | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/DJLcGFEeHO0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/DJLcGFEeHO0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Milli İstihbarat Teşkilatı, yasa dışı bahis, kumar ve dolandırıcılık gelirlerinin transferinde kullanılan 'Alfa Systems' adlı yasa dışı ödeme sistemi ile bağlantılı 10'dan fazla ödeme altyapısını deşifre etti.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #MİT #SiberSuçlar</media:description>
+   <media:community>
+    <media:starRating count="38" average="5.00" min="1" max="5"/>
+    <media:statistics views="5274"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:wqKp64qgO0I</id>
+  <yt:videoId>wqKp64qgO0I</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Cumhurbaşkanı Erdoğan İzmir'de 'Güzel İzmir Daha Da Güzelleşecek' | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=wqKp64qgO0I"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-26T12:39:41+00:00</published>
+  <updated>2026-12-26T18:32:30+00:00</updated>
+  <media:group>
+   <media:title>Cumhurbaşkanı Erdoğan İzmir'de 'Güzel İzmir Daha Da Güzelleşecek' | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/wqKp64qgO0I?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/wqKp64qgO0I/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir Konak Saat Kulesi Meydanı'nda düzenlenen törende 155 yeni eğitim kurumunun resmi açılışını gerçekleştirdi.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #İzmir #RecepTayyipErdoğan</media:description>
+   <media:community>
+    <media:starRating count="41" average="5.00" min="1" max="5"/>
+    <media:statistics views="5547"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:aAa_xTj9PzM</id>
+  <yt:videoId>aAa_xTj9PzM</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: Bursa Uludağ'da Mahsur Kalanları Kurtarma Çalışması Tamamlandı | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=aAa_xTj9PzM"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-26T12:17:19+00:00</published>
+  <updated>2026-12-26T12:34:59+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: Bursa Uludağ'da Mahsur Kalanları Kurtarma Çalışması Tamamlandı | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/aAa_xTj9PzM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/aAa_xTj9PzM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bursa Uludağ 1. Oteller Bölgesi'ndeki 712 metrelik telesiyej hattında meydana gelen teknik arıza nedeniyle mahsur kalan 64 vatandaş, 3 saat süren çalışmaların ardından güvenli şekilde tahliye edildi.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #Uludağ #Bursa</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="4979"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ClzEu2oHdL0</id>
+  <yt:videoId>ClzEu2oHdL0</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: Mustafa Çiftçi'den Uludağ Telesiyej Arızası Sonrası Açıklama | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=ClzEu2oHdL0"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-26T11:17:11+00:00</published>
+  <updated>2026-12-26T11:41:10+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: Mustafa Çiftçi'den Uludağ Telesiyej Arızası Sonrası Açıklama | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/ClzEu2oHdL0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/ClzEu2oHdL0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bursa'nın Osmangazi ilçesi Uludağ mevkiindeki bir otele ait telesiyejde meydana gelen arıza nedeniyle 64 kişi mahsur kaldı. Bölgeye sevk edilen AFAD, jandarma, itfaiye ve 112 sağlık ekiplerinin yürüttüğü çalışmalar sonucunda 48 vatandaş kurtarılırken, kalan 16 kişinin güvenli tahliyesi için 8 istasyonda kurtarma faaliyetleri aralıksız sürüyor. İçişleri Bakanı Mustafa Çiftçi, kurtarılan vatandaşların sağlık kontrollerinin yapıldığını ve bölgedeki gelişmelerin yakından takip edildiğini bildirdi.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #Uludağ #Bursa</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="2964"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:FxE3o_bhdT0</id>
+  <yt:videoId>FxE3o_bhdT0</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: Telesiyejde Mahsur Kalanların Kurtarılma Anı | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=FxE3o_bhdT0"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-26T11:01:02+00:00</published>
+  <updated>2026-12-26T13:25:28+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: Telesiyejde Mahsur Kalanların Kurtarılma Anı | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/FxE3o_bhdT0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/FxE3o_bhdT0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bursa Uludağ'da 712 metre uzunluğundaki telesiyejde meydana gelen arıza nedeniyle 76 tatilci mahsur kaldı. Bölgeye sevk edilen Bursa Büyükşehir Belediyesi İtfaiyesi, AFAD ve Jandarma Arama Kurtarma (JAK) ekipleri, merdiven ve halat sistemleri kullanarak vatandaşları kurtarma çalışmalarını sürdürüyor.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #Uludağ #Telesiyej</media:description>
+   <media:community>
+    <media:starRating count="15" average="5.00" min="1" max="5"/>
+    <media:statistics views="7321"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:r3wswrV-yRY</id>
+  <yt:videoId>r3wswrV-yRY</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: Uludağ'da Telesiyej Arızasında Mahsur Kalanları Kurtarma Çalışmaları Sürüyor | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=r3wswrV-yRY"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-26T10:43:24+00:00</published>
+  <updated>2026-12-26T12:10:42+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: Uludağ'da Telesiyej Arızasında Mahsur Kalanları Kurtarma Çalışmaları Sürüyor | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/r3wswrV-yRY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/r3wswrV-yRY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bursa Uludağ 1. Oteller Bölgesi'nde meydana gelen telesiyej arızası nedeniyle 70'in üzerinde tatilci metrelerce yükseklikte mahsur kaldı. İhbar üzerine bölgeye sevk edilen Jandarma Arama Kurtarma (JAK), AFAD ve itfaiye ekipleri, kurulan halat sistemleri ve merdivenler yardımıyla mahsur kalan vatandaşları tahliye etmek için çalışmalarını sürdürüyor.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #Uludağ #Bursa</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="2431"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:KLJ2yY2JHCw</id>
+  <yt:videoId>KLJ2yY2JHCw</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Netanyahu’nun Doğruladığı Gizli Destek Gazze Barış Planını Tehlikeye Sokuyor! | NTV Parantez</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=KLJ2yY2JHCw"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-25T22:13:11+00:00</published>
+  <updated>2026-12-26T06:15:59+00:00</updated>
+  <media:group>
+   <media:title>Netanyahu’nun Doğruladığı Gizli Destek Gazze Barış Planını Tehlikeye Sokuyor! | NTV Parantez</media:title>
+   <media:content url="https://www.youtube.com/v/KLJ2yY2JHCw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/KLJ2yY2JHCw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İsrail’in Gazze’de Hamas’a karşı yürüttüğü operasyonlarda desteklediği ve ayda yüz binlerce dolar finansman sağladığı beş silahlı milis grubun faaliyetleri bölgedeki dengeleri ve ateşkes sürecini etkiliyor.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #Gazze #İsrail</media:description>
+   <media:community>
+    <media:starRating count="36" average="5.00" min="1" max="5"/>
+    <media:statistics views="12332"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:5v7MAJio3FI</id>
+  <yt:videoId>5v7MAJio3FI</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Cumhurbaşkanı Erdoğan ve BM Genel Sekreteri Guterres Telefonda Görüştü | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=5v7MAJio3FI"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-25T17:57:54+00:00</published>
+  <updated>2026-12-26T11:22:06+00:00</updated>
+  <media:group>
+   <media:title>Cumhurbaşkanı Erdoğan ve BM Genel Sekreteri Guterres Telefonda Görüştü | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/5v7MAJio3FI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/5v7MAJio3FI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cumhurbaşkanı Recep Tayyip Erdoğan, Birleşmiş Milletler Genel Sekreteri Antonio Guterres ile telefon görüşmesi gerçekleştirerek bölgesel ve küresel gelişmeleri ele aldı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #Erdoğan #BirleşmişMilletler</media:description>
+   <media:community>
+    <media:starRating count="25" average="5.00" min="1" max="5"/>
+    <media:statistics views="4605"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:5JIhRmZogJQ</id>
+  <yt:videoId>5JIhRmZogJQ</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>4 İlde 110 Milyon Liralık Kaçakçılık Operasyonunda 12 Tutuklama! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=5JIhRmZogJQ"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-25T16:10:44+00:00</published>
+  <updated>2026-12-26T11:22:11+00:00</updated>
+  <media:group>
+   <media:title>4 İlde 110 Milyon Liralık Kaçakçılık Operasyonunda 12 Tutuklama! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/5JIhRmZogJQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/5JIhRmZogJQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İstanbul merkezli 4 ilde kargo şirketleri ve acentelerine yönelik düzenlenen kaçakçılık operasyonunda, piyasa değeri 110 milyon lirayı bulan çok sayıda ürün ele geçirildi.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #Kaçakçılık #İstanbul</media:description>
+   <media:community>
+    <media:starRating count="20" average="5.00" min="1" max="5"/>
+    <media:statistics views="6257"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:PlBc8BJ3q7w</id>
+  <yt:videoId>PlBc8BJ3q7w</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>İstanbul'da Trafik Yoğunluğu %89'a Ulaştı! Mesai Çıkışı Ulaşım Kilitlendi | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=PlBc8BJ3q7w"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-25T15:59:20+00:00</published>
+  <updated>2026-12-26T11:22:16+00:00</updated>
+  <media:group>
+   <media:title>İstanbul'da Trafik Yoğunluğu %89'a Ulaştı! Mesai Çıkışı Ulaşım Kilitlendi | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/PlBc8BJ3q7w?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/PlBc8BJ3q7w/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İstanbul'da haftanın son iş günü mesai bitimi ve yağışın etkisiyle trafik yoğunluğu %89 seviyesine ulaşarak Anadolu ve Avrupa yakalarında ulaşımda ciddi aksamalara neden oldu.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #İstanbulTrafik #TrafikYoğunluğu</media:description>
+   <media:community>
+    <media:starRating count="12" average="5.00" min="1" max="5"/>
+    <media:statistics views="7995"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Qs0mLBpxcqQ</id>
+  <yt:videoId>Qs0mLBpxcqQ</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>İBB'ye Yönelik Kripto Para Soruşturmasında 19 Şüpheli İçin Tutuklama Talebi | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Qs0mLBpxcqQ"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2026-12-25T15:51:57+00:00</published>
+  <updated>2026-12-26T11:22:21+00:00</updated>
+  <media:group>
+   <media:title>İBB'ye Yönelik Kripto Para Soruşturmasında 19 Şüpheli İçin Tutuklama Talebi | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/Qs0mLBpxcqQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/Qs0mLBpxcqQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İstanbul Büyükşehir Belediyesi'ne yönelik yürütülen kripto para soruşturması kapsamında adliyeye sevk edilen 27 şüpheliden 19'u hakkında tutuklama, 7'si hakkında ise adli kontrol talep edildi.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #İBB #KriptoPara</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="2332"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

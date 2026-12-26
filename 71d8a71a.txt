@@ -1,0 +1,719 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC5avms4sytWlJ5HEpMLNXWg"/>
+ <id>yt:channel:5avms4sytWlJ5HEpMLNXWg</id>
+ <yt:channelId>5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+ <title>HalkTelevizyonu</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg"/>
+ <author>
+  <name>HalkTelevizyonu</name>
+  <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+ </author>
+ <published>2026-11-02T20:36:57+00:00</published>
+ <entry>
+  <id>yt:video:HMQb9DnTj0I</id>
+  <yt:videoId>HMQb9DnTj0I</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>Mazlum Çimen, Başak Sayan ve Nebil Özgentürk Görkemli Hatıralar’da!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=HMQb9DnTj0I"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-26T18:27:12+00:00</published>
+  <updated>2026-12-26T18:33:58+00:00</updated>
+  <media:group>
+   <media:title>Mazlum Çimen, Başak Sayan ve Nebil Özgentürk Görkemli Hatıralar’da!</media:title>
+   <media:content url="https://www.youtube.com/v/HMQb9DnTj0I?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/HMQb9DnTj0I/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bir ekran klasiği Görkemli Hatıralar Serhan Asker’in sunumuyla Halk Televizyonu’nda izleyiciyle buluşuyor.
+
+Bu bölümün konukları müzisyen Mazlum Çimen, yazar Başak Sayan ve gazeteci-belgeselci Nebil Özgentürk.
+
+Müzikten edebiyata, sinemadan kültür ve sanat dünyasına uzanan sohbetin merkezinde yaşamdan izler, sanatın hafızası ve insan hikâyeleri var.
+
+Serhan Asker ile Görkemli Hatıralar’ı Halk Televizyonu’nda izleyin.
+
+Halk Televizyonu’na abone olmayı, videoyu beğenmeyi, paylaşmayı ve yorum yapmayı unutmayın.
+
+YouTube: https://www.youtube.com/@halktelevizyonucom
+X: https://x.com/HalkTelevizy0nu
+Instagram: https://www.instagram.com/halktelevizyonu/
+Facebook: https://facebook.com/halktelevizyonu
+
+Halk haberciliğinden vazgeçmiyoruz!
+
+#GörkemliHatıralar #SerhanAsker #MazlumÇimen #BaşakSayan #NebilÖzgentürk #HalkTelevizyonu #KültürSanat #Edebiyat #Müzik #Sinema</media:description>
+   <media:community>
+    <media:starRating count="8" average="5.00" min="1" max="5"/>
+    <media:statistics views="3"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:vKseGWtqUN0</id>
+  <yt:videoId>vKseGWtqUN0</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>#SONDAKİKA | YENİ Parti Lideri Özel'e Kırşehir'de Yoğun ilgi: yolda yürüyemedi... - Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=vKseGWtqUN0"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-26T17:14:11+00:00</published>
+  <updated>2026-12-26T20:25:04+00:00</updated>
+  <media:group>
+   <media:title>#SONDAKİKA | YENİ Parti Lideri Özel'e Kırşehir'de Yoğun ilgi: yolda yürüyemedi... - Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/vKseGWtqUN0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/vKseGWtqUN0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="1484" average="5.00" min="1" max="5"/>
+    <media:statistics views="27003"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Ku3JMTJywuc</id>
+  <yt:videoId>Ku3JMTJywuc</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>#CANLI | AHMET ÜMİT VE HÜSEYİN TURAN KONUĞUMUZ! | Görkemli Hatıralar Halk Televizyonu'nda | Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Ku3JMTJywuc"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-26T09:56:16+00:00</published>
+  <updated>2026-12-26T16:49:12+00:00</updated>
+  <media:group>
+   <media:title>#CANLI | AHMET ÜMİT VE HÜSEYİN TURAN KONUĞUMUZ! | Görkemli Hatıralar Halk Televizyonu'nda | Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/Ku3JMTJywuc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/Ku3JMTJywuc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türk edebiyatının en çok okunan ve sevilen yazarlarından Ahmet Ümit ve halk müziğinin mest eden sesi Hüseyin Turan, Serhan Asker ile Görkemli Hatıralar’ın konuğu oluyor.
+
+Serhan Asker’in soruları ve Ahmet Ümit ve Hüseyin Turan'ın anlatımıyla edebiyatın, kültürün ve geçmişin izinde keyifli bir buluşma…
+
+📺 Serhan Asker ile Görkemli Hatıralar, Halk Televizyonu’nda!
+
+👍 Videoyu beğenmeyi
+↗️ Paylaşmayı
+💬 Yorumlarınızı yazmayı
+🔔 Halk Televizyonu’na abone olmayı ve bildirimleri açmayı unutmayın.
+
+HALK TELEVİZYONU SOSYAL MEDYA HESAPLARI
+
+YouTube: https://www.youtube.com/@halktelevizyonucom
+X: https://x.com/HalkTelevizy0nu
+Facebook: https://facebook.com/halktelevizyonu
+Instagram: https://www.instagram.com/halktelevizyonu/
+
+#AhmetÜmit #SerhanAsker #GörkemliHatıralar #TürkEdebiyatı #Edebiyat #Kitap #Yazar #HalkTelevizyonu</media:description>
+   <media:community>
+    <media:starRating count="3709" average="5.00" min="1" max="5"/>
+    <media:statistics views="54070"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:osoKhTfUO3M</id>
+  <yt:videoId>osoKhTfUO3M</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>YENİ Parti Lideri Özgür Özel, Ankara Büyükşehir Belediye Başkanı Mansur Yavaş'la açıklama yapıyor</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=osoKhTfUO3M"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-25T17:13:55+00:00</published>
+  <updated>2026-12-26T07:05:38+00:00</updated>
+  <media:group>
+   <media:title>YENİ Parti Lideri Özgür Özel, Ankara Büyükşehir Belediye Başkanı Mansur Yavaş'la açıklama yapıyor</media:title>
+   <media:content url="https://www.youtube.com/v/osoKhTfUO3M?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/osoKhTfUO3M/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="617" average="5.00" min="1" max="5"/>
+    <media:statistics views="12005"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:HrjlnJT3D54</id>
+  <yt:videoId>HrjlnJT3D54</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>İMAMOĞLU’NA YENİ DAVA MI GELİYOR? Emeklinin Zam Hesabı ve TÜİK Davası | GÜNAYDIN TÜRKİYE | Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=HrjlnJT3D54"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-25T08:09:58+00:00</published>
+  <updated>2026-12-25T09:06:28+00:00</updated>
+  <media:group>
+   <media:title>İMAMOĞLU’NA YENİ DAVA MI GELİYOR? Emeklinin Zam Hesabı ve TÜİK Davası | GÜNAYDIN TÜRKİYE | Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/HrjlnJT3D54?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/HrjlnJT3D54/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Emeklilerin geçim mücadelesi yargıya taşındı. Emekliler Federasyonu, TÜİK’e neden dava açtı? Enflasyon verileri ve emekli maaşlarının hesaplanmasına ilişkin itirazlar davanın hangi başlıklarında toplanıyor?
+
+Yeni yıla sayılı günler kala milyonlarca emeklinin gözü maaş zammında. Yeni yılda emekli aylıkları ne kadar artacak? Açıklanacak enflasyon rakamları emeklinin cebine nasıl yansıyacak? Emekliler geçinebilecekleri bir maaş alabilecek mi?
+
+GÜNAYDIN TÜRKİYE’de gündemin öne çıkan başlıklarını konuklarımızla değerlendiriyoruz.
+
+🎙️ SUNUCU: GÖKHAN KAYIŞ
+
+KONUKLARIMIZ:
+
+Doç. Dr. Onur Alp Yılmaz
+
+Gazeteci Burcu Uğur
+
+EYT Emekliler Federasyonu Başkanı Arzu Lastikçi
+
+Avukat Ali Erdem
+
+📍 Gazeteci Burcu Uğur, Silivri’den canlı bağlantıyla yayına katılıyor.
+
+YAYINDA ELE ALACAĞIMIZ BAŞLIKLAR:
+
+▪️ Emekliler TÜİK’e neden dava açtı?
+▪️ TÜİK’in enflasyon verilerine yönelik itirazlar neler?
+▪️ Yeni yılda emekli maaşlarına ne kadar zam gelecek?
+▪️ Emeklilerin geçim mücadelesi ve hukuki arayışı
+▪️ Ekrem İmamoğlu hakkında gündeme gelen yeni dava iddiası
+▪️ Silivri’den son gelişmeler ve siyasi gündem
+
+👍 Yayını beğenmeyi
+↗️ Paylaşmayı
+💬 Görüşlerinizi yorumlarda paylaşmayı
+🔔 Kanalımıza abone olup bildirimleri açmayı unutmayın.
+
+HALK TELEVİZYONU SOSYAL MEDYA HESAPLARI
+
+YouTube: https://www.youtube.com/@halktelevizyonucom
+X: https://x.com/HalkTelevizy0nu
+Facebook: https://facebook.com/halktelevizyonu
+Instagram: https://www.instagram.com/halktelevizyonu/
+
+#Emekli #EmekliZammı #TÜİK #TÜİKDavası #Ekremİmamoğlu #Silivri #GünaydınTürkiye #HalkTelevizyonu</media:description>
+   <media:community>
+    <media:starRating count="1161" average="5.00" min="1" max="5"/>
+    <media:statistics views="26775"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:hcUaMIafaBE</id>
+  <yt:videoId>hcUaMIafaBE</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>FONDAKİ PARA NEREYE GİTTİ? ABD’Lİ ŞİRKETİN ADI DA DOSYADA! GÜNAYDIN TÜRKİYE | Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=hcUaMIafaBE"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-24T07:41:03+00:00</published>
+  <updated>2026-12-25T06:42:15+00:00</updated>
+  <media:group>
+   <media:title>FONDAKİ PARA NEREYE GİTTİ? ABD’Lİ ŞİRKETİN ADI DA DOSYADA! GÜNAYDIN TÜRKİYE | Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/hcUaMIafaBE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/hcUaMIafaBE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="1168" average="5.00" min="1" max="5"/>
+    <media:statistics views="17514"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:PEzEm7VVk-M</id>
+  <yt:videoId>PEzEm7VVk-M</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>SİLİVRİ'DEN CANLI | İmamoğlu ve Yanardağ için tahliye talep edildi mi? Kılıçdaroğlu için flaş sözler</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=PEzEm7VVk-M"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-23T12:20:28+00:00</published>
+  <updated>2026-12-24T20:24:54+00:00</updated>
+  <media:group>
+   <media:title>SİLİVRİ'DEN CANLI | İmamoğlu ve Yanardağ için tahliye talep edildi mi? Kılıçdaroğlu için flaş sözler</media:title>
+   <media:content url="https://www.youtube.com/v/PEzEm7VVk-M?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/PEzEm7VVk-M/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="1681" average="5.00" min="1" max="5"/>
+    <media:statistics views="40650"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:s4M5maLGdQk</id>
+  <yt:videoId>s4M5maLGdQk</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=s4M5maLGdQk"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-23T11:30:16+00:00</published>
+  <updated>2026-12-24T07:26:48+00:00</updated>
+  <media:group>
+   <media:title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/s4M5maLGdQk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/s4M5maLGdQk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="460" average="5.00" min="1" max="5"/>
+    <media:statistics views="6123"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:zD0pu2mmO5U</id>
+  <yt:videoId>zD0pu2mmO5U</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>SİLİVRİ ÖNÜNDEN CANLI | İMAMOĞLU, YANARDAĞ, ÖZKAN Bugün Tahliye edilecek Mi? | Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=zD0pu2mmO5U"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-23T06:50:15+00:00</published>
+  <updated>2026-12-24T08:03:31+00:00</updated>
+  <media:group>
+   <media:title>SİLİVRİ ÖNÜNDEN CANLI | İMAMOĞLU, YANARDAĞ, ÖZKAN Bugün Tahliye edilecek Mi? | Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/zD0pu2mmO5U?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/zD0pu2mmO5U/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="1912" average="5.00" min="1" max="5"/>
+    <media:statistics views="31654"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:lwTZfliSX-0</id>
+  <yt:videoId>lwTZfliSX-0</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>#SONDAKİKA | 2027 Yılı Asgari Ücret Rakamı AKP İktidarı Tarafından Belirlendi- Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=lwTZfliSX-0"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-22T18:59:49+00:00</published>
+  <updated>2026-12-23T07:55:10+00:00</updated>
+  <media:group>
+   <media:title>#SONDAKİKA | 2027 Yılı Asgari Ücret Rakamı AKP İktidarı Tarafından Belirlendi- Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/lwTZfliSX-0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/lwTZfliSX-0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="397" average="5.00" min="1" max="5"/>
+    <media:statistics views="8824"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:wCdZpFf_8Yk</id>
+  <yt:videoId>wCdZpFf_8Yk</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>CANLI | Özgür Özel’den İktidara Sert Mesajlar! YENİ Parti Grup Tplantısı...</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=wCdZpFf_8Yk"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-22T09:57:59+00:00</published>
+  <updated>2026-12-24T10:00:11+00:00</updated>
+  <media:group>
+   <media:title>CANLI | Özgür Özel’den İktidara Sert Mesajlar! YENİ Parti Grup Tplantısı...</media:title>
+   <media:content url="https://www.youtube.com/v/wCdZpFf_8Yk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/wCdZpFf_8Yk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 ÖZGÜR ÖZEL KONUŞUYOR! YENİ PARTİ GRUP TOPLANTISI HALK TELEVİZYONU’NDA CANLI
+
+Yeni Parti Genel Başkanı Özgür Özel, partisinin TBMM Grup Toplantısı’nda kürsüye çıkıyor.
+
+Türkiye’nin siyasi gündeminde öne çıkan gelişmeler, Meclis’te yaşanan tartışmalar, ekonomi, adalet ve siyasetin sıcak başlıkları…
+
+Özgür Özel’in grup toplantısında yapacağı açıklamaları, dikkat çeken mesajları ve gündeme ilişkin değerlendirmelerini Halk Televizyonu’ndan canlı izleyin.
+
+👍 Yayını beğenmeyi
+↗️ Paylaşmayı
+💬 Görüşlerinizi yorumlarda paylaşmayı
+🔔 Halk Televizyonu’na abone olmayı ve bildirimleri açmayı unutmayın.
+
+HALK TELEVİZYONU SOSYAL MEDYA
+
+▶️ YouTube: https://www.youtube.com/@halktelevizyonucom
+✖️ X: https://x.com/HalkTelevizy0nu
+📘 Facebook: https://facebook.com/halktelevizyonu
+📸 Instagram: https://www.instagram.com/halktelevizyonu/
+
+#ÖzgürÖzel #YeniParti #GrupToplantısı #CanlıYayın #TBMM #Siyaset #TürkiyeGündemi #HalkTelevizyonu #SonDakika #Meclis</media:description>
+   <media:community>
+    <media:starRating count="875" average="5.00" min="1" max="5"/>
+    <media:statistics views="12970"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:BFZowHtNBQU</id>
+  <yt:videoId>BFZowHtNBQU</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>#CANLI | BU DAHA BAŞLANGIÇ MI? İmamoğlu'nun Sözlerinin Şifreleri | Günaydın Türkiye | Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=BFZowHtNBQU"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-22T08:07:00+00:00</published>
+  <updated>2026-12-22T20:59:59+00:00</updated>
+  <media:group>
+   <media:title>#CANLI | BU DAHA BAŞLANGIÇ MI? İmamoğlu'nun Sözlerinin Şifreleri | Günaydın Türkiye | Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/BFZowHtNBQU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/BFZowHtNBQU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye siyasetinde yeni bir tartışma…
+
+Ekrem İmamoğlu'nun Erdoğan ve Kemal Kılıçdaroğlu'na yönelik dikkat çeken sözleri ne anlama geliyor? Neden bu kadar sert bir mesaj verdi? Açıklamalarının arkasında hangi siyasi hesaplaşma ve mesajlar var?
+
+İmamoğlu'nun, “Kendi yol arkadaşlarınız bile sizden sonrasına hazırlanıyor” sözleri siyasetin gündemine taşındı.
+
+Peki bu çıkışın muhatapları kim? İmamoğlu neyi işaret ediyor? Bu sözler yeni bir siyasi tartışmanın başlangıcı mı?
+
+GÜNAYDIN TÜRKİYE'DE GÖKHAN KAYIŞ VE KONUKLARIYLA MASAYA YATIRIYORUZ.
+
+🔴 İMAMOĞLU'NUN SÖZLERİNİN ŞİFRELERİ
+
+• Erdoğan'a yönelik mesajlarının anlamı ne?
+• Kılıçdaroğlu'na neden gönderme yaptı?
+• “Sizden sonrasına hazırlanıyorlar” sözleri nasıl okunmalı?
+• İmamoğlu neden bu çıkışı şimdi yaptı?
+• Siyasette yeni bir dönemin işareti mi?
+
+🔴 GÜNDEMİN DİĞER SICAK BAŞLIKLARI
+
+Günaydın Türkiye'de yalnızca bu çıkışı değil, Türkiye'nin ve siyasetin gündemindeki son gelişmeleri, dikkat çeken haberleri ve günün önemli başlıklarını da konuşuyoruz.
+
+Günün haberleri, siyasi kulisler, yorumlar ve merak edilen sorularla dolu dolu bir sabah haber maratonu…
+
+👍 Videoyu beğenin.
+↗️ Paylaşarak daha fazla kişiye ulaşmasını sağlayın.
+💬 Siz de görüşünüzü yorumlara yazın.
+🔔 Halk Televizyonu'na abone olun ve bildirimleri açın.
+
+YouTube: https://www.youtube.com/@halktelevizyonucom
+X: https://x.com/HalkTelevizy0nu
+Facebook: https://facebook.com/halktelevizyonu
+Instagram: https://www.instagram.com/halktelevizyonu/
+
+#GünaydınTürkiye #Ekremİmamoğlu #İmamoğlu #Erdoğan #Kılıçdaroğlu #Siyaset #CHP #AnkaraKulisleri #HalkTelevizyonu #Gündem</media:description>
+   <media:community>
+    <media:starRating count="1149" average="5.00" min="1" max="5"/>
+    <media:statistics views="19471"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:MgCIORfOobg</id>
+  <yt:videoId>MgCIORfOobg</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>GÜNAYDIN TÜRKİYE | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=MgCIORfOobg"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-21T19:30:37+00:00</published>
+  <updated>2026-12-22T08:27:33+00:00</updated>
+  <media:group>
+   <media:title>GÜNAYDIN TÜRKİYE | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/MgCIORfOobg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/MgCIORfOobg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="1355" average="5.00" min="1" max="5"/>
+    <media:statistics views="19132"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:r38dV7L6-Ug</id>
+  <yt:videoId>r38dV7L6-Ug</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>720 METREDE 8 DENİZCİ! Aileleri Anlatıyor: O Gemide Neler Yaşandı, Neden Hala Çıkarılmadılar?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=r38dV7L6-Ug"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-21T16:31:29+00:00</published>
+  <updated>2026-12-22T08:21:00+00:00</updated>
+  <media:group>
+   <media:title>720 METREDE 8 DENİZCİ! Aileleri Anlatıyor: O Gemide Neler Yaşandı, Neden Hala Çıkarılmadılar?</media:title>
+   <media:content url="https://www.youtube.com/v/r38dV7L6-Ug?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/r38dV7L6-Ug/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bir gemi battı. Sekiz denizci kayboldu. Aradan aylar geçti… Ailelerin bekleyişi ise hâlâ sürüyor.
+
+Marmara Denizi'nde, Silivri açıklarında batan Tuğberk İmamoğlu adlı kuru yük gemisinin ardından geriye sekiz kayıp denizci ve yakınlarından haber bekleyen aileleri kaldı.
+
+Geminin yaklaşık 720 metre derinlikteki enkazında neler yaşandı? Arama çalışmaları neden durdu? Aileler neden hâlâ yakınlarının cenazelerine ulaşabilmek için mücadele ediyor?
+
+Halk Televizyonu'nda Gökhan Kayış'ın sunduğu yayına bağlanan, gemide aşçı olarak çalışan Abdülbaki Mirzaoğlu'nun kardeşi Nusret Mirzaoğlu, sekiz ailenin yaşadığı süreci ve yürüttükleri mücadeleyi başından sonuna anlattı.
+
+🔴 GEMİ NASIL BATTI?
+
+Aile yakını, geminin başka bir gemiyle çarpışmasının ardından çok kısa sürede battığını anlatıyor. Mürettebatın büyük bölümünün dinlenme saatinde kamaralarında olduğunu söylüyor.
+
+🔴 İKİ AY SONRA NE ÖĞRENDİLER?
+
+Ailelerin anlattığına göre, araştırma çalışmaları sonrasında geminin iki parçaya ayrıldığı ve enkazın denizin yaklaşık 720 metre altında bulunduğu bilgisine ulaşıldı. Uzaktan kumandalı su altı sistemleriyle kaydedilen görüntüleri aileler de izledi.
+
+🔴 ARAMA ÇALIŞMALARI NEDEN DURDU?
+
+Aileler, yaklaşık iki ay süren çalışmaların ardından aramaların durdurulduğunu söylüyor. Peki ailelerin itirazı ne? Hangi teknik imkânların kullanılabileceğini düşünüyorlar?
+
+🔴 ANKARA'DA HANGİ KAPILARI ÇALDILAR?
+
+Aile yakını, altı kez Meclis ziyareti gerçekleştirdiklerini, iktidar ve muhalefet partilerinden milletvekilleriyle görüştüklerini anlatıyor. Ulaştırma ve Altyapı Bakanlığı yetkilileriyle yaptıkları görüşmelerde hangi talepleri ilettiler?
+
+🔴 YERLİ ŞİRKET ÖNERİSİ VE 1,5 MİLYON DOLAR TARTIŞMASI
+
+Nusret Mirzaoğlu, Kıbrıs'taki bir kurtarma çalışmasında görev alan yerli bir şirketi örnek gösteriyor. Yaklaşık 40 günlük çalışma için 1,5 milyon dolarlık bedel ödendiğini öğrendiklerini söylüyor. Ailelerin kendi değerlendirmelerine göre Marmara'daki çalışma için ne kadar maliyet çıkabilir? Bu rakamlar neden tartışma konusu oldu?
+
+🔴 AİLELERİN TEK İSTEĞİ NE?
+
+İstanbul'da, Samsun'da, İzmir'de, Mersin'de seslerini duyurmaya çalışan ailelerin çağrısı çok açık: Yakınlarının cenazelerine ulaşmak ve yetkililerden yanıt almak.
+
+Nusret Mirzaoğlu'nun yayındaki son çağrısı ise şu sözlerle oldu:
+“AİLELERLE İLGİLENİN LÜTFEN.”
+
+👍 Beğenin.
+↗️ Paylaşın.
+💬 Yorum yapın.
+🔔 Halk Televizyonu'na abone olun, bildirimleri açın.
+
+YouTube: https://www.youtube.com/@halktelevizyonucom
+X: https://x.com/HalkTelevizy0nu
+Facebook: https://facebook.com/halktelevizyonu
+Instagram: https://www.instagram.com/halktelevizyonu/
+
+#Tuğberkİmamoğlu #KayıpDenizciler #MarmaraDenizi #Silivri #DenizKazası #NusretMirzaoğlu #HalkTelevizyonu #GökhanKayış #Haber</media:description>
+   <media:community>
+    <media:starRating count="174" average="5.00" min="1" max="5"/>
+    <media:statistics views="6062"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:CLckpQt0UIc</id>
+  <yt:videoId>CLckpQt0UIc</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>YENİ Parti Sözcüsü Salih Uzun'dan flaş açıklamalar #Canlı| Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=CLckpQt0UIc"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-21T16:00:55+00:00</published>
+  <updated>2026-12-24T21:29:39+00:00</updated>
+  <media:group>
+   <media:title>YENİ Parti Sözcüsü Salih Uzun'dan flaş açıklamalar #Canlı| Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/CLckpQt0UIc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/CLckpQt0UIc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 HALK TELEVİZYONU CANLI YAYINI!
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu, gazetecilikten ve halkın haber alma hakkından yana yayıncılık anlayışıyla ilk canlı yayınıyla izleyici karşısına çıkıyor.
+
+Türkiye ve dünyadan gelişmeler, gündemin öne çıkan başlıkları, siyasetin nabzı, ekonomi, toplum, medya ve gazetecilik gündemi; haber, yorum ve analizleriyle Halk Televizyonu ekranlarında.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook: https://facebook.com/halktelevizyonu  
+👉 Instagram: https://www.instagram.com/halktelevizyonu/
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="649" average="5.00" min="1" max="5"/>
+    <media:statistics views="11745"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

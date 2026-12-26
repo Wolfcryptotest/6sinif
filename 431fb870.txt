@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCpi_jv70749NkAmkdugyiPQ"/>
+ <id>yt:channel:pi_jv70749NkAmkdugyiPQ</id>
+ <yt:channelId>pi_jv70749NkAmkdugyiPQ</yt:channelId>
+ <title>DW Türkçe</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ"/>
+ <author>
+  <name>DW Türkçe</name>
+  <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+ </author>
+ <published>2011-04-19T12:22:54+00:00</published>
+ <entry>
+  <id>yt:video:XUIt8uIhhkk</id>
+  <yt:videoId>XUIt8uIhhkk</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Mehmet Şimşek'i eleştiren esnafa soruşturma!</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/XUIt8uIhhkk"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-26T17:00:05+00:00</published>
+  <updated>2026-12-26T17:00:10+00:00</updated>
+  <media:group>
+   <media:title>Mehmet Şimşek'i eleştiren esnafa soruşturma!</media:title>
+   <media:content url="https://www.youtube.com/v/XUIt8uIhhkk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/XUIt8uIhhkk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 2026 yılının en fazla izlenen haberleri... Hazine ve Maliye Bakanı Mehmet Şimşek'i eleştiren ve “Siftah yapamadık” diyen Çorumlu esnaf Murat Kırçı hakkında soruşturma başlatıldı!  Ekonomik krize ve maliye tarafından kesilen vergi cezalarına tepki gösteren esnaf, bu kez “halkı yanıltıcı bilgiyi alenen yayma” suçlamasıyla karşı karşıya. Murat Kırçı'nın videosu sosyal medyada büyük destek görmüştü.
+
+❓Esnaf neyle suçlandı?
+❓Halkı yanıltıcı bilgiyi alenen yayma&quot; suçlamasının detayları ne?
+
+Tüm detaylar videoda! #türkiye #ekonomi #çorum #erdoğan #keşfet #gündem #viral #dwtürkçe
+
+🔔 Abone ol, bildirimleri aç — önemli gelişmeleri kaçırma!
+
+💬 Ne düşünüyorsunuz? Yorumda yazın!
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="931" average="5.00" min="1" max="5"/>
+    <media:statistics views="15976"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:DzAF9abBrno</id>
+  <yt:videoId>DzAF9abBrno</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Limak ve Çalık'a &quot;soygun&quot; iddiası! 9,9 milyon euro...</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/DzAF9abBrno"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-26T16:00:37+00:00</published>
+  <updated>2026-12-26T16:00:38+00:00</updated>
+  <media:group>
+   <media:title>Limak ve Çalık'a &quot;soygun&quot; iddiası! 9,9 milyon euro...</media:title>
+   <media:content url="https://www.youtube.com/v/DzAF9abBrno?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/DzAF9abBrno/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kosova'da Limak ve Çalık holdinglerine ait elektrik dağıtım şirketi KEDS, 9,9 milyon euroluk &quot;soygun&quot; iddiasıyla gündemde... Borcu nedeniyle elektriği kesilen vatandaşlardan 17,70 euro kesme ücreti, yeniden bağlantı için de yine aynı ücretin talep edildiği orataya çıktı. Akıllı sayaçlarla her iki işlem uzaktan yapılabilmesine rağmen ücretler değişmiyor. Muhalefet, 21 ayda gerçekleştirilen 279 bin kesme işlemi üzerinden hesap yaptı ve ortaya çıkan rakamı &quot;soygun&quot; olarak nitelendirdi. 
+
+❓İddialar neler?
+❓Kosova'da bu tartışma nereye gidecek?
+Almanya haberlerinde öne çıkan gelişmenin tüm detayları DW Türkçe’nin videosunda!
+ #kosova #limak #haber #gündem #keşfet #viral #dwtürkçe2026 
+❓Siz ne düşünüyorsunuz? Yorumlarda buluşalım!
+📌 Almanya gündemini takip et: 
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="735" average="5.00" min="1" max="5"/>
+    <media:statistics views="33509"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:gp_PZJO4hPo</id>
+  <yt:videoId>gp_PZJO4hPo</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Evsiz adamın sayesinde nasıl 200 bin euro birikti?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/gp_PZJO4hPo"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-26T15:00:34+00:00</published>
+  <updated>2026-12-26T15:00:36+00:00</updated>
+  <media:group>
+   <media:title>Evsiz adamın sayesinde nasıl 200 bin euro birikti?</media:title>
+   <media:content url="https://www.youtube.com/v/gp_PZJO4hPo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/gp_PZJO4hPo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Almanya’da evsiz adam, insanlara umut oldu! Almanya'nın Stuttgart kentinde yıllardır sokaklarda yaşayan evsiz adam Almanya’daki şişe toplama sistemi sayesinde 200 euro biriktirdi. Ama bunu ihtiyaç sahiplerine bağışladı. “Schwalbe” yardım eden insanlardan olurken bu bağış büyük bir girişime dönüştü. 200 bin eurodan fazla para toplandı. Amaç desteğe ihtiyaç duyan bekar anneler ve evsiz kadınlara yardım yapmak… Peki, Almanya’da evsizlere umut olan adamın hikayesi ne? Almanya haberlerinde öne çıkan gelişmenin tüm detayları DW Türkçe’nin videosunda! #almanya #gündem #keşfet #viral #dwculture #dwtürkçe2026 
+
+❓Siz bu hikâyeden ne öğrendiniz? Yorumlarda buluşalım!
+📌 Almanya gündemini takip et: 
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="992" average="5.00" min="1" max="5"/>
+    <media:statistics views="63343"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Nb3DAN_BciQ</id>
+  <yt:videoId>Nb3DAN_BciQ</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Almanya’da 1 milyon yolcu beklendi, 37 bin geldi! Sonra?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Nb3DAN_BciQ"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-26T13:00:08+00:00</published>
+  <updated>2026-12-26T13:40:48+00:00</updated>
+  <media:group>
+   <media:title>Almanya’da 1 milyon yolcu beklendi, 37 bin geldi! Sonra?</media:title>
+   <media:content url="https://www.youtube.com/v/Nb3DAN_BciQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/Nb3DAN_BciQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 Almanya havalimanlarından Rostock-Laage’ye başlangıçta yılda bir milyon yolcu geleceği öngörülmüştü. Ama 2025’te gerçekleşen rakam sadece 37 bin oldu. Havalimanı el değiştirse de hep zarar etti. Şimdi çalışanların maaşı güç bela ödeniyor ve havalimanı işletmesi iflas edenler arasına katıldı. Alman Hava Kuvvetleri Rostock-Laage’de Eurofighter pilotlarını eğitiyor. 
+❓ Almanya devleti ne yaptı?
+❓ Almanya’daki sistem ne? 
+❓Almanya’da neler oluyor? 
+Almanya haberlerinde yer alan olayın tüm detayları DW Türkçe’nin videosunda! #almanya #gündem #keşfet #seyahat #dwtürkçe2026 
+📌 Almanya gündemini takip et: 
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş 
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="2172" average="5.00" min="1" max="5"/>
+    <media:statistics views="150576"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:RbXMODeAwtU</id>
+  <yt:videoId>RbXMODeAwtU</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Erdoğan ve Aliyev arasında ne oluyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/RbXMODeAwtU"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-26T11:00:17+00:00</published>
+  <updated>2026-12-26T11:35:28+00:00</updated>
+  <media:group>
+   <media:title>Erdoğan ve Aliyev arasında ne oluyor?</media:title>
+   <media:content url="https://www.youtube.com/v/RbXMODeAwtU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/RbXMODeAwtU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 2026 yılının en fazla izlenen haberleri... Türkiye ve Azerbaycan arasında dikkat çeken gelişmeler yaşandı. Azerbaycan Devlet Başkanı İlham Aliyev’in sözleri tartışma yarattı. Aliyev'in sözleri ve Türkiye'deki tepkiler kısa sürede gündeme damgasını vurdu. 
+
+❓Aliyev Türkiye’yi mi kast etti? 
+❓Aliyev Türkiye'ye mi çıkıştı? 
+❓Bu durum Azerbaycan’da nasıl yorumlandı?  
+
+Tüm detaylar videoda! #türkiye #gündem #sondakika #azerbaycan #shorts #haber #viral #dwtürkçe2026 
+
+🔔 Abone ol, bildirimleri aç — önemli gelişmeleri kaçırma!
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="194" average="5.00" min="1" max="5"/>
+    <media:statistics views="9033"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:159I1de67jQ</id>
+  <yt:videoId>159I1de67jQ</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>890 Euro: Almanya’daki Türklerin şaşırtan gerçeği</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/159I1de67jQ"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-26T09:00:29+00:00</published>
+  <updated>2026-12-26T09:00:35+00:00</updated>
+  <media:group>
+   <media:title>890 Euro: Almanya’daki Türklerin şaşırtan gerçeği</media:title>
+   <media:content url="https://www.youtube.com/v/159I1de67jQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/159I1de67jQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴1961'den bu yana Almanya'nın fabrikalarında, inşaatlarında, otomotiv sanayisinde ter döktüler. Ama bugün Türk emeklilerin üçte biri yoksulluk riski altında ve aldıkları emekli maaşı Alman emeklilerin 360 euro gerisinde. Kadınlar için bu rakam aylık 687 euroya kadar düşüyor. 
+
+❓Peki onlarca yıl bu ülkeyi büyüten misafir işçileri bu noktaya getiren ne?
+Üstelik kapıda yeni bir emeklilik reformu var ve uzmanlar yine en çok göçmenlerin etkileneceğini söylüyor.
+Almanya haberlerinde yer alan olayın tüm detayları DW Türkçe’nin videosunda! 
+ #almanya #keşfet #sondakika #gündem #haber #viral #avrupa #shorts #dwtürkçe2026 
+📌 Almanya gündemini takip et: 
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş 
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="1729" average="5.00" min="1" max="5"/>
+    <media:statistics views="146101"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:sULNrDYz2og</id>
+  <yt:videoId>sULNrDYz2og</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Hollywood değil Batman... Harcanan para olay oldu</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/sULNrDYz2og"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-26T07:00:23+00:00</published>
+  <updated>2026-12-26T07:00:27+00:00</updated>
+  <media:group>
+   <media:title>Hollywood değil Batman... Harcanan para olay oldu</media:title>
+   <media:content url="https://www.youtube.com/v/sULNrDYz2og?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/sULNrDYz2og/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 Burası Hollywood değil Batman... Batman Belediyesi kentin girişindeki Diktepe köyü mevkiinde &quot;Batman&quot; yazılı bir tabela yaptırmaya başladı. Yapılan tabelanın maliyeti ise kentte tartışmalara neden oldu. Tabela için19 milyon 500 bin lira bütçe ayrıldığı ortaya çıktı. Henüz 4 harfi yapılan tabelanın yaz sonuna kadar bitmesi bekleniyor. 15 metre yüksekliğindeki tabelayı yaptıran Batman Belediyesi geçtiğimiz günlerde Kuran Kursu için de 3 milyon liraya yakın malzeme alımı için ihale açmıştı. 
+❓Batman'da neler oluyor?
+#keşfet #sondakika #gündem #haber #viral #batman #türkiye #shorts #dwtürkçe2026 
+📌 Almanya gündemini takip et: 
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş 
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="945" average="5.00" min="1" max="5"/>
+    <media:statistics views="71524"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:_K1-m98RpLo</id>
+  <yt:videoId>_K1-m98RpLo</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Bir Türk hayatını kaybetti, Almanya harekete geçti… Peki sonuç?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/_K1-m98RpLo"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-25T16:30:07+00:00</published>
+  <updated>2026-12-26T07:06:38+00:00</updated>
+  <media:group>
+   <media:title>Bir Türk hayatını kaybetti, Almanya harekete geçti… Peki sonuç?</media:title>
+   <media:content url="https://www.youtube.com/v/_K1-m98RpLo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/_K1-m98RpLo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨 Almanya'da Türk kondüktör Serkan Çalar, şubat ayında bilet kontrolü sırasında biletsiz bir yolcunun saldırısına uğrayarak hayatını kaybetmişti. Olayın ardından tren çalışanlarının güvenliği için önlemlerin artırılacağı açıklanmıştı. Ancak son veriler, alınan önlemlere rağmen saldırıların azalmak bir yana arttığını gösteriyor. 2026'nın ilk 10 ayında demiryolu çalışanlarına yönelik 3 bin 100'ü aşkın saldırı ve tehdit vakası kaydedildi.
+#Almanya #SerkanÇalar #Haber #Gündem #SonDakika #DWTürkçe2026
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="1006" average="5.00" min="1" max="5"/>
+    <media:statistics views="73765"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:UUD55Q8Yk20</id>
+  <yt:videoId>UUD55Q8Yk20</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Türkiye bu polisi konuşuyor, başına ne geldi?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/UUD55Q8Yk20"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-25T15:30:01+00:00</published>
+  <updated>2026-12-26T09:40:00+00:00</updated>
+  <media:group>
+   <media:title>Türkiye bu polisi konuşuyor, başına ne geldi?</media:title>
+   <media:content url="https://www.youtube.com/v/UUD55Q8Yk20?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/UUD55Q8Yk20/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 2026 yılının en fazla izlenen haberleri... Aydın'da görev yeri değiştirilen bir polis memuru, mahkeme kararıyla eski görevine döndü. Ancak iddialara göre amirler bu sefer farklı bir yol seçti: Polis memuru tek başına kaldırımda görevlendirildi. Sosyal medyada büyük yankı uyandıran bu görüntüler, emniyette mobbing ve baskı iddialarını yeniden gündeme taşıdı.
+
+❓ Polis memuru neden görev yeri değiştirildi?
+❓ Mahkeme kararına rağmen neden kaldırımda görevlendirildi?
+❓ Türkiye'de emniyet teşkilatında mobbing iddiaları ne boyutta?
+
+💬 Sizce bu tür baskı iddiaları nasıl önlenmeli? Yorumlarda tartışalım!
+
+🔔 Türkiye ve dünya gündemini takip etmek için DW Türkçe'yi takip edin!
+
+#aydın #mobbing #emniyet #shorts #türkiye #gündem #dwtürkçe2026 #dwhaber
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="1007" average="5.00" min="1" max="5"/>
+    <media:statistics views="27143"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:LbxCdv_Khx4</id>
+  <yt:videoId>LbxCdv_Khx4</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Türkiye'nin konuştuğu Başsavcı Ebru Cansu kimdir?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/LbxCdv_Khx4"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-25T15:00:04+00:00</published>
+  <updated>2026-12-26T09:41:25+00:00</updated>
+  <media:group>
+   <media:title>Türkiye'nin konuştuğu Başsavcı Ebru Cansu kimdir?</media:title>
+   <media:content url="https://www.youtube.com/v/LbxCdv_Khx4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/LbxCdv_Khx4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 2026 yılının en fazla izlenen haberleri... Türkiye'nin gündemine oturan Başsavcı Ebru Cansu, Tunceli'ye atandıktan sonra yıllardır çözülemeyen Gülistan Doku davasında yeniden harekete geçti. Soruşturmada birbiri ardına kritik gelişmeler yaşandı. 
+
+Dönemin Valisi Tuncay Sonel ve dönemin İl Sağlık Müdürü gözaltına alındı. İddiaların merkezinde ise Tuncay Sonel'in oğlu var.
+
+❓ Başsavcı Ebru Cansu kimdir, neden bu kadar konuşuluyor?
+❓ Tuncay Sonel ve İl Sağlık Müdürü neden gözaltına alındı?
+❓ İddiaların odağındaki Tuncay Sonel'in oğlu kim?
+
+💬 Sizce Gülistan Doku davasında gerçekler ortaya çıkacak mı? Yorumlarda tartışalım!
+
+🔔 Türkiye ve dünya gündemini takip etmek için DW Türkçe'yi takip edin!
+
+#gülistandoku #ebrucansu #haberler #tunceli #türkiye #gündem #dwtürkçe2026 
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="405" average="5.00" min="1" max="5"/>
+    <media:statistics views="11736"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:iwAh9Wrr0Sw</id>
+  <yt:videoId>iwAh9Wrr0Sw</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Portekiz hayali bir günde bitti! 'Her gün ağladım'</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/iwAh9Wrr0Sw"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-25T14:30:26+00:00</published>
+  <updated>2026-12-26T06:16:18+00:00</updated>
+  <media:group>
+   <media:title>Portekiz hayali bir günde bitti! 'Her gün ağladım'</media:title>
+   <media:content url="https://www.youtube.com/v/iwAh9Wrr0Sw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/iwAh9Wrr0Sw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>55 yaşındaki Evrim Tavacı, yeni bir hayat kurmak için her şeyini satıp Portekiz'e taşındı. Fon getirisiyle geçinmeyi planlıyordu. Ama Eylülde parasını yatırdığı fon tasfiyeye alındı.
+
+Bir günde yüz bin euro yok oldu. 'İki ay Lizbon sokaklarında ağladım.'
+
+Peki şimdi nerede?
+
+❓ Tavacı ne yaşadı? 
+❓ Şimdi ne yapıyor?
+
+💬 Fon mağdurlarının yaşadıkları hakkında ne düşünüyorsunuz? Yorumlarda anlatın!
+
+🔔 Türkiye gündemini takip etmek için kanalımıza abone olun!
+
+Haber: Dora Mengüç
+
+#türkiye #gündem #haberler  #sondakika  #shorts #dwhaber #dwtürkçe2026 #portkekiz #lizbon  #fon #güncelhaberler #fonvurgunu  
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="4806" average="5.00" min="1" max="5"/>
+    <media:statistics views="369171"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:xg1oG_O8gX4</id>
+  <yt:videoId>xg1oG_O8gX4</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Bilal Erdoğan Putin'den önce kiminle görüştü? 'Dostum...'</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/xg1oG_O8gX4"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-25T13:00:11+00:00</published>
+  <updated>2026-12-26T06:09:03+00:00</updated>
+  <media:group>
+   <media:title>Bilal Erdoğan Putin'den önce kiminle görüştü? 'Dostum...'</media:title>
+   <media:content url="https://www.youtube.com/v/xg1oG_O8gX4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/xg1oG_O8gX4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bilal Erdoğan, Moskova'da Rusya Devlet Başkanı Vladimir Putin'le görüştü. Ancak bu ziyaretin dikkat çeken başka bir bağlantısı var.
+
+Erdoğan'ı Moskova'da &quot;dostum&quot; diye karşılayan Rus iş insanı Umar Kremlev, bu buluşmadan sadece altı gün önce Avrupa Birliği'nin yaptırım listesine girmişti. Putin ise ona Nisan'da Dostluk Nişanı vermişti.
+
+Türkiye'de Cumhurbaşkanı Erdoğan sonrası dönem için Bilal Erdoğan'ın adı da geçiyor. Peki Bilal Erdoğan ne diyor?
+
+❓ Putin'in Dostluk Nişanı verdiği Umar Kremlev kim?
+❓ Rus basını Bilal Erdoğan hakkında ne yazdı?
+❓ Bilal Erdoğan siyasete girmeyi düşünüyor mu?
+
+💬 Sizce Bilal Erdoğan siyasete girecek mi? Yorumlarda tartışalım!
+
+🔔 Türkiye ve dünya gündemini takip etmek için DW Türkçe'yi takip edin!
+
+#bilalerdoğan #putin #haberler #türkiye #gündem #dwtürkçe2026 #dwhaber #sondakika #güncelhaberler #shorts 
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="907" average="5.00" min="1" max="5"/>
+    <media:statistics views="101314"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Pr34tsqgKNM</id>
+  <yt:videoId>Pr34tsqgKNM</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Buğdaydan sonra şimdi de şeker, yüz binlerce ton...</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Pr34tsqgKNM"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-25T12:21:45+00:00</published>
+  <updated>2026-12-26T06:53:37+00:00</updated>
+  <media:group>
+   <media:title>Buğdaydan sonra şimdi de şeker, yüz binlerce ton...</media:title>
+   <media:content url="https://www.youtube.com/v/Pr34tsqgKNM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/Pr34tsqgKNM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨 Son dakika haberleri! Kayıp buğday skandalının ardından şimdi de şeker! 600 bin tondan fazla  şeker nasıl kayboldu?
+
+Nefes gazetesinin Sayıştay raporuna dayandırdığı haberine göre 14 fabrikada üretim yapan devlete ait TÜRKŞEKER, çiftiçiden parasını vererek satın aldığı tonlarca şeker pancarını zamanında işleyemedi. Depolarda bekletilen mahsül bu nedenle bozuldu. Üretim yetersizliği nedeniyle 5 yılda toplam 606 bin ton şeker kaybı yaşandı. 
+
+❓ Kamu zararı var mı?
+❓ Zararın boyutu ne kadar?
+❓ Fabrikalar mı yetersiz?
+
+#Türkiye #Türkşeker #ekonomi #gündem #sondakika #haber #dwtürkçe2026
+
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="8445" average="5.00" min="1" max="5"/>
+    <media:statistics views="460968"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:6P5le8FLeEY</id>
+  <yt:videoId>6P5le8FLeEY</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Fatma Betül Sayan ve eşi…'5 gün önce' olayı ne?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/6P5le8FLeEY"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-25T09:31:47+00:00</published>
+  <updated>2026-12-26T06:20:30+00:00</updated>
+  <media:group>
+   <media:title>Fatma Betül Sayan ve eşi…'5 gün önce' olayı ne?</media:title>
+   <media:content url="https://www.youtube.com/v/6P5le8FLeEY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/6P5le8FLeEY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 Fatma Betül Sayan Kaya ve eşi hakkında yeni iddia! 315 milyon TL nasıl aktarıldı? Milletvekili Ümit Özlale'ye göre çift, üçüncü fondaki paylarını ödemeler durmadan 5 gün önce Tera Yatırım'a virman yoluyla aktardı.
+
+Sözcü muhabiri Mustafa Balcı'nın iddiasına göre ise SPK işlemleri Mayıs'ta tespit etti. Ama tedbir almadı. Eylül'de soruşturma patladı. 2 milyar liranın üzerinde kazanç iddiası gündeme geldi.
+
+❓ 315 milyon TL nereye gitti?
+❓ SPK neden sessiz kaldı?
+
+👇 Tüm detaylar videoda!
+
+🔔 Abone ol, bildirimleri aç — önemli gelişmeleri kaçırma!
+
+#fatmabetülsayankaya #gündem #sondakika #türkiye akp #shorts  #haberler #güncel #güncelhaberler 
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="5231" average="5.00" min="1" max="5"/>
+    <media:statistics views="236794"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:fOZcb9rKLgw</id>
+  <yt:videoId>fOZcb9rKLgw</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Gazeteci Tuğba Tekerek’e 101 gün sonra tahliye!</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/fOZcb9rKLgw"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-24T16:50:08+00:00</published>
+  <updated>2026-12-25T08:04:31+00:00</updated>
+  <media:group>
+   <media:title>Gazeteci Tuğba Tekerek’e 101 gün sonra tahliye!</media:title>
+   <media:content url="https://www.youtube.com/v/fOZcb9rKLgw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/fOZcb9rKLgw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 Son dakika haberleri… Tutuklu gazeteci Tuğba Tekerek hakkında tahliye kararı! Tuğba Tekerek &quot;Ailem güvende&quot; adı altında LGBTİ+ derneklerine yönelik soruşturma nedeniyle tutuklanmış ve Ankara Sincan Cezaevi’ne konulmuştu. DW Türkçe için de çalışan serbest gazeteci Tuğba Tekerek, 101 gündür cezaevindeydi. Tekerek Ankara Adliyesi’ndeki davada savunma yaptı, süreci “Şaka gibi tutuklama” diye tarif etti. Tutuklu gazetecilerden Tekerek’le birlikte Kaos GL yöneticileri için de tahliye kararı verildi. Aile ve Sosyal Hizmetler Bakanlığı'nın davaya katılma talebi ise kabul edildi. Gündem haberinin detayları, DW Türkçe’nin videosunda! #türkiye #sondakika #gündem #shorts #gündem #haber #viral #ankara #leşfet #dwtürkçe2026 
+
+📌 Türkiye gündemini DW Türkçe'den takip edin
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="229" average="5.00" min="1" max="5"/>
+    <media:statistics views="10722"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

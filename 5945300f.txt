@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCXjEo88xEwWlx9BdoYWeEgQ"/>
+ <id>yt:channel:XjEo88xEwWlx9BdoYWeEgQ</id>
+ <yt:channelId>XjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+ <title>Gün Özeti</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ"/>
+ <author>
+  <name>Gün Özeti</name>
+  <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+ </author>
+ <published>2026-10-06T19:09:57+00:00</published>
+ <entry>
+  <id>yt:video:lpVX0zjynQ8</id>
+  <yt:videoId>lpVX0zjynQ8</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Türkiye'nin S-400'leri nereye gidiyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/lpVX0zjynQ8"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-25T15:06:11+00:00</published>
+  <updated>2026-12-25T17:17:32+00:00</updated>
+  <media:group>
+   <media:title>Türkiye'nin S-400'leri nereye gidiyor?</media:title>
+   <media:content url="https://www.youtube.com/v/lpVX0zjynQ8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/lpVX0zjynQ8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Reuters'ın haberinde adı geçen ülke ve Rusya'nın onayı. Fotoğraflar: Vitaly V. Kuzmin (CC BY-SA 4.0), Gunawan Kartapranata (CC BY-SA 3.0), Vyacheslav Argenberg (CC BY 4.0), Modern primat (CC BY-SA 4.0), Юрий Д.К. (CC BY 4.0), Jorge Franganillo (CC BY 2.0), Wikimedia Commons. F-35: U.S. Air Force. Seslendirme yapay zekâ ile üretilmiştir. #S400 #F35 #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="1186"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Rg8X_d7vz5c</id>
+  <yt:videoId>Rg8X_d7vz5c</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>6 ay 6 bin km kuralı kimleri kapsıyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Rg8X_d7vz5c"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-25T15:05:54+00:00</published>
+  <updated>2026-12-25T17:15:31+00:00</updated>
+  <media:group>
+   <media:title>6 ay 6 bin km kuralı kimleri kapsıyor?</media:title>
+   <media:content url="https://www.youtube.com/v/Rg8X_d7vz5c?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/Rg8X_d7vz5c/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İkinci el otomobilde satış kuralı bugün değişti. Fotoğraflar: TheRunnerUp (CC BY-SA 4.0), Jorge Franganillo (CC BY 2.0), Mostafameraji (CC BY-SA 4.0), Wikimedia Commons. Seslendirme yapay zekâ ile üretilmiştir. #İkinciEl #Otomobil #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="1075"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:7drLq12eNss</id>
+  <yt:videoId>7drLq12eNss</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Emekli zammında en önemli ölçü ne?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/7drLq12eNss"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-25T15:05:27+00:00</published>
+  <updated>2026-12-25T18:18:05+00:00</updated>
+  <media:group>
+   <media:title>Emekli zammında en önemli ölçü ne?</media:title>
+   <media:content url="https://www.youtube.com/v/7drLq12eNss?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/7drLq12eNss/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Emekliye ek zamda neye bakılacak, ilk kesin rakam ne zaman gelecek? Fotoğraflar: Pamukova Haber (CC BY-SA 4.0), Ardemirel1 (CC BY-SA 4.0), Jorge Franganillo (CC BY 2.0), Aykhan Zayedzadeh (CC BY 4.0), Wikimedia Commons. Seslendirme yapay zekâ ile üretilmiştir. #EmekliZammı #Emekli #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="1306"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:fhTLG4i2Sjo</id>
+  <yt:videoId>fhTLG4i2Sjo</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Emekli zammında fark neye göre belirlenecek? | 25 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=fhTLG4i2Sjo"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-25T15:01:28+00:00</published>
+  <updated>2026-12-25T15:04:02+00:00</updated>
+  <media:group>
+   <media:title>Emekli zammında fark neye göre belirlenecek? | 25 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/fhTLG4i2Sjo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/fhTLG4i2Sjo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Emekliye ek zam geliyor, ama herkese aynı uygulanmayacak. Fark neye göre belirlenecek, ilk kesin rakam ne zaman gelecek? İkinci el araçta değişen 6 ay, 6 bin kilometre kuralı, kredi kartı limiti, S-400'lerin yolculuğu, KAAN'ın yeni prototipi, hafta sonu havası ve Türkiye Kupası kurası da bu videoda.
+
+BÖLÜMLER
+00:00 Günün öne çıkanı
+00:08 Emekli zammında fark neye göre?
+00:51 İkinci el araçta yeni kural
+01:17 Kredi kartı limiti düşecek mi?
+01:33 S-400'ler nereye gidiyor?
+02:01 KAAN'ın yeni prototipi uçtu
+02:19 Hafta sonu ve yılbaşı havası
+02:41 Türkiye Kupası son 16 kurası
+
+Hava tahminleri 25 Aralık 2026 tarihlidir, değişebilir. Fotoğraflar arşivdir, haberin geçtiği anı göstermez.
+Fotoğraflar (Wikimedia Commons, kırpılarak kullanıldı): Ardemirel1 (CC BY-SA 4.0), Jorge Franganillo (CC BY 2.0), European Commission (CC BY 4.0), Vyacheslav Argenberg (CC BY 4.0), Gunawan Kartapranata (CC BY-SA 3.0), Niels Johannes (CC BY-SA 4.0), Юрий Д.К. (CC BY 4.0), Modern primat (CC BY-SA 4.0), UK Government (CC BY 2.0), CeeGee (CC BY-SA 4.0), Dosseman (CC BY-SA 4.0), Şenol zümrüt (CC BY-SA 4.0), -Fatih- (CC BY 4.0), YG01 (CC BY-SA 4.0), Myrat (CC BY-SA 4.0), Pamukova Haber (CC BY-SA 4.0), Aykhan Zayedzadeh (CC BY 4.0), Furkan Akkurt (CC BY-SA 4.0), Ex13 (CC BY-SA 4.0), Vitaly V. Kuzmin (CC BY-SA 4.0), TheRunnerUp (CC BY-SA 4.0), Mostafameraji (CC BY-SA 4.0). F-35: U.S. Air Force.
+Lisanslar: creativecommons.org/licenses
+Haritalar: Terrain Tiles / Mapzen, SRTM; Natural Earth. Müzik bu kanal için üretilmiştir.
+Bu videodaki bilgiler en az iki kaynaktan teyit edilmiştir.
+Seslendirme yapay zekâ ile üretilmiştir.
+
+#GünÖzeti #EmekliZammı #İkinciElAraç</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="61"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:6PkBaho118M</id>
+  <yt:videoId>6PkBaho118M</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Basra'dan Türkiye'ye yeni yol: Parası nereden gelecek?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/6PkBaho118M"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-24T14:24:54+00:00</published>
+  <updated>2026-12-24T14:25:40+00:00</updated>
+  <media:group>
+   <media:title>Basra'dan Türkiye'ye yeni yol: Parası nereden gelecek?</media:title>
+   <media:content url="https://www.youtube.com/v/6PkBaho118M?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/6PkBaho118M/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kalkınma Yolu için Türkiye ile Irak mutabakat imzaladı. Güzergâh şematiktir. Seslendirme yapay zekâ ile üretilmiştir. #KalkınmaYolu #Irak #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="5" average="5.00" min="1" max="5"/>
+    <media:statistics views="1024"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ZY1AxzxykFI</id>
+  <yt:videoId>ZY1AxzxykFI</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Emekli zammında eksik kalan son parça</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/ZY1AxzxykFI"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-24T14:24:02+00:00</published>
+  <updated>2026-12-24T16:07:42+00:00</updated>
+  <media:group>
+   <media:title>Emekli zammında eksik kalan son parça</media:title>
+   <media:content url="https://www.youtube.com/v/ZY1AxzxykFI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/ZY1AxzxykFI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Altı aylık enflasyonun beş ayı belli. Son veri 4 Ocak'ta açıklanacak. Seslendirme yapay zekâ ile üretilmiştir. #EmekliZammı #Emekli #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="5" average="5.00" min="1" max="5"/>
+    <media:statistics views="4646"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:5tRGeNx-29I</id>
+  <yt:videoId>5tRGeNx-29I</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>S-400'ler gidiyor: Sırada ne var?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/5tRGeNx-29I"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-24T14:23:13+00:00</published>
+  <updated>2026-12-24T19:14:49+00:00</updated>
+  <media:group>
+   <media:title>S-400'ler gidiyor: Sırada ne var?</media:title>
+   <media:content url="https://www.youtube.com/v/5tRGeNx-29I?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/5tRGeNx-29I/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye, S-400'leri elden çıkarma sürecini başlattı. Peki yaptırımlar ve F-35 ne olacak? Seslendirme yapay zekâ ile üretilmiştir. #S400 #F35 #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="1210"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:kIwy9zqzkdk</id>
+  <yt:videoId>kIwy9zqzkdk</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>S-400'ler gidiyor: Kime, ne zaman, kaça? | 24 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=kIwy9zqzkdk"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-24T14:21:48+00:00</published>
+  <updated>2026-12-24T14:23:57+00:00</updated>
+  <media:group>
+   <media:title>S-400'ler gidiyor: Kime, ne zaman, kaça? | 24 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/kIwy9zqzkdk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/kIwy9zqzkdk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye, S-400'leri elden çıkarma sürecini resmen başlattı. Sırada ne var, hangi soruların cevabı yok? Irak'tan gelen Kalkınma Yolu mutabakatı, Van'ın hasar tablosu, grip, emekli zammında eksik kalan son veri ve hafta sonu havası da bu videoda. Günü haritanın üzerinde, saat saat geziyoruz.
+
+BÖLÜMLER
+00:00 S-400'ler elden çıkıyor
+00:14 Benzine zam
+00:32 Kalkınma Yolu'nda mutabakat
+01:04 Van'da hasar tablosu
+01:32 S-400: Buraya nasıl gelindi, sırada ne var?
+02:23 Grip: Artış var, salgın yok
+02:43 Emekli zammında son parça
+03:08 Hava: Yağmur ve kar
+03:28 Ziraat Türkiye Kupası
+
+Akaryakıt fiyatları 24 Aralık 2026 tarihlidir, firmaya göre değişebilir. Kalkınma Yolu güzergâhı şematiktir.
+Harita gerçek yükseklik verisiyle hazırlanmıştır (Terrain Tiles / Mapzen, SRTM; Natural Earth). Görüntüler ve müzik bu kanal için üretilmiştir.
+Kapaktaki S-400 fotoğrafı: Vitaly V. Kuzmin, Wikimedia Commons, CC BY-SA 4.0 (arka plan değiştirildi).
+Bu videodaki bilgiler en az iki kaynaktan teyit edilmiştir.
+Seslendirme yapay zekâ ile üretilmiştir.
+
+#GünÖzeti #S400 #KalkınmaYolu</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="467"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:xDXke6SbdEY</id>
+  <yt:videoId>xDXke6SbdEY</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Konya'da çöken binada can kaybı 3'e çıktı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/xDXke6SbdEY"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-23T14:18:55+00:00</published>
+  <updated>2026-12-23T14:19:22+00:00</updated>
+  <media:group>
+   <media:title>Konya'da çöken binada can kaybı 3'e çıktı</media:title>
+   <media:content url="https://www.youtube.com/v/xDXke6SbdEY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/xDXke6SbdEY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Konya Karatay'da kısmen çöken 6 katlı binada can kaybı 3'e yükseldi, 4 yaralı taburcu edildi. Bina fotoğrafı temsilidir. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="1060"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:mXrk3C7YWCs</id>
+  <yt:videoId>mXrk3C7YWCs</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>2027 işsizlik maaşı ne kadar oldu?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/mXrk3C7YWCs"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-23T14:17:41+00:00</published>
+  <updated>2026-12-26T00:32:18+00:00</updated>
+  <media:group>
+   <media:title>2027 işsizlik maaşı ne kadar oldu?</media:title>
+   <media:content url="https://www.youtube.com/v/mXrk3C7YWCs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/mXrk3C7YWCs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Yeni asgari ücretle en düşük işsizlik maaşı 17 bin 55 lira, en yüksek 34 bin 111 lira oluyor. Aylık GSS primi 2 bin 577 lira. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="1625"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:pGFDfUZfDSA</id>
+  <yt:videoId>pGFDfUZfDSA</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Asgari ücret 36 bin 521 lira oldu, işsizlik maaşı da değişti | 23 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=pGFDfUZfDSA"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-23T14:16:45+00:00</published>
+  <updated>2026-12-23T14:17:33+00:00</updated>
+  <media:group>
+   <media:title>Asgari ücret 36 bin 521 lira oldu, işsizlik maaşı da değişti | 23 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/pGFDfUZfDSA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/pGFDfUZfDSA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>2027 asgari ücreti yüzde 30 artışla net 36 bin 521 lira oldu. En düşük işsizlik maaşı 17 bin 55 liraya çıkıyor. Konya'da çöken binada can kaybı 3'e yükseldi, cuma gününden itibaren soğuk ve yağışlı hava geliyor.
+
+BÖLÜMLER
+00:00 EKONOMİ: Asgari ücret 36 bin 521 lira, İşsizlik maaşı da değişti
+01:21 GÜNDEM: Konya'da can kaybı 3'e çıktı, Yasa dışı bahiste 83 tutuklama
+02:04 HAVA: Soğuk hava geri geliyor
+02:25 SPOR: Fenerbahçe 6 golle turladı
+02:46 Kapanış
+
+Piyasa verileri 23 Aralık 2026 gün içi değerleridir.
+Bina fotoğrafı temsilidir.
+Bu videodaki her bilgi en az iki bağımsız kaynaktan teyit edilmiştir.
+Seslendirme yapay zekâ ile üretilmiştir.
+
+#GünÖzeti #AsgariÜcret #İşsizlikMaaşı</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="63"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:xPLdiYIA7QI</id>
+  <yt:videoId>xPLdiYIA7QI</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Asgari ücret 36 bin 521 lira oldu</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/xPLdiYIA7QI"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-23T14:16:22+00:00</published>
+  <updated>2026-12-23T14:16:26+00:00</updated>
+  <media:group>
+   <media:title>Asgari ücret 36 bin 521 lira oldu</media:title>
+   <media:content url="https://www.youtube.com/v/xPLdiYIA7QI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/xPLdiYIA7QI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>2027 asgari ücreti yüzde 30 artışla net 36 bin 521 lira oldu. Yeni ücret 1 Ocak'ta başlıyor. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="1048"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:DlJ0jL-rFsY</id>
+  <yt:videoId>DlJ0jL-rFsY</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Gram altın 6 bin liranın altında</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/DlJ0jL-rFsY"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-22T14:09:07+00:00</published>
+  <updated>2026-12-22T14:09:48+00:00</updated>
+  <media:group>
+   <media:title>Gram altın 6 bin liranın altında</media:title>
+   <media:content url="https://www.youtube.com/v/DlJ0jL-rFsY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/DlJ0jL-rFsY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Gram altın 22 Aralık'ta gün içinde 6 bin liranın altına indi; ons altın 3.600 dolar civarına geriledi. Yatırım tavsiyesi değildir. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="1238"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:VXaFpbZCD_s</id>
+  <yt:videoId>VXaFpbZCD_s</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Konya'da 6 katlı bina çöktü</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/VXaFpbZCD_s"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-22T14:08:01+00:00</published>
+  <updated>2026-12-22T14:09:03+00:00</updated>
+  <media:group>
+   <media:title>Konya'da 6 katlı bina çöktü</media:title>
+   <media:content url="https://www.youtube.com/v/VXaFpbZCD_s?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/VXaFpbZCD_s/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Konya Karatay'da güçlendirme çalışması yapılan 6 katlı bina kısmen çöktü; 11 kişi kurtarıldı, 2 kişi hayatını kaybetti. Bina fotoğrafı temsilidir. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="1358"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ayDUzusxUF8</id>
+  <yt:videoId>ayDUzusxUF8</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Emekliye ilave zamda iki ölçüt</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/ayDUzusxUF8"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-22T14:06:52+00:00</published>
+  <updated>2026-12-22T15:31:52+00:00</updated>
+  <media:group>
+   <media:title>Emekliye ilave zamda iki ölçüt</media:title>
+   <media:content url="https://www.youtube.com/v/ayDUzusxUF8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/ayDUzusxUF8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bakan Şimşek, 2027'de bütün emeklileri kapsayacak ilave zamda yaş ve prim gün sayısının gözetileceğini söyledi. Oran henüz açıklanmadı. Günün tamamı Gün Özeti kanalında. Seslendirme yapay zekâ ile üretilmiştir. #Shorts #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="10" average="5.00" min="1" max="5"/>
+    <media:statistics views="4201"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

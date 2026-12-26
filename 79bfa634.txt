@@ -1,0 +1,735 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCn6dNfiRE_Xunu7iMyvD7AA"/>
+ <id>yt:channel:n6dNfiRE_Xunu7iMyvD7AA</id>
+ <yt:channelId>n6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+ <title>Habertürk TV</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA"/>
+ <author>
+  <name>Habertürk TV</name>
+  <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+ </author>
+ <published>2012-04-05T07:48:26+00:00</published>
+ <entry>
+  <id>yt:video:5YahVG77IQM</id>
+  <yt:videoId>5YahVG77IQM</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Seçmenin Gündeminde Ne Var? Seçmen Kimi Aday Görmek İstiyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=5YahVG77IQM"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-26T20:30:31+00:00</published>
+  <updated>2026-12-26T20:30:32+00:00</updated>
+  <media:group>
+   <media:title>Seçmenin Gündeminde Ne Var? Seçmen Kimi Aday Görmek İstiyor?</media:title>
+   <media:content url="https://www.youtube.com/v/5YahVG77IQM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/5YahVG77IQM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Aralık 2026 milletvekili seçimleri öncesinde seçmenin gündeminde ne var? Anket sonuçları üzerinden siyasi eğilimleri analiz ediyoruz.
+
+Türkiye'nin siyasi tablosunu ve yaklaşan seçim sürecine dair beklentileri masaya yatırıyoruz. Farklı partilerin oy trendlerini grafiklerle incelerken, cumhurbaşkanlığı adayları hakkında seçmenin görüşlerini ve potansiyel tercihlerini değerlendiriyoruz. Siyasetin nabzını tutan bu analiz, mevcut oy oranlarının seçmen davranışlarına nasıl yansıdığını anlamak isteyenler için hazırlandı.
+
+Programda kararsız seçmen eğilimleri ve sandığa yansıyacak olası senaryolar üzerinde duruyoruz. Veriler ışığında yapılan bu kapsamlı değerlendirme ile siyasi dengelerdeki değişimi takip edebilir, seçmen kimi aday görmek istiyor sorusuna yanıt arayan detaylı grafiklere ulaşabilirsiniz. Siyasi atmosferin geleceğini şekillendiren bu kritik gelişmeleri uzman görüşleriyle detaylandırıyoruz.
+
+Habertürk TV kanalına abone olarak güncel siyasi gelişmeleri ve özel dosya haberleri yakından takip edin.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="126"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:FTspRdstmFM</id>
+  <yt:videoId>FTspRdstmFM</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Özgür Özel ve Kemal Kılıçdaroğlu Barışabilir Mi?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=FTspRdstmFM"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-26T20:00:38+00:00</published>
+  <updated>2026-12-26T20:00:38+00:00</updated>
+  <media:group>
+   <media:title>Özgür Özel ve Kemal Kılıçdaroğlu Barışabilir Mi?</media:title>
+   <media:content url="https://www.youtube.com/v/FTspRdstmFM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/FTspRdstmFM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Özgür Özel ve Kemal Kılıçdaroğlu arasındaki el sıkışma tartışması Anıtkabir'deki törenin gündemine oturdu.
+
+Anıtkabir'de düzenlenen İsmet İnönü'yü anma töreninde yaşanan Özgür Özel Kemal Kılıçdaroğlu tokalaşma gerilimi, siyaset kulislerinde merak konusu oldu. Görüntülere yansıyan anlar sonrası Özgür Özel'in alandan ayrılması dikkat çekerken, konuyla ilgili farklı iddialar gündeme geldi.
+
+Kemal Kılıçdaroğlu ise tören öncesinde bir araya geldiklerini ve gerekli iletişimi kurduklarını belirterek, yaşananları insani bir tavır olarak nitelendirdi. CHP içindeki siyasi dengeler ve iki isim arasındaki ilişkiyi bu detaylı analizle değerlendiriyoruz.
+
+Siyaset dünyasındaki güncel gelişmeleri takip etmek ve uzman yorumlarıyla gündemi analiz etmek için kanala abone olun.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="216"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:CNEXrf8aTlY</id>
+  <yt:videoId>CNEXrf8aTlY</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>#CANLI - İzmir'de Siyasi Denge Değişiyor Mu?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=CNEXrf8aTlY"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-26T19:57:51+00:00</published>
+  <updated>2026-12-26T20:19:38+00:00</updated>
+  <media:group>
+   <media:title>#CANLI - İzmir'de Siyasi Denge Değişiyor Mu?</media:title>
+   <media:content url="https://www.youtube.com/v/CNEXrf8aTlY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/CNEXrf8aTlY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye'den dünyaya gündemin öne çıkan başlıkları neler? Siyasette verilen mesajlar hangi gelişmelere işaret ediyor? Uluslararası ilişkilerde atılan adımlar nasıl yankı buluyor? Türkiye'nin iç ve dış politikasında hangi gelişmeler yaşanıyor? Siyasi aktörlerin açıklamalarının perde arkasında neler var?
+
+Türkiye ve dünya gündeminde öne çıkan gelişmeler, siyasette yaşanan tartışmalar, siyasi aktörlerin açıklamaları ve Ankara kulislerinde konuşulan başlıklar Habertürk Gündem'de mercek altına alınıyor. Türkiye'nin gündemini belirleyen siyasi gelişmeler, uluslararası ilişkilerde yaşanan hareketlilik ve dünya siyasetindeki önemli gelişmeler farklı bakış açılarıyla değerlendiriliyor.
+
+Siyasette verilen mesajların anlamı, iktidar ve muhalefet cephesinden gelen açıklamalar, siyasi kulislerde konuşulan gelişmeler ve kamuoyunun yakından takip ettiği tartışmalar masaya yatırılıyor. Uluslararası arenada atılan adımların Türkiye'ye olası yansımaları, ülkeler arasındaki diplomatik temaslar ve dünya gündemini şekillendiren gelişmeler ele alınıyor.
+
+Türkiye'den dünyaya uzanan gündemde hangi başlıklar öne çıkıyor? Siyasi açıklamalar ne anlama geliyor? Kulislerde hangi gelişmeler konuşuluyor? Uluslararası ilişkilerde yaşanan gelişmeler önümüzdeki süreci nasıl etkileyecek?
+
+Günün sıcak gelişmeleri, siyasi tartışmalar ve gündemin perde arkası tüm yönleriyle değerlendiriliyor.
+
+Habertürk Gündem'de Semiha Şahin soruyor; Gazeteciler Emin Pazarcı, Türker Akıncı ve Nur Tuğba Aktay ile Kamuoyu Araştırmacıları Murat Karan ve Murat Gezici yanıtlıyor.
+
+Habertürk TV YouTube Kanalına Abone Ol ➤ https://hbr.tk/2mdILNG</media:description>
+   <media:community>
+    <media:starRating count="24" average="5.00" min="1" max="5"/>
+    <media:statistics views="3377"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:oas2tBv0I1g</id>
+  <yt:videoId>oas2tBv0I1g</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Yavaş'tan Özel'e Kritik Ziyaret: Özel'in Adayı Yavaş Mı?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=oas2tBv0I1g"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-26T19:30:02+00:00</published>
+  <updated>2026-12-26T20:12:31+00:00</updated>
+  <media:group>
+   <media:title>Yavaş'tan Özel'e Kritik Ziyaret: Özel'in Adayı Yavaş Mı?</media:title>
+   <media:content url="https://www.youtube.com/v/oas2tBv0I1g?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/oas2tBv0I1g/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye'deki siyasi durum ve yaklaşan seçimler öncesinde Mansur Yavaş'ın olası adaylığı ile siyasetin nabzını tutuyoruz.
+
+Siyasi kulislerde konuşulan Mansur Yavaş'ın adaylığı ve Özgür Özel'in yaptığı eleştiriler, seçim sürecine dair önemli ipuçları taşıyor. Bu videoda, ziyaretin perde arkasında nelerin yaşandığını ve siyasi dengelerin nasıl şekillendiğini analiz ediyoruz. Yavaş'ın sessizliği ne anlatıyor sorusuna yanıt ararken, güncel anket sonuçları üzerinden olası senaryoları değerlendiriyoruz.
+
+Siyaset dünyasındaki gelişmeleri takip etmek ve uzman yorumlarıyla gündemi analiz etmek için kanala abone olun.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="131"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:cMiuPpRTW1k</id>
+  <yt:videoId>cMiuPpRTW1k</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>İzmir'de Hizmet Siyaseti Kazandırır Mı?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=cMiuPpRTW1k"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-26T19:00:09+00:00</published>
+  <updated>2026-12-26T19:47:43+00:00</updated>
+  <media:group>
+   <media:title>İzmir'de Hizmet Siyaseti Kazandırır Mı?</media:title>
+   <media:content url="https://www.youtube.com/v/cMiuPpRTW1k?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/cMiuPpRTW1k/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İzmir'de hizmet siyaseti yerel seçimlerde kazandırır mı? Siyasi dengeleri ve aday tercihlerinin seçmen üzerindeki etkisini değerlendiriyoruz.
+
+Videoda İzmir'deki siyasi atmosferi ve yaklaşan seçim öncesindeki beklentileri masaya yatırıyoruz. Özellikle parti değiştiren adayların seçmen nezdindeki karşılığını ve bu durumun oy tercihlerine nasıl yansıdığını analiz ediyoruz. Hizmet siyaseti anlayışının kent genelinde bir karşılığı olup olmadığını ve partiye sadakatin önemini uzman görüşleri ışığında tartışıyoruz.
+
+Programda, İzmir'in geleceği için ortak bir zemin bulunup bulunamayacağı sorusuna yanıt arıyoruz. Siyasi stratejilerin ve yerel yönetim beklentilerinin, seçim sonuçlarını nasıl şekillendirebileceğine dair kapsamlı bir değerlendirme yapıyoruz. İzmir siyasi durumu hakkında güncel analizleri takip etmek isteyenler için hazırladığımız bu özel yayında, kentin siyasi geleceğine dair önemli ipuçları yer alıyor.
+
+Siyaset dünyasındaki gelişmeleri takip etmek ve uzman yorumlarıyla gündemi analiz etmek için kanala abone olun.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="195"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:9O54i0orwxk</id>
+  <yt:videoId>9O54i0orwxk</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Cumhurbaşkanı Erdoğan İzmir'de Yeni Projeler Açıkladı: Cumhurbaşkanı Erdoğan'ın İzmir Stratejisi Ne?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=9O54i0orwxk"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-26T18:33:48+00:00</published>
+  <updated>2026-12-26T18:54:25+00:00</updated>
+  <media:group>
+   <media:title>Cumhurbaşkanı Erdoğan İzmir'de Yeni Projeler Açıkladı: Cumhurbaşkanı Erdoğan'ın İzmir Stratejisi Ne?</media:title>
+   <media:content url="https://www.youtube.com/v/9O54i0orwxk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/9O54i0orwxk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cumhurbaşkanı Erdoğan İzmir projeleri ile şehrin siyasi geleceğini nasıl şekillendirmeyi hedefliyor? İzmir siyasi dengelerindeki olası değişimleri ve yeni stratejileri analiz ediyoruz.
+
+Cumhurbaşkanı Erdoğan'ın açıkladığı yeni yatırımlar, İzmir'in önümüzdeki dönemdeki siyasi rotasını belirleyecek temel unsurlar arasında yer alıyor. Programda, iktidarın bölgeye yönelik stratejik hamlelerini ve bu projelerin sahaya nasıl yansıyacağını ele alıyoruz. Özellikle yerel yönetim beklentileri ve seçmen nezdindeki karşılıkları üzerinden kapsamlı bir değerlendirme yapıyoruz.
+
+CHP'nin İzmir'deki güncel durumu ve Tugay'ın parti içi eleştirileri de yayının merkezinde yer alıyor. İzmir siyasi dengeler üzerine yapılan bu özel analiz, kentin nabzını tutmak isteyenler için önemli ipuçları barındırıyor. Cumhurbaşkanı Erdoğan'ın İzmir stratejisi ve Tugay eleştirileri ekseninde şekillenen bu gelişmeleri, uzman görüşleri ışığında detaylandırıyoruz.
+
+Habertürk TV kanalına abone olarak güncel siyasi gelişmelerden ve özel dosya haberlerden anında haberdar olun.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="18" average="5.00" min="1" max="5"/>
+    <media:statistics views="1173"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:CG3mJWlX6cI</id>
+  <yt:videoId>CG3mJWlX6cI</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>#CANLI - Cumhurbaşkanı Erdoğan İş Dünyasına Konuştu: &quot;İzmir'de Hizmet Sevdamız Her Şeyin Önünde&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=CG3mJWlX6cI"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-26T18:07:49+00:00</published>
+  <updated>2026-12-26T18:18:01+00:00</updated>
+  <media:group>
+   <media:title>#CANLI - Cumhurbaşkanı Erdoğan İş Dünyasına Konuştu: &quot;İzmir'de Hizmet Sevdamız Her Şeyin Önünde&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/CG3mJWlX6cI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/CG3mJWlX6cI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir İş Dünyası Toplantısı'nda kente yönelik hizmet ve yatırım kararlılığını vurguladı. İzmir'in meselelerini yakından takip etmeyi sürdüreceklerini belirten Cumhurbaşkanı Erdoğan, &quot;Türkiye'ye ve İzmir'e hizmet sevdamız her türlü hesabın üzerindedir&quot; dedi.
+
+Habertürk TV YouTube Kanalına Abone Ol ➤ https://hbr.tk/2mdILN</media:description>
+   <media:community>
+    <media:starRating count="10" average="5.00" min="1" max="5"/>
+    <media:statistics views="3502"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:8gLIBDPmUP4</id>
+  <yt:videoId>8gLIBDPmUP4</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>HABERTÜRK EKİBİ ANLATIYOR! Semt Pazarında Fiyatlar Nasıl?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=8gLIBDPmUP4"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-26T17:45:18+00:00</published>
+  <updated>2026-12-26T18:50:37+00:00</updated>
+  <media:group>
+   <media:title>HABERTÜRK EKİBİ ANLATIYOR! Semt Pazarında Fiyatlar Nasıl?</media:title>
+   <media:content url="https://www.youtube.com/v/8gLIBDPmUP4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/8gLIBDPmUP4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Semt pazarında fiyatlar nasıl? Habertürk ekibi, mutfak alışverişinin nabzını tutarak güncel sebze ve meyve etiketlerini inceliyor.
+
+Muhabirimiz, pazar tezgahlarını gezerek temel gıda ürünlerindeki son durumu aktarıyor. Mandalina, muz, domates ve biber gibi sık tüketilen ürünlerin güncel fiyatları üzerinden bir piyasa değerlendirmesi yapılıyor. Karnabahar, brokoli ve pırasa gibi kışlık sebzelerin maliyetleri, vatandaşın bütçesini nasıl etkilediği ekseninde ele alınıyor.
+
+Çeri domates ve nar fiyatlarının yanı sıra, ürün bazlı karşılaştırmalarla pazar yerindeki gerçek tabloyu ortaya koyuyoruz. Enflasyonun ve mevsimsel etkilerin fiyatlar üzerindeki yansımasını görmek isteyenler için hazırladığımız bu özel dosya, güncel market fiyatları hakkında da fikir veriyor. Pazar alışverişi yapmadan önce değişen etiketleri takip etmek isteyenler için pazar yeri analizi niteliğinde bir çalışma.
+
+Habertürk TV kanalına abone olarak güncel haberlerden anında haberdar olun.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="10" average="5.00" min="1" max="5"/>
+    <media:statistics views="1946"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:V44DBN_O4K8</id>
+  <yt:videoId>V44DBN_O4K8</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Çocukluk hayalinden fay hatlarına! Celal Şengör’ün hayat hikayesi</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/V44DBN_O4K8"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-26T17:30:23+00:00</published>
+  <updated>2026-12-26T19:07:26+00:00</updated>
+  <media:group>
+   <media:title>Çocukluk hayalinden fay hatlarına! Celal Şengör’ün hayat hikayesi</media:title>
+   <media:content url="https://www.youtube.com/v/V44DBN_O4K8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/V44DBN_O4K8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Celal Şengör neden bir denizaltıya binerek Marmara Denizi’nin derinliklerine indi?
+
+Çocukken okuduğu bir Jules Verne romanı, onun geleceğini nasıl şekillendirdi?
+
+Jeolojiye duyduğu meraktan Amerika’daki eğitimine, İstanbul Teknik Üniversitesi’ndeki akademik hayatından Kuzey Anadolu Fayı üzerine yaptığı araştırmalara…
+
+HTdigi’nin İz Bırakan Hayatlar serisinde bu kez Türkiye’nin en tanınmış jeologlarından Prof. Dr. Celal Şengör’ün bilimle geçen hayatını anlatıyoruz.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="2140"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:7q-6a6sQe-E</id>
+  <yt:videoId>7q-6a6sQe-E</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>VİRÜSLER ÇİFTER ÇİFTER Mİ YAYILIYOR? Grip Geçse Bile Öksürük Neden Kalıyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=7q-6a6sQe-E"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-26T17:15:03+00:00</published>
+  <updated>2026-12-26T17:15:04+00:00</updated>
+  <media:group>
+   <media:title>VİRÜSLER ÇİFTER ÇİFTER Mİ YAYILIYOR? Grip Geçse Bile Öksürük Neden Kalıyor?</media:title>
+   <media:content url="https://www.youtube.com/v/7q-6a6sQe-E?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/7q-6a6sQe-E/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Grip, Kovid-19 ve RSV gibi virüsler aynı anda mı yayılıyor? Geçmeyen öksürük ve hastalık belirtileri hakkında bilmeniz gerekenler.
+
+Son dönemde artan sağlık şikayetleri üzerine grip ve diğer solunum yolu hastalıklarının neden olduğu belirtileri inceledik. Hastanelerin acil servislerinde yaşanan yoğunluğun arka planını ve uzmanların bu süreçteki önerilerini ele alıyoruz. Özellikle geçmeyen öksürük şikayetinin altında yatan nedenler, halk sağlığı açısından kritik öneme sahip.
+
+Programda, farklı virüslerin eş zamanlı yayılımı ve bireylerin sağlık sistemindeki deneyimleri tartışılıyor. Hangi belirtilerde doktora başvurulması gerektiği ve hastalıklardan korunma yolları bu yayının temel odağını oluşturuyor.
+
+Güncel sağlık gelişmelerinden haberdar olmak için kanala abone olun.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="31" average="5.00" min="1" max="5"/>
+    <media:statistics views="9092"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:2JJWUkZiHWE</id>
+  <yt:videoId>2JJWUkZiHWE</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Yapay Zeka Kıyametine Mi Hazırlanıyorlar: Zenginler Neden Kıyamet Sığınağı Kuruyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=2JJWUkZiHWE"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-26T16:45:08+00:00</published>
+  <updated>2026-12-26T17:05:25+00:00</updated>
+  <media:group>
+   <media:title>Yapay Zeka Kıyametine Mi Hazırlanıyorlar: Zenginler Neden Kıyamet Sığınağı Kuruyor?</media:title>
+   <media:content url="https://www.youtube.com/v/2JJWUkZiHWE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/2JJWUkZiHWE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Zenginler neden kıyamet sığınağı kuruyor? OpenAI CEO'su Sam Altman ve Mark Zuckerberg gibi isimlerin hazırlıklarını inceliyoruz.
+
+Yapay zeka geliştiricilerinin teknoloji dünyasındaki yükselişleri sürerken, bu isimlerin kişisel güvenlikleri için yaptıkları büyük harcamalar dikkat çekiyor. Videoda, teknoloji liderlerinin kıyamet sığınağı projeleri ve bu yapıların olası bir nükleer kıyamet karşısında ne kadar koruma sağlayabileceği detaylıca ele alınıyor.
+
+Sam Altman'ın çiftliği ve Zuckerberg'in Hawaii'deki arazisi üzerinden, teknoloji dünyasının devlerinin geleceğe dair endişeleri masaya yatırılıyor. Yapay zeka kıyameti senaryolarının gerçeğe dönüşme ihtimali ve zenginlerin hayatta kalma stratejileri, bu özel dosya çalışmasında analiz ediliyor.
+
+Habertürk TV kanalına abone olarak güncel haberlerden anında haberdar olun.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="1402"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:DpIf4GFUn7g</id>
+  <yt:videoId>DpIf4GFUn7g</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Rusya-Ukrayna Savaşı: 48 Saatlik Ateşkesin Ardından Ne Bekleniyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=DpIf4GFUn7g"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-26T16:15:25+00:00</published>
+  <updated>2026-12-26T16:24:00+00:00</updated>
+  <media:group>
+   <media:title>Rusya-Ukrayna Savaşı: 48 Saatlik Ateşkesin Ardından Ne Bekleniyor?</media:title>
+   <media:content url="https://www.youtube.com/v/DpIf4GFUn7g?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/DpIf4GFUn7g/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Rusya ve Ukrayna arasındaki 48 saatlik Noel ateşkesi sona erdi. Tarafların karşılıklı ihlal suçlamalarıyla geçen süreci inceledik.
+
+Rusya Savunma Bakanlığı, ateşkes süresi boyunca Ukrayna ordusunun bölgedeki ateşkes ihlali iddialarını raporladı. Toplamda 3556 kez gerçekleştiği öne sürülen bu ihlaller, sahadaki çatışmaların devam ettiğini gösteriyor. Noel ateşkesi kapsamında yaşanan gerginlikler, iki ülke arasındaki diplomatik tıkanıklığın derinleştiğine işaret ediyor.
+
+Savaşın gidişatını etkileyen bu kritik gelişmenin ardından, tarafların 31 Aralık tarihinde yeni bir geçici ateşkes süreci başlatması bekleniyor. Rusya Ukrayna savaşı hattındaki son durumu ve ateşkes sonrası beklentileri analiz ediyoruz.
+
+Güncel gelişmelerden haberdar olmak için kanala abone olun.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="8" average="5.00" min="1" max="5"/>
+    <media:statistics views="1430"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:8TKITscgUYI</id>
+  <yt:videoId>8TKITscgUYI</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>2027’de Altın Yatırımcısını Ne Bekliyor: Yeni Zirve mi, Baskı mı?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=8TKITscgUYI"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-26T15:45:23+00:00</published>
+  <updated>2026-12-26T16:20:19+00:00</updated>
+  <media:group>
+   <media:title>2027’de Altın Yatırımcısını Ne Bekliyor: Yeni Zirve mi, Baskı mı?</media:title>
+   <media:content url="https://www.youtube.com/v/8TKITscgUYI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/8TKITscgUYI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Habertürk TV yayınında ekonomist Sertaç Eke, altının 2026 yılındaki dalgalı seyrini ve 2027–2028 dönemine ilişkin beklentilerini değerlendirdi. Programda; gram altının yıl içi zirve ve dip hareketleri, ons altındaki geri çekilme, jeopolitik gelişmeler ile petrol fiyatlarının merkez bankası rezervlerine etkisi, dolar endeksi ve yapay zeka yatırımlarının piyasa dinamikleri ele alındı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="3156"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:5WC1ElGIE58</id>
+  <yt:videoId>5WC1ElGIE58</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Uludağ'da Telesiyejde Mahsur Kalan 64 Kişi 2 Saatlik Çalışmayla Kurtarıldı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=5WC1ElGIE58"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-26T15:15:30+00:00</published>
+  <updated>2026-12-26T15:40:21+00:00</updated>
+  <media:group>
+   <media:title>Uludağ'da Telesiyejde Mahsur Kalan 64 Kişi 2 Saatlik Çalışmayla Kurtarıldı</media:title>
+   <media:content url="https://www.youtube.com/v/5WC1ElGIE58?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/5WC1ElGIE58/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Uludağ teleferik arızası nedeniyle mahsur kalan 64 kişi, ekiplerin başarılı müdahalesiyle kurtarıldı.
+
+Uludağ'da yaşanan teknik bir arıza sonucunda teleferik hattında havada kalan 64 kişi, AFAD ve JAK ekiplerinin koordineli çalışmasıyla güvenli şekilde aşağı indirildi. İki saat süren zorlu kurtarma operasyonu, ekiplerin halatlı müdahale yöntemleriyle kısa sürede sonuçlandırıldı.
+
+Bölgeye ulaşan kurtarma ekipleri, metrelerce yükseklikte mahsur kalanlar için gerekli güvenlik önlemlerini alarak tahliye sürecini yönetti. Yaşanan arızanın ardından tüm yolcuların sağlık durumunun iyi olduğu ve operasyonun başarıyla tamamlandığı bildirildi.
+
+Habertürk TV kanalına abone olarak güncel haberlerden anında haberdar olun.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="14" average="5.00" min="1" max="5"/>
+    <media:statistics views="4499"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:heodgu5rjB0</id>
+  <yt:videoId>heodgu5rjB0</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Cam Balkon ve Tadilatta Yeni Dönem: İmar Yönetmeliği Değişikliği Ne Getiriyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=heodgu5rjB0"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2026-12-26T14:45:29+00:00</published>
+  <updated>2026-12-26T15:10:47+00:00</updated>
+  <media:group>
+   <media:title>Cam Balkon ve Tadilatta Yeni Dönem: İmar Yönetmeliği Değişikliği Ne Getiriyor?</media:title>
+   <media:content url="https://www.youtube.com/v/heodgu5rjB0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/heodgu5rjB0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Çevre, Şehircilik ve İklim Değişikliği Bakanlığı’nın Planlı Alanlar İmar Yönetmeliği’nde yaptığı değişiklik, 24 Aralık 2026 tarihli Resmî Gazete’de yayımlandı. Gayrimenkul hukukçusu Çiğdem Kezer; cam balkon ve teras kapatma uygulamalarında ruhsat muafiyetinin sınırlarını, yapısal bütünlüğün korunmasını, balkonun mutfak veya odaya dahil edilmesinin yaptırımlarını, 5 yıllık denetim mekanizmasını ile deprem ve yangın mevzuatı zorunluluklarını değerlendirdi. Yayında ayrıca belirli kriterlerdeki projelerde görev alan mimar ve inşaat mühendisleri için 1 Ocak 2028’de başlayacak mesleki sorumluluk sigortası süreci de ele alındı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="8" average="5.00" min="1" max="5"/>
+    <media:statistics views="3678"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

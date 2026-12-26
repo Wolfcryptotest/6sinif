@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel xmlns:atom="http://www.w3.org/2005/Atom">
+    <title>Anadolu Ajansı Güncel Haberler</title>
+    <link>https://www.aa.com.tr/</link>
+    <description>Türkiye'den ve Dünya'dan Güncel Haberler</description>
+    <language>tr</language>
+    <image>
+      <url>https://www.aa.com.tr/images/meta-photo.png</url>
+      <title>Anadolu Ajansı Güncel Haberler</title>
+      <link>https://www.aa.com.tr/</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">4172072</guid>
+      <link>https://www.aa.com.tr/tr/dunya/israil-ordusu-lubnanda-ust-duzey-hizbullah-mensubunu-hava-saldirisiyla-hedef-aldigini-one-surdu/4172072</link>
+      <title>İsrail ordusu Lübnan'da üst düzey Hizbullah mensubunu hava saldırısıyla hedef aldığını öne sürdü</title>
+      <description>İsrail ordusu, ateşkes ve çerçeve anlaşmasına rağmen Lübnan'ın orta kesimine hava saldırısı düzenleyerek üst düzey bir Hizbullah yetkilisini hedef aldığını iddia etti.</description>
+      <pubDate>Sat, 26 Dec 2026 23:02:50 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_4c877e9c0781311731dffb4457402ae5.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4172082</guid>
+      <link>https://www.aa.com.tr/tr/dunya/israil-bati-seriada-44-donum-araziye-el-koyma-karari-aldi/4172082</link>
+      <title>İsrail, Batı Şeria'da 44 dönüm araziye el koyma kararı aldı</title>
+      <description>İsrail'in, işgal altındaki Batı Şeria'da Filistinlilere ait yaklaşık 44 dönüm araziye "askeri amaçlarla kullanılacağı" bahanesiyle el koyma kararı aldığı bildirildi.</description>
+      <pubDate>Sat, 26 Dec 2026 23:16:35 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_7639b6a129c6c9581ab495d79f2766d6.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4172080</guid>
+      <link>https://www.aa.com.tr/tr/dunya/bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-olumunun-42-yilinda-kircaalide-anildi/4172080</link>
+      <title>Bulgaristan Türklerinin direnişinin sembolü "Türkan bebek" ölümünün 42. yılında Kırcaali'de anıldı</title>
+      <description>Bulgaristan'da 1984 yılındaki asimilasyon girişimi sırasında annesinin kucağında hayata gözlerini yuman 18 aylık Türkan Feyzullah ve diğer şehitler için şehadetlerinin 42. yılında anma töreni düzenlendi.</description>
+      <pubDate>Sat, 26 Dec 2026 23:13:17 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_12e67c7258886b10f80f38ea17e9cd7a.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4172075</guid>
+      <link>https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-paylasimi/4172075</link>
+      <title>Cumhurbaşkanı Erdoğan'dan Bulgaristan Türklerinin direnişinin sembolü "Türkan bebek" paylaşımı</title>
+      <description />
+      <pubDate>Sat, 26 Dec 2026 23:07:28 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_7d65145d25bfaadab51842508db37301.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4172065</guid>
+      <link>https://www.aa.com.tr/tr/dunya/kuba-alzheimer-icin-gelistirilen-ilaca-onay-verdi/4172065</link>
+      <title>Küba Alzheimer için geliştirilen ilaca onay verdi</title>
+      <description>Küba Devlet Başkanı Miguel Diaz-Canel, Alzheimer'ın tedavisi için ülkede geliştirilen "NeuralCIM" adlı ilacın piyasaya sürülmesine onay verildiğini duyurdu.</description>
+      <pubDate>Sat, 26 Dec 2026 22:51:37 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_3f9f8c535bcde36bb824456275f7ab94.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4172055</guid>
+      <link>https://www.aa.com.tr/tr/dunya/ak-parti-genel-baskan-yardimcisi-yalcin-misirda-filistinli-hastalari-ve-aileleri-ziyaret-etti/4172055</link>
+      <title>AK Parti Genel Başkan Yardımcısı Yalçın, Mısır'da Filistinli hastaları ve aileleri ziyaret etti</title>
+      <description>AK Parti Genel Başkan Yardımcısı Hasan Basri Yalçın, Gazze'deki İsrail saldırıları ve abluka nedeniyle Mısır'a gitmek zorunda kalan Filistinlilerin ciddi sağlık ve insani yardım ihtiyaçları bulunduğunu belirtti.</description>
+      <pubDate>Sat, 26 Dec 2026 22:24:49 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_5702c975168ecd095051ba09329a2379.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4172040</guid>
+      <link>https://www.aa.com.tr/tr/gundem/ankara-emniyet-muduru-yuksek-yilbasi-oncesi-guvenlik-uygulamalarini-denetledi/4172040</link>
+      <title>Ankara Emniyet Müdürü Yüksek, yılbaşı öncesi güvenlik uygulamalarını denetledi</title>
+      <description>Ankara Emniyet Müdürü Maksut Yüksek, kent genelinde vatandaşların yeni yılı huzur ve güven ortamında karşılamalarını sağlamak amacıyla alınan geniş güvenlik tedbirlerini yerinde denetledi.</description>
+      <pubDate>Sat, 26 Dec 2026 21:55:23 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_3f87de0bafcd7e69cefb005ce1806e38.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4172054</guid>
+      <link>https://www.aa.com.tr/tr/dunya/iran-dan-irak-taki-gelismelere-iliskin-itidal-cagrisi/4172054</link>
+      <title>İran’dan Irak’taki gelişmelere ilişkin itidal çağrısı</title>
+      <description>İran Dışişleri Bakanlığı, Irak’ta son günlerde yaşanan gelişmelerden endişe duyulduğunu belirterek, tüm taraflara itidalli davranma ve ülkenin ulusal birliğini koruma çağrısında bulundu.</description>
+      <pubDate>Sat, 26 Dec 2026 22:17:03 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_235a666a276d9499f0cca664406aa3f3.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4171866</guid>
+      <link>https://www.aa.com.tr/tr/gundem/yurt-genelindeki-operasyonlarda-13-yasa-disi-icki-imalathanesi-tespit-edildi/4171866</link>
+      <title>Yurt genelindeki operasyonlarda 13 yasa dışı içki imalathanesi tespit edildi</title>
+      <description>İçişleri Bakanlığı, ülke genelinde kaçak ve sahte alkollü içkiye yönelik operasyonlarda 13 yasa dışı içki imalathanesinin tespit edildiğini ve 122 şüpheli hakkında adli işlem yapıldığını bildirdi.</description>
+      <pubDate>Sat, 26 Dec 2026 17:09:07 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_c0ec82067a532e57736c68f15c9e1c92.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4172045</guid>
+      <link>https://www.aa.com.tr/tr/spor/voleybol-sms-grup-efeler-liginde-ilk-devre-tamamlandi/4172045</link>
+      <title>Voleybol SMS Grup Efeler Ligi'nde ilk devre tamamlandı</title>
+      <description>Ziraat Bankkart, Voleybol SMS Grup Efeler Ligi'nin ilk devresini lider tamamladı.</description>
+      <pubDate>Sat, 26 Dec 2026 22:06:09 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_ce8039d6c8c5b614cb5610d700b48182.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4172026</guid>
+      <link>https://www.aa.com.tr/tr/gundem/ramazan-imsakiyeleri-erisime-acildi/4172026</link>
+      <title>Ramazan imsakiyeleri erişime açıldı</title>
+      <description> Diyanet İşleri Başkanlığı, 2027 yılı ramazan ayı için hazırlanan yurt içi ve yurt dışı imsakiyelerinin erişime açıldığını bildirdi.</description>
+      <pubDate>Sat, 26 Dec 2026 21:37:51 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_d9ac036ef54a89606b41121777ddfe6d.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4172019</guid>
+      <link>https://www.aa.com.tr/tr/gundem/boluda-atv-kazasinda-mhp-myk-yedek-uyesi-mesut-gonul-hayatini-kaybetti/4172019</link>
+      <title>Bolu'da ATV kazasında MHP MYK yedek üyesi Mesut Gönül hayatını kaybetti</title>
+      <description>Bolu'nun Mudurnu ilçesinde meydana gelen ATV kazasında MHP MYK yedek üyesi Mesut Gönül hayatını kaybetti, 1 kişi yaralandı.</description>
+      <pubDate>Sat, 26 Dec 2026 21:21:30 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_b293d18f004aca058ecd4e6de84de2c8.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4172014</guid>
+      <link>https://www.aa.com.tr/tr/kultur/fransada-gelecege-miras-kultur-ve-sanatla-buyuyen-nesiller-projesi-duzenlendi/4172014</link>
+      <title>Fransa'da "Geleceğe Miras: Kültür ve Sanatla Büyüyen Nesiller" projesi düzenlendi</title>
+      <description>Fransa'nın Valenton kentinde düzenlenen "Geleceğe Miras: Kültür ve Sanatla Büyüyen Nesiller" projesi kapsamında Türk çocukları, Türk müziğinin tarihini, geleneksel enstrümanlarını ve Türkçe eserleri öğrendi.</description>
+      <pubDate>Sat, 26 Dec 2026 20:54:26 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_b9a36800afae89e9546da65199ac83fc.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4172010</guid>
+      <link>https://www.aa.com.tr/tr/dunya/eisenkot-trumpla-suriye-den-cekilmeyi-ele-almadiklarini-savunarak-isgalin-surecegi-mesajini-verdi/4172010</link>
+      <title>Eisenkot, Trump'la Suriye’den çekilmeyi ele almadıklarını savunarak işgalin süreceği mesajını verdi</title>
+      <description>İsrail Başbakanı Gadi Eisenkot, ABD Başkanı Donald Trump ile görüşmesinde Suriye'nin güneyinden çekilme konusunu ele almadıklarını öne sürerek işgalin devam edeceği mesajını verdi.
+</description>
+      <pubDate>Sat, 26 Dec 2026 20:32:55 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_d3ce8dc9237d9c77ae91928ddbb626a4.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4172005</guid>
+      <link>https://www.aa.com.tr/tr/dunya/abdnin-kuba-harekati-iddialarinin-yogun-oldugu-donemde-floridadaki-hava-hareketliligi-dikkati-cekti-/4172005</link>
+      <title>ABD'nin "Küba harekatı" iddialarının yoğun olduğu dönemde Florida'daki hava hareketliliği dikkati çekti </title>
+      <description>ABD Başkanı Donald Trump ve ekibinin Küba'ya askeri harekat hazırlığında olduğu yönündeki iddiaların yoğunlaştığı dönemde, ABD ordusunun Küba'ya en yakın nokta olan Florida eyaletindeki hava hareketliliği dikkati çekti.</description>
+      <pubDate>Sat, 26 Dec 2026 20:15:54 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_438ffe539c8f4a6ecc71fc685cc73b21.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4172008</guid>
+      <link>https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-egitime-4-gun-ara-verildi/4172008</link>
+      <title>Van'ın Muradiye ilçesinde eğitime 4 gün ara verildi</title>
+      <description>Van'ın Muradiye ilçesinde, 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle okullarda eğitime 4 gün ara verildi.
+</description>
+      <pubDate>Sat, 26 Dec 2026 20:24:14 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_972b1ac9eae6b89a9d1176c16babc212.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4171999</guid>
+      <link>https://www.aa.com.tr/tr/dunya/cadda-teror-orgutu-boko-haramin-duzenledigi-saldirida-56-asker-hayatini-kaybetti/4171999</link>
+      <title>Çad'da terör örgütü Boko Haram'ın düzenlediği saldırıda 56 asker hayatını kaybetti</title>
+      <description>Çad'da terör örgütü Boko Haram'ın askeri devriyeye düzenlediği saldırıda 56 asker yaşamını yitirdi, 145 asker yaralandı.</description>
+      <pubDate>Sat, 26 Dec 2026 20:01:14 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_bd0c5c73b39e62d902875044055fec75.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4171991</guid>
+      <link>https://www.aa.com.tr/tr/gundem/kuzuyayladan-dogaya-salinan-kizil-geyikler-havadan-goruntulendi/4171991</link>
+      <title>Kuzuyayla'dan doğaya salınan kızıl geyikler havadan görüntülendi</title>
+      <description>Kocaeli'nin Kartepe ilçesindeki Kuzuyayla'dan doğaya salınan kızıl geyikler, Gölcük'te Hisareyn bölgesindeki ormanlık alanda havadan görüntülendi.</description>
+      <pubDate>Sat, 26 Dec 2026 19:37:44 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_1c43daa1ca56497e5e1818602b2b5fac.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4171977</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/izmir-is-dunyasi-toplantisi-yapildi/4171977</link>
+      <title>İzmir İş Dünyası Toplantısı yapıldı</title>
+      <description>Cumhurbaşkanı Recep Tayyip Erdoğan'ın katılımıyla, İzmir Ticaret Odası, Ege Bölgesi Sanayi Odası, İzmir Ticaret Borsası ve İzmir Esnaf ve Sanatkarlar Odaları Birliği işbirliğinde, kentteki bir otelde "İzmir İş Dünyası Toplantısı" düzenlendi.</description>
+      <pubDate>Sat, 26 Dec 2026 19:16:43 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_859eac1e0961b41e733f332c83f444c2.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4171975</guid>
+      <link>https://www.aa.com.tr/tr/spor/serbest-gureste-turkiye-sampiyonlari-belli-oldu/4171975</link>
+      <title>Serbest güreşte Türkiye şampiyonları belli oldu</title>
+      <description>Başkentte düzenlenen Türkiye Güreş Şampiyonası'nda erkekler serbest stil müsabakaları tamamlandı.</description>
+      <pubDate>Sat, 26 Dec 2026 19:13:21 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_6efb79cb9c40fc00c28a83efed74ff49.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4171972</guid>
+      <link>https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-geoffrey-hinton-yapay-zekayi-anlamanin-giderek-zorlastigini-soyledi/4171972</link>
+      <title>Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekayı anlamanın giderek zorlaştığını söyledi</title>
+      <description>Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zeka modellerinin karmaşık işlemleri gerçekleştirirken izledikleri adımları açıkça ortaya koymamasının, bu sistemlerin nasıl karar verdiğini anlamayı zorlaştırdığını belirtti.</description>
+      <pubDate>Sat, 26 Dec 2026 19:09:42 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_b8fea5cf562859e1895d382902e2fa97.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4171958</guid>
+      <link>https://www.aa.com.tr/tr/gundem/tbmm-adalet-komisyonu-baskani-yuksel-terorsuz-turkiye-hedefi-ayni-zamanda-terorsuz-bolge-idealinin-en-guclu-teminatidir/4171958</link>
+      <title>TBMM Adalet Komisyonu Başkanı Yüksel: Terörsüz Türkiye hedefi aynı zamanda terörsüz bölge idealinin en güçlü teminatıdır</title>
+      <description>TBMM Adalet Komisyonu Başkanı ve AK Parti İstanbul Milletvekili Cüneyt Yüksel, "Terörsüz Türkiye hedefi aynı zamanda terörsüz bölge idealinin en güçlü teminatıdır. Çünkü Türkiye'nin güvenliği bölgesel güvenlikten bağımsız düşünülemez." dedi.</description>
+      <pubDate>Sat, 26 Dec 2026 18:34:35 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_d5c380470861e92a6a265d0c123a5ecf.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4171905</guid>
+      <link>https://www.aa.com.tr/tr/gundem/imam-hatip-arastirmalari-merkezinin-iki-arastirma-raporu-aciklandi/4171905</link>
+      <title>İmam Hatip Araştırmaları Merkezi'nin iki araştırma raporu açıklandı</title>
+      <description>İmam Hatip Araştırmaları Merkezi (İHAMER), imam hatip lisesi mezunlarının üniversite tercihleri ve imam hatip okulları üzerine hazırlanan lisansüstü çalışmalara ilişkin iki araştırma raporunu kamuoyuyla paylaştı.</description>
+      <pubDate>Sat, 26 Dec 2026 17:51:04 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_9f4a3c00f1e2a4e7299fdfe5cea3be39.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4171956</guid>
+      <link>https://www.aa.com.tr/tr/gundem/vanda-depremlerin-ardindan-1308-bagimsiz-bolumun-agir-hasarli-ve-yikik-oldugu-belirlendi/4171956</link>
+      <title>Van'da depremlerin ardından 1308 bağımsız bölümün ağır hasarlı ve yıkık olduğu belirlendi</title>
+      <description>Van'ın Muradiye ilçesinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından yapılan araştırmalar sırasında incelenen 15 bin 644 bağımsız bölümden 1308'inin ağır hasarlı ve yıkık olduğu tespit edildi.</description>
+      <pubDate>Sat, 26 Dec 2026 18:31:11 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_594685dc8feece2e2cdb2293a82f2ef5.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4171950</guid>
+      <link>https://www.aa.com.tr/tr/bilim-teknoloji/wsj-kuzey-koreli-hackerlar-siber-saldirilarda-amerikan-yapay-zeka-modellerini-kullandi/4171950</link>
+      <title>WSJ: Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı</title>
+      <description>Kuzey Koreli hackerların, düzenledikleri siber saldırılarda ABD merkezli şirketlerin yapay zeka modellerinden yararlandığı iddia edildi.</description>
+      <pubDate>Sat, 26 Dec 2026 18:20:31 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_6bd56b7a8891f95359ac67c30b44d4b1.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4171934</guid>
+      <link>https://www.aa.com.tr/tr/dunya/almanyanin-dusseldorf-havalimaninda-bagaj-sistemi-arizasi-nedeniyle-cok-sayida-ucus-aksadi/4171934</link>
+      <title>Almanya'nın Düsseldorf Havalimanı'nda bagaj sistemi arızası nedeniyle çok sayıda uçuş aksadı</title>
+      <description>Almanya’daki Düsseldorf Havalimanı'nda sabah saatlerinde bagaj sisteminde meydana gelen teknik arıza nedeniyle çok sayıda uçuş aksadı ve terminalde uzun kuyruklar oluştu.
+</description>
+      <pubDate>Sat, 26 Dec 2026 18:09:34 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_20f4b307a4ea1df68ce2632db796ea05.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4171949</guid>
+      <link>https://www.aa.com.tr/tr/gundem/turkiye-cadda-duzenlenen-teror-saldirisini-siddetle-kinadi/4171949</link>
+      <title>Türkiye, Çad'da düzenlenen terör saldırısını şiddetle kınadı</title>
+      <description>Dışişleri Bakanlığı, Çad’da gerçekleştirilen ve çok sayıda askerin yaşamını yitirmesine yol açan terör saldırısını kınadı.</description>
+      <pubDate>Sat, 26 Dec 2026 18:18:02 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_502b8ce8acdb3bd57416f70c9c59358d.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4171904</guid>
+      <link>https://www.aa.com.tr/tr/bilim-teknoloji/cin-ayin-guney-kutbunu-inceleyecek-cangi-7-kesif-aracini-2027de-uzaya-gonderecek/4171904</link>
+      <title>Çin, Ay'ın güney kutbunu inceleyecek Çang'ı 7 keşif aracını 2027'de uzaya gönderecek</title>
+      <description>Çin, Ay'ın güney kutbunda çevre ve kaynak incelemeleri yapacak Çang'ı 7 keşif aracını, 2027 yılında uzaya göndermeyi planlıyor.</description>
+      <pubDate>Sat, 26 Dec 2026 17:49:00 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_b45ba39c335e74a9cc83b1da37444582.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4171901</guid>
+      <link>https://www.aa.com.tr/tr/dunya/stockholmde-israile-destek-veren-isvec-basbakani-rahibe-esi-ve-disisleri-bakani-protesto-edildi/4171901</link>
+      <title>Stockholm'de İsrail'e destek veren İsveç Başbakanı, rahibe eşi ve Dışişleri Bakanı protesto edildi</title>
+      <description>İsveç'in başkenti Stockholm'de, İsrail'e destek veren Başbakan Ulf Kristersson, eşi rahibe Birgitta Ed ile Dışişleri Bakanı Ebba Busch, üç kişilik oyunla protesto edildi.
+</description>
+      <pubDate>Sat, 26 Dec 2026 17:46:16 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_2f59b9db29d11828e06dea47a3e3de8d.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4171820</guid>
+      <link>https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-2027-ulkemiz-icin-insallah-cok-daha-iyi-bir-yil-olacak/4171820</link>
+      <title>Cumhurbaşkanı Erdoğan:  2027, ülkemiz için inşallah çok daha iyi bir yıl olacak</title>
+      <description>Cumhurbaşkanı Erdoğan, "2026 şoklar karşısında direncimizi ispat ettiğimiz bir seneydi. 2027'nin ise ülkemiz için inşallah çok daha iyi bir yıl olacağına inanıyoruz" dedi.</description>
+      <pubDate>Sat, 26 Dec 2026 16:31:54 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_2a729e526776141aaae76f969bfec703.jpg</image>
+    </item>
+  </channel>
+</rss>

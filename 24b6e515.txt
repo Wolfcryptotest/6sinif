@@ -1,0 +1,692 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCOulx_rep5O4i9y6AyDqVvw"/>
+ <id>yt:channel:Oulx_rep5O4i9y6AyDqVvw</id>
+ <yt:channelId>Oulx_rep5O4i9y6AyDqVvw</yt:channelId>
+ <title>SÖZCÜ Televizyonu</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw"/>
+ <author>
+  <name>SÖZCÜ Televizyonu</name>
+  <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+ </author>
+ <published>2016-08-19T09:01:38+00:00</published>
+ <entry>
+  <id>yt:video:MHEpp3GXxuY</id>
+  <yt:videoId>MHEpp3GXxuY</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Nedim Bayhan ile Haber Bülteni 26 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=MHEpp3GXxuY"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-26T20:22:34+00:00</published>
+  <updated>2026-12-26T20:22:34+00:00</updated>
+  <media:group>
+   <media:title>Nedim Bayhan ile Haber Bülteni 26 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/MHEpp3GXxuY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/MHEpp3GXxuY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Nedim Bayhan ile Haber Bülteni | 26 Aralık
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#canlı #sözcütv #canlıyayın</media:description>
+   <media:community>
+    <media:starRating count="8" average="5.00" min="1" max="5"/>
+    <media:statistics views="1474"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:aNVA7UZ3AJI</id>
+  <yt:videoId>aNVA7UZ3AJI</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>İpek Yezdani | Dünya Hattı 26 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=aNVA7UZ3AJI"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-26T18:30:56+00:00</published>
+  <updated>2026-12-26T20:27:55+00:00</updated>
+  <media:group>
+   <media:title>İpek Yezdani | Dünya Hattı 26 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/aNVA7UZ3AJI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/aNVA7UZ3AJI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İpek Yezdani | Dünya Hattı 26 Aralık
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="16" average="5.00" min="1" max="5"/>
+    <media:statistics views="2643"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:UEpSOWy03-k</id>
+  <yt:videoId>UEpSOWy03-k</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Gülinay Selçuk ile Haber Bülteni | 26 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=UEpSOWy03-k"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-26T17:29:25+00:00</published>
+  <updated>2026-12-26T20:19:52+00:00</updated>
+  <media:group>
+   <media:title>Gülinay Selçuk ile Haber Bülteni | 26 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/UEpSOWy03-k?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/UEpSOWy03-k/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Gülinay Selçuk ile Haber Bülteni | 26 Aralık
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#canlı #sözcütv #canlıyayın</media:description>
+   <media:community>
+    <media:starRating count="41" average="5.00" min="1" max="5"/>
+    <media:statistics views="8609"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:fqgxzi5FT_A</id>
+  <yt:videoId>fqgxzi5FT_A</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>SINIRIMIZDA ÇİFTE SALGIN PANİĞİ! Hastaneler Alarm Veriyor! Covid-19 ve Domuz Gribi Birleşti!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=fqgxzi5FT_A"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-26T17:00:10+00:00</published>
+  <updated>2026-12-26T17:00:10+00:00</updated>
+  <media:group>
+   <media:title>SINIRIMIZDA ÇİFTE SALGIN PANİĞİ! Hastaneler Alarm Veriyor! Covid-19 ve Domuz Gribi Birleşti!</media:title>
+   <media:content url="https://www.youtube.com/v/fqgxzi5FT_A?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/fqgxzi5FT_A/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Dünya genelinde hızla artan grip (influenza) ve Covid-19 vakaları sağlık sistemlerini yeniden alarma geçirdi. Türkiye'nin komşularından Yunanistan'da bir haftada 33 kişi hayatını kaybederken, Bulgaristan ve Rusya'da yüzlerce okulda yüz yüze eğitime ara verildi. Peki yeni bir pandemi riski var mı, Türkiye'de son durum ne? Sağlık Bakanlığı'nın güncel verilerini ve uzmanların Ocak-Şubat aylarına yönelik kritik uyarılarını aktarıyoruz.
+
+00:00 Yeni Bir Pandemi mi Geliyor? Acil Servislerde Yoğunluk
+
+01:13 Komşularda Salgın Alarmı: Yunanistan ve Bulgaristan'da Son Durum
+
+01:33 Dünyada Grip ve Covid-19 Alarmı: Avrupa'da Tablo Ağırlaşıyor
+
+03:52 Harita Üzerinde Komşularda ve Rusya'da Salgın Tablosu
+
+08:21 Türkiye'de Durum Ne? Sağlık Bakanlığı'ndan Resmi Açıklama
+
+09:17 Uzmanlardan &quot;Ocak ve Şubat&quot; Uyarısı: Hangi Belirtilere Dikkat Edilmeli?
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="121" average="5.00" min="1" max="5"/>
+    <media:statistics views="24412"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:NDNqaSTcxdg</id>
+  <yt:videoId>NDNqaSTcxdg</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Nagihan Turhan ile Haber Bülteni</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=NDNqaSTcxdg"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-25T19:40:48+00:00</published>
+  <updated>2026-12-26T16:52:40+00:00</updated>
+  <media:group>
+   <media:title>Nagihan Turhan ile Haber Bülteni</media:title>
+   <media:content url="https://www.youtube.com/v/NDNqaSTcxdg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/NDNqaSTcxdg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Nagihan Turhan ile Haber Bülteni | 26 Aralık
+
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#canlı #sözcütv #canlıyayın</media:description>
+   <media:community>
+    <media:starRating count="84" average="5.00" min="1" max="5"/>
+    <media:statistics views="10388"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:HTRvt4RwQug</id>
+  <yt:videoId>HTRvt4RwQug</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Serdar Öktem Cinayetinde &quot;Daltonlar&quot; İzi! Fransa'daki Lüks Villaya Baskın!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=HTRvt4RwQug"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-26T16:00:11+00:00</published>
+  <updated>2026-12-26T17:22:27+00:00</updated>
+  <media:group>
+   <media:title>Serdar Öktem Cinayetinde &quot;Daltonlar&quot; İzi! Fransa'daki Lüks Villaya Baskın!</media:title>
+   <media:content url="https://www.youtube.com/v/HTRvt4RwQug?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/HTRvt4RwQug/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Eski Ülkü Ocakları Genel Başkanı Sinan Ateş cinayeti davası sanıklarından Avukat Serdar Öktem'in İstanbul Şişli'de uğradığı silahlı saldırı sonucu öldürülmesine ilişkin soruşturmada kritik bir gelişme yaşandı. Fransız haber dergisi Le Point'in ortaya çıkardığı bilgilere göre; cinayetle bağlantılı olarak aranan &quot;Daltonlar&quot; yöneticisi ve &quot;Kara Maskeliler&quot; çetesi lideri olduğu öne sürülen şüpheli Fransa'da yakalandı. Yaklaşık 1,5 yıl boyunca lüks bir villada 5 kişilik koruma çemberiyle gizlenen zanlıya dair tüm detaylar Sözcü Televizyonu'nda.
+
+00:00 Serdar Öktem Cinayeti Şüphelisi Fransa'da Yakalandı
+
+01:27 Sivil Havacılık Genel Müdürlüğü'nde Görevden Alma ve Yeni Atama
+
+02:29 S-400 Sürecinde Son Durum: Endonezya Sevkiyat İddialarını Yalanladı
+
+05:03 Altında Dalgalı Aralık ve 2027 Beklentileri
+
+08:08 Ucuz Altın Tuzağına Dikkat: Kuyumcuların Almadığı &quot;Baskı Altın&quot; Nedir?
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="2189"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:JSX7YWj_hI8</id>
+  <yt:videoId>JSX7YWj_hI8</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Yılbaşı Gecesi Kar İstanbul'da Yağacak Mı? Uzman İsim Tarih ve Konum Vererek Açıkladı!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=JSX7YWj_hI8"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-26T15:00:08+00:00</published>
+  <updated>2026-12-26T16:01:06+00:00</updated>
+  <media:group>
+   <media:title>Yılbaşı Gecesi Kar İstanbul'da Yağacak Mı? Uzman İsim Tarih ve Konum Vererek Açıkladı!</media:title>
+   <media:content url="https://www.youtube.com/v/JSX7YWj_hI8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/JSX7YWj_hI8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Yılbaşında kar yağacak mı? 31 Aralık gecesi ve 1 Ocak'ta İstanbul ile yurt genelinde hava nasıl olacak? Öğrencilerin merakla beklediği kar tatili ihtimali var mı? Meteoroloji Genel Müdürlüğü Hava Tahmin Uzmanı Kenan Yüksel, Sözcü Televizyonu canlı yayınında yılbaşı hava durumu tahminlerini ve 10-15 günlük hava raporunu değerlendirdi. Yeni yıla nasıl bir havayla gireceğimiz, hangi bölgelerde kar yağışı görüleceği ve Marmara Bölgesi'ndeki son durum bu videoda!
+
+00:00 Yılbaşında hava nasıl olacak? İstanbul'a kar yağacak mı?
+
+01:05 Meteoroloji Uzmanı Kenan Yüksel'den yılbaşı hava durumu tahmini
+
+03:02 Marmara'da ve İstanbul'da kar tatili ihtimali var mı?
+
+04:19 Doğu Anadolu'da dondurucu soğuklar ve kar yağışı
+
+05:48 Artvin'de Çoruh Nehri buz tuttu
+
+06:10 Hakkari Yüksekova'da besicilerin zorlu kış mesaisi
+
+07:02 Grip salgını alarmı: Yeni bir pandemi mi geliyor?
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#covid19 #korona #sondakika</media:description>
+   <media:community>
+    <media:starRating count="25" average="5.00" min="1" max="5"/>
+    <media:statistics views="9418"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:mS_I1LHd2qc</id>
+  <yt:videoId>mS_I1LHd2qc</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>EMEKLİYE YENİ ZAM FORMÜLÜ! En Düşük Emekli Maaşı 30 Bin TL mi Olacak?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=mS_I1LHd2qc"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-26T14:00:23+00:00</published>
+  <updated>2026-12-26T18:03:22+00:00</updated>
+  <media:group>
+   <media:title>EMEKLİYE YENİ ZAM FORMÜLÜ! En Düşük Emekli Maaşı 30 Bin TL mi Olacak?</media:title>
+   <media:content url="https://www.youtube.com/v/mS_I1LHd2qc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/mS_I1LHd2qc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Milyonlarca emeklinin gözü Ocak ayında yapılacak emekli maaş zammı ve Aralık ayı enflasyon verisine çevrilmişken, Ankara kulislerinde konuşulan yeni zam formülleri gündeme geldi. Masadaki seçeneklere göre emekli zammında prim gün sayısı ve yaş kriterinin belirleyici olması, çok prim ödeyen emekliye daha yüksek artış ve 65 yaş üstü emeklilere ek iyileştirme yapılması değerlendiriliyor.
+
+Yaklaşık 5 milyon kişinin aldığı 23 bin 552 TL tutarındaki en düşük emekli aylığının, yüzde 10,34'lük ikinci 6 aylık enflasyon tahminiyle 25 bin 987 TL seviyesine yükselmesi beklenirken; enflasyon farkına ek seyyanen zam ve ilave kaynaklarla bu rakamın 29-30 bin TL bandına çıkarılması da konuşulan senaryolar arasında yer alıyor. Emekli zammında masadaki tüm hesaplar ve beklentiler Sözcü Televizyonu'nda.
+
+00:00 Ocak Ayı Emekli Maaş Zammı Beklentisi
+01:00 Emekli Zammında Masadaki Formüller: Prim, Yaş ve 30 Bin TL Senaryosu
+02:08 1 Ocak 2027'de Başlıyor: Tüketiciyi Mağdur Edene Ağır Cezalar
+03:00 Aidatsız Kart Sunmayan Bankalar ve Kredi Kartı Aidatı Çıkmazı
+04:11 E-Ticaret, Teslim Edilmeyen Konut ve Yetkisiz Abonelik Cezaları
+05:54 Gram Altında Dalgalı Aralık ve 2027 Altın Beklentisi
+08:57 Ucuz Altın Tuzağına Dikkat: Kuyumcuların Almadığı 'Baskı Altın'
+10:03 Baskı Altın Nasıl Anlaşılır? Eritme Maliyeti Kime Kalıyor?
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#emeklizammı #emeklimaaşı #sondakika</media:description>
+   <media:community>
+    <media:starRating count="142" average="5.00" min="1" max="5"/>
+    <media:statistics views="17359"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:_t_ZRdL_hQA</id>
+  <yt:videoId>_t_ZRdL_hQA</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Altında 'Baskı Altın' Tuzağı! Kuyumcular AçıkladI! Gram Altında 2027 Beklentisi Ne?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=_t_ZRdL_hQA"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-26T13:00:19+00:00</published>
+  <updated>2026-12-26T13:00:19+00:00</updated>
+  <media:group>
+   <media:title>Altında 'Baskı Altın' Tuzağı! Kuyumcular AçıkladI! Gram Altında 2027 Beklentisi Ne?</media:title>
+   <media:content url="https://www.youtube.com/v/_t_ZRdL_hQA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/_t_ZRdL_hQA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Altın fiyatlarındaki dalgalı seyir yatırımcıyı tedirgin ederken, kuyumculardan vatandaşlara kritik bir &quot;baskı altın&quot; uyarısı geldi. Gram altında zirve ve dip noktaların ardından 2027 beklentileri neler? Darphane yerine merdiven altı atölyelerde üretilen, ayarı düşük &quot;baskı altın&quot; nasıl ayırt edilir? Kuyumcuların almaya yanaşmadığı ve eritme masrafının vatandaşa kaldığı ucuz altın tuzağının tüm detayları Sözcü Televizyonu'nda!
+
+00:00 Altında dalgalı Aralık: Zirve 8 Aralık, dip 2 Aralık
+
+01:36 2027'de altın ne olacak? Yastık altı altını ve küresel beklentiler
+
+03:02 Ucuz altın tuzağı: &quot;Baskı altın&quot; nedir, nasıl ayırt edilir?
+
+05:29 Emekli zammında masadaki formüller: Prim günü ve yaş kriteri
+
+06:47 En düşük emekli aylığı 30 bin TL olur mu?
+
+07:37 1 Ocak 2027'de devreye giriyor: Tüketiciyi mağdur edene rekor cezalar
+
+08:28 Aidatsız kart sunmayan bankalara 127 milyon TL ceza
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="67" average="5.00" min="1" max="5"/>
+    <media:statistics views="16324"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:TXVamrLyjjU</id>
+  <yt:videoId>TXVamrLyjjU</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>&quot;ODAYA KAPATIP DARP ETTİ!&quot; Meclis'i Karıştıran Bomba İddia! Yeniden Refah'ta Neler Oluyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=TXVamrLyjjU"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-26T12:00:19+00:00</published>
+  <updated>2026-12-26T14:15:59+00:00</updated>
+  <media:group>
+   <media:title>&quot;ODAYA KAPATIP DARP ETTİ!&quot; Meclis'i Karıştıran Bomba İddia! Yeniden Refah'ta Neler Oluyor?</media:title>
+   <media:content url="https://www.youtube.com/v/TXVamrLyjjU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/TXVamrLyjjU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Yeniden Refah Partisi'nde İstanbul Milletvekili Doğan Bekin ile Genel Başkan Yardımcısı Suat Kılıç arasındaki tartışma istifaya uzandı. Konya Milletvekili Ali Yüksel'in ortaya attığı &quot;odaya kapatarak darp&quot; iddiası Ankara kulislerini hareketlendirdi.
+
+Doğan Bekin'in &quot;Böyle bir şey hiç yaşanmadı&quot; diyerek yargı yoluna gideceğini açıkladığı krizde, Suat Kılıç 3,5 yıldır sürdürdüğü Siyasi İşler Başkanlığı görevinden ve Yeniden Refah Partisi'nden istifa etti. Konya Milletvekili Ali Yüksel'in Yeni Yol Partisi hamlesi ve Genel Başkan Dr. Fatih Erbakan'ın &quot;Şahıslar gelip geçici olabilir ancak davamız bakidir&quot; açıklaması Sözcü Televizyonu ekranlarında. 
+
+00:00 Yeniden Refah Partisi'nde Darp İddiası ve İstifalar
+01:08 Mersin Çamlıyayla'da Soba Faciası: 4 Kişilik Aile Ölü Bulundu
+02:19 Şehit Eren Bülbül ve Annesine Hakaret Eden Şüpheli Tutuklandı
+03:54 Mardin'de Esra Özkan Cinayeti: Kan İzleri Havalimanında Ele Verdi
+05:34 4 Kentte Peş Peşe Yangınlar: 7 Kişi Hastanelik Oldu
+07:15 Meteoroloji'den 7 Bölgeye Sağanak ve Soğuk Hava Uyarısı
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="18" average="5.00" min="1" max="5"/>
+    <media:statistics views="4402"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:RQw2X6GtqLM</id>
+  <yt:videoId>RQw2X6GtqLM</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Uludağ'da Korkutan Telesiyej Arızası! Onlarca Kişi Havada Mahsur Kaldı! Ekipler Seferber Oldu</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=RQw2X6GtqLM"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-26T11:10:30+00:00</published>
+  <updated>2026-12-26T15:59:01+00:00</updated>
+  <media:group>
+   <media:title>Uludağ'da Korkutan Telesiyej Arızası! Onlarca Kişi Havada Mahsur Kaldı! Ekipler Seferber Oldu</media:title>
+   <media:content url="https://www.youtube.com/v/RQw2X6GtqLM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/RQw2X6GtqLM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bursa Uludağ 1. Oteller Bölgesi'nde bir tesise ait telesiyejde meydana gelen arıza nedeniyle 76 kişi havada mahsur kaldı. AFAD, Jandarma Arama Kurtarma (JAK) ve sağlık ekiplerinin seferber olduğu kurtarma operasyonundaki son durumu, denetim tartışmalarını ve bölgedeki riskleri Eski Türkiye Dağcılık Federasyonu Başkanı Prof. Dr. Ersan Başar, Sözcü Televizyonu canlı yayınında değerlendirdi.
+
+00:00 Uludağ'da Korkutan Telesiyej Arızası: Son Durum
+00:50 Mahsur Kalan ve Kurtarılan Kişi Sayısı
+01:08 Ekiplerin Kurtarma Operasyonu ve Saha Detayları
+02:14 Bölgedeki Hava Durumu, Kar Kalınlığı ve Sağlık Önlemleri
+03:32 Prof. Dr. Ersan Başar Canlı Yayında: Bu Kazalar Neden Oluyor?
+05:42 Telesiyej Hatları Eski mi, Denetimler Nasıl Yapılmalı?
+07:13 Hafta Sonu Yoğunluğu ve Kapasite Aşımı Riski
+08:14 Tipi, Sallanma ve Hipotermi Tehlikesine Karşı Kritik Uyarılar
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="44" average="5.00" min="1" max="5"/>
+    <media:statistics views="9565"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:tHTuNvPW_Z8</id>
+  <yt:videoId>tHTuNvPW_Z8</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Domuz Gribi ve Covid-19 Vakaları Patladı! TÜRKİYE VE DÜNYA ALARMDA! Bu Belirtiler Varsa Acile Koşun!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=tHTuNvPW_Z8"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-26T10:30:24+00:00</published>
+  <updated>2026-12-26T14:52:51+00:00</updated>
+  <media:group>
+   <media:title>Domuz Gribi ve Covid-19 Vakaları Patladı! TÜRKİYE VE DÜNYA ALARMDA! Bu Belirtiler Varsa Acile Koşun!</media:title>
+   <media:content url="https://www.youtube.com/v/tHTuNvPW_Z8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/tHTuNvPW_Z8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye ve Avrupa'da domuz gribi (H1N1 - İnfluenza A) ile Covid-19 vakalarında büyük artış yaşanıyor. Geçen yıl yüzde 8 olan grip pozitifliği bu sezon yüzde 28'e yükselirken, komşu Yunanistan'da bir haftada 33 kişi hayatını kaybetti, Bulgaristan'ın Varna bölgesinde ise okullarda uzaktan eğitime geçildi. Uzmanlar özellikle 5 yaş altı çocuklar, 50 yaş üstü bireyler, gebeler ve kronik hastalar için kritik &quot;ilk 48 saat&quot; uyarısında bulunuyor. İşte acil servise başvurmayı gerektiren belirtiler ve salgından korunma yöntemleri...00:00 Grip Sezonu Erken Açıldı: Yunanistan'da 33 Can Kaybı
+
+00:26 En Sık Görülen Virüs H1N1 (Domuz Gribi) ve Risk Altındaki Yaş Grupları
+
+02:06 Grip Pozitifliği Yüzde 8'den Yüzde 28'e Fırladı!
+
+02:24 Kritik İlk 48 Saat Uyarısı ve Antiviral Tedavinin Önemi
+
+03:36 Acil Başvuru Belirtileri Neler? Ne Zaman Hastaneye Gidilmeli?
+
+04:30 Toplu Taşımada Maske Dönemi ve Salgından Korunma Önlemleri
+
+06:16 Yılbaşı Tatili Öncesi Dünya Alarmda: Bulgaristan'da Uzaktan Eğitim Kararı
+
+07:08 DSÖ Raporu ve Avrupa'da Son Durum: İngiltere'de Grip Rekoru
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#covid19 #domuzgribi #sondakika</media:description>
+   <media:community>
+    <media:starRating count="73" average="5.00" min="1" max="5"/>
+    <media:statistics views="24219"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:J-N_WwQy9Mw</id>
+  <yt:videoId>J-N_WwQy9Mw</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Uludağ'da Telesiyej Arızası! 76 Kişi Mahsur Kaldı! Anbean Görüntüler!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=J-N_WwQy9Mw"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-26T10:26:59+00:00</published>
+  <updated>2026-12-26T17:21:45+00:00</updated>
+  <media:group>
+   <media:title>Uludağ'da Telesiyej Arızası! 76 Kişi Mahsur Kaldı! Anbean Görüntüler!</media:title>
+   <media:content url="https://www.youtube.com/v/J-N_WwQy9Mw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/J-N_WwQy9Mw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Uludağ'da Telesiyej Arızası! 76 Kişi Mahsur Kaldı! Anbean Görüntüler!
+
+TÜRKİYE'nin önemli kayak merkezlerinden Uludağ'da telesiyej arızalandı. Mahsur kalan 76 kişi için ekipler kurtarma çalışması başlattı.
+
+Kar kalınlığının 38 santimetre olarak ölçüldüğü Uludağ'da, 1'inci Oteller Bölgesi'nde faaliyette olan telesiyejde, saat 11.30 sıralarında teknik arıza meydana geldi. Sorun nedeniyle telesiyejdekiler, metrelerce yükseklikte mahsur kaldı. İhbarla bölgeye JAK, AFAD, itfaiye ve sağlık ekipleri ile belediye ve sivil toplum kuruluşlarından personel sevk edildi. Hava sıcaklığının en yüksek 2, en düşük sıfırın altında 1 derece olarak ölçüldüğü bölgede ekipler, kurdukları merdiven ve istasyonla mahsur kalanları kurtarmaya başladı.
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#uludağ #haber #sondakika</media:description>
+   <media:community>
+    <media:starRating count="11" average="5.00" min="1" max="5"/>
+    <media:statistics views="3644"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:WsLZfMT7eaM</id>
+  <yt:videoId>WsLZfMT7eaM</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>İstanbul'a Yağmur, Yüksek Kesimlere Kar Geliyor! Meteoroloji'den 7 Bölgeye Buzlanma ve Don Uyarısı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=WsLZfMT7eaM"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-26T09:30:08+00:00</published>
+  <updated>2026-12-26T10:52:58+00:00</updated>
+  <media:group>
+   <media:title>İstanbul'a Yağmur, Yüksek Kesimlere Kar Geliyor! Meteoroloji'den 7 Bölgeye Buzlanma ve Don Uyarısı</media:title>
+   <media:content url="https://www.youtube.com/v/WsLZfMT7eaM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/WsLZfMT7eaM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Meteoroloji Genel Müdürlüğü yurdun 7 bölgesi için sağanak yağış, kuvvetli rüzgar ve sıcaklık düşüşü uyarısında bulundu. Marmara, Ege, Akdeniz, İç Anadolu, Batı Karadeniz, Güneydoğu Anadolu'nun batısı ve Orta Karadeniz'in bazı kesimlerinde yağmur ve sağanak etkili olacak. Muğla ve Antalya çevrelerinde yerel olarak kuvvetli sağanak beklenirken, İç Anadolu'nun kuzeydoğusunun yüksek kesimlerinde karla karışık yağmur ve kar yağışı görülecek. Marmara'nın batısı ile Doğu Karadeniz'in iç kesimlerinde rüzgarın saatte 40 ila 60 kilometre hızla esmesi tahmin ediliyor. İstanbul başta olmak üzere kuzeybatı kesimlerde sıcaklıklar 4 ila 6 derece düşecek. İstanbul'da en yüksek sıcaklık 9, Ankara'da 8, İzmir'de 13 ve Bursa'da 10 derece olacak. İç ve doğu bölgelerde ise buzlanma, don, pus ve sis bekleniyor.
+
+00:00 Meteoroloji'den 7 Bölgeye Sağanak ve Fırtına Uyarısı
+
+01:22 Turizmde Son 3 Yılın En Düşüğü: 1 Milyon Kayıp
+
+02:56 Kocaeli'de Kaldırım 3 Haftada 2 Kez Çöktü
+
+04:16 Şehit Eren Bülbül ve Annesine Hakaret Eden Şüpheli Tutuklandı
+
+05:51 Mardin'de Kan Donduran Cinayet: Eşiyle Çarpıp Bıçakladı
+
+07:32 Peş Peşe Yangın Haberleri: İstanbul, Diyarbakır, Afyonkarahisar, Bingöl
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="27" average="5.00" min="1" max="5"/>
+    <media:statistics views="7815"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:bWWlxEIKn4o</id>
+  <yt:videoId>bWWlxEIKn4o</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Altın Biriktirenleri Üzen Tablo! Satış Dalgası mı Geliyor? Yılbaşı Öncesi Kritik 3 Gün!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=bWWlxEIKn4o"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2026-12-26T08:30:36+00:00</published>
+  <updated>2026-12-26T10:07:32+00:00</updated>
+  <media:group>
+   <media:title>Altın Biriktirenleri Üzen Tablo! Satış Dalgası mı Geliyor? Yılbaşı Öncesi Kritik 3 Gün!</media:title>
+   <media:content url="https://www.youtube.com/v/bWWlxEIKn4o?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/bWWlxEIKn4o/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Gram altın fiyatları yılın son günlerinde nasıl bir yön izleyecek, altın yükselecek mi yoksa yılbaşı öncesi satış baskısı mı görecek? Yastık altı altın biriktirenleri üzen yılda mevduat faizi ile altın getirisi arasındaki fark açılırken, gram altının dalgalı Aralık ayı grafiği Sözcü Televizyonu ekranlarında mercek altına alındı.
+
+Aralık ayı içerisinde 2 Aralık'ta 5.908 TL ile aylık dibi, 8 Aralık'ta ise 6.209 TL ile zirveyi gören gram altın, son işlem günlerinde yeniden 6.000 TL eşiğinin üzerine çıkarak 6.035 TL seviyelerine yerleşti. Yabancı bankaların 2027 altın tahminleri konuşulurken, yeni yıl öncesi kritik pazartesi, salı ve çarşamba günlerinde yastık altı yatırımcısının nakit ihtiyacıyla altın bozdurma eğilimine girip girmeyeceği piyasaların ana gündem maddesi olmaya devam ediyor.
+
+00:00 Altın Yatırımcısını Üzen Yıl: Altın mı, Mevduat Faizi mi?
+
+00:37 Gram Altında Dalgalı Aralık ve 2027 Beklentisi
+
+01:36 Altında Kritik 3 Gün: Yılbaşı Öncesi Bozdurma Dalgası Gelir mi?
+
+02:09 Grafiklerle Aralık Ayı Altın Özeti: Dip ve Zirve Noktaları
+
+03:36 Türkiye Sanayisi İçin Kritik Viraj: 'Made in Europe' Tehlikesi
+
+04:38 Elektrikli Araç ve Batarya Yatırımları Neden Risk Altında?
+
+05:13 Ankara'nın Tedbir Planı: Cevdet Yılmaz Himayesinde Özel Kurul
+
+06:17 11 AB Ülkesiyle Yakın Temas ve TBMM - AP Diplomasi Trafiği
+
+07:44 &quot;Milyonlarca İnsanın Ekmeği Demek&quot;: Erken Adım Neden Şart?
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#altın #gramaltın #sondakika</media:description>
+   <media:community>
+    <media:starRating count="54" average="5.00" min="1" max="5"/>
+    <media:statistics views="15754"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

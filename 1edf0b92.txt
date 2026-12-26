@@ -1,0 +1,65 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://www.haber27.com/service/rss.xsl"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<atom:link href="https://www.haber27.com/service/rss.php?feed=atom" rel="self" type="text/xml"/>
+		<title><![CDATA[Haber 27]]></title>
+		<description><![CDATA[Haber27-Son Dakika Haberler, Güncel Haber, Dünya  Haber, İsarel Haber, USA NEWS ,İran News,]]></description>
+		<link>https://www.haber27.com/</link>
+		<pubDate>Sat, 26 Dec 2026 23:49:45 +0300</pubDate>
+		<lastBuildDate>Sat, 26 Dec 2026 23:49:45 +0300</lastBuildDate>
+		<language>tr-TR</language>
+		<generator>CM News 6.0</generator>
+		<!--ttl>5</ttl-->
+		<!--category>Newspaper</category-->
+					
+			<item>
+				<pubDate>Fri, 25 Dec 2026 22:56:15 +0300</pubDate>
+				<title><![CDATA[Uzmanından Kronik Hastalar ve 65 Yaş Üstüne Grip Aşısı Önerisi]]></title>
+				<link>https://www.haber27.com/saglik/uzmanindan-kronik-hastalar-ve-65-yas-ustune-grip-asisi-onerisi-13293h</link>
+				<guid isPermaLink="true">https://www.haber27.com/saglik/uzmanindan-kronik-hastalar-ve-65-yas-ustune-grip-asisi-onerisi-13293h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11310.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Uzmanından Kronik Hastalar ve 65 Yaş Üstüne Grip Aşısı Önerisi"/>
+						COVID-19 ve grip vakalarında artış haberleri gündemdeyken Dr. Sedat Sayılır, risk gruplarına grip aşısı önerdi.
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Fri, 25 Dec 2026 09:21:28 +0300</pubDate>
+				<title><![CDATA[TTB: “Salgınları Öngörmek Bilimsel, Önlem Almak Kamusal Sorumluluktur!”]]></title>
+				<link>https://www.haber27.com/saglik/ttb-salginlari-ongormek-bilimsel-onlem-almak-kamusal-sorumluluktur-13292h</link>
+				<guid isPermaLink="true">https://www.haber27.com/saglik/ttb-salginlari-ongormek-bilimsel-onlem-almak-kamusal-sorumluluktur-13292h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11309.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="TTB: “Salgınları Öngörmek Bilimsel, Önlem Almak Kamusal Sorumluluktur!”"/>
+						TTB, grip ve solunum yolu enfeksiyonlarındaki artışa dikkat çekerek Sağlık Bakanlığı’ndan hastalık yükü verilerini ve influenza aşısı temin ve uygulama sayılarını açıklamasını istedi.
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Thu, 24 Dec 2026 20:36:18 +0300</pubDate>
+				<title><![CDATA[Alzheimer Hastalığı Nedir? Belirtileri, Evreleri ve Tedavisi]]></title>
+				<link>https://www.haber27.com/saglik/alzheimer-hastaligi-nedir-belirtileri-evreleri-ve-tedavisi-13291h</link>
+				<guid isPermaLink="true">https://www.haber27.com/saglik/alzheimer-hastaligi-nedir-belirtileri-evreleri-ve-tedavisi-13291h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11308.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Alzheimer Hastalığı Nedir? Belirtileri, Evreleri ve Tedavisi"/>
+						Alzheimer nasıl başlar? Unutkanlık ve yön bulma güçlüğü gibi erken belirtileri, hastalığın evrelerini, tanıda kullanılan testleri ve tedavi seçeneklerini öğrenin.
+					</p>
+					]]>
+				</description>
+			</item>
+		
+	</channel>
+</rss>

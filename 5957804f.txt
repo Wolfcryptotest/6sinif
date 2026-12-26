@@ -1,0 +1,516 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCtTiOaItUMyfD2G3PA5eXDg"/>
+ <id>yt:channel:tTiOaItUMyfD2G3PA5eXDg</id>
+ <yt:channelId>tTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+ <title>Habertürk Shorts</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg"/>
+ <author>
+  <name>Habertürk Shorts</name>
+  <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+ </author>
+ <published>2023-10-03T12:33:56+00:00</published>
+ <entry>
+  <id>yt:video:-C8F9hS_Nrg</id>
+  <yt:videoId>-C8F9hS_Nrg</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Cem Yılmaz: &quot;31 sene önce garsondum!&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/-C8F9hS_Nrg"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-26T20:00:25+00:00</published>
+  <updated>2026-12-26T20:00:25+00:00</updated>
+  <media:group>
+   <media:title>Cem Yılmaz: &quot;31 sene önce garsondum!&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/-C8F9hS_Nrg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/-C8F9hS_Nrg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cem Yılmaz, gençlik yıllarında yaptığı garsonluğu ve bu deneyimin oyunculuğuna nasıl yansıdığını anlatıyor.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="19"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:a24oh-ayPTM</id>
+  <yt:videoId>a24oh-ayPTM</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Darwin'den 900 yıl önce evrim tartışması! İbn Miskeveyh kimdir?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=a24oh-ayPTM"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-26T17:30:08+00:00</published>
+  <updated>2026-12-26T17:30:08+00:00</updated>
+  <media:group>
+   <media:title>Darwin'den 900 yıl önce evrim tartışması! İbn Miskeveyh kimdir?</media:title>
+   <media:content url="https://www.youtube.com/v/a24oh-ayPTM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/a24oh-ayPTM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Evrim düşüncesinin İslam felsefesindeki yeri neydi? Prof. Dr. Yaşar Nuri Öztürk ve Murat Bardakçı, İbn Miskeveyh'in eserlerini, varlık mertebelerini, tasavvuftaki devir nazariyesini ve bu görüşlerin Darwin'in evrim teorisiyle ilişkisini tartışıyor. İslam düşünce tarihine farklı bir bakış sunan arşiv sohbeti.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="1"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:sCd-lUxfoaQ</id>
+  <yt:videoId>sCd-lUxfoaQ</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>&quot;İslam aleminde en büyük üç matematikçi!&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/sCd-lUxfoaQ"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-25T20:00:33+00:00</published>
+  <updated>2026-12-26T18:35:28+00:00</updated>
+  <media:group>
+   <media:title>&quot;İslam aleminde en büyük üç matematikçi!&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/sCd-lUxfoaQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/sCd-lUxfoaQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Celal Şengör, Hüseyin Tevfik Paşa’nın kitabını Cahit Arf’a götürdüğünde aldığı cevabı anlatıyor.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="10" average="5.00" min="1" max="5"/>
+    <media:statistics views="1843"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:TtVkKGUhPnc</id>
+  <yt:videoId>TtVkKGUhPnc</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Dini yaşamak için tarikata bağlanmak şart mı? Cübbeli Ahmet cevapladı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=TtVkKGUhPnc"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-25T17:15:18+00:00</published>
+  <updated>2026-12-25T17:15:19+00:00</updated>
+  <media:group>
+   <media:title>Dini yaşamak için tarikata bağlanmak şart mı? Cübbeli Ahmet cevapladı</media:title>
+   <media:content url="https://www.youtube.com/v/TtVkKGUhPnc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/TtVkKGUhPnc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cübbeli Ahmet, dini anlamak ve yaşamak için bir cemaate veya tarikata bağlı olmanın
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="13" average="5.00" min="1" max="5"/>
+    <media:statistics views="2214"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:zxzxtQyvf3Y</id>
+  <yt:videoId>zxzxtQyvf3Y</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Yaban atları sürü halinde otlanırken görüntülendi #hayvanlar #diyarbakır</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/zxzxtQyvf3Y"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-25T11:00:01+00:00</published>
+  <updated>2026-12-26T06:53:42+00:00</updated>
+  <media:group>
+   <media:title>Yaban atları sürü halinde otlanırken görüntülendi #hayvanlar #diyarbakır</media:title>
+   <media:content url="https://www.youtube.com/v/zxzxtQyvf3Y?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/zxzxtQyvf3Y/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Diyarbakır'ın Çüngüş ilçesinde yaban atı sürüsü, otlanırken dron kameralarına yansıdı.
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="40" average="5.00" min="1" max="5"/>
+    <media:statistics views="2672"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:bwpfLOFaGRs</id>
+  <yt:videoId>bwpfLOFaGRs</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Gökyüzünün yeni hakimi KAAN ilk kez uçtu! #kaan #savunmasanayi #teknoloji</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/bwpfLOFaGRs"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-25T07:00:17+00:00</published>
+  <updated>2026-12-26T07:34:48+00:00</updated>
+  <media:group>
+   <media:title>Gökyüzünün yeni hakimi KAAN ilk kez uçtu! #kaan #savunmasanayi #teknoloji</media:title>
+   <media:content url="https://www.youtube.com/v/bwpfLOFaGRs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/bwpfLOFaGRs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye'nin yerli ve milli beşinci nesil savaş uçağı KAAN'ın seri üretimine esas teşkil edecek P1 prototipi, ilk uçuşunu başarıyla gerçekleştirdi. Cumhurbaşkanı Recep Tayyip Erdoğan, projede emeği geçenleri tebrik ederek, &quot;Türkiye Yüzyılı, inşallah KAAN'ın kanatlarında yükselişini sürdürecek&quot; dedi.
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="39" average="5.00" min="1" max="5"/>
+    <media:statistics views="1264"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:RxfgozriVEg</id>
+  <yt:videoId>RxfgozriVEg</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Ozan Güven'in e-posta macerası herkesi kahkahaya boğdu! 😀</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/RxfgozriVEg"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-24T20:00:22+00:00</published>
+  <updated>2026-12-24T20:00:23+00:00</updated>
+  <media:group>
+   <media:title>Ozan Güven'in e-posta macerası herkesi kahkahaya boğdu! 😀</media:title>
+   <media:content url="https://www.youtube.com/v/RxfgozriVEg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/RxfgozriVEg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Ozan Güven'in teknolojiyle arasındaki ilişki ve e-posta adresi istendiğinde ev adresini vermesi üzerine gelişen şakalaşmalar.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="42" average="5.00" min="1" max="5"/>
+    <media:statistics views="4307"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:I8cg90gFtCU</id>
+  <yt:videoId>I8cg90gFtCU</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Bilimin görevi dünyayı değiştirmek mi? Ahmet Arslan ve Celal Şengör</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=I8cg90gFtCU"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-24T18:00:16+00:00</published>
+  <updated>2026-12-24T18:00:17+00:00</updated>
+  <media:group>
+   <media:title>Bilimin görevi dünyayı değiştirmek mi? Ahmet Arslan ve Celal Şengör</media:title>
+   <media:content url="https://www.youtube.com/v/I8cg90gFtCU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/I8cg90gFtCU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Antik dünyada mekanik bilgi neden farklı bir üretim düzenine dönüşmedi? Ahmet Arslan ve Celal Şengör; ihtiyaç, köle emeği, deney araçları ve bilimin amacı üzerinden eski ve modern dünyayı karşılaştırıyor.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="392"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ROn1ANFznG0</id>
+  <yt:videoId>ROn1ANFznG0</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Tokat'ta aç kalan tilkiyi vatandaşlar besledi #tilki #hayvanlar #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/ROn1ANFznG0"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-24T12:30:17+00:00</published>
+  <updated>2026-12-25T07:04:32+00:00</updated>
+  <media:group>
+   <media:title>Tokat'ta aç kalan tilkiyi vatandaşlar besledi #tilki #hayvanlar #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/ROn1ANFznG0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/ROn1ANFznG0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Tokat'ın Almus ilçesinde aç kalan tilki yolun kenarına bırakılan yiyecekleri yerken görüntülendi.
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="100" average="5.00" min="1" max="5"/>
+    <media:statistics views="4058"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:MSPvNdxr5Qc</id>
+  <yt:videoId>MSPvNdxr5Qc</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Robot Fiko'dan Bülent Ersoy'a dans gösterisi #bülentersoy #robot</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/MSPvNdxr5Qc"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-24T11:00:01+00:00</published>
+  <updated>2026-12-25T07:24:23+00:00</updated>
+  <media:group>
+   <media:title>Robot Fiko'dan Bülent Ersoy'a dans gösterisi #bülentersoy #robot</media:title>
+   <media:content url="https://www.youtube.com/v/MSPvNdxr5Qc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/MSPvNdxr5Qc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Ankara'da bir restoranda görev yapan robot Fiko, konser için Ankara'da bulunan ünlü sanatçı Bülünt Ersoy'a dans yeteneğini sergiledi.
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="1187"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:IC0e0BgvREo</id>
+  <yt:videoId>IC0e0BgvREo</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Filistinlilere 3 bin koli ev eşyası yardımı dağıldı #gazze #filistin #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/IC0e0BgvREo"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-24T07:00:14+00:00</published>
+  <updated>2026-12-25T06:36:43+00:00</updated>
+  <media:group>
+   <media:title>Filistinlilere 3 bin koli ev eşyası yardımı dağıldı #gazze #filistin #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/IC0e0BgvREo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/IC0e0BgvREo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye Diyanet Vakfı (TDV), Gazze Şeridi'nin kuzeyindeki Gazze kentinde çadırlarda yaşam mücadelesi veren yerinden edilmiş Filistinlilere ve evleri yıkılan ailelere 3 bin koli ev eşyası dağıttı.
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="120" average="5.00" min="1" max="5"/>
+    <media:statistics views="2900"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:m4YZy3_DpPs</id>
+  <yt:videoId>m4YZy3_DpPs</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Laiklik dindarın güvencesi mi? Yaşar Nuri Öztürk açıklıyor</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/m4YZy3_DpPs"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-23T20:00:31+00:00</published>
+  <updated>2026-12-23T21:36:59+00:00</updated>
+  <media:group>
+   <media:title>Laiklik dindarın güvencesi mi? Yaşar Nuri Öztürk açıklıyor</media:title>
+   <media:content url="https://www.youtube.com/v/m4YZy3_DpPs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/m4YZy3_DpPs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Laiklik ile dindarlık arasındaki ilişki nasıl kurulmalı? Prof. Dr. Yaşar Nuri Öztürk, laikliği insanların dinlerini özgürce yaşayabilmesinin hukuki güvencesi olarak değerlendiriyor. Din üzerinden aldatma eleştirisini, dindarların hakları ve inanç özgürlüğü üzerinden anlatıyor.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="110" average="5.00" min="1" max="5"/>
+    <media:statistics views="3094"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:yDld2gCki20</id>
+  <yt:videoId>yDld2gCki20</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>İnsan Kâbe'den daha mı kutsal? Yaşar Nuri Öztürk açıklıyor</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=yDld2gCki20"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-23T17:45:27+00:00</published>
+  <updated>2026-12-26T07:33:19+00:00</updated>
+  <media:group>
+   <media:title>İnsan Kâbe'den daha mı kutsal? Yaşar Nuri Öztürk açıklıyor</media:title>
+   <media:content url="https://www.youtube.com/v/yDld2gCki20?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/yDld2gCki20/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Fatih Altaylı'nın Kâbe hakkında merak ettiği soruları Prof. Dr. Yaşar Nuri Öztürk cevaplıyor. Hz. Muhammed'in putları kaldırması, Kâbe'nin tarihi, Hacerülesved, Hz. Ömer'in yaklaşımı ve İslam'da insan onurunun önemi üzerine dikkat çeken değerlendirmeler Teke Tek programında ele alınıyor.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="61" average="5.00" min="1" max="5"/>
+    <media:statistics views="13143"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:4iK4CC6ktL8</id>
+  <yt:videoId>4iK4CC6ktL8</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Mehmetçik'ten karlı arazide hudut güvenliği faaliyeti #asker #mehmetcik #haber</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/4iK4CC6ktL8"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-23T15:00:37+00:00</published>
+  <updated>2026-12-24T08:01:53+00:00</updated>
+  <media:group>
+   <media:title>Mehmetçik'ten karlı arazide hudut güvenliği faaliyeti #asker #mehmetcik #haber</media:title>
+   <media:content url="https://www.youtube.com/v/4iK4CC6ktL8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/4iK4CC6ktL8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Milli Savunma Bakanlığı, 2'nci Ordu Komutanlığı birliklerinin karla kaplı dağlık arazide gerçekleştirdiği hudut güvenliği faaliyetlerine ilişkin görüntüleri paylaştı.
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="57" average="5.00" min="1" max="5"/>
+    <media:statistics views="2811"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:uLqu-7Rqh0k</id>
+  <yt:videoId>uLqu-7Rqh0k</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Kars'ta kurt sürüsü dronla böyle görüntülendi #wolf #kars</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/uLqu-7Rqh0k"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-23T07:15:00+00:00</published>
+  <updated>2026-12-24T08:23:34+00:00</updated>
+  <media:group>
+   <media:title>Kars'ta kurt sürüsü dronla böyle görüntülendi #wolf #kars</media:title>
+   <media:content url="https://www.youtube.com/v/uLqu-7Rqh0k?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/uLqu-7Rqh0k/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kars'ta kurt sürüsü dronla görüntülendi
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="65" average="5.00" min="1" max="5"/>
+    <media:statistics views="15081"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

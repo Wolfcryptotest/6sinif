@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCRFPZHb9xE176G77Z54zCXA"/>
+ <id>yt:channel:RFPZHb9xE176G77Z54zCXA</id>
+ <yt:channelId>RFPZHb9xE176G77Z54zCXA</yt:channelId>
+ <title>NTV PROGRAM</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA"/>
+ <author>
+  <name>NTV PROGRAM</name>
+  <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+ </author>
+ <published>2022-01-03T15:18:34+00:00</published>
+ <entry>
+  <id>yt:video:dzLN4mA0V5M</id>
+  <yt:videoId>dzLN4mA0V5M</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Meryem Uzerli İle Oynamayı Manifest Etti, Bakın Ne Oldu! #shorts #bambaşkasohbetler</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/dzLN4mA0V5M"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-08T11:00:38+00:00</published>
+  <updated>2026-12-08T11:00:43+00:00</updated>
+  <media:group>
+   <media:title>Meryem Uzerli İle Oynamayı Manifest Etti, Bakın Ne Oldu! #shorts #bambaşkasohbetler</media:title>
+   <media:content url="https://www.youtube.com/v/dzLN4mA0V5M?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/dzLN4mA0V5M/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bambaşka Sohbetler'e Abone Olmak İçin → youtube.com/@BambaskaSohbetler
+
+İnsanın her hali bu programda... Mutlu, heyecanlı, melankolik, uçuk kaçık, aşık... Sıra dışı sorular, çok konuşulacak konular, bambaşka haller... Çok farklı sorular ve sohbetlerin olacağı bu programda ünlülerin hiç görmediğiniz sıra dışı halleri, sırları ve ilk kez duyacağınız cevapları yer alıyor.
+
+#BambaşkaSohbetler #CeydaDüvenci #NTV</media:description>
+   <media:community>
+    <media:starRating count="21" average="5.00" min="1" max="5"/>
+    <media:statistics views="2731"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:pHXQEDB0s80</id>
+  <yt:videoId>pHXQEDB0s80</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>İsmail Ege Şaşmaz'dan Genç Yaşta Evlenmesiyle İlgili Dikkat Çeken Açıklama!@BambaskaSohbetler</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=pHXQEDB0s80"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-08T08:00:22+00:00</published>
+  <updated>2026-12-08T08:00:23+00:00</updated>
+  <media:group>
+   <media:title>İsmail Ege Şaşmaz'dan Genç Yaşta Evlenmesiyle İlgili Dikkat Çeken Açıklama!@BambaskaSohbetler</media:title>
+   <media:content url="https://www.youtube.com/v/pHXQEDB0s80?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/pHXQEDB0s80/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İsmail Ege Şaşmaz, Evliliğinin Oyunculuk Kariyerini Etkilediği Yönündeki Yorumlara Cevap Verdi!
+
+İsmail Ege Şaşmaz, Ceyda Düvenci ile Bambaşka Sohbetler'de evliliğe bakışından babalık deneyimine, oyunculuk kariyerinden gerçekleştirmek istediği hayallerine kadar birçok konuda samimi açıklamalarda bulundu. Doğru bir yol arkadaşı bulduğunda hayatın daha güzel bir yere geldiğini söyleyen İsmail Ege Şaşmaz, evliliğe düzgün bir hayat kurmak ve bu hayatı ilerletmek olarak baktığını ifade etti. Yoğun set temposundan arta kalan zamanlarda kızıyla vakit geçirdiğini anlatan oyuncu, baba olduktan sonra evlat sahibi olmanın ne demek olduğunu daha iyi anlamaya başladığını söyledi. Eşini, ailesini ve yakın çevresini rol aldığı projelere dahil etmeyi sevdiğini belirten İsmail Ege Şaşmaz, onlara hayattan güzel anılar bırakmak istediğini aktardı. 15'liler dizisinin zorlu çekim koşullarından ve sette iki yüzük parmağının kırılmasından da bahseden oyuncu, aksiyon sahnelerine olan tutkusunu, dublör kullanmadan gerçekleştirdiği çekimleri ve aksiyon filmi çekme hayalini nasıl hayata geçirdiğini anlattı. Çocukken Spider-Man olmak istediğini söyleyen İsmail Ege Şaşmaz, çocukluk hayallerini oyunculuk sayesinde yaşadığını ve gelecekte gerçekleştirmek istediği yeni projelerini de samimi bir dille paylaştı.
+
+Bambaşka Sohbetler'e Abone Olmak İçin → youtube.com/@BambaskaSohbetler
+
+İnsanın her hali bu programda... Mutlu, heyecanlı, melankolik, uçuk kaçık, aşık... Sıra dışı sorular, çok konuşulacak konular, bambaşka haller... Çok farklı sorular ve sohbetlerin olacağı bu programda ünlülerin hiç görmediğiniz sıra dışı halleri, sırları ve ilk kez duyacağınız cevapları yer alıyor.
+
+#BambaşkaSohbetler #CeydaDüvenci #NTV</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="826"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:waI2IqtbJ1w</id>
+  <yt:videoId>waI2IqtbJ1w</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Meryem Uzerli Yılın Kadını Ödülünün Sahibi Oldu! | GQ Men of the Year 2026</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=waI2IqtbJ1w"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-07T19:42:51+00:00</published>
+  <updated>2026-12-08T10:46:58+00:00</updated>
+  <media:group>
+   <media:title>Meryem Uzerli Yılın Kadını Ödülünün Sahibi Oldu! | GQ Men of the Year 2026</media:title>
+   <media:content url="https://www.youtube.com/v/waI2IqtbJ1w?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/waI2IqtbJ1w/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Merakla beklenen GQ Türkiye 'Men of the Year Ödülleri' sahiplerini buldu. Yılın kadını ödülü Meryem Uzerli'nin oldu.
+
+NTV Program'a Abone Olmak İçin → https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA?sub_confirmation=1
+
+#GQMenofTheYear2026 #GQMenofTheYear #GQTürkiye #meryemuzerli</media:description>
+   <media:community>
+    <media:starRating count="41" average="5.00" min="1" max="5"/>
+    <media:statistics views="8697"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:qdx8NNPUhN4</id>
+  <yt:videoId>qdx8NNPUhN4</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>GQ Men of the Year 2026’da &quot;Yılın Oyuncusu&quot; Ulaş Tuna Astepe Oldu | | GQ Men of The Year 2026</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=qdx8NNPUhN4"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-07T19:36:53+00:00</published>
+  <updated>2026-12-08T15:30:05+00:00</updated>
+  <media:group>
+   <media:title>GQ Men of the Year 2026’da &quot;Yılın Oyuncusu&quot; Ulaş Tuna Astepe Oldu | | GQ Men of The Year 2026</media:title>
+   <media:content url="https://www.youtube.com/v/qdx8NNPUhN4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/qdx8NNPUhN4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Merakla beklenen GQ Türkiye 'Men of the Year Ödülleri' sahiplerini buldu. Yılın oyuncusu ödülü Ulaş Tuna Astepe oldu.
+
+NTV Program'a Abone Olmak İçin → https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA?sub_confirmation=1
+
+#GQMenofTheYear2026 #GQMenofTheYear #GQTürkiye #ulaştunaastepe</media:description>
+   <media:community>
+    <media:starRating count="190" average="5.00" min="1" max="5"/>
+    <media:statistics views="24704"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:dn5CmK7zEg8</id>
+  <yt:videoId>dn5CmK7zEg8</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Yılın Göz Alıcı Başarı Ödülü Zerrin Tekindor ve Halit Ergenç’in! | GQ Men of the Year 2026</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=dn5CmK7zEg8"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-07T19:20:07+00:00</published>
+  <updated>2026-12-08T12:28:29+00:00</updated>
+  <media:group>
+   <media:title>Yılın Göz Alıcı Başarı Ödülü Zerrin Tekindor ve Halit Ergenç’in! | GQ Men of the Year 2026</media:title>
+   <media:content url="https://www.youtube.com/v/dn5CmK7zEg8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/dn5CmK7zEg8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Merakla beklenen GQ Türkiye 'Men of the Year Ödülleri' sahiplerini buldu. Yılın göz alıcı başarısı ödülü Zerrin Tekindor ve Halit Ergenç'in oldu.
+
+NTV Program'a Abone Olmak İçin → https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA?sub_confirmation=1
+
+#GQMenofTheYear2026 #GQMenofTheYear #GQTürkiye #zerrintekindor #halitergenç #bergüzarkorel</media:description>
+   <media:community>
+    <media:starRating count="48" average="5.00" min="1" max="5"/>
+    <media:statistics views="20195"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:BbiLoQfEnj8</id>
+  <yt:videoId>BbiLoQfEnj8</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Yükselen Yıldız Ödülü Rahimcan Kapkap’ın! | GQ Men of The Year 2026</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=BbiLoQfEnj8"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-07T18:58:34+00:00</published>
+  <updated>2026-12-08T09:25:26+00:00</updated>
+  <media:group>
+   <media:title>Yükselen Yıldız Ödülü Rahimcan Kapkap’ın! | GQ Men of The Year 2026</media:title>
+   <media:content url="https://www.youtube.com/v/BbiLoQfEnj8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/BbiLoQfEnj8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Merakla beklenen GQ Türkiye 'Men of the Year Ödülleri' sahiplerini buldu. Yılın hype'ı ödülü Motive'nin oldu.
+
+NTV Program'a Abone Olmak İçin → https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA?sub_confirmation=1
+
+#GQMenofTheYear2026 #GQMenofTheYear #GQTürkiye #rahimcankapkap</media:description>
+   <media:community>
+    <media:starRating count="49" average="5.00" min="1" max="5"/>
+    <media:statistics views="5646"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:l-RzBRhuYpE</id>
+  <yt:videoId>l-RzBRhuYpE</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>GQ Gecesinde Duygu Dolu Anlar: Uluslararası Başarı Ödülü Boran Kuzum’un! | GQ Men of The Year 2026</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=l-RzBRhuYpE"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-07T18:48:29+00:00</published>
+  <updated>2026-12-08T09:24:09+00:00</updated>
+  <media:group>
+   <media:title>GQ Gecesinde Duygu Dolu Anlar: Uluslararası Başarı Ödülü Boran Kuzum’un! | GQ Men of The Year 2026</media:title>
+   <media:content url="https://www.youtube.com/v/l-RzBRhuYpE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/l-RzBRhuYpE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Merakla beklenen GQ Türkiye 'Men of the Year Ödülleri' sahiplerini buldu. Yılın uluslararası başarı ödülü Boran Kuzum'un oldu.
+
+NTV Program'a Abone Olmak İçin → https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA?sub_confirmation=1
+
+#GQMenofTheYear2026 #GQMenofTheYear #GQTürkiye #borankuzum</media:description>
+   <media:community>
+    <media:starRating count="259" average="5.00" min="1" max="5"/>
+    <media:statistics views="75829"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:q1dQnhTOP-A</id>
+  <yt:videoId>q1dQnhTOP-A</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>GQ Men of the Year’da &quot;Yılın Hype’ı&quot; Ödülü Motive’nin! | GQ Men of The Year 2026</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=q1dQnhTOP-A"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-07T18:32:31+00:00</published>
+  <updated>2026-12-08T10:30:04+00:00</updated>
+  <media:group>
+   <media:title>GQ Men of the Year’da &quot;Yılın Hype’ı&quot; Ödülü Motive’nin! | GQ Men of The Year 2026</media:title>
+   <media:content url="https://www.youtube.com/v/q1dQnhTOP-A?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/q1dQnhTOP-A/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Merakla beklenen GQ Türkiye 'Men of the Year Ödülleri' sahiplerini buldu. Yılın hype'ı ödülü Motive'nin oldu.
+
+NTV Program'a Abone Olmak İçin → https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA?sub_confirmation=1
+
+#GQMenofTheYear2026 #GQMenofTheYear #GQTürkiye #motive</media:description>
+   <media:community>
+    <media:starRating count="8" average="5.00" min="1" max="5"/>
+    <media:statistics views="1944"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:tm1TRuMZGfY</id>
+  <yt:videoId>tm1TRuMZGfY</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>GQ Ödül Töreninde Geceye Enis Arıkan'ın Performansı Damga Vurdu! | GQ Men of The Year 2026</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=tm1TRuMZGfY"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-07T17:50:06+00:00</published>
+  <updated>2026-12-08T10:29:36+00:00</updated>
+  <media:group>
+   <media:title>GQ Ödül Töreninde Geceye Enis Arıkan'ın Performansı Damga Vurdu! | GQ Men of The Year 2026</media:title>
+   <media:content url="https://www.youtube.com/v/tm1TRuMZGfY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/tm1TRuMZGfY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Merakla beklenen GQ Türkiye 'Men of the Year Ödülleri' sahiplerini buldu. 
+
+NTV Program'a Abone Olmak İçin → https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA?sub_confirmation=1
+
+#GQMenofTheYear2026 #GQMenofTheYear #GQTürkiye #enisarıkan</media:description>
+   <media:community>
+    <media:starRating count="370" average="5.00" min="1" max="5"/>
+    <media:statistics views="64923"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:hhc8sp52g_s</id>
+  <yt:videoId>hhc8sp52g_s</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Kedi ve Köpekle Büyüyen Çocukların Bağışıklığı Daha mı Güçlü? #shorts #OsmanMüftüoğlu #NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/hhc8sp52g_s"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-07T11:00:29+00:00</published>
+  <updated>2026-12-07T11:00:33+00:00</updated>
+  <media:group>
+   <media:title>Kedi ve Köpekle Büyüyen Çocukların Bağışıklığı Daha mı Güçlü? #shorts #OsmanMüftüoğlu #NTV</media:title>
+   <media:content url="https://www.youtube.com/v/hhc8sp52g_s?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/hhc8sp52g_s/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Osman Müftüoğlu ve Burcu Kaya ile Yaşasın Hayat'a Abone Olmak İçin → https://youtube.com/OsmanMuftuogluileYasasinHayat
+
+Uzun yaşamın sırlarını en iyi o biliyor...
+
+Kaliteli bir yaşam için sağlık önerileri, hastalıkların belirtileri, teşhis süreçleri, tedavi yöntemleri…
+
+Merak ettiklerinizi internette aratmanıza, eşe dosta danışmanıza gerek kalmayacak. Tüm sorular detaylı anlatımlarla bu programda yanıt buluyor.
+
+Burcu Kaya soruyor, iç hastalıkların uzmanı Prof. Dr. Osman Müftüoğlu cevaplıyor. Bilinmeyenler aydınlatılıyor, yanlışlar doğruya kavuşuyor.
+
+#OsmanMüftüoğlu #BurcuKaya #NTVProgram</media:description>
+   <media:community>
+    <media:starRating count="153" average="5.00" min="1" max="5"/>
+    <media:statistics views="12623"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:g8Wc27pa95M</id>
+  <yt:videoId>g8Wc27pa95M</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Birol Güven ile Beyaz Perde 46. Bölüm - İlkay Zaman</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=g8Wc27pa95M"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-06T12:10:41+00:00</published>
+  <updated>2026-12-07T07:11:56+00:00</updated>
+  <media:group>
+   <media:title>Birol Güven ile Beyaz Perde 46. Bölüm - İlkay Zaman</media:title>
+   <media:content url="https://www.youtube.com/v/g8Wc27pa95M?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/g8Wc27pa95M/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Büyülü ve bembeyaz bir perde… O perdeye yansıyan sayısız hikâye... Birol Güven, konuklarıyla A’dan Z’ye sinemayı konuşuyor.
+
+Bu hafta dijital çağda özgürlük kavramı ele alınıyor. Alışkanlıklarımız dijital çağın etkisiyle şekillenirken gelecekte bizi neler bekliyor? Dijitalleşen dünyada özgürlüğümüzü nasıl koruyacağız?
+
+Birol Güven soruyor, “2030 Dijital Hapishane” kitabının yazarı İlkay Zaman yanıtlıyor.
+
+NTV Program Kanalına Abone Olmak İçin → https://www.youtube.com/@UCRFPZHb9xE176G77Z54zCXA
+
+#BirolGüvenileBeyazPerde #BirolGüven</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="575"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:w1xqM-E-Ei8</id>
+  <yt:videoId>w1xqM-E-Ei8</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Bu Alışkanlığından Bir Türlü Vazgeçemiyor! #shorts #bambaşkasohbetler</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/w1xqM-E-Ei8"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-06T11:00:33+00:00</published>
+  <updated>2026-12-06T11:00:36+00:00</updated>
+  <media:group>
+   <media:title>Bu Alışkanlığından Bir Türlü Vazgeçemiyor! #shorts #bambaşkasohbetler</media:title>
+   <media:content url="https://www.youtube.com/v/w1xqM-E-Ei8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/w1xqM-E-Ei8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bambaşka Sohbetler'e Abone Olmak İçin → youtube.com/@BambaskaSohbetler
+
+İnsanın her hali bu programda... Mutlu, heyecanlı, melankolik, uçuk kaçık, aşık... Sıra dışı sorular, çok konuşulacak konular, bambaşka haller... Çok farklı sorular ve sohbetlerin olacağı bu programda ünlülerin hiç görmediğiniz sıra dışı halleri, sırları ve ilk kez duyacağınız cevapları yer alıyor.
+
+#BambaşkaSohbetler #CeydaDüvenci #NTV</media:description>
+   <media:community>
+    <media:starRating count="34" average="5.00" min="1" max="5"/>
+    <media:statistics views="4625"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:3hHImPqV81g</id>
+  <yt:videoId>3hHImPqV81g</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>İstanbul'da Metrobüsten İtilip Atılmıştı! Doğukan Güngör'ün Zirveye Uzanan Çarpıcı Hikayesi...</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=3hHImPqV81g"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-06T09:00:15+00:00</published>
+  <updated>2026-12-06T09:00:16+00:00</updated>
+  <media:group>
+   <media:title>İstanbul'da Metrobüsten İtilip Atılmıştı! Doğukan Güngör'ün Zirveye Uzanan Çarpıcı Hikayesi...</media:title>
+   <media:content url="https://www.youtube.com/v/3hHImPqV81g?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/3hHImPqV81g/hqdefault.jpg" width="480" height="360"/>
+   <media:description>&quot;İlk Başrolünü Alınca Beni Terk Etti!&quot; Doğukan Güngör'den Yıllar Sonra Gelen Şok Vefasızlık İtirafı!
+
+Ahmet Mümtaz Taylan ile Empati'ye konuk olan başarılı oyuncu Doğukan Güngör, oyunculuk serüveninin zorlu başlangıcından özel hayatındaki en büyük hayal kırıklıklarına kadar her şeyi tüm samimiyetiyle anlattı. İstanbul'a ilk geldiği yıllarda metrobüsten itilip atıldığı için &quot;Bu şehirde nasıl öne çıkacağım?&quot; diyerek umutsuzluğa kapıldığı günleri paylaşan Güngör, Kızılcık Şerbeti'nin çok konuşulan Fatih karakterinin 321 bin kişi tarafından sanal olarak tokatlanmasına ve annesinin bu karakteri babasına benzetmesine de değindi. Programın en çarpıcı anında ise hayatında gördüğü en büyük vefasızlığı itiraf eden ünlü oyuncu, eski sevgilisinin ilk başrolünü alır almaz kendisinden uzaklaşıp vedalaşmasını anlatırken Ahmet Mümtaz Taylan'ın &quot;İsim ver de yarın manşet olalım&quot; sözleriyle stüdyoda gündem yarattı.
+
+Sen olsan ne yapardın? Soru basit ama yanıtı zor! Ahmet Mümtaz Taylan “Empati” ile ekrana geliyor.
+
+Karşımızdaki kişiyi anlamak, denge içinde yaşam sürdürebilmek için geliştirmemiz gereken en önemli yeteneklerden biri empati. Peki empati kurabiliyor muyuz?
+
+Ahmet Mümtaz Taylan, ünlü konuklarına her hafta haberlere konu olmuş insan hikayelerini görüp onların yaşadıklarıyla “Sen olsan ne yapardın?” diyecek. Konuklar yaşanmış hikayelerle empati kurarken, belki de bambaşka hayatları, bambaşka gerçekleri ortaya çıkacak.
+
+Ahmet Mümtaz Taylan ile Empati'ye Abone Olmak için → youtube.com/@AhmetMumtazTaylanİleEmpati
+
+Empati | 5. Sezon Tüm Bölümler → https://youtube.com/playlist?list=PLV01TOl29TmY&amp;si=U4cB3Q09UOpQP6XE
+
+Empati | 4. Sezon Özel Videolar → https://www.youtube.com/playlist?list=PLRcDkie9b6VTpoT5AyQPGj9wJzoeMAFQZ
+
+Empati | 4. Sezon Tüm Bölümler → https://www.youtube.com/playlist?list=PLRcDkie9b6VT8SEHu3FfKLjwXHZ9LDj7f
+
+Empati | 3. Sezon Tüm Bölümler → https://www.youtube.com/playlist?list=PLRcDkie9b6VRhHQOoOb_FmmRpvTJ5Qebd
+
+Empati | 2. Sezon Tüm Bölümler → https://www.youtube.com/playlist?list=PLRcDkie9b6VSSeJCq4qr2NecFELECHlY3
+
+Empati | 1. Sezon Tüm Bölümler → https://www.youtube.com/playlist?list=PLRcDkie9b6VSmC1zaa3ycnoU6e94ynYM0
+
+#AhmetMümtazTaylanİleEmpati #AhmetMümtazTaylan #Empati #DoğukanGüngör</media:description>
+   <media:community>
+    <media:starRating count="8" average="5.00" min="1" max="5"/>
+    <media:statistics views="1740"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:YEJx9ZIjTIM</id>
+  <yt:videoId>YEJx9ZIjTIM</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Burak Berkay Akgül'den Aşk ve Evlilik İtirafı! @BambaskaSohbetler</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=YEJx9ZIjTIM"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-05T08:00:39+00:00</published>
+  <updated>2026-12-05T08:00:39+00:00</updated>
+  <media:group>
+   <media:title>Burak Berkay Akgül'den Aşk ve Evlilik İtirafı! @BambaskaSohbetler</media:title>
+   <media:content url="https://www.youtube.com/v/YEJx9ZIjTIM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/YEJx9ZIjTIM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Başkalarının Hayatı'nın Yıldızı Burak Berkay Akgül Aile Kurmak İstiyor!
+
+Burak Berkay Akgül, Ceyda Düvenci ile Bambaşka Sohbetler'de aşk hayatından aile kurma isteğine, oyunculuk kariyerinin dönüm noktalarından geleceğe dair hayallerine kadar birçok konuda samimi açıklamalarda bulundu. Özel hayatının gündeme gelmesine ilişkin düşüncelerini paylaşan Burak Berkay Akgül, kariyeriyle ilişkilerini aynı anda yürütmenin zorluklarını ve mesleğinde ilerledikçe karşılaştığı yeni sınavları anlattı. Üniversite eğitimini neden son sınıfta bırakmak zorunda kaldığına, ailesini İstanbul'a taşınmaya nasıl ikna ettiğine ve Meryem Uzerli ile aynı projede yer alma hayalinin gerçekleşmesine değinen oyuncu, futbolu bırakmasına neden olan sakatlığın ardından tiyatroyla tanışma hikâyesini de paylaştı. Safir ve Ru dizilerinin kariyerindeki yerini anlatan Burak Berkay Akgül, Başkalarının Hayatı dizisinde canlandırdığı Doktor Sarp karakterini neden kabul ettiğini ve dizinin kendisini heyecanlandıran dinamiklerini aktardı.
+
+Bambaşka Sohbetler'e Abone Olmak İçin → youtube.com/@BambaskaSohbetler
+
+İnsanın her hali bu programda... Mutlu, heyecanlı, melankolik, uçuk kaçık, aşık... Sıra dışı sorular, çok konuşulacak konular, bambaşka haller... Çok farklı sorular ve sohbetlerin olacağı bu programda ünlülerin hiç görmediğiniz sıra dışı halleri, sırları ve ilk kez duyacağınız cevapları yer alıyor.
+
+#BambaşkaSohbetler #CeydaDüvenci #NTV</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="2379"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:kVRQDarggms</id>
+  <yt:videoId>kVRQDarggms</yt:videoId>
+  <yt:channelId>UCRFPZHb9xE176G77Z54zCXA</yt:channelId>
+  <title>Cilt Yaşınızı Küçültmek Mümkün mü? İşte Yeni Teknolojiler! - @OsmanMuftuogluileYasasinHayat</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=kVRQDarggms"/>
+  <author>
+   <name>NTV PROGRAM</name>
+   <uri>https://www.youtube.com/channel/UCRFPZHb9xE176G77Z54zCXA</uri>
+  </author>
+  <published>2026-12-04T15:00:14+00:00</published>
+  <updated>2026-12-06T09:09:43+00:00</updated>
+  <media:group>
+   <media:title>Cilt Yaşınızı Küçültmek Mümkün mü? İşte Yeni Teknolojiler! - @OsmanMuftuogluileYasasinHayat</media:title>
+   <media:content url="https://www.youtube.com/v/kVRQDarggms?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/kVRQDarggms/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Osman Müftüoğlu ve Burcu Kaya ile Yaşasın Hayat'a Abone Olmak İçin → https://youtube.com/OsmanMuftuogluileYasasinHayat
+
+Uzun yaşamın sırlarını en iyi o biliyor...
+
+Kaliteli bir yaşam için sağlık önerileri, hastalıkların belirtileri, teşhis süreçleri, tedavi yöntemleri…
+
+Merak ettiklerinizi internette aratmanıza, eşe dosta danışmanıza gerek kalmayacak. Tüm sorular detaylı anlatımlarla bu programda yanıt buluyor.
+
+Burcu Kaya soruyor, iç hastalıkların uzmanı Prof. Dr. Osman Müftüoğlu cevaplıyor. Bilinmeyenler aydınlatılıyor, yanlışlar doğruya kavuşuyor.
+
+#OsmanMüftüoğlu #BurcuKaya #NTVProgram</media:description>
+   <media:community>
+    <media:starRating count="163" average="5.00" min="1" max="5"/>
+    <media:statistics views="14969"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

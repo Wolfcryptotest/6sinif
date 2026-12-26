@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCeMQiXmFNTtN3OHlNJxnnUw"/>
+ <id>yt:channel:eMQiXmFNTtN3OHlNJxnnUw</id>
+ <yt:channelId>eMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+ <title>BBC News Türkçe</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw"/>
+ <author>
+  <name>BBC News Türkçe</name>
+  <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+ </author>
+ <published>2009-10-22T11:19:37+00:00</published>
+ <entry>
+  <id>yt:video:wXwQYOYfHAU</id>
+  <yt:videoId>wXwQYOYfHAU</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Suçsuz hükümlü 20 yıl sonra beraat etti, hakim gözyaşlarını tutamadı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/wXwQYOYfHAU"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-26T17:00:04+00:00</published>
+  <updated>2026-12-26T17:00:04+00:00</updated>
+  <media:group>
+   <media:title>Suçsuz hükümlü 20 yıl sonra beraat etti, hakim gözyaşlarını tutamadı</media:title>
+   <media:content url="https://www.youtube.com/v/wXwQYOYfHAU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/wXwQYOYfHAU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD'de suçsuz olmasına rağmen mahkum edilen ve yaklaşık 20 yılını cezaevinde geçiren bir mahkumu beraat ettiren hakim, duruşma salonunda gözyaşlarını tutamadı.
+
+ABD’nin Tennessee eyaletinde, 2007’de cinayetten hüküm giyen Andrew Hayes, yeni kanıtlar sayesinde suçsuzluğunu kanıtladı. Hayes’in beraat kararını veren hakim Javier Bailey II duruşma salonunda kararı açıklarken gözyaşlarını tutamadı, “bugün burada duyuluyor, görülüyorsunuz. Hayatınız önemli” mesajını verdi.
+
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="257" average="5.00" min="1" max="5"/>
+    <media:statistics views="9745"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:5ZQs5ABTSu8</id>
+  <yt:videoId>5ZQs5ABTSu8</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Mansur Yavaş: 'Ben seçmenlerime asla ihanet etmem'</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/5ZQs5ABTSu8"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-25T15:15:38+00:00</published>
+  <updated>2026-12-26T07:11:21+00:00</updated>
+  <media:group>
+   <media:title>Mansur Yavaş: 'Ben seçmenlerime asla ihanet etmem'</media:title>
+   <media:content url="https://www.youtube.com/v/5ZQs5ABTSu8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/5ZQs5ABTSu8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>CHP'den istifa ederek bağımsız olara Ankara Belediye Başkanlığı'nı sürdüren Mansur Yavaş, Yeni Parti Genel Başkanı Özgür Özel'i ziyaret etti. Yavaş, parti değiştirmektense siyaseti bırakmayı tercih edebilecğeini söyledi. Ankara Büyükşehir Belediye Başkanı, &quot;Eğer insanlar AK Parti'nin adayını seçecek olsalardı onların adayını seçerlerdi. Ben seçmenlerime asla ihanet etmem&quot; dedi. 
+
+#mansuryavaş 
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="1135" average="5.00" min="1" max="5"/>
+    <media:statistics views="63611"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:GtfXvjlQ48s</id>
+  <yt:videoId>GtfXvjlQ48s</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Türkiye'nin Rusya'dan aldığı S-400'ler neden krize neden oldu?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/GtfXvjlQ48s"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-25T14:30:05+00:00</published>
+  <updated>2026-12-26T06:45:24+00:00</updated>
+  <media:group>
+   <media:title>Türkiye'nin Rusya'dan aldığı S-400'ler neden krize neden oldu?</media:title>
+   <media:content url="https://www.youtube.com/v/GtfXvjlQ48s?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/GtfXvjlQ48s/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye'nin 2019'da Rusya'dan S-400 hava savunma sistemlerini satın alması, ABD'nin NATO müttefiki Türkiye'ye yaptırım uygulamasına yol açmış, Washington kısa süre içinde Ankara'yı radara yakalanma olasılığı düşük F-35 savaş uçaklarının üretim programından çıkarmıştı. 
+
+Reuters'ın haberine göre Türkiye şimdi bu sistemleri Endonezya'ya gönderiyor. Türkiye bu sistemlerden kurtulursa F-35 programına dönebilir. 
+
+#s400 #f35 #savunma #abd 
+
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="660" average="5.00" min="1" max="5"/>
+    <media:statistics views="44163"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:UBCuEbGGgto</id>
+  <yt:videoId>UBCuEbGGgto</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Gazeteci Tuğba Tekerek ve Kaos GL yöneticileri tahliye edildi</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/UBCuEbGGgto"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-24T19:57:29+00:00</published>
+  <updated>2026-12-25T07:31:05+00:00</updated>
+  <media:group>
+   <media:title>Gazeteci Tuğba Tekerek ve Kaos GL yöneticileri tahliye edildi</media:title>
+   <media:content url="https://www.youtube.com/v/UBCuEbGGgto?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/UBCuEbGGgto/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Mahkeme, gazeteci Tuğba Tekerek ile LGBTİ+ hakları alanında faaliyet gösteren Kaos GL Derneği'nin yönetim kurulu üyeleri Nedime Erdoğan, Janset Kalan, Umut Derin ve Baran Çağlar Çetinkaya hakkında tahliye kararı verdi.
+
+15 Eylül'den bu yana tutuklu bulunan Tekerek hakkında sekiz yıla kadar hapis cezası isteniyordu. Tekerek ve Kaos GL Yönetim Kurulu Üyesi Nedime Erdoğan, Ankara'daki Sincan Cezaevi'nden tahliye edildikten sonra BBC Türkçe'ye konuştu.
+Video: Aynur Tekin 
+Kapak fotoğrafı: Yusuf Çelik
+
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="448" average="5.00" min="1" max="5"/>
+    <media:statistics views="15060"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Ak70IsQZcDI</id>
+  <yt:videoId>Ak70IsQZcDI</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Av turizmi: Rus avcının 'Anadolu ganimetleri' videosu tepki çekti</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Ak70IsQZcDI"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-24T17:00:03+00:00</published>
+  <updated>2026-12-25T07:28:00+00:00</updated>
+  <media:group>
+   <media:title>Av turizmi: Rus avcının 'Anadolu ganimetleri' videosu tepki çekti</media:title>
+   <media:content url="https://www.youtube.com/v/Ak70IsQZcDI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/Ak70IsQZcDI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Yabancı bir avcının Türkiye’de düzenlediği av gezisinin videosunu yayınlaması av turizmi tartışmalarını yeniden gündeme getirdi. Tarım Bakanlığı’nın her yıl açtığı ihaleler ile dağ keçisi, geyik, yaban domuzu gibi hayvanlar belli sayıda, belli tarih aralıklarında ücreti karşılığında avlanabiliyor. Ancak bu hem dünyada hem Türkiye’de oldukça tartışmalı bir konu. Son görüntülerin tepki çekmesinin ardından Bingöl Valiliği, yaban keçisi ve çengel boynuzlu dağ keçisi için avlanma kotası belirlenmemesi/avlanmanın yasaklanması yönünde taleplerini bakanlığa ilettiklerini duyurdu.
+
+
+
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="1387" average="5.00" min="1" max="5"/>
+    <media:statistics views="79626"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:hOC9xNmnD5E</id>
+  <yt:videoId>hOC9xNmnD5E</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Jeffrey Epstein mankenleri nasıl tuzağa düşürdü?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=hOC9xNmnD5E"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-24T15:00:39+00:00</published>
+  <updated>2026-12-25T12:38:45+00:00</updated>
+  <media:group>
+   <media:title>Jeffrey Epstein mankenleri nasıl tuzağa düşürdü?</media:title>
+   <media:content url="https://www.youtube.com/v/hOC9xNmnD5E?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/hOC9xNmnD5E/hqdefault.jpg" width="480" height="360"/>
+   <media:description>BBC Eye araştırma ekibi, bir yıl boyunca ABD Adalet Bakanlığı tarafından yayımlanan üç milyondan fazla sayfayı ayrıntılı biçimde inceledi. 
+
+14 ülkeden 100'ü aşkın modelle görüştü. Bu modellerin birçoğu yaşadıklarını ilk kez bizimle paylaştı.
+
+Modellerin tanıklıkları ve ABD Adalet Bakanlığı'nın yayımladığı belgeler aracılığıyla, Epstein'in merkezinde uluslararası bir model keşif ağının bulunduğu küresel faaliyetlerinin nasıl işlediğine dair yeni ayrıntıları ortaya koyuyoruz. 
+
+Ayrıca Epstein'in mahkûmiyetinin ardından ilgisini giderek daha fazla Doğu Avrupa ve Rusya'dan genç kadınlara nasıl yönelttiğini de inceliyoruz.
+
+
+
+
+00:00 Jane Doe takma adının arkasındaki kadın
+02:51 “Epstein olayı gündemden düşmeyecek”
+04:31 Roza: “15 yaşında modelliğe başladım”
+05:50 Amerikan rüyası: MC2 ile sözleşme imzalamak
+07:17 Epstein’in Florida’daki evinde fotoğraf çekimi
+09:24 Jeffrey Epstein için çalışmak
+10:10 “Kimse beni dinlemeyecek”
+11:29 Prensler, milyarderler ve siyasetçiler
+12:04 Paris bağlantısı
+14:07 Daniel Siad: Epstein’in Paris’teki model avcısı
+16:46 21 ülkeye 100 model keşif gezisi
+17:05 Ebba’nın Paris’te adalet arayışı
+18:22 “Benim gibi bir kadının kaçış yolu yok”
+19:57 Fransa’nın Daniel Siad hakkında yürüttüğü soruşturma
+23:53 Epstein’in asistanlarından oluşan yakın çevresi
+27:40 Ramsey Elkholy: ABD’deki model ajansı temsilcisi
+32:53 New York moda dünyasındaki bağlantılar
+35:24 Ajans patronu Faith Kates: “Her zaman yanında olacağız”
+35:57 Simona: “Süpermodel olmak istiyordum”
+39:25 Epstein’in adası: “Epstein’e hizmet etmek için oradaydık”
+41:25 Roza’nın Senato’daki açıklaması: Hesap verme çağrısı
+43:46 “Her şey o iki fotoğraf çekimine dayanıyor”
+45:58 Epstein’in MC Squared US’e yaptığı gizli yatırım
+47:13 MC Squared Başkanı Jeff Fuller: Hâlâ sektörde faaliyet gösteriyor
+52:07 Senatör Zellnor Myrie: “Hesap vereceksiniz”
+53:30 “Hayatta kalan tüm kız kardeşlerime”: İletişime geçme çağrısı 
+
+
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="649" average="5.00" min="1" max="5"/>
+    <media:statistics views="87228"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:JkUolq2ZPtc</id>
+  <yt:videoId>JkUolq2ZPtc</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Elon Musk'ın SpaceX Starship roketinden tarihi iniş</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/JkUolq2ZPtc"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-23T14:00:24+00:00</published>
+  <updated>2026-12-24T08:10:37+00:00</updated>
+  <media:group>
+   <media:title>Elon Musk'ın SpaceX Starship roketinden tarihi iniş</media:title>
+   <media:content url="https://www.youtube.com/v/JkUolq2ZPtc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/JkUolq2ZPtc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Elon Musk’ın sahibi oldugu SpaceX, dev Starship roketinin üst ve alt bölümünü ilk kez başarıyla yakaladı. Buna “double catch” yani çifte yakalama deniyor ve şirketin roketi tekrar tekrar uçurabileceği anlamına geliyor.
+
+Starship’in yakın gelecekte bir uçak gibi, insanları ve uyduları günde birkaç sefer yaparak yörüngeye taşıması amaçlanıyor. Bu yüzden inişte her iki bölümün de hasar görmeden yakalanması önemli.
+SpaceX'in halka açık bir şirket haline gelmesinin ardından hissedarları bu uçuşu dikkatle izledi. NASA da aynı şekilde gelişmeleri takip etti. Starship'in ilerlemesi, NASA'nın 2028'de insanları Ay'a indirme girişimi açısından doğrudan sonuçlar doğuruyor. 
+
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="663" average="5.00" min="1" max="5"/>
+    <media:statistics views="44117"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:WrpnFuXnwr4</id>
+  <yt:videoId>WrpnFuXnwr4</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Trump, Eisenkot ile görüşmesinde Türkiye-İsrail ilişkilerine dair konuştu. #donaldtrump #israil</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/WrpnFuXnwr4"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-23T12:06:47+00:00</published>
+  <updated>2026-12-24T07:21:13+00:00</updated>
+  <media:group>
+   <media:title>Trump, Eisenkot ile görüşmesinde Türkiye-İsrail ilişkilerine dair konuştu. #donaldtrump #israil</media:title>
+   <media:content url="https://www.youtube.com/v/WrpnFuXnwr4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/WrpnFuXnwr4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD Başkanı Donald Trump, İsrail'in yeni başbakanı Gadi Eisenkot ile görüştü.
+Eisenkot Trump'ın Netanyahu'dan sonra görüştüğü ilk İsrail başbakanı oldu.
+İsrail başbakanı, Trump'ı &quot;İsrail'in en iyi dostu&quot; olarak nitelendirdi.
+Trump’a Türkiye ve İsrail ilişkileri soruldu.
+ABD Başkanı &quot;İsrail, Türkiye'ye o kadar yakın değil ama ben yakınım&quot; dedi.</media:description>
+   <media:community>
+    <media:starRating count="1359" average="5.00" min="1" max="5"/>
+    <media:statistics views="96571"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:pa51ex16xAk</id>
+  <yt:videoId>pa51ex16xAk</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Yapay zeka bilgisayar korsanlığını nasıl değiştirdi?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=pa51ex16xAk"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-22T15:00:21+00:00</published>
+  <updated>2026-12-22T15:00:22+00:00</updated>
+  <media:group>
+   <media:title>Yapay zeka bilgisayar korsanlığını nasıl değiştirdi?</media:title>
+   <media:content url="https://www.youtube.com/v/pa51ex16xAk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/pa51ex16xAk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Dünyanın en yaygın kullanılan internet teknolojilerinden biri olan PHP’de kritik güvenlik açıklarının keşfedilmesi, yapay zekanın siber güvenlik üzerindeki etkisinin giderek arttığını gözler önüne serdi. 
+
+Araştırmacılar, yapay zeka ajanlarını kullanarak geçmişte bulunması aylar sürebilecek güvenlik açıklarını yalnızca birkaç gün içinde tespit etti. 
+
+Bu durum, acil güvenlik uyarılarının yapılmasının ve bazı internet sitelerinin tedbir amacıyla geçici olarak kapatılmasını sağladı. 
+
+Ancak yapay zeka, siber uzmanlarının daha fazla güvenlik açığı bulmasına yardımcı olurken, veriler, siber suçluların teknolojiyi pek çok kişinin endişe ettiğinden daha yavaş benimsediğine işaret ediyor. 
+
+Nitekim PHP’deki güvenlik açıklarını istismar etmeye yönelik saldırılar ancak güvenlik açıklarının uzmanlar tarafından tanımlanmasından birkaç gün sonra meydana geldi. 
+
+Bu gelişme, giderek daha yetenekli hale gelen yapay zeka sistemlerinin internet güvenliği ekosistemini nasıl hızla dönüştürdüğünü; bu dönüşümün hem sunduğu fırsatları hem de beraberinde getirdiği riskleri ortaya koyuyor.
+
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="506" average="5.00" min="1" max="5"/>
+    <media:statistics views="90499"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:iTX5Q11EDEY</id>
+  <yt:videoId>iTX5Q11EDEY</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Konya'da çöken binada can kaybı ikiye çıktı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/iTX5Q11EDEY"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-22T14:06:40+00:00</published>
+  <updated>2026-12-23T07:36:03+00:00</updated>
+  <media:group>
+   <media:title>Konya'da çöken binada can kaybı ikiye çıktı</media:title>
+   <media:content url="https://www.youtube.com/v/iTX5Q11EDEY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/iTX5Q11EDEY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Konya'da çöken altı katlı binada can kaybı ikiye çıktı. 11 kişi enkazdan çıkarıldı. İçişleri Bakanı Mustafa Çiftçi, Konya'da çökme yaşanan binanın önünde soruları yanıtladı ve &quot;adli ve idari&quot; soruşturmanın sürdüğünü söyledi. Gözaltında olanların kim olduklarına ilişkin ise detay vermedi.
+
+Yapı güçlendirme, deprem güvenliği ve kentsel dönüşüm uzmanı, inşaat mühendisi Sinan Türkkan BBC Türkçe'ye yaptığı açıklamada güçlendirme ruhsatı alınabilmesi için binanın tamamen tahliye edilmesi gerektiğini belirtti.
+
+İçişleri Bakanı Çiftçi ise güçlendirme faaliyeti sırasında içeride apartman sakinlerinin kalmayı sürdürmesinin teknik olarak mümkün olduğunu kaydetti.
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="147" average="5.00" min="1" max="5"/>
+    <media:statistics views="16538"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:tvGAtDC3j9E</id>
+  <yt:videoId>tvGAtDC3j9E</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Vahdettin'in mezarı neden Şam'da?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/tvGAtDC3j9E"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-21T17:00:14+00:00</published>
+  <updated>2026-12-24T21:33:24+00:00</updated>
+  <media:group>
+   <media:title>Vahdettin'in mezarı neden Şam'da?</media:title>
+   <media:content url="https://www.youtube.com/v/tvGAtDC3j9E?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/tvGAtDC3j9E/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Osmanlı İmparatorluğu'nun son padişahı Vahdettin'in Suriye'nin başkenti Şam'daki mezarı, TBMM Başkanı Numan Kurtulmuş ve beraberindeki meclis heyetinin 11 Aralık'ta yaptığı ziyaretle yeniden gündeme geldi.
+
+Peki Vahdettin Türkiye'yi terk ettikten sonra nereye gitti ve mezarı neden Şam’da? 
+
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="660" average="5.00" min="1" max="5"/>
+    <media:statistics views="54024"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:D3JF3wydMVg</id>
+  <yt:videoId>D3JF3wydMVg</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>“Thriftlemek”: Ucuzluk mu, tarz mı?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=D3JF3wydMVg"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-21T15:00:39+00:00</published>
+  <updated>2026-12-24T21:34:47+00:00</updated>
+  <media:group>
+   <media:title>“Thriftlemek”: Ucuzluk mu, tarz mı?</media:title>
+   <media:content url="https://www.youtube.com/v/D3JF3wydMVg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/D3JF3wydMVg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Ankara'da üniversite öğrencisi olan Sude, kıyafetlerinin çoğunu ikinci el pazarlardan alıyor. Gençler arasında bu alışverişe İngilizce'de ikinci el dükkanlarına verilen isim olan &quot;thrift&quot; kelimesinden gelerek &quot;triflemek&quot; deniyor.
+
+BBC Türkçe ekibi Sude ile birlikte Ankara'nın Ulus ilçesindeki bitpazarındaydı. Pazara gelenlerin bir kısmı artan fiyatlar nedeniyle burayı tercih ettiğini söylüyor. Bir kısmı ise mağazalarda bulamadığı eski kıyafetler için burada.
+
+Haber - Video: Efekan Akyüz 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="504" average="5.00" min="1" max="5"/>
+    <media:statistics views="81191"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:gApJAVbE8mY</id>
+  <yt:videoId>gApJAVbE8mY</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Saida Mirziyoyeva Özbekistan'da babasının koltuğuna mı hazırlanıyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/gApJAVbE8mY"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-21T14:11:35+00:00</published>
+  <updated>2026-12-24T21:29:45+00:00</updated>
+  <media:group>
+   <media:title>Saida Mirziyoyeva Özbekistan'da babasının koltuğuna mı hazırlanıyor?</media:title>
+   <media:content url="https://www.youtube.com/v/gApJAVbE8mY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/gApJAVbE8mY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Onu Putin’le, Trump’la, Erdoğanla hatta Papayla yanyana görmek mümkün. 
+Önemli toplantılara katılıyor ve Özbekistanı temsil ediyor… Tam bir televizyon şovuna dönüşen G20 zirvesinde de dikkatleri üzerine çekmeyi başardı.  Özbekistan Cumhurbaşkanı Şevket Mirziyoyev'in en büyük kızı. Adı Saida Mirziyoyeva
+Sosyal medya için Çok iyi editlenmiş slow motion videolarıyla sık sık karşımıza çıkıyor.  Peki Kim bu Saida Mirziyoyeva ve yakın gelecekte babasının görevini devralacak mı?
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="1648" average="5.00" min="1" max="5"/>
+    <media:statistics views="138252"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Emrjr9yRmgc</id>
+  <yt:videoId>Emrjr9yRmgc</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Dünyanın ilk Bruce Lee heykeli</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Emrjr9yRmgc"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-20T07:00:39+00:00</published>
+  <updated>2026-12-20T07:00:39+00:00</updated>
+  <media:group>
+   <media:title>Dünyanın ilk Bruce Lee heykeli</media:title>
+   <media:content url="https://www.youtube.com/v/Emrjr9yRmgc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/Emrjr9yRmgc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bosna Hersek'in Mostar kentinde, efsane dövüş sanatçıs Bruce Lee'nin heykeli 2005'ten beri ziyaretçilerin ilgi odağı.
+
+Peki bu heykelin Osmanlı köprüsüyle meşhur bu Orta Çağ yerleşiminde ne işi var?
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i
+
+#bbctürkçe #brucelee #mostar</media:description>
+   <media:community>
+    <media:starRating count="275" average="5.00" min="1" max="5"/>
+    <media:statistics views="17538"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Y9qm5JYdAy4</id>
+  <yt:videoId>Y9qm5JYdAy4</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Ferda Salık: 'Eğitimin Nobeli'ne aday gösterilen öğretmen</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Y9qm5JYdAy4"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-19T13:00:08+00:00</published>
+  <updated>2026-12-22T22:09:37+00:00</updated>
+  <media:group>
+   <media:title>Ferda Salık: 'Eğitimin Nobeli'ne aday gösterilen öğretmen</media:title>
+   <media:content url="https://www.youtube.com/v/Y9qm5JYdAy4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/Y9qm5JYdAy4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>20 çocuklu aileden uluslararası ödül listesine: Diyarbakırlı öğretmen Ferda Salık'ın hikayesi
+ 
+Diyarbakır'da görev yapan tarih öğretmeni Ferda Salık, dünyanın farklı ülkelerinden öğretmenlerin başvurduğu Küresel Öğretmen Ödülü'nün (Global Teacher Prize) 50 kişilik listesine seçildi.
+Çocukluğunda eğitimine ara vermek zorunda kalan Salık, bugün özellikle kız öğrencilerin özgüven kazanmalarını ve toplumsal hayata katılmalarını amaçlayan projeler yürütüyor. Küresel Öğretmen Ödülü'ne bu yıl 125 ülkeden yaklaşık 20 bin öğretmen başvurdu.
+Türkiye'nin de aralarında bulunduğu 36 ülkeden 50 öğretmen, ödülün bir sonraki aşamasına katılmaya hak kazandı.
+Bu isimlerden biri, Diyarbakır Şehit Halit Gülser Kız Anadolu İmam Hatip Lisesi'nde tarih öğretmenliği yapan Ferda Salık.
+Salık, öğrencileriyle birlikte tarih, kültür, çevre bilinci ve su tasarrufu alanlarında projeler geliştiriyor.
+Bu çalışmaların önemli bir bölümünde kız öğrencilerin aktif rol almasını hedefliyor.  BBC Türkçe, Ferda Salık ve projelerinde yer alan üç öğrencisiyle Diyarbakır'da görüştü. 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="321" average="5.00" min="1" max="5"/>
+    <media:statistics views="10450"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

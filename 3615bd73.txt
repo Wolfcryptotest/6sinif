@@ -1,0 +1,343 @@
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title type="text">ntv.com.tr</title>
+  <subtitle type="text">NTV Haber - Türkiye ve Dünya Gündemi Güncel Son Dakika Haberleri - Editörün Seçimi</subtitle>
+  <id>https://www.ntv.com.tr</id>
+  <rights type="text">Telif Hakkı 2026 https://www.ntv.com.tr</rights>
+  <updated>2026-12-26T23:45:47+03:00</updated>
+  <link rel="alternate">https://www.ntv.com.tr/rss</link>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/denize-dusen-bebegin-pesine-buz-gibi-suya-atladi-1757404</id>
+    <title type="text">Denize düşen bebeğin peşine buz gibi suya atladı</title>
+    <summary type="text">Fatih'te bebek arabasıyla denize düşen 1 yaşındaki Erdem Uzda'nın annesinin çığlıklarını duyup suya atlayan Kadir Özkaya, bebeği kurtarıldı. Hastaneye kaldırılan bebeğin hayati tehlikesi sürüyor. </summary>
+    <published>2026-12-26T23:35:37+03:00</published>
+    <updated>2026-12-26T23:35:37+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/denize-dusen-bebegin-pesine-buz-gibi-suya-atladi-1757404" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-26232620-520820(2).png?width=930&format=webp" class="type:primaryImage" alt="Denize düşen bebeğin peşine buz gibi suya atladı" />
+<p>Fatih'te bebek arabasıyla denize düşen 1 yaşındaki Erdem Uzda'nın annesinin çığlıklarını duyup suya atlayan Kadir Özkaya, bebeği kurtarıldı. Hastaneye kaldırılan bebeğin hayati tehlikesi sürüyor. </p>
+<p>Cibali Mahallesi'ndeki Şair Nedim Parkı'na ailesiyle gezmeye gelen Dilan M.'nin bir yaşındaki bebeği henüz bilinmeyen nedenle bebek arabasıyla denize düştü.</p><p>&nbsp;</p><p>Bu sırada çevrede bulunan Kadir Özkaya, suya atlayarak bebeği denizden çıkardı.</p><p>&nbsp;</p><p>İhbar üzerine olay yerine gelen sağlık ekiplerince ilk müdahalesi yapılan bebek hastaneye kaldırıldı. Bir süre suda nefessiz kaldığı belirlenen bebeğin hayati tehlikesinin devam ettiği öğrenildi.</p>
+<p><strong>KURTARMA ANI KAMERADA</strong></p><p>&nbsp;</p><p>Yaşananlar bir vatandaşın cep telefonu kamerasına yansıdı. Görüntülerde, Kadir Özkaya'nın bebeği kurtarma anları görülürken, yakınlarının da denizden çıkan Özkaya'ya sarıldıkları anlar yer aldı. Polis ekiplerinin olayla ilgili incelemesi sürüyor.</p><p>&nbsp;</p><p>Polis ekiplerinin olayla ilgili çalışması sürüyor.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-26232620-520820(2).png" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-sayisal-loto-sonuclari-aciklandi-dev-ikramiye-sahibini-buldu-mu-mpi-cilgin-sayisal-loto-sorgulama-1757399</id>
+    <title type="text">Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 24 Ağustos 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı</title>
+    <summary type="text">Milyonların hayalini süsleyen Çılgın Sayısal Loto çekilişi tamamlandı. Büyük ikramiye miktarının katlanarak büyüdüğü çekilişte şanslı rakamlar belli oldu. Biletinizi sorgulamak ve kazanan numaraları görmek için Milli Piyango İdaresi (MPİ) üzerinden bilet numaranızı sorgulayabilirsiniz. İşte Sayısal Loto sonuçları bilet sorgulama ekranı.</summary>
+    <published>2026-12-26T21:42:54+03:00</published>
+    <updated>2026-12-26T21:42:54+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-sayisal-loto-sonuclari-aciklandi-dev-ikramiye-sahibini-buldu-mu-mpi-cilgin-sayisal-loto-sorgulama-1757399" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/sayisal-loto-cekilis-362132.jpg?width=930&format=webp" class="type:primaryImage" alt="Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? MPİ Çılgın Sayısal Loto sorgulama" />
+<p>Çılgın Sayısal Loto çekilişi tamamlandı. Büyük ikramiye miktarının katlanarak büyüdüğü çekilişte şanslı rakamlar belli oldu. İşte Sayısal Loto sonuçları bilet sorgulama ekranı.</p>
+<p>Devasa ikramiye tutarlarıyla Türkiye'nin en popüler şans oyunlarından biri olan Çılgın Sayısal Loto'da heyecanlı bekleyiş sona erdi. Noter huzurunda ve canlı yayında gerçekleştirilen çekilişle birlikte haftanın kazandıran numaraları belli oldu. Oynadığı kupona güvenen şans oyunu severler, Sayısal Loto sonuçları ekranından biletlerini kontrol etmeye başladı. 6 bilen çıkıp çıkmadığı, ikramiyenin bir sonraki çekilişe devredip devretmediği ve ikramiye dağılım tablosu Milli Piyango TV ve <a href="https://www.millipiyangoonline.com/sayisal-loto/cekilis-sonuclari">resmi web sitesinde</a> yayınlandı. Bilet numaranız ile kazanç durumunuzu kontrol etmek için resmi sorgulama ekranını ziyaret edebilirsiniz.</p>
+<p>26 Aralık çekiliş sonuçları: 8, 26, 31, 39, 44, 71, Joker 63, SüperStar 37</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/sayisal-loto-cekilis-362132.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/boluda-atv-kazasi-mhp-myk-yedek-uyesi-hayatini-kaybetti-1757398</id>
+    <title type="text">Bolu’da ATV kazası. MHP MYK yedek üyesi hayatını kaybetti</title>
+    <summary type="text">Bolu'nun Mudurnu ilçesinde meydana gelen ATV kazasında MHP MYK yedek üyesi Mesut Gönül hayatını kaybetti, 1 kişi yaralandı.</summary>
+    <published>2026-12-26T21:28:35+03:00</published>
+    <updated>2026-12-26T21:28:35+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/boluda-atv-kazasi-mhp-myk-yedek-uyesi-hayatini-kaybetti-1757398" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/AA-20261226-43464230-43464229-BOLUDA_ATV_KAZASINDA_MHP_MYK_YEDEK_UYESI_MESUT_GONUL_HAYATINI_KAYBETTI-366586.jpg?width=930&format=webp" class="type:primaryImage" alt="Bolu’da ATV kazası. MHP MYK yedek üyesi hayatını kaybetti" />
+<p>Bolu'nun Mudurnu ilçesinde meydana gelen ATV kazasında MHP MYK yedek üyesi Mesut Gönül hayatını kaybetti, 1 kişi yaralandı.</p>
+<p>Örencik köyü mevkisinde ATV'nin devrildiği ihbarı üzerine bölgeye sağlık, Jandarma Arama Kurtarma (JAK), AFAD, UMKE ve itfaiye ekipleri sevk edildi.</p><p>&nbsp;</p><p>Bölgede çalışma başlatan ekipler, devrilen ATV'nin yakınında 2 kişiye ulaştı.</p><p>&nbsp;</p><p>Sağlık personelinin ilk müdahalesinin ardından 2 yaralı, Bolu İzzet Baysal Eğitim ve Araştırma Hastanesi'ne kaldırıldı.</p><p>&nbsp;</p><p>Yaralılardan MHP MYK yedek üyesi Mesut Gönül (45) müdahalelere rağmen kurtarılamadı, M.U. (36) ise tedavi altına alındı.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/AA-20261226-43464230-43464229-BOLUDA_ATV_KAZASINDA_MHP_MYK_YEDEK_UYESI_MESUT_GONUL_HAYATINI_KAYBETTI-366586.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/trabzonda-bir-gunde-20-ortu-yangini-bir-itfaiyeci-yaralandi-1757395</id>
+    <title type="text">Trabzon'da bir günde 20 örtü yangını. Bir itfaiyeci yaralandı</title>
+    <summary type="text">Trabzon’un 8 ilçesinde bir günde 20 örtü ve ot yangını yaşandı. Ortahisar ilçesinde yangına müdahale ettiği sırada dengesini kaybederek düşen itfaiye eri yaralandı.</summary>
+    <published>2026-12-26T23:23:24+03:00</published>
+    <updated>2026-12-26T23:23:24+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/trabzonda-bir-gunde-20-ortu-yangini-bir-itfaiyeci-yaralandi-1757395" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/AW863035_01-353796.jpg?width=930&format=webp" class="type:primaryImage" alt="Trabzon'da bir günde 20 örtü yangını. Bir itfaiyeci yaralandı" />
+<p>Trabzon’un 8 ilçesinde bir günde 20 örtü ve ot yangını yaşandı. Ortahisar ilçesinde yangına müdahale ettiği sırada dengesini kaybederek düşen itfaiye eri yaralandı.</p>
+<p>Trabzon ii genelinde bir çok noktada gün boyunca çok sayıda ot, örtü ve orman yangını çıktı.&nbsp;<br><br>Büyükşehir Belediyesi İtfaiye Daire Başkanlığı ekipleri 8 ilçede toplam 20 olaya müdahale ederek tamamını kontrol altına aldı. itfaiye ekipleri, bir kıvılcımın çok büyük bir felakete dönüşebileceği konusunda özellikle kuru ot ve bahçe atığı yakan vatandaşları uyardı. İtfaiye kayıtlarına göre gün içerisinde Ortahisar, Vakfıkebir, Araklı, Akçaabat, Hayrat, Arsin, Of ve Çarşıbaşı ilçelerinde toplam 20 yangın meydana geldi.&nbsp;<br><br>Müdahale edilen olaylar arasında ot, örtü ve orman yangınlarının yanı sıra ev, baca, kalorifer kazan dairesi, çöplük ve kuru atık yangınları da yer aldı. Araklı ilçesinde Birlik ve Hasköy mahalleleri sınırlarında meydana gelen örtü yangınına müdahale eden ekipler, söndürme çalışmalarını tamamladıktan sonra bölgeyi orman ekiplerine teslim etti.<br>&nbsp;</p><p>Büyükşehir Belediyesi İtfaiye Daire Başkanlığından yapılan açıklamada, özellikle kuru otların, yaprakların ve bitki örtüsünün bulunduğu alanlarda kontrolsüz şekilde yakılan ateşlerin kısa sürede büyüyerek geniş alanlara yayılabileceğine dikkat çekilirken, vatandaşlardan anız, kuru ot, bahçe atığı ve çöp yakmamaları, ormanlık alanlarda ateş yakmamaları, söndürülmemiş sigara izmaritlerini doğaya atmamaları ve yakılan ateşi kontrolsüz bırakmamaları istendi.<br><br><strong>BİR İTFAİYE ERİ YARALANDI</strong><br><br>Ortahisar ilçesi Dolaylı Mahallesi'ndeki yangını söndürmek için bölgeye sevk edilen itfaiye ekiplerinden Y.E.K. (33) alevlere müdahale ettiği esnada düşerek yaralandı.<br>&nbsp;</p><p>Çevredeki ekiplerin ihbarı üzerine olay yerine sağlık ekipleri sevk edildi. Kafa travması geçirdiği belirlenen yaralı itfaiye eri, olay yerindeki ilk müdahalesinin ardından ambulansla Fatih Devlet Hastanesi'ne kaldırılarak tedavi altına alındı.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/AW863035_01-353796.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-izmirde-taksi-esnafiyla-gorustu-1757391</id>
+    <title type="text">Cumhurbaşkanı Erdoğan, İzmir'de taksi esnafıyla görüştü</title>
+    <summary type="text">Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir ziyareti kapsamında Adnan Menderes Havalimanı Taksi Durağı'nda taksi esnafıyla bir araya geldi.</summary>
+    <published>2026-12-26T19:53:56+03:00</published>
+    <updated>2026-12-26T19:53:56+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-izmirde-taksi-esnafiyla-gorustu-1757391" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/taksici-906941(2).jpg?width=930&format=webp" class="type:primaryImage" alt="Cumhurbaşkanı Erdoğan, İzmir'de taksi esnafıyla görüştü" />
+<p>Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir ziyareti kapsamında Adnan Menderes Havalimanı Taksi Durağı'nda taksi esnafıyla bir araya geldi.</p>
+<p>Cumhurbaşkanı Erdoğan, İzmir programı kapsamında Adnan Menderes Havalimanı Taksi Durağı'nı ziyaret ederek taksi esnafıyla sohbet etti. Yaklaşık 10 dakika süren görüşmede esnafın sorunlarını dinleyen Erdoğan, iletilen talepleri tek tek not aldırdı. Cumhurbaşkanı Erdoğan, ziyaret sırasında taksicilere incir ikram etti.<br>&nbsp;</p><p>Ziyarete ilişkin açıklamalarda bulunan İzmir Şoförler ve Otomobilciler Esnaf Odası Başkanı Erkan Özkan, "Cumhurbaşkanımız Sayın Recep Tayyip Erdoğan'ı, İzmir'e teşrifleri vesilesiyle Adnan Menderes Havalimanı Taksi Durağımızda esnaf kardeşlerimizle birlikte karşıladık. Yaklaşık 10 dakika boyunca bizlerle sohbet eden Sayın Cumhurbaşkanımıza esnafımızın yaşadığı sorunları, taleplerimizi ve beklentilerimizi ilk ağızdan ilettik. Sayın Cumhurbaşkanımız, esnafımızın sorunlarını büyük bir hassasiyetle dinleyerek kendilerine ilettiğimiz hususları tek tek not aldırdı. Ayrıca esnaf kardeşlerimize incir ikramında bulunarak bizlerle samimi ve sıcak bir sohbet gerçekleştirdi." dedi.<br>&nbsp;</p><p>Buluşmanın gerçekleşmesine katkı sağlayan AK Parti İzmir İl Başkanı Bilal Saygılı'ya teşekkür eden Özkan, Cumhurbaşkanı Erdoğan'a da taksi esnafının sorunlarını dinleyerek kendilerine zaman ayırmasından dolayı teşekkürlerini iletti.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/taksici-906941(2).jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-yavru-akdeniz-foku-aglara-takildi-1757390</id>
+    <title type="text">Yavru Akdeniz foku ağlara takıldı</title>
+    <summary type="text">Aydın Didim'de denize açılan balıkçıların ağlarına yavru bir Akdeniz foku takıldı. Fok bir süre sonra teknedekilerin de yardımıyla denize atladı.</summary>
+    <published>2026-12-26T19:36:49+03:00</published>
+    <updated>2026-12-26T19:36:49+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-yavru-akdeniz-foku-aglara-takildi-1757390" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/BALIKCILARIN-AGINA-TAKILAN-YAVRU-FOK-DEN_1679473_499408-145701(2).jpg?width=930&format=webp" class="type:primaryImage" alt="Yavru Akdeniz foku ağlara takıldı" />
+<p>Aydın Didim'de denize açılan balıkçıların ağlarına yavru bir Akdeniz foku takıldı. Fok bir süre sonra teknedekilerin de yardımıyla denize atladı.</p>
+<p>Yaklaşık 30 kişilik grup, gırgır teknesiyle balık avı için Mavişehir açıklarına açıldı.&nbsp;</p><p>&nbsp;</p><p>Balıkçılar, av için attıkları ağı tekrar tekneye çektikleri sırada sardalya ve kupes balıklarının arasında bir de fok olduğunu fark etti.</p><p>&nbsp;</p><p>Küçük balıkların arasında hareket eden fok, teknedekilerin de yardımıyla tekrar suyla buluştu.</p>
+<p>Çekim için teknede bulunan içerik üreticisi ve dalgıç Turgay Erbaş, o anları kayda aldı.</p><p>&nbsp;</p><p>Teknedeki balıkçıların foku görünce büyük bir heyecan yaşadığı ve "tombişim", "hadi tombişim" diye seslendiği görüldü.</p><p>&nbsp;</p><p><strong>ERBAŞ, O ANLARI ANLATTI</strong></p><p>&nbsp;</p><p>Turgay Erbaş, 36 senedir profesyonel dalgıç olarak su altında çalıştığını söyledi.</p><p>&nbsp;</p><p>Arkadaşlarının tavsiyesi üzerine Ege'de çekime gittiğini anlatan Erbaş, "Bu sefer de şansımıza ağımızı attıktan sonra sardalya ve kupes arasında fok balığıyla karşılaştık. Bizim için çok sevinçli ve gurur verici bir olay oldu. Çok mutlu olduk. Tayfalarla 'tombiş tombiş' diye severek onu denize ağırladık. Tekrar onu doğaya salıverdiğimiz için çok mutluyuz, huzurluyuz. Balığın arasından fokla karşılaşmak bizim için çok büyük bir sürpriz oldu." diye konuştu.</p><p>&nbsp;</p><p>Çekimi 10 gün önce yaptığını, aktif olarak içerik üreticiliği yaptığını belirten Erbaş, "Paylaştım. Bu kadar etkileşim olacağını tahmin edemedim. Ben de şoktayım. Bu kadar videonun izlenmesi benim açımdan gurur verici oldu. Tüm emekçi arkadaşlarıma bana yardımlarından dolayı çok çok teşekkür ediyorum." ifadelerini kullandı.</p>
+<p>İzmir Katip Çelebi Üniversitesi Su Ürünleri Fakültesi Dekanı Prof. Dr. Tansel Tanrıkulu da Akdeniz foklarının, özellikle üremelerine elverişli coğrafi yapıya sahip Ege kıyılarında yaşayan nadir deniz memelilerinden olduğunu belirtti.</p><p><br>Fokların genellikle insanlardan uzak duran, zeki ve sakin memeliler olduğunu, ıssız ve karanlık kaya mağaralarında ürediklerini ve çoğunlukla tek yavru büyüttüklerini anlatan Tanrıkulu, şunları kaydetti:</p><p>&nbsp;</p><p>&nbsp;</p><p>"Yavru foklar insanlara karşı daha uysal bir tavra sahiptir. Ergin foklar ise insanlar ve yerleşim alanlarından mümkün olduğunca uzak durur. Karşılaşma kaçınılmaz olunca erişkin fok tehditkar sesler çıkararak ve hareketler yaparak uzak durma uyarısında bulunur. Sakin, sessiz, zeki ve sevimli görülen bu memelilerin sonuçta vahşi hayvanlar olduğunu unutmayalım ve ona göre davranalım. Özellikle burada olduğu gibi balıkçılarımızın hayvan sevgisi ve hoşgörülü yaklaşımı da doğal hayata büyük katkı sağlamaktadır. Sonuçta yaşamda hep beraber doğada yaşıyoruz bu nedenle birbirimize karşı hoşgörülü ve bilinçli davranmak en akılcı ve insani yaklaşımdır."</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/BALIKCILARIN-AGINA-TAKILAN-YAVRU-FOK-DEN_1679473_499408-145701(2).jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/isparta-merkezli-6-ilde-kacak-medikal-urun-operasyonu-11i-uzman-doktor-21-gozalti-1757389</id>
+    <title type="text">Isparta merkezli 6 ilde kaçak medikal ürün operasyonu: 11'i uzman doktor 21 gözaltı</title>
+    <summary type="text">Kaçak emtia soruşturması kapsamında başlatılan incelemeler sonucunda Isparta merkezli 6 ilde eş zamanlı operasyon düzenlendi. Aralarında 11 uzman doktorun bulunduğu 21 şüpheli gözaltına alındı.</summary>
+    <published>2026-12-26T19:19:36+03:00</published>
+    <updated>2026-12-26T19:19:36+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/isparta-merkezli-6-ilde-kacak-medikal-urun-operasyonu-11i-uzman-doktor-21-gozalti-1757389" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/gözaltı-385676-240563.jpg?width=930&format=webp" class="type:primaryImage" alt="Isparta merkezli 6 ilde kaçak medikal ürün operasyonu: 11'i uzman doktor 21 gözaltı" />
+<p>Kaçak emtia soruşturması kapsamında başlatılan incelemeler sonucunda Isparta merkezli 6 ilde eş zamanlı operasyon düzenlendi. Aralarında 11 uzman doktorun bulunduğu 21 şüpheli gözaltına alındı.</p>
+<p>Isparta Cumhuriyet Başsavcılığı tarafından şehre farklı illerden kargo firmaları vasıtasıyla gelen kaçak emtialar hakkında yapılan soruşturmalar kapsamında araç aramalarında ele geçen not ve paraların tespiti üzerine "Suç İşlemek Amacıyla Örgüt Kurma ve Kurulan Örgüte Üye Olma", "Rüşvet" ve "Kamu Kurum ve Kuruluşlarının Zararına Dolandırıcılık" suçlarından soruşturma başlatıldı.&nbsp;<br><br>Soruşturma kapsamında Isparta merkezli 6 ilde düzenlenen operasyonlarda aralarında 11 uzman doktorun da bulunduğu 21 şüpheli gözaltına alındı.</p><p>&nbsp;</p><p><strong>“23 ADRESE OPERSYON DÜZENLENDİ”</strong><br>&nbsp;</p><p>Soruşturmayla ilgili Isparta Cumhuriyet Başsavcılığından yapılan açıklamada, "Tanık beyanları, dijital materyal inceleme raporları, aramalarda elde edilen materyaller, MASAK tespitleri ve ilgili medikal firmalara yönelik incelemeler sonucunda Isparta merkezli olmak üzere İstanbul, Antalya, Burdur, Konya ve Ankara’da toplam 23 adreste eş zamanlı arama, yakalama ve gözaltı işlemleri gerçekleştirildi. Operasyon kapsamında 11 beyin ve sinir cerrahisi uzmanı doktor, 2 kamu görevlisi ile 8 medikal firma sahibi ve yetkilisinin bulunduğu toplam 21 şüpheli gözaltına alındı" denildi.<br>&nbsp;</p><p>Açıklamada soruşturma işlemlerinin çok yönlü ve titizlikle sürdürüldüğü bildirildi.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/gözaltı-385676-240563.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/81-ilde-kacak-ve-sahte-icki-operasyonu-122-supheliye-islem-yapildi-1757388</id>
+    <title type="text">81 ilde kaçak ve sahte içki operasyonu. 122 şüpheliye işlem yapıldı</title>
+    <summary type="text">İçişleri Bakanlığı, ülke genelinde kaçak ve sahte alkollü içkiye yönelik operasyonlarda 13 yasa dışı içki imalathanesinin tespit edildiğini ve 122 şüpheli hakkında adli işlem yapıldığını bildirdi.</summary>
+    <published>2026-12-26T19:00:35+03:00</published>
+    <updated>2026-12-26T19:00:35+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/81-ilde-kacak-ve-sahte-icki-operasyonu-122-supheliye-islem-yapildi-1757388" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-26185708-962316.png?width=930&format=webp" class="type:primaryImage" alt="81 ilde kaçak ve sahte içki operasyonu. 122 şüpheliye işlem yapıldı" />
+<p>İçişleri Bakanlığı, ülke genelinde kaçak ve sahte alkollü içkiye yönelik operasyonlarda 13 yasa dışı içki imalathanesinin tespit edildiğini ve 122 şüpheli hakkında adli işlem yapıldığını bildirdi.</p>
+<p>Bakanlığın açıklamasına göre polis ekipleri, kaçak ve sahte alkollü içki ticareti ile yasa dışı içki üretiminde kullanılan etil alkolün ticaretini önlemek amacıyla, Emniyet Genel Müdürlüğü Kaçakçılık ve Organize Suçlarla Mücadele (KOM) Başkanlığı ile cumhuriyet başsavcılıklarının koordinasyonunda operasyonlar düzenledi.</p><p>&nbsp;</p><p>13 yasa dışı içki imalathanesinin belirlendiği aramalarda 35 bin 920 litre etil alkol, 32 bin 890 litre kaçak ve sahte içki ile 24 bin 423 bandrol ele geçirildi.</p><p>&nbsp;</p><p>Açıklamada, "Vatandaşlarımızın sağlığını tehdit eden kaçak ve sahte içki üreticilerine yönelik mücadelemizi kararlılıkla sürdürüyoruz." ifadesine yer verildi.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-26185708-962316.png" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-suni-gundemlerle-sanal-krizlerle-vakit-kaybedemeyiz-1757387</id>
+    <title type="text">Cumhurbaşkanı Erdoğan: 2027 ülkemiz için çok daha iyi olacak</title>
+    <summary type="text">İzmir İş Dünyası Toplantısı'nda konuşan Cumhurbaşkanı Recep Tayyip Erdoğan, 2027 yılının çok daha iyi olacağını söylerken, "Suni gündemlerle sanal krizlerle vakit kaybedemeyiz" dedi. </summary>
+    <published>2026-12-26T18:27:39+03:00</published>
+    <updated>2026-12-26T18:27:39+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-suni-gundemlerle-sanal-krizlerle-vakit-kaybedemeyiz-1757387" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-26180125-336394.png?width=930&format=webp" class="type:primaryImage" alt="Cumhurbaşkanı Erdoğan: 2027 ülkemiz için çok daha iyi olacak" />
+<p>İzmir İş Dünyası Toplantısı'nda konuşan Cumhurbaşkanı Recep Tayyip Erdoğan, 2027 yılının çok daha iyi olacağını söylerken, "Suni gündemlerle sanal krizlerle vakit kaybedemeyiz" dedi. </p>
+<p>&nbsp;Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir İş Dünyası Toplantısı'nda konuştu.<br><br>Cumhurbaşkanı Erdoğan, “İzmir'in yıllardır onu aşağı çeken ikilikten kurtulması iş dünyasına da olumlu yansıyacaktır. İzmir eşrafının omuz omuza vererek şehrimizi kalkındıracağına inanıyorum.” dedi.&nbsp;<br><br>“2026'da şoklar karşısında direncimizi ispat ettik” diyen Erdoğan, “2027'nin ülkemiz için inşallah çok daha iyi bir yıl olacağına inanıyoruz. Olağanüstü bir durum olmazsa 2027'de rüzgar, üretim yapanın, yatırım yapanın, ihracat yapanın arkasından esecek” diye konuştu.&nbsp;<br><br>Reel sektörün yaşadığı sıkıntıları bildiklerini söyleyen Erdoğan, “Finansmana erişimde, maliyette, dönemsel zorlukları iyi biliyoruz. Bunları aşabilmek adına her başlık üzerinde detaylı çalışılıyor, sorunlara çözüm üretme noktasında her enstürümanı devreye alıyoruz. 2027'de pazarlarımız kalkınacak, ihracatçılarımız siparişleri artacak. Sanayicimizin maliyeti düşecek rekabet gücü yükselecek. Enflasyondaki düşüş hızlandıkça finansman şartları iyileşecek yatırımcımızın önü daha da açılacak. Olağanüstü bir durum olmazsa, rüzgar yatırım, üretim ve ihracat yapanın arkasından esecek.” dedi.&nbsp;<br><br>Erdoğan'ın açıklamalarından öne çıkanlar şöyle;<br><br>2026 yılının bölge için zorlu sınamalara tabi olduğunu belirten Cumhurbaşkanı Erdoğan, “Rusya-Ukrayna savaşı ve İran merkezli kriz başta olmak üzere çatışmalar ekonomiden enerjiye, ticarete kadar birçok soruna yol açtı. Petrol fiyatları tırmandı, küresel faizler son 25 yılın zirvesine ulaştı. Korumacı yaklaşımların yeniden öne çıktığını görüyoruz. Hükümet olarak bu sürecin ekonomimize yansımalarını sınırlı tutmak için birçok adım attık. Dış kırılganlığımızı azalttık, risklerimizi düşürdük. Ekonomimize maliyeti 106 milyar doları bulan 6 Şubat depremlerinin yaralarını sardık. Akaryakıttaki artışı eşel mobil uygulamasıyla devlet olarak biz sırtlandık.” diye konuştu.&nbsp;<br><br>“İzmir'de ihracat bu yıl 21,5 milyar dolar. Önümüzdeki periyotlarda özellikle ihracat tarafında İzmir'in daha iyi noktalara ulaşacağına inanıyorum.”<br><br>“Son 24 yılda İzmir'de 4 yeni organize sanayi bölgesi kurduk. İlan ettiğimiz 5 endüstri bölgesiyle petrokimya, demir-çelik ve kağıt sanayisinde stratejik yatırımların önünü açtık. 76 bin işletmemize 16 milyar lira destek verdik sadece KOSGEB eliyle. Şehrimizde 132 bin kişiye istihdam sağlayan 4 bin 99 proje yatırım teşviklerimizle tamamlandı. 2025 yılı boyunca esnaf ve sanatkarlarımıza tam 176 milyar lira tutarında indirimli kredi kullandırdık. Bugüne kadar yıllık bazda ulaşılan işlem tutarı olarak kayıtlara geçti. Esnaf ve sanatkarlarımıza son 24 yılda sunulan indirimli kredilerin toplam tutarı 934 milyar lirayı buluyor.”<br><br>“2026 şoklar karşısında direncimizi ispat ettiğimiz bir seneydi. 2027'nin ise çok daha iyi bir yıl olacağına inanıyoruz. Uluslararası kuruluşlar enerji fiyatlarında gerileme olacağını öngörüyor. 2027'de rüzgar yatırım yapanın, üretim yapanın, ihracat yapanın arkasından esecek. Türkiye'nin son 24 yılda ekonomide yazdığı başarı hikayesinin temelinde istikrar ve güven ortamı vardır.”<br><br>“Başkalarının gündemi öncelikleri farklı olabilir, Hükümet yıpransın da gerekirse Türkiye'nin ayağı kaysın sorumsuzluğunda olabilir. Popülist söylemlerle hesabı kitabı yapılmamış afaki ifadeler siyaset gemisi yüzdürme gayretinde olabilir. Biz sırtımızda yumurta küfesi taşıyoruz. 24 yıldır hep bu anlayışla hareket ettik. Suni gündemlerle sanal krizlerle vakit kaybetmedik. Türkiye'nin geçmişini karatan içi boş tartışmalarla asla oyalanmadık. Hiç bir projesi, çözüm önerisi olmayanlarla bizim harcayacak vaktimiz yok.Varsın birileri ona buna küfretmeyi maharet sansın. Biz onları dikkate almadık, almayız. ”&nbsp;</p>
+<p>Konak Meydanı’nda düzenlenen toplu açılış töreni ve halk buluşmasının ardından İzmir Büyükşehir Belediyesi’ne geçen Cumhurbaşkanı Erdoğan, Başkanlık Çalışma Ofisi’nde Başkan Cemil Tugay ile bir araya geldi.&nbsp;<br><br>Ziyarette Cumhurbaşkanı Erdoğan’a bakanlar ve İzmir milletvekilleri eşlik etti.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-26180125-336394.png" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/mitten-siber-suclarin-finansal-altyapisina-operasyon-1757386</id>
+    <title type="text">MİT'ten siber suçların finansal altyapısına operasyon</title>
+    <summary type="text">Milli İstihbarat Teşkilatı, siber suçların finansal altyapısına yönelik operasyon düzenledi. Yasa dışı ödeme sistemi deşifre edildi ve sistemin yöneticisi tutuklandı. </summary>
+    <published>2026-12-26T18:55:20+03:00</published>
+    <updated>2026-12-26T18:55:19+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/mitten-siber-suclarin-finansal-altyapisina-operasyon-1757386" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-26170626-572363.png?width=930&format=webp" class="type:primaryImage" alt="MİT'ten siber suçların finansal altyapısına operasyon" />
+<p>Milli İstihbarat Teşkilatı, siber suçların finansal altyapısına yönelik operasyon düzenledi. Yasa dışı ödeme sistemi deşifre edildi ve sistemin yöneticisi tutuklandı. </p>
+<p>Milli İstihbarat Teşkilatı (MİT) siber suçların finansal altyapısına yönelik operasyon gerçekleştirdi.</p><p>&nbsp;</p><p>İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen soruşturma kapsamında gerçekleştirilen operasyonda İstanbul ve Muğla'da dört ayrı adrese baskın düzenlendi.</p><p>&nbsp;</p><p>Bu baskınlarda AlfaSystems isimli ödeme sisteminin yöneticisi ve yazılımcısı olduğu belirtilen V.Ç. ile eşi Y.Ç. gözaltına alındı.</p><p><br>MİT’in yurt dışında bulunan sunuculara yönelik müdahalesiyle 18 internet sitesi devre dışı bırakılırken, Ocak 2021’den itibaren sistemler üzerinden gerçekleştirilen tüm işlemlere ilişkin kayıtlar ele geçirildi.<br>&nbsp;</p><p>MİT, siber suçlarla mücadele faaliyetleri kapsamında suç gelirlerinin transfer edildiği ödeme altyapılarını mercek altına aldı. Yapılan çalışmalarda, birbirinden bağımsız suç yapılanmalarının ortak ödeme sistemlerinden yararlandıkları belirlendi.<br>&nbsp;</p><p>İlk olarak “AlfaSystems” adlı yapıya yönelik inceleme derinleştirildi. Aynı kişi tarafından geliştirilen ve farklı adlar altında faaliyet gösteren ödeme sistemleri ortaya çıkarıldı. Söz konusu sistemlerin 100’den fazla yasa dışı bahis ve kumar sitesine hizmet verdiği, aynı zamanda dolandırıcılık faaliyetlerinden elde edilen suç gelirlerinin transferinde kullanıldığı tespit edildi.<br>&nbsp;</p><p>MİT, elde ettiği istihbari bulguları MASAK ile paylaştı ve kapsamlı mali analizler gerçekleştirildi. İncelemelerde, yasa dışı ödeme faaliyetlerinde kullanılmak üzere temin edilen yaklaşık 20 bin elektronik para hesabı ile 11 bin 703 banka hesabına ilişkin kayıtlara ulaşıldı.&nbsp;<br>&nbsp;</p><p><strong>ABD’DEKİ FAALİYETLERİ İKİ YIL BOYUNCA TAKİP EDİLDİ</strong></p><p><br>Ödeme sistemlerinin yazılımcısı ve yöneticisi olduğu değerlendirilen V.Ç.'nin takibe alındığı duyurulurken, V.Ç.'nin yaklaşık 2 yıl önce ABD'ye yerleştiği ve buradan faaliyetlerini sürdürdüğü tespit edildi. MİT, şüphelinin faaliyetleri, bağlantıları ve yönettiği sistemleri adım adım takip etti.<br>&nbsp;</p><p>V.Ç.’nin Türkiye’ye döneceği bilgisine ulaşan MİT'in, 23 Aralık'ta İstanbul ve Muğla’da dört ayrı adrese düzenlediği eş zamanlı operasyonla V.Ç. ve eşi Y.Ç. yakalandı. Adreslerde yapılan aramalarda 116 bin 351 ABD doları ve çok sayıda dijital materyal ele geçirilirken, V.Ç.’ye ait kripto para cüzdanında bulunan yaklaşık 30 milyon lira değerindeki kripto varlığa da el konuldu.<br>&nbsp;</p><p>Adli işlemlerin ardından V.Ç. tutuklanırken, eşi Y.Ç. hakkında adli kontrol tedbiri uygulandı.&nbsp;</p>
+<p><strong>18 İNTERNET SİTESİ DEVRE DIŞI BIRAKILDI</strong></p><p><br>Gerçekleştirilen teknik operasyon neticesinde sistemler üzerinden yürütülen para trafiği durdurularak yasa dışı ödeme hizmeti sunan 18 internet sitesi devre dışı bırakıldı.</p><p>&nbsp;</p><p>Ödeme altyapılarının faaliyetlerine son verilmesinin yanı sıra Ocak 2021’den itibaren sistemlerde tutulan tüm işlem kayıtları da muhafaza altına alındı.</p><p>&nbsp;</p><p><strong>SUÇ GELİRLERİNİN TRANSFER AĞI DEŞİFRE EDİLDİ</strong></p><p>&nbsp;</p><p>Sunucular üzerinde gerçekleştirilen incelemelerde, suç gelirlerinin transferinde kullanılan banka hesapları, para hareketleri, tahsilat organizasyonları ve kripto varlık cüzdanlarına ilişkin yüz binlerce işlem kaydına ulaşıldı.</p><p>&nbsp;</p><p>Türkiye’nin farklı bölgelerinde faaliyet gösteren, suç yapılanmaları adına para toplama ve transfer işlemlerini gerçekleştiren finansal aracılara ilişkin bilgiler de elde edildi.</p><p>&nbsp;</p><p>MASAK’ın çalışmaları neticesinde, suç gelirlerinin transferinde kullanıldığı belirlenen banka hesapları kullanıma kapatıldı.</p><p>&nbsp;</p><p>Ele geçirilen kayıtlar sayesinde suç gelirlerinin kimler tarafından toplandığının, hangi hesaplar üzerinden aktarıldığının ve kimlere teslim edildiğinin ortaya çıkarılmasına yönelik çalışmalar başlatıldı.</p>
+<p><strong>TEK ÖDEME ARACISI ÜZERİNDEN 265 MİLYON LİRALIK ÇEKİM</strong></p><p>&nbsp;</p><p>Ele geçirilen kayıtlar, suç gelirlerinin transferinde kullanılan ödeme sistemlerinin ulaştığı finansal boyutu ortaya koyuyor. Sistemde faaliyet gösteren ödeme aracılarından yalnızca birine ait kayıtlarda, 19-23 Aralık tarihlerini kapsayan beş günlük dönemde gerçekleştirilen 24 bin 287 para yatırma işleminin tutarının yaklaşık 84,6 milyon liraya ulaştığı belirlendi.</p><p>&nbsp;</p><p>Aynı aracı üzerinden 1-23 Aralık tarihleri arasında gerçekleştirilen 13 bin 609 para çekme işleminin tutarının ise yaklaşık 265 milyon lira olduğu tespit edildi.<br>&nbsp;</p><p>Söz konusu işlem tutarlarının sistemde faaliyet gösteren yüzlerce ödeme aracısından yalnızca birine ait olduğu belirlenirken, ele geçirilen kayıtlar üzerinde MASAK tarafından yürütülen çalışmalarla sistem genelindeki para trafiğinin toplam hacminin ortaya çıkarılması hedefleniyor.&nbsp;</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-26170626-572363.png" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/turk-savas-ucaklari-romanyadaki-nato-egitim-faaliyetine-katildi-1757370</id>
+    <title type="text">Türk savaş uçakları Romanya'daki NATO eğitim faaliyetine katıldı</title>
+    <summary type="text">Milli Savunma Bakanlığı, Romanya üzerindeki NATO hava sahasında gerçekleştirilen eğitim faaliyetine Türk Hava Kuvvetleri'ne ait uçakların katıldığını açıkladı.</summary>
+    <published>2026-12-26T15:59:38+03:00</published>
+    <updated>2026-12-26T15:20:28+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/turk-savas-ucaklari-romanyadaki-nato-egitim-faaliyetine-katildi-1757370" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/TURK-HAVA-KUVVETLERI-UCAKLARI-ROMANYADA_1679075_499303-891099.jpg?width=930&format=webp" class="type:primaryImage" alt="Türk savaş uçakları Romanya'daki NATO eğitim faaliyetine katıldı" />
+<p>Milli Savunma Bakanlığı, Romanya üzerindeki NATO hava sahasında gerçekleştirilen eğitim faaliyetine Türk Hava Kuvvetleri'ne ait uçakların katıldığını açıkladı.</p>
+<p>Milli Savunma Bakanlığı, Türk Hava Kuvvetleri'nin Romanya üzerindeki NATO hava sahasında gerçekleştirilen eğitim faaliyetine katıldığını duyurdu.</p><p>&nbsp;</p><p>Bakanlığın sosyal medya hesabından "Ortak güvenlik, güçlü iş birliği" başlığıyla yapılan paylaşımda, eğitim faaliyetinin NATO Müttefik Hava Kuvveti Komutanlığı tarafından Artırılmış Teyakkuz Faaliyetleri ile eş güdümlü olarak yürütülen Esnek Caydırıcılık Seçenekleri kapsamında gerçekleştirildiği belirtildi.</p><p>&nbsp;</p><p>Eğitime Hava Kuvvetleri Komutanlığı'na ait iki F-16 savaş uçağı, bir KC-135R tanker uçağı ve bir Havadan İhbar ve Kontrol (HİK) uçağıyla katılım sağlandı.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/TURK-HAVA-KUVVETLERI-UCAKLARI-ROMANYADA_1679075_499303-891099.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/sahte-icki-operasyonlarinda-bilanco-68-bin-810-litre-alkol-ele-gecirildi-1757373</id>
+    <title type="text">Sahte içki operasyonlarında bilanço: 68 bin 810 litre alkol ele geçirildi</title>
+    <summary type="text">Türkiye genelinde düzenlenen kaçak ve sahte içki operasyonlarında 13 yasa dışı içki imalathanesi ortaya çıkarıldı. 122 şüpheli hakkında adli işlem yapıldı.</summary>
+    <published>2026-12-26T15:59:20+03:00</published>
+    <updated>2026-12-26T15:59:19+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/sahte-icki-operasyonlarinda-bilanco-68-bin-810-litre-alkol-ele-gecirildi-1757373" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-26155107-346490.png?width=930&format=webp" class="type:primaryImage" alt="Sahte içki operasyonlarında bilanço: 68 bin 810 litre alkol ele geçirildi" />
+<p>Türkiye genelinde düzenlenen kaçak ve sahte içki operasyonlarında 13 yasa dışı içki imalathanesi ortaya çıkarıldı. 122 şüpheli hakkında adli işlem yapıldı.</p>
+<p>İçişleri Bakanlığı, ülke genelinde alkollü içki kaçakçılığı ve sahteciliğine karşı düzenlenen operasyonlarda 122 şüpheli hakkında adli işlem yapıldığını açıkladı.</p><p>&nbsp;</p><p>Emniyet Genel Müdürlüğü Kaçakçılık ve Organize Suçlarla Mücadele (KOM) Başkanlığı ile cumhuriyet başsavcılıkları koordinesinde düzenlenen operasyonlarda, kaçak ve sahte içki üretiminin yanı sıra yasa dışı etil alkol ticaretinin engellenmesi amaçlandı.</p><p>&nbsp;</p><p><strong>13 YASA DIŞI İMALATHANE ORTAYA ÇIKARILDI</strong></p><p>&nbsp;</p><p>Adreslerde yapılan aramalarda 35 bin 920 litre etil alkol, 32 bin 890 litre kaçak ve sahte alkollü içki olmak üzere toplam 68 bin 810 litre alkol ele geçirildi.</p><p>&nbsp;</p><p>Aramalarda ayrıca 24 bin 423 bandrol ele geçirilirken 13 yasa dışı alkollü içki imalathanesi ortaya çıkarıldı.</p><p>&nbsp;</p><p>İçişleri Bakanlığı'nın sosyal medya hesabından yapılan açıklamada, "Vatandaşlarımızın sağlığını tehdit eden kaçak ve sahte alkol üreticilerine yönelik mücadelemizi kararlılıkla sürdürüyoruz." denildi.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-26155107-346490.png" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/eminevimin-kurucusu-a-emin-ustun-dualarla-anildi-1757372</id>
+    <title type="text">Eminevim’in kurucusu A. Emin Üstün dualarla anıldı</title>
+    <summary type="text">Eminevim’in kurucusu A. Emin Üstün, vefatının yedinci yıl dönümünde düzenlenen programda anıldı.</summary>
+    <published>2026-12-26T15:27:25+03:00</published>
+    <updated>2026-12-26T15:27:25+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/eminevimin-kurucusu-a-emin-ustun-dualarla-anildi-1757372" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/Image-505193.jpg?width=930&format=webp" class="type:primaryImage" alt="Eminevim’in kurucusu A. Emin Üstün dualarla anıldı" />
+<p>Eminevim’in kurucusu A. Emin Üstün, vefatının yedinci yıl dönümünde düzenlenen programda anıldı.</p>
+<p>Eminevim’in kurucusu A. Emin Üstün’ün vefatının yedinci yıl dönümünde Marmara Üniversitesi İlahiyat Fakültesi Camii’nde bir anma programı düzenlendi.</p><p>&nbsp;</p><p>Akşam namazını müteakip gerçekleştirilen ve yoğun katılımın sağlandığı gecede, Kur’an-ı Kerim tilaveti gerçekleştirildi, iş insanı için dualar edildi.</p><p>&nbsp;</p><p>Temeli A. Emin Üstün tarafından atılan Eminevim, bugün 220 şubesi ve 5 bini aşkın çalışanıyla Türkiye’nin dört bir yanında faaliyetlerini sürdürüyor.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/Image-505193.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/bayraktar-akinci-sahin-som-b1-seyir-fuzesiyle-ilk-atis-testinde-hedefi-tam-isabetle-vurdu-1757366</id>
+    <title type="text">Bayraktar AKINCI, ŞAHİN-SOM-B1 seyir füzesiyle ilk atış testinde hedefi tam isabetle vurdu</title>
+    <summary type="text">Bayraktar AKINCI, TÜBİTAK SAGE ve ROKETSAN iş birliğiyle geliştirilen ŞAHİN-SOM-B1 seyir füzesiyle Konya'da gerçekleştirilen ilk atış testini başarıyla tamamladı.</summary>
+    <published>2026-12-26T14:57:08+03:00</published>
+    <updated>2026-12-26T14:56:30+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/bayraktar-akinci-sahin-som-b1-seyir-fuzesiyle-ilk-atis-testinde-hedefi-tam-isabetle-vurdu-1757366" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/ISTANBUL-AKINCI-SAHIN-SOM-B1-SEYIR-FUZE_1679011_499290-401729.jpg?width=930&format=webp" class="type:primaryImage" alt="Bayraktar AKINCI, ŞAHİN-SOM-B1 seyir füzesiyle ilk atış testinde hedefi tam isabetle vurdu" />
+<p>Bayraktar AKINCI, TÜBİTAK SAGE ve ROKETSAN iş birliğiyle geliştirilen ŞAHİN-SOM-B1 seyir füzesiyle Konya'da gerçekleştirilen ilk atış testini başarıyla tamamladı.</p>
+<p>Baykar'ın milli ve özgün olarak geliştirdiği Türkiye'nin taarruzi insansız hava aracı (TİHA) Bayraktar AKINCI, test programı kapsamında ŞAHİN-SOM-B1 Seyir Füzesi ile gerçekleştirdiği ilk atış testini tam isabet bularak başarıyla tamamladı.</p><p>&nbsp;</p><p>Baykar tarafından milli ve özgün olarak geliştirilen Akıncı TİHA (Taarruzi İnsansız Hava Aracı), yerli ve milli alt sistemler ile mühimmatların entegrasyonunda stratejik bir eşiği daha aştı.</p><p>&nbsp;</p><p>Akıncı, Tübitak Sage ve Roketsan iş birliği ile geliştirilen ŞAHİN-SOM-B1 Seyir Füzesi ile gerçekleştirilen ilk atış testini icra etti.</p><p>&nbsp;</p><p>Hava aracı Akıncı, test faaliyeti kapsamında Tekirdağ’daki Çorlu Uçuş Eğitim ve Test Merkezinden ŞAHİN-SOM-B1 Füzesi ile ilk atış testini icra etmek için Konya’ya doğru havalandı. Milli TİHA, Konya Karapınar Atış Test Sahasında gerçekleştirilen ilk atış testinde ŞAHİN-SOM-B1 ile belirlenen hedefi tam isabetle vurdu.</p><p>&nbsp;</p><p>Akıncı, atış testinin başarıyla tamamlanmasının ardından test merkezine geri döndü. Bu test ile hava aracı, hava savunma sistemlerinin etkili menziline girmeden kritik hedeflere hassasiyetle angaje olma yeteneğini ileri seviyeye taşıdı.</p><p>&nbsp;</p><p><strong>MİLLİ MÜHİMMAT ÇEŞİTLİLİĞİ</strong></p><p>&nbsp;</p><p>Bugüne kadar milli TİHA’nın geliştirme ve mühimmat entegrasyon faaliyetleri kapsamında MAM-L, MAM-L TV, MAM-T, MAM-T IIR/TV, MAM-C, TOLUN mühimmat ailesi, TEBER-81, TEBER-82, LAÇİN, LGK-81, LGK-82, HGK-82, GÖKÇE Güdüm Kiti, GÖZDE Güdüm Kiti, KGK-82-SİHA, İHA-300 Süpersonik Füze, İHA-230 Süpersonik Füze, TV arayıcı ve lazer arayıcı başlıklı İHA-122 Süpersonik Füze, ÇAKIR Seyir Füzesi, EREN Yüksek Hızlı Çok Amaçlı Dolanan Mühimmat, KEMANKEŞ Yapay Zekâ Destekli Mini Seyir Füzesi ailesi, SUNGUR Hava Savunma Füzesi, ORKA Yeni Nesil Hafif Sınıf Torpido ve en son ŞAHİN-SOM-B1 Füzesi başarıyla entegre edildi.</p><p>&nbsp;</p><p>Farklı menzil, güdüm ve harp başlığı seçeneklerine sahip bu milli mühimmat çeşitliliği sayesinde Akıncı, farklı hedef türlerine yönelik harekât ve taarruz kabiliyetini arttırmaya devam ediyor.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/ISTANBUL-AKINCI-SAHIN-SOM-B1-SEYIR-FUZE_1679011_499290-401729.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/kaan-p1in-ucusundan-yeni-goruntuler-1757363</id>
+    <title type="text">KAAN P1'in uçuşundan yeni görüntüler</title>
+    <summary type="text">Savunma Sanayii Başkanlığı (SSB), KAAN P1'in uçuşuna ilişkin yeni görüntüleri paylaştı.</summary>
+    <published>2026-12-26T14:55:28+03:00</published>
+    <updated>2026-12-26T14:34:18+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/kaan-p1in-ucusundan-yeni-goruntuler-1757363" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/SSBDEN-KAAN-PAYLASIMI_1678933_499273-796713.jpg?width=930&format=webp" class="type:primaryImage" alt="KAAN P1'in uçuşundan yeni görüntüler" />
+<p>Savunma Sanayii Başkanlığı (SSB), KAAN P1'in uçuşuna ilişkin yeni görüntüleri paylaştı.</p>
+<p>KAAN P1'in uçuşuna ilişkin bugün de yeni bir görüntü paylaşıldı.</p><p>&nbsp;</p><p>Savunma Sanayii Başkanlığı (SSB) sosyal medya hesabından paylaşılan görüntülere ilişkin, "Her karesinde emek var, her saniyesinde gurur. Yıllarca bu an için çalıştık. Şimdi daha fazlası için çalışmaya devam ediyoruz" açıklaması yapıldı.</p><p>&nbsp;</p><p>Görüntülerde ise "KAAN göklerde, güçlü Türkiye" notunun ardından KAAN P1'in test uçuşuna yer verildi.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/SSBDEN-KAAN-PAYLASIMI_1678933_499273-796713.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/video-uludagda-telesiyej-arizasi-1757348</id>
+    <title type="text">Uludağ'da telesiyej arızası</title>
+    <summary type="text">Uludağ'da bir otele ait telesiyejde arıza meydana geldi. Arıza nedeniyle 64 tatilci tellerde mahsur kaldı.</summary>
+    <published>2026-12-26T13:55:44+03:00</published>
+    <updated>2026-12-26T13:55:28+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/video-uludagda-telesiyej-arizasi-1757348" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/uludag-3-342911.jpg?width=930&format=webp" class="type:primaryImage" alt="Uludağ'da telesiyej arızası" />
+<p>Uludağ'da bir otele ait telesiyejde arıza meydana geldi. Arıza nedeniyle 64 tatilci tellerde mahsur kaldı.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/uludag-3-342911.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-izmiri-kalbimizden-hicbir-zaman-cikarmadik-1757349</id>
+    <title type="text">Cumhurbaşkanı Erdoğan, İzmir'e yeni projeleri açıkladı: "Tarihi dönüm noktası"</title>
+    <summary type="text">Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir'de Toplu Açılış Töreni'nde yaptığı konuşmada şehre kazandırılacak yeni projeleri açıkladı.</summary>
+    <published>2026-12-26T15:06:02+03:00</published>
+    <updated>2026-12-26T15:06:02+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-izmiri-kalbimizden-hicbir-zaman-cikarmadik-1757349" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/AA-20261226-43461496-43461485-IZMIR_EGITIM_YATIRIMLARI_TOPLU_ACILIS_TORENI-381984.jpg?width=930&format=webp" class="type:primaryImage" alt="Cumhurbaşkanı Erdoğan, İzmir'e yeni projeleri açıkladı: "Tarihi dönüm noktası"" />
+<p>Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir'de Toplu Açılış Töreni'nde yaptığı konuşmada şehre kazandırılacak yeni projeleri açıkladı.</p>
+<p>Cumhurbaşkanı Recep Tayyip Erdoğan, iki ay önce AK Parti'ye geçen İzmir'de Eğitim Yatırımları Toplu Açılış Töreni'nde konuştu. Kentin batıya açılan kapı olduğunu söyleyen Erdoğan, "İzmir'i aklımızdan da kalbimizden de hiçbir zaman çıkarmadık." dedi ve İzmir'in oy oranıyla ilgilenmediklerini ifade etti.</p><p>&nbsp;</p><p>Cumhurbaşkanı Erdoğan, İzmir'e yapılan yatırımlardan bahsederken “Türkiye için siyaset yaptıkların” vurguladı.</p><p>&nbsp;</p><p>Kavga ve gerilim siyasetiyle işlerinin olmadığını söyleyen Erdoğan “Ona buna hakaret edelim gibi bir derdimiz yok. Bunlar ortada gösterebilecekleri eserleri olmayanların siyasetidir.” dedi.</p><figure class="image"><img style="aspect-ratio:3528/2320;" src="https://images.ntv.com.tr/images/AA-20261226-43461563-43461556-TURKISH_PRESIDENT_RECEP_TAYYIP_ERDOGAN-715517.jpg" width="3528" height="2320" data-id="6b2fabb16b29041832da0ca2"><figcaption>Kavgacı siyaset tarzının Türkiye'ye de İzmir'e de faydası olmadığını ifade eden Erdoğan “İzmir şunun kalesiymiş, bunun kalesiymiş. Biz İzmir'de bir tane kale biliriz. O da Kadifekale'dir.” diye konuştu.</figcaption></figure><p><strong>“İZMİR'İN VİTES YÜKSELTMEYE İHTİYACI VAR”</strong></p><p>&nbsp;</p><p>İzmir'in hükümet yatırımlarında olduğu gibi yerel hizmetlerde de artık hızlanmaya, vites yükseltmeye, kayıp yıllarını telafi etmeye ihtiyacı olduğunu ifade eden Erdoğan, “Eski siyaset eskileriyle birlikte geride kalmıştır. Bugün yeni bir gündür ve yeni şeyler söylemek lazım. İzmir'in önünde yeni dönemin kapıları açılmıştır." dedi.</p><p>&nbsp;</p><p>İzmir'de yeni bir hizmet seferberliği başlattıklarını söyleyen Erdoğan, kamu kurum ve kuruluşlarının tamamıyla kenti hak ettiği seviyeye getireceklerini belirtti.&nbsp;</p><p>&nbsp;</p><p>İzmir'de hizmet çıtasını yükseğe taşıyacaklarını aktaran Erdoğan “Bu şehrin kan kaybetmeye tahammülü kalmadı. 26'ı Aralık'ı not edin. Kentin çehresinin nasıl değiştiğini göreceksiniz.” ifadelerini kullandı.</p><p>&nbsp;</p><p><strong>"İKİNCİ ŞEHİR HASTANESİ YAPILACAK"</strong></p><p>&nbsp;</p><p>İzmir'e ikinci şehir hastanesinin açılacağını duyuran Erdoğan, yeni hastanenin adının da Buca Şehir Hastanesi olacağını söyledi. Bin 800 yataklı Buca Şehir Hastanesi'nin Adatepe'de 346 bin metrekarelik alanın üzerine inşa edileceğini söyleyen Erdoğan, “73 yeni sağlık yatırımının da proje, arsa ve ihale süreçleri sürüyor. İnşallah bunlar da nihayete erdiğinde şehrimize yaklaşık 4 bin 405 yatak ve 452 diş üniti ilave kapasite kazandırmış olacağız.” dedi.</p><figure class="image"><img style="aspect-ratio:1200/750;" src="https://images.ntv.com.tr/images/izmir-653206.jpg" width="1200" height="750" data-id="6b2fab716b29041832da0c99"><figcaption>Mustafa Kemal sahil yolunun yeniden düzenleneceğini söyleyen Cumhurbaşkanı Erdoğan, 2027 yılında Marina Kavşağı ile bu kavşakların yapımına başlanacağını açıkladı.</figcaption></figure><p><strong>"İKİNCİ ÇEVRE OTOYOLU İNŞA EDİLECEK"</strong></p><p>&nbsp;</p><p>Mevcut İzmir Çevre Yolu'nun şerit kapasitesini artıracak projelerin 2027 yılının Haziran ayında tamamlanacağını ve yapım aşamasına geçileceğini söyleyen Erdoğan, İzmir Kuzeydoğu Çevre Otoyolu'nu, ikinci Çevre Otoyolu olarak tanımladı ve önemli bir yatırım olacağını ifade etti.</p><p>&nbsp;</p><p><strong>OTOYOLUN UZUNLUĞU 51 KİLOMETRE OLACAK</strong></p><p>&nbsp;</p><p>Menemen'den başlayarak Çiğli, Karşıyaka ve Bornova'nın kuzeyinden geçip Buca'ya kadar uzanacak projenin hazırlıklarına başlayacaklarını söyleyen Erdoğan “41 kilometresi anayol, 10 kilometresi bağlantı yolu olmak üzere 51 kilometre uzunluğunda inşa etmeyi planlıyoruz. Bünyesinde 12 çift tüp tünel, 13 çift viyadük ve 14 kavşağın yer alacağı dev yatırımın ihalesini önümüzdeki yıl gerçekleştirmeyi ümit ediyoruz.” dedi.</p><p>&nbsp;</p><p><strong>İZMİR'E KENTSEL DÖNÜŞÜM DESTEĞİ</strong></p><p>&nbsp;</p><p>“Yarısı Bizden” kampanyasının İzmir'de de başlatıldığını söyleyen Erdoğan, riskli evini yenileyecek herkese 875 bin TL hibe, 875 bin TL avantajlı kredi ve 125 bin lira taşınma desteğiyle toplam 1 milyon 875 bin TL vereceklerini açıkladı. Erdoğan esnaflara ise her iş yeri için 437 bin 500'er lira hibe ve kredi, 125 bin lira taşınma desteğiyle 1 milyon TL ödeme yapacaklarını belirtti.</p><figure class="image"><img style="aspect-ratio:1200/750;" src="https://images.ntv.com.tr/images/konak-835775.jpg" width="1200" height="750" data-id="6b2fab0abe738c7a4b8ce467"><figcaption>Cumhurbaşkanı Erdoğan, Çiğli'de de 41 dönümlük atıl alanın Millet Bahçesi olarak düzenleneceğini ifade etti.</figcaption></figure><p><strong>"MODERN BERTARAF TESİSİ KURULACAK"</strong></p><p>&nbsp;</p><p>Foça'da 15 bin 300 metrekarelik alanı arkeolojik mirasla bütünleşmiş örnek bir Millet Bahçesi haline getireceklerini ifade eden Erdoğan, Harmandalı ve çöp sorununu da şehrin gündeminden çıkaracaklarını belirtti. Gerekli adımların atıldığını söyleyen Erdoğan, modern bir bertaraf tesisi kurulacağını aktardı.</p><p>&nbsp;</p><p><strong>"YAŞAYAN STAT İÇİN İHALE YAPILACAK"</strong></p><p>&nbsp;</p><p>Karşıyaka Stadyumu'nun ihalesinin yakında yapılacağını açıklayan Erdoğan, “Yaşayan Stat” konseptiyle 15 bin kişilik modern stadın açılacağını duyurdu.</p><figure class="image"><img style="aspect-ratio:1200/750;" src="https://images.ntv.com.tr/images/erdoğan1-988402.jpg" width="1200" height="750" data-id="6b2faa55be738c7a4b8ce463"><figcaption>Cumhurbaşkanı Erdoğan'ı Adnan Menderes Havalimanı'nda İzmir Büyükşehir Belediye Başkanı Cemil Tugay karşıladı.</figcaption></figure><p>&nbsp;</p><p>Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir Büyükşehir Belediye Başkanı Cemil Tugay'ın AK Parti'ye katılmasının ardından bu törenle ilk kez kente gitmiş oldu.</p><p>&nbsp;</p><p>Tugay, istinaf mahkemesinin "mutlak butlan" kararı sonrası CHP'den istifa etmiş, bir süre bağımsız kaldıktan sonra AK Parti'ye katılmıştı.</p><p>&nbsp;</p><p>Tugay, rozet takma töreninde "İzmir’i yeniden inşa etmek için çalışacaklarını" söylemişti.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/AA-20261226-43461496-43461485-IZMIR_EGITIM_YATIRIMLARI_TOPLU_ACILIS_TORENI-381984.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-milli-hizli-tren-36-bin-200-kilometre-yol-katetti-tum-testleri-basariyla-tamamladi-1757336</id>
+    <title type="text">Milli hızlı tren 36 bin 200 kilometre yol katetti. Tüm testleri başarıyla tamamladı</title>
+    <summary type="text">Ulaştırma ve Altyapı Bakanı Uraloğlu, milli hızlı trenin test sürecinde 36 bin 200 kilometre yol katettiğini ve yaklaşık 300 farklı testi başarıyla tamamladığını açıkladı.</summary>
+    <published>2026-12-26T13:46:13+03:00</published>
+    <updated>2026-12-26T13:21:12+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-milli-hizli-tren-36-bin-200-kilometre-yol-katetti-tum-testleri-basariyla-tamamladi-1757336" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/WhatsAppImage2026-12-26at12.45.22-153197.jpeg?width=930&format=webp" class="type:primaryImage" alt="Milli hızlı tren 36 bin 200 kilometre yol katetti. Tüm testleri başarıyla tamamladı" />
+<p>Ulaştırma ve Altyapı Bakanı Uraloğlu, milli hızlı trenin test sürecinde 36 bin 200 kilometre yol katettiğini ve yaklaşık 300 farklı testi başarıyla tamamladığını açıkladı.</p>
+<span>TÜRKİYE'NİN DOĞUSU İLE BATISI ARASINDAKİ MESAFENİN 22 KATI YOL KATETTİ</span>
+<p>Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, saatte 225 kilometre hıza ulaşacak Millî Hızlı Tren'in test sürecinde 36 bin 200 kilometre yol katettiğini açıkladı. Bakan Uraloğlu, söz konusu mesafenin Türkiye'nin doğusu ile batısı arasındaki uzaklığın yaklaşık 22 katına denk geldiğini belirterek tüm testlerin başarıyla tamamlandığını ve belgelendirme sürecine geçildiğini bildirdi.</p><p>&nbsp;</p><p>Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, TÜRASAŞ tarafından geliştirilen saatte 225 kilometre hız kapasiteli Millî Hızlı Tren Seti'nin tamamlanan test çalışmaları ve belgelendirme sürecine ilişkin açıklamalarda bulundu.</p><p>&nbsp;</p><p>Millî Hızlı Tren Seti'nin imalatının Mart 2026'da tamamlandığını ve ana sistemlerinin devreye alındığını belirten Bakan Uraloğlu, haziran ayı sonunda Avrupa Karşılıklı İşletilebilirlik Standardı (TSI) kapsamında doğrulama testlerine başlandığını hatırlattı.</p>
+<span>TESTLERDE 30 BİN 200 KİLOMETRE YOL KATETTİ</span>
+<p>Uluslararası akredite kuruluşların gözetiminde gerçekleştirilen test çalışmalarına ilişkin bilgi veren Bakan Uraloğlu, “Millî Hızlı Tren setimiz test sürecinde 36 bin 200 kilometre yol katetti.” dedi.</p><p>&nbsp;</p><p>Uraloğlu, kat edilen mesafenin büyüklüğüne dikkati çekerek “Bu mesafe Türkiye'nin doğusu ile batısı arasındaki uzaklığın yaklaşık 22 katına denk geliyor.” ifadelerini kullandı.</p><p>&nbsp;</p><p><strong>YAKLAŞIK 300 FARKLI TEST SENARYOSU BAŞARIYLA GERÇEKLEŞTİRİLDİ</strong></p><p>&nbsp;</p><p>Millî Hızlı Tren'in güvenlik ve performans testlerinin başarıyla tamamlandığını belirten Bakan Uraloğlu, “Millî Hızlı Trenimizin belgelendirilmesine esas yaklaşık 300 farklı test senaryosunu başarıyla tamamladık.” dedi.</p><p>&nbsp;</p><p>Dinamik testler kapsamında seyir emniyeti, fren performansı, elektromanyetik uyumluluk, gürültü, pantograf ve aerodinamik performans testlerinin gerçekleştirildiğini belirten Uraloğlu, "Statik testlerde ise sistemlerin araç ve tren seti bazında devreye alınması, arayüz doğrulamaları, sızdırmazlık ve yük dağılım testlerini başarıyla tamamladık." dedi.</p><p>&nbsp;</p><p><strong>TESTLER TAMAMLANDI, BELGELENDİRME SÜRECİNE GEÇİLDİ</strong></p><p>&nbsp;</p><p>Millî Hızlı Tren Seti'nin son testinin de başarıyla tamamlandığını bildiren Bakan Uraloğlu, tüm doğrulama testlerinin sona erdiğini ve belgelendirme aşamasına geçildiğini açıkladı.</p><p>&nbsp;</p><p>Uraloğlu, test raporlarının Onaylanmış Kuruluşun (NoBo) onayına sunulacağını belirterek onay sürecinin ardından tren setinin TSI standardına göre sertifikalandırılmasının hedeflendiğini kaydetti.</p><p>&nbsp;</p><p><strong>ASELSAN SİSTEMLERİ DE KULLANILIYOR</strong></p><p>&nbsp;</p><p>Millî Hızlı Tren'in tren kontrol ve yönetim sistemi, cer sistemi, sinyalizasyon sistemi ve yapay zekâ destekli uzaktan izleme sisteminin ASELSAN tarafından sağlandığını belirten Bakan Uraloğlu, söz konusu sistemlerin projede kullanıldığını ifade etti.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/WhatsAppImage2026-12-26at12.45.22-153197.jpeg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/gozler-13-yargi-paketinde-nafaka-duzenlemesi-degisiyor-1757337</id>
+    <title type="text">Gözler 13. Yargı Paketi'nde. Nafaka düzenlemesi değişiyor</title>
+    <summary type="text">13. Yargı Paketi'nde süresiz nafaka uygulaması sona erecek. Yeni düzenlemeyle yoksulluk nafakası süresine alt sınır getirilecek.</summary>
+    <published>2026-12-26T13:12:12+03:00</published>
+    <updated>2026-12-26T13:12:12+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/gozler-13-yargi-paketinde-nafaka-duzenlemesi-degisiyor-1757337" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/nafaka-941609.jpg?width=930&format=webp" class="type:primaryImage" alt="Gözler 13. Yargı Paketi'nde. Nafaka düzenlemesi değişiyor" />
+<p>13. Yargı Paketi'nde süresiz nafaka uygulaması sona erecek. Yeni düzenlemeyle yoksulluk nafakası süresine alt sınır getirilecek.</p>
+<p>13’üncü Yargı Paketi ile boşanma davalarının hızlandırılması, istinaf ve temyiz süreçlerinin yeniden düzenlenmesi ve yargılamaların makul sürede tamamlanması da hedefleniyor. Ocak ayı içerisinde Meclis'e sevk edilmesi beklenen 13. Yargı Paketi'nde ayrıntılar çıkmaya devam ediyor.</p><p>&nbsp;</p><p>Nafaka düzenlemesini de içeren yeni pakette, yoksulluk nafakası süresine alt sınır getirilecek ve evlilik süresi ne kadar kısa olursa olsun nafaka alma koşullarını taşıyan eşe en az 3 yıl ödeme yapılacak.</p><p>&nbsp;</p><p><strong>EVLİLİK SÜRESİNİN YARISI KADAR NAFAKA ALABİLİR</strong></p><p>&nbsp;</p><p>Milliyet gazetesinin haberine göre, uzun süreli evliliklerde ise nafaka hesabı farklı olacak.</p><p>&nbsp;</p><p>Nafaka süresinin belirlenmesinde evlilikte geçirilen süresinin yarısının esas alınacağı öğrenildi. Örneğin, 10 yıllık evliliğin ardından boşanan bir çiftte, nafaka süresi 5 yıl olarak belirlenebilecek. Ancak bu sürelerin kesin bir sınır olmayacağı da iddia ediliyor.</p><p>&nbsp;</p><p>Hakim, nafaka alacaklısının durumuna göre daha uzun süreli, istisnai durumlarda ise süresiz nafakaya da karar verebilecek.</p><p>&nbsp;</p><p><strong>ŞARTLAR DEĞERLENDİRİLECEK</strong></p><p>&nbsp;</p><p>Nafaka süresi belirlenirken tarafların sosyal ve ekonomik koşulları da dikkate alınacak.</p><p>&nbsp;</p><p>Mahkemelerce hazırlanacak raporlarda; nafaka alacaklısının yaşı, eğitimi, sağlık durumu, çalışma geçmişi ve mesleki birikimi değerlendirilecek. Kişinin çocuk sahibi olup olmadığı ve mal varlığı da hesaplamada etkili olacak.</p><p>&nbsp;</p><p><strong>CİNSİYET DEĞİŞİKLİĞİNE YAŞ SINIRI</strong></p><p>&nbsp;</p><p>13. Yargı Paketi kapsamında üzerinde çalışılan bir diğer dikkat çeken başlığı ise cinsiyet değişikliğine ilişkin yaş sınırı oluşturuyor.</p><p>&nbsp;</p><p>Türkiye’de cinsiyet değişikliğine izin verilmesi için halen 18 olan yasal yaş sınırının 25’e yükseltilmesi değerlendiriliyor.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/nafaka-941609.jpg" />
+  </entry>
+  <entry>
+    <id>https://www.ntv.com.tr/turkiye/galeri-uludagda-telesiyej-arizasi-cok-sayida-kisi-mahsur-kaldi-1757333</id>
+    <title type="text">Uludağ'da telesiyej arıza. Tahliye çalışması 3 saat sürdü, tatilcilerin tamamı kurtarıldı</title>
+    <summary type="text">Uludağ'da bir otele ait telesiyejde arıza meydana geldi. Yaklaşık üç saatlik çalışmaların ardından tatilcilerin tamamı tahliye edildi.</summary>
+    <published>2026-12-26T14:45:25+03:00</published>
+    <updated>2026-12-26T14:45:25+03:00</updated>
+    <author>
+      <name>NTV</name>
+    </author>
+    <category term="Türkiye" />
+    <link rel="alternate" href="https://www.ntv.com.tr/turkiye/galeri-uludagda-telesiyej-arizasi-cok-sayida-kisi-mahsur-kaldi-1757333" />
+    <content type="html"><![CDATA[<img src="https://images.ntv.com.tr/images/uludag-mahsur-kalanlar-1-812334.jpg?width=930&format=webp" class="type:primaryImage" alt="Uludağ'da telesiyej arıza. Tahliye çalışması 3 saat sürdü, tatilcilerin tamamı kurtarıldı" />
+<p>Uludağ'da bir otele ait telesiyejde arıza meydana geldi. Yaklaşık üç saatlik çalışmaların ardından tatilcilerin tamamı tahliye edildi.</p>
+<p>Bursa Uludağ'daki Birinci Oteller Bölgesi'nde faaliyet gösteren bir otelin telesiyejinde arıza meydana geldi. Arıza sonucu sistem güvenlik amacıyla durduruldu.</p><p>&nbsp;</p><p>Kabinlerde bulunan tatilciler havanının sıfırın altında 1 dereceyi gösterdiği soğukta metrelerce yükseklikte havada asılı kaldı. Olayın ardından bölgeye Jandarma Arama Kurtarma (JAK), AFAD ve Büyükşehir Belediyesi itfaiye ekipleri sevk edildi.</p><p>&nbsp;</p><p><strong>64 KİŞİ MAHSUR KALDI</strong></p><p>&nbsp;</p><p>İçişleri Bakanı Mustafa Çiftçi, sosyal medya hesabından yaptığı açıklamada 64 tatilcinin telesiyejde mahsur kaldığını açıkladı.&nbsp;</p><p>&nbsp;</p><p>Bakan Çiftçi, olayın ardından Bursa İl AFAD Müdürlüğü'nden 3 araç ve 13 personel ile Jandarma, İtfaiye ve 112 ekiplerinin süratle bölgeye sevk edildiğini bildirip üç saatlik çalışmaların ardından tatilcilerin tamamının kurtarıldığını duyurdu.&nbsp;</p>
+<span>VİTES KUTUSU ARIZALANDI</span>
+<p>&nbsp;</p><p>Otel yetkilileri olayın vites kutusunda kaynaklanan arıza nedeniyle yaşandığını bildirdi.</p><p>&nbsp;</p><p>Vitesi kutusuna elektrik gitmemesi üzerine sistemin durdurulduğu ve hemen ekiplere haber verildiği kaydedildi.</p><p>&nbsp;</p><p>Ekipler ise tellerde mahsur kalanları kurtarmak için bir halat sistemi kurdu.</p>
+<span>CAN KAYBI YA DA YARALANMA YOK</span>
+<p><strong>“GİDERKEN BİRDEN DURDUK”</strong></p><p>&nbsp;</p><p>Kurtarılanlardan Ali İhsan Özkesen, gazetecilere, telesiyejde yaklaşık 1,5 saat mahsur kaldığını söyledi.</p><p>&nbsp;</p><p>Bu süreçte üşüdüğünü anlatan Özkesen, "İnmeden önce korkum vardı ama artık kalmadı. Buraya ikinci gelişim. Telesiyejde giderken birden durduk." dedi.</p>
+<span>AYNI NOKTADA BENZER BİR ARIZA YAŞANMIŞTI</span>
+<p>Uludağ'da 31 Ocak 2026 günü de benzer bir arıza <a href="https://www.ntv.com.tr/turkiye/galeri-uludagda-telesiyej-arizasi-onlarca-tatilci-havada-mahsur-kaldi-1709831/1">yaşanmıştı</a>.</p><p>&nbsp;</p><p>Yine aynı nokta olan Birinci Oteller Bölgesi'nde 51 tatilci telesiyejde mahsur kalmıştı.</p><p>&nbsp;</p><p>Tatilciler ekiplerin çalışmasıyla kurtarılmıştı.</p>]]></content>
+    <enclosure type="image/jpeg" url="https://images.ntv.com.tr/images/uludag-mahsur-kalanlar-1-812334.jpg" />
+  </entry>
+</feed>

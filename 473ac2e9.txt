@@ -1,0 +1,690 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCV6zcRug6Hqp1UX_FdyUeBg"/>
+ <id>yt:channel:V6zcRug6Hqp1UX_FdyUeBg</id>
+ <yt:channelId>V6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+ <title>CNN TÜRK</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg"/>
+ <author>
+  <name>CNN TÜRK</name>
+  <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+ </author>
+ <published>2006-07-14T23:54:41+00:00</published>
+ <entry>
+  <id>yt:video:fncvFQthl4Q</id>
+  <yt:videoId>fncvFQthl4Q</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Beyrut'ta Hizbullah Ayaklandı! I CANLI HABER</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=fncvFQthl4Q"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-26T18:17:44+00:00</published>
+  <updated>2026-12-26T18:18:42+00:00</updated>
+  <media:group>
+   <media:title>Beyrut'ta Hizbullah Ayaklandı! I CANLI HABER</media:title>
+   <media:content url="https://www.youtube.com/v/fncvFQthl4Q?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/fncvFQthl4Q/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#</media:description>
+   <media:community>
+    <media:starRating count="87" average="5.00" min="1" max="5"/>
+    <media:statistics views="9857"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:HfnSSGO3nrA</id>
+  <yt:videoId>HfnSSGO3nrA</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Lübnan ve İsrail'de Ayaklanma! İsrail'de Netanayhucular, Beyrut'ta Hizbullah...</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=HfnSSGO3nrA"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-26T20:30:15+00:00</published>
+  <updated>2026-12-26T20:30:16+00:00</updated>
+  <media:group>
+   <media:title>Lübnan ve İsrail'de Ayaklanma! İsrail'de Netanayhucular, Beyrut'ta Hizbullah...</media:title>
+   <media:content url="https://www.youtube.com/v/HfnSSGO3nrA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/HfnSSGO3nrA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Lübnan ve İsrail'de Ayaklanma! İsrail'de Netanayhucular, Beyrut'ta Hizbullah...
+
+İSRAİL SON DAKİKA
+LÜBNAN SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#israil 
+#hizbullah</media:description>
+   <media:community>
+    <media:starRating count="8" average="5.00" min="1" max="5"/>
+    <media:statistics views="218"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:aCnfKjvoW70</id>
+  <yt:videoId>aCnfKjvoW70</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Cemil Tugay Erdoğan'la Görüşmesini Anlattı! &quot;Cumhurbaşkanı Sorun Çözen Bir İnsan&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=aCnfKjvoW70"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-26T20:00:37+00:00</published>
+  <updated>2026-12-26T20:00:38+00:00</updated>
+  <media:group>
+   <media:title>Cemil Tugay Erdoğan'la Görüşmesini Anlattı! &quot;Cumhurbaşkanı Sorun Çözen Bir İnsan&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/aCnfKjvoW70?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/aCnfKjvoW70/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Cemil Tugay Erdoğan'la Görüşmesini Anlattı! &quot;Cumhurbaşkanı Sorun Çözen Bir İnsan&quot;
+
+ İZMİR SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#izmir</media:description>
+   <media:community>
+    <media:starRating count="20" average="5.00" min="1" max="5"/>
+    <media:statistics views="266"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:mjZeN2EalXY</id>
+  <yt:videoId>mjZeN2EalXY</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>İsrail'de Netanyahucular Ayaklandı! İsrail'de Neler Oluyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=mjZeN2EalXY"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-26T19:30:14+00:00</published>
+  <updated>2026-12-26T19:33:55+00:00</updated>
+  <media:group>
+   <media:title>İsrail'de Netanyahucular Ayaklandı! İsrail'de Neler Oluyor?</media:title>
+   <media:content url="https://www.youtube.com/v/mjZeN2EalXY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/mjZeN2EalXY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+İsrail'de Netanyahucular Ayaklandı! İsrail'de Neler Oluyor?
+
+İSRAİL SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#israil</media:description>
+   <media:community>
+    <media:starRating count="68" average="5.00" min="1" max="5"/>
+    <media:statistics views="2337"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:rS9QA_w7B00</id>
+  <yt:videoId>rS9QA_w7B00</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>SON DAKİKA🚨BEYRUT'TA KAOS: Sokaklar Yanıyor! Hizbullah Yolları Kapattı!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=rS9QA_w7B00"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-26T19:00:17+00:00</published>
+  <updated>2026-12-26T19:00:18+00:00</updated>
+  <media:group>
+   <media:title>SON DAKİKA🚨BEYRUT'TA KAOS: Sokaklar Yanıyor! Hizbullah Yolları Kapattı!</media:title>
+   <media:content url="https://www.youtube.com/v/rS9QA_w7B00?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/rS9QA_w7B00/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+SON DAKİKA🚨BEYRUT'TA KAOS: Sokaklar Yanıyor! Hizbullah Yolları Kapattı!
+
+LÜBNAN SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#hizbullah</media:description>
+   <media:community>
+    <media:starRating count="48" average="5.00" min="1" max="5"/>
+    <media:statistics views="2330"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:FkYipEkP_d4</id>
+  <yt:videoId>FkYipEkP_d4</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>&quot;Petek Dediler, Göklere Çıktı! I CANLI HABER</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=FkYipEkP_d4"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-26T18:42:01+00:00</published>
+  <updated>2026-12-26T19:50:39+00:00</updated>
+  <media:group>
+   <media:title>&quot;Petek Dediler, Göklere Çıktı! I CANLI HABER</media:title>
+   <media:content url="https://www.youtube.com/v/FkYipEkP_d4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/FkYipEkP_d4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#</media:description>
+   <media:community>
+    <media:starRating count="62" average="5.00" min="1" max="5"/>
+    <media:statistics views="11424"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:tQcpH27ZJSo</id>
+  <yt:videoId>tQcpH27ZJSo</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>İzmir Büyükşehir Belediye Başkanı CNN TÜRK'te! Tugay'dan Dikkat Çeken Açıklamalar...</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=tQcpH27ZJSo"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-26T18:30:06+00:00</published>
+  <updated>2026-12-26T19:50:06+00:00</updated>
+  <media:group>
+   <media:title>İzmir Büyükşehir Belediye Başkanı CNN TÜRK'te! Tugay'dan Dikkat Çeken Açıklamalar...</media:title>
+   <media:content url="https://www.youtube.com/v/tQcpH27ZJSo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/tQcpH27ZJSo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+İzmir Büyükşehir Belediye Başkanı CNN TÜRK'te! Tugay'dan Dikkat Çeken Açıklamalar...
+
+İZMİR SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#izmir</media:description>
+   <media:community>
+    <media:starRating count="179" average="5.00" min="1" max="5"/>
+    <media:statistics views="3630"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:HEfMY_OUKGQ</id>
+  <yt:videoId>HEfMY_OUKGQ</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Cemil Tugay CNN TÜRK Canlı Yayınında! | CANLI HABER</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=HEfMY_OUKGQ"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-26T18:02:20+00:00</published>
+  <updated>2026-12-26T20:12:03+00:00</updated>
+  <media:group>
+   <media:title>Cemil Tugay CNN TÜRK Canlı Yayınında! | CANLI HABER</media:title>
+   <media:content url="https://www.youtube.com/v/HEfMY_OUKGQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/HEfMY_OUKGQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#CANLI</media:description>
+   <media:community>
+    <media:starRating count="28" average="5.00" min="1" max="5"/>
+    <media:statistics views="10811"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:GzlSPbTtMOY</id>
+  <yt:videoId>GzlSPbTtMOY</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>CNN TÜRK Gerilimin Dinmediği Lübnan'da! Hizbullah Beyrut Havalimanı'na Giden Yolu Kapattı!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=GzlSPbTtMOY"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-26T18:00:16+00:00</published>
+  <updated>2026-12-26T18:54:31+00:00</updated>
+  <media:group>
+   <media:title>CNN TÜRK Gerilimin Dinmediği Lübnan'da! Hizbullah Beyrut Havalimanı'na Giden Yolu Kapattı!</media:title>
+   <media:content url="https://www.youtube.com/v/GzlSPbTtMOY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/GzlSPbTtMOY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+CNN TÜRK Gerilimin Dinmediği Lübnan'da! Hizbullah Beyrut Havalimanı'na Giden Yolu Kapattı!
+
+LÜBNAN SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#lübnan</media:description>
+   <media:community>
+    <media:starRating count="16" average="5.00" min="1" max="5"/>
+    <media:statistics views="3525"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:VHpGnduN770</id>
+  <yt:videoId>VHpGnduN770</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Erdoğan İzmir'de Kritik Mesajlar Verdi! | CANLI HABER</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=VHpGnduN770"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-26T17:46:08+00:00</published>
+  <updated>2026-12-26T20:24:59+00:00</updated>
+  <media:group>
+   <media:title>Erdoğan İzmir'de Kritik Mesajlar Verdi! | CANLI HABER</media:title>
+   <media:content url="https://www.youtube.com/v/VHpGnduN770?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/VHpGnduN770/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#CANLI</media:description>
+   <media:community>
+    <media:starRating count="58" average="5.00" min="1" max="5"/>
+    <media:statistics views="20366"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ohsmEsvHG8M</id>
+  <yt:videoId>ohsmEsvHG8M</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>MİT Yasa Dışı Ödeme Sistemi Altyapısını Deşifre Etti! Yazılımcısı, Yöneticisi ve Eşi Yakalandı!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=ohsmEsvHG8M"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-26T17:30:21+00:00</published>
+  <updated>2026-12-26T18:16:51+00:00</updated>
+  <media:group>
+   <media:title>MİT Yasa Dışı Ödeme Sistemi Altyapısını Deşifre Etti! Yazılımcısı, Yöneticisi ve Eşi Yakalandı!</media:title>
+   <media:content url="https://www.youtube.com/v/ohsmEsvHG8M?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/ohsmEsvHG8M/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+MİT Yasa Dışı Ödeme Sistemi Altyapısını Deşifre Etti! Sistemin Yazılımcısı, Yöneticisi ve Eşi Yakalandı!
+
+MİT SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#mit</media:description>
+   <media:community>
+    <media:starRating count="14" average="5.00" min="1" max="5"/>
+    <media:statistics views="1392"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:57WSulx9G2U</id>
+  <yt:videoId>57WSulx9G2U</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Karayiplerde Gerilim Tırmandı! ABD-Küba Hattında Neler Oluyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=57WSulx9G2U"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-26T17:00:37+00:00</published>
+  <updated>2026-12-26T20:38:41+00:00</updated>
+  <media:group>
+   <media:title>Karayiplerde Gerilim Tırmandı! ABD-Küba Hattında Neler Oluyor?</media:title>
+   <media:content url="https://www.youtube.com/v/57WSulx9G2U?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/57WSulx9G2U/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Karayiplerde Gerilim Tırmandı! ABD-Küba Hattında Neler Oluyor?
+
+ABD SON DAKİKA
+KÜBA SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#abd</media:description>
+   <media:community>
+    <media:starRating count="17" average="5.00" min="1" max="5"/>
+    <media:statistics views="3119"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:LCkjAadqncQ</id>
+  <yt:videoId>LCkjAadqncQ</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Bu Da Oldu: Güvercinle Zehir Sevkiyatı! O Zehir Tacirlerine Operasyon Nasıl Yapıldı?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=LCkjAadqncQ"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-26T16:30:16+00:00</published>
+  <updated>2026-12-26T17:27:32+00:00</updated>
+  <media:group>
+   <media:title>Bu Da Oldu: Güvercinle Zehir Sevkiyatı! O Zehir Tacirlerine Operasyon Nasıl Yapıldı?</media:title>
+   <media:content url="https://www.youtube.com/v/LCkjAadqncQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/LCkjAadqncQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Bu Da Oldu: Güvercinle Zehir Sevkiyatı! O Zehir Tacirlerine Operasyon Nasıl Yapıldı?
+
+SON DAKİKA HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#İzmir</media:description>
+   <media:community>
+    <media:starRating count="54" average="5.00" min="1" max="5"/>
+    <media:statistics views="9641"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:qvNL9ace7Zc</id>
+  <yt:videoId>qvNL9ace7Zc</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Küba Ordusu Savaş Düzenine Geçti! ABD Tehdidine Karşı Mevziler Kazıldı, Silahlar Dağıtıldı!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=qvNL9ace7Zc"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-26T16:00:11+00:00</published>
+  <updated>2026-12-26T20:34:59+00:00</updated>
+  <media:group>
+   <media:title>Küba Ordusu Savaş Düzenine Geçti! ABD Tehdidine Karşı Mevziler Kazıldı, Silahlar Dağıtıldı!</media:title>
+   <media:content url="https://www.youtube.com/v/qvNL9ace7Zc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/qvNL9ace7Zc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Küba Ordusu Savaş Düzenine Geçti! ABD Tehdidine Karşı Mevziler Kazıldı, Silahlar Dağıtıldı!
+
+KÜBA SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#küba</media:description>
+   <media:community>
+    <media:starRating count="87" average="5.00" min="1" max="5"/>
+    <media:statistics views="10693"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:GIt1MXISG8g</id>
+  <yt:videoId>GIt1MXISG8g</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Erdoğan İzmir'den 2027 Mesajı Verdi! &quot;2027'de Pazarlarımız Canlanacak, Siparişler Artacak&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=GIt1MXISG8g"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2026-12-26T15:30:33+00:00</published>
+  <updated>2026-12-26T19:56:53+00:00</updated>
+  <media:group>
+   <media:title>Erdoğan İzmir'den 2027 Mesajı Verdi! &quot;2027'de Pazarlarımız Canlanacak, Siparişler Artacak&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/GIt1MXISG8g?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/GIt1MXISG8g/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Erdoğan İzmir'den 2027 Mesajı Verdi! &quot;2027'de Pazarlarımız Canlanacak, Siparişler Artacak&quot;
+
+ERDOĞAN SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#erdoğan</media:description>
+   <media:community>
+    <media:starRating count="42" average="5.00" min="1" max="5"/>
+    <media:statistics views="4717"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>
