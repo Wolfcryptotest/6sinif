@@ -197,6 +197,7 @@ button.it:active,a.it:active,.kt-a:active{background:var(--paper)}
 .it-m{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.it-m b{font-weight:600;line-height:1.3}.it-m>span:not(.bar){font-size:.86rem;color:var(--muted);line-height:1.35}.it-m .bar{height:5px;margin-top:5px}
 .it-s{font-family:var(--f-mono);font-weight:700;font-size:.95rem;text-align:right;flex:none}.it-s small{display:block;font-family:var(--f-body);font-weight:400;font-size:.76rem;color:var(--muted)}
 .kt{padding:0}.kt .bub{border-width:1.5px;border-color:var(--line);color:var(--muted);background:none;margin-left:12px;width:36px;height:36px;flex:none;padding:0;font-size:.86rem;position:relative}.kt .bub::after{content:"";position:absolute;inset:-8px}.kt .bub.d{background:var(--ok);border-color:var(--ok);color:#fff}
+.ck{display:inline-block;font-size:.72rem;font-weight:700;border-radius:99px;padding:1px 7px;margin-left:2px;white-space:nowrap}.ck.c3{background:#fde2e2;color:#9b1c1c}.ck.c2{background:#fdf0d5;color:#8a5300}.ck.c1{background:#e6f0fa;color:#1d4f7a}.ck.c0{background:#eee;color:#666}
 .kt-a{flex:1;min-width:0;display:flex;align-items:center;gap:8px;border:0;background:none;text-align:left;padding:11px 12px 11px 0;min-height:60px}
 .seg{display:flex;background:var(--line);border-radius:10px;padding:3px;margin-top:14px;gap:3px}.seg button{flex:1;border:0;background:none;border-radius:8px;min-height:42px;font-weight:700;color:var(--muted)}.seg button.on{background:var(--sheet);color:var(--ink)}.seg.ic{margin-top:0}
 .fld>span{font-weight:600;font-size:.9rem}div.fld{display:flex;flex-direction:column;gap:5px}
@@ -266,6 +267,7 @@ nav.tabs .in{grid-template-columns:repeat(5,1fr)}nav.tabs a{font-size:.75rem;min
 <script src="yks-ek2.js"></script>
 <script src="yks-sinav.js"></script>
 <script src="yks-cikmis-cozum.js"></script>
+<script src="yks-dagilim.js"></script>
 <script>
 "use strict";
 /* ============ Yardımcılar ============ */
@@ -733,6 +735,16 @@ const kDurum=(m,k)=>S.konu[kKey(m,k)]||{};
 function kStat(m,k){let t=0,c=0;(k[2]||[]).forEach(n=>{const s=S.stats[m.d+"|"+n];if(s){t+=s.t;c+=s.c}});return{t,c}}
 function hasQ(m,k){return (k[2]||[]).some(n=>BANK.some(b=>b.d===m.d&&b.k===n)||GEN.some(g=>g.d===m.d&&g.k===n))}
 const soruSay=(m,k)=>GEN.some(g=>g.d===m.d&&(k[2]||[]).includes(g.k))?10:Math.min(10,new Set(BANK.filter(b=>b.d===m.d&&(k[2]||[]).includes(b.k)).map(b=>b.q)).size);
+/* ÖSYM'de konu başına yılda ortalama soru (yks-dagilim.js). Birden çok konu tek satırdaysa grup ortalaması verilir. */
+function dag(m,i){const D=window.YKS_DAG&&YKS_DAG[m.id];if(!D)return null;const y=D.yil||[1,1,1,1,1,1,1,1,1],n=y.filter(Boolean).length;let t=0,v=0,g=null;
+  for(const[ks,a,ad]of D.r){if(!ks.includes(i))continue;v=1;const top=a.reduce((x,c,j)=>x+(y[j]?c:0),0);if(ks.length>1)g={ad,o:top/n};else t+=top}
+  return v?{o:g?null:t/n,g}:null}
+const dagSev=o=>o>=2?[3,"Çok çıkar"]:o>=.75?[2,"Sık çıkar"]:o>=.3?[1,"Ara sıra çıkar"]:o>0?[0,"Az çıkar"]:[0,"Son yıllarda çıkmadı"];
+const dagRoz=d=>{if(!d)return"";const o=d.g?d.g.o:d.o,[c,t]=dagSev(o);return`<span class="ck c${c}">${d.g?d.g.ad+": ":""}${t}</span>`};
+const sayTr=x=>x.toFixed(1).replace(".",",");
+const dagYaz=d=>!d?"":d.g?`ÖSYM 2018–2026: ${d.g.ad} grubundan yılda ortalama ${sayTr(d.g.o)} soru çıktı (bu konu o grubun içinde).`:`ÖSYM 2018–2026: bu konudan yılda ortalama ${sayTr(d.o)} soru çıktı.`;
+const vidSay=k=>(k.v||[]).length+(k.av||[]).length+(k.sv||[]).length;
+const soruYaz=(m,k)=>GEN.some(g=>g.d===m.d&&(k[2]||[]).includes(g.k))?"sınırsız soru":(()=>{const n=new Set(BANK.filter(b=>b.d===m.d&&(k[2]||[]).includes(b.k)).map(b=>b.q)).size+(k.sn||0);return n?n+" soru":""})();
 function mProg(m){const done=m.k.filter(k=>kDurum(m,k).d).length;return{done,tot:m.k.length}}
 const soruAd=m=>m.soru.replace(/ \(.*\)/,"");
 const ytSrc=v=>v.startsWith("PL")?`https://www.youtube-nocookie.com/embed/videoseries?list=${v}&rel=0`:`https://www.youtube-nocookie.com/embed/${v}?rel=0&autoplay=1&playsinline=1`;
@@ -776,8 +788,9 @@ function dersDetay(m){
   return ust(m.ad,"dersler","Dersler",`${m.sinav} · sınavda ${m.soru}`)+`
   <div class="yan" style="margin-top:12px"><span class="bar" style="flex:1"><i style="width:${p.done/p.tot*100}%"></i></span><span class="mono note">${p.done}/${p.tot} konu</span></div>
   ${sn>=0?`<button class="siradaki" onclick="A.go('dersler/${m.id}/${sn}')"><span class="vplay">▶</span><span><small>${p.done?"Sıradaki konun":"Buradan başla"}</small><b>${m.k[sn][0]}</b></span></button>`:`<div class="empty" style="margin-top:12px">Bütün konuları bitirdin. Şimdi karışık sorularla pekiştir.</div>`}
-  <div class="lst cok">${m.k.map((k,i)=>{const st=kDurum(m,k),s=kStat(m,k),n=(k.v||[]).length;return`<div class="it kt"><button class="bub${st.d?" d":""}" aria-pressed="${!!st.d}" aria-label="${esc(k[0])}: bitirdim olarak işaretle" onclick="A.konuDone('${m.id}',${i})">${st.d?"✓":i+1}</button><button class="kt-a" onclick="A.go('dersler/${m.id}/${i}')"><span class="it-m"><b>${k[0]}</b><span>${n>1?n+" video":"1 video"}${s.t?` · ${s.t} soru çözdün, %${Math.round(s.c/s.t*100)} doğru`:""}</span></span>${OK}</button></div>`}).join("")}</div>
+  <div class="lst cok">${m.k.map((k,i)=>{const st=kDurum(m,k),s=kStat(m,k);return`<div class="it kt"><button class="bub${st.d?" d":""}" aria-pressed="${!!st.d}" aria-label="${esc(k[0])}: bitirdim olarak işaretle" onclick="A.konuDone('${m.id}',${i})">${st.d?"✓":i+1}</button><button class="kt-a" onclick="A.go('dersler/${m.id}/${i}')"><span class="it-m"><b>${k[0]}</b><span>${[vidSay(k)+" video",soruYaz(m,k)].filter(Boolean).join(" · ")} ${dagRoz(dag(m,i))}${s.t?`<br>${s.t} soru çözdün, %${Math.round(s.c/s.t*100)} doğru`:""}</span></span>${OK}</button></div>`}).join("")}</div>
   ${m.not?`<div class="note" style="margin-top:10px">${m.not}</div>`:""}
+  ${window.YKS_DAG&&YKS_DAG[m.id]?`<div class="note" style="margin-top:8px">“Çok çıkar / Sık çıkar” etiketleri ÖSYM 2018–2026 sınavlarında konu başına çıkan soru sayısına göre (kaynak: unirehberi.com dağılım tabloları, yaklaşık).</div>`:""}
   <div class="sec"><h2>Dersin tamamı</h2><div class="lst">${satir(`A.dersTest('${m.id}')`,"Karışık 20 soru",`${m.sinav} ${m.ad} konularından`)}${satir(`A.cikDers('${m.id}')`,"Çıkmış sorular","ÖSYM kitapçıkları, 2018 – 2026")}${m.tekrar?satir(`A.video('${m.id}',-2)`,"Tek videoda genel tekrar","Konular bitince izle"):""}${satir(`A.video('${m.id}',-1)`,"Oynatma listesi","Dersin bütün videoları sırayla")}</div></div>`;
 }
 function vKutu(v,oyna){
@@ -810,7 +823,7 @@ function bolumler(m,i){
 function konuSayfa(m,i){
   const k=m.k[i],st=kDurum(m,k),s=kStat(m,k),ad=x=>m.k[x][0];
   return ust(k[0],"dersler/"+m.id,m.ad.replace(/ \(.*\)/,""),`${m.sinav} ${m.ad} · ${i+1}. konu / ${m.k.length}`)+`
-  <div class="konu">${videoBolum(m,i)}
+  <div class="konu">${dag(m,i)?`<div class="note yan" style="margin-bottom:8px">${dagRoz(dag(m,i))}<span>${dagYaz(dag(m,i))}</span></div>`:""}${videoBolum(m,i)}
   <details class="sheet oz" id="ozet" hidden><summary>Kısa konu özeti</summary><div id="ozetIc"></div></details>
   <div class="konu-s">${hasQ(m,k)?`<button class="btn pri tam" onclick="A.konuQ('${m.id}',${i})">Bu konudan ${soruSay(m,k)} soru çöz</button>${k.sn?`<button class="btn tam" onclick="A.konuSn('${m.id}',${i})">Sınav tarzı ${k.sn} soru</button>`:""}${s.t?`<div class="note orta">Şimdiye kadar ${s.t} soru çözdün, %${Math.round(s.c/s.t*100)} doğru</div>`:""}`:""}
   <button class="btn tam bitir${st.d?" d":""}" id="bitirB" aria-pressed="${!!st.d}" onclick="A.konuDone('${m.id}',${i})">${st.d?"✓ Bu konuyu bitirdin":"Konuyu bitirdim"}</button>
