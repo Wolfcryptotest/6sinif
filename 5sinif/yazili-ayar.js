@@ -30,3 +30,18 @@ window.SINIF = {
   },
   ortak: [] // 5. sınıflar 2026-2027'de ülke geneli ortak yazılıya girmiyor (yazılılar okulda)
 };
+
+// 1. dönem 2. yazılı kapsamı (konu kimlikleri): MEB ÖDSGM 2026-2027 1. dönem konu soru dağılım tabloları,
+// 2. sınav senaryolarında en az bir sorusu olan öğrenme çıktılarının karşılığı olan konular (kontrol: 2026-12-27).
+(function () {
+  const K = (window.SINIF.kapsam = window.SINIF.kapsam || {});
+  const Y = {
+    matematik: ["m1k1", "m1k2", "m1k3", "m1k4", "m4k4", "m4k5", "m5k1", "m5k2", "m5k3"],
+    turkce: ["tr1k1", "tr1k2", "tr1k3", "t5a", "tr4k3", "tr4k4", "tr5k1", "t5c", "t5d", "t5e", "t5f", "tr6k1", "tr6k2"],
+    fen: ["f1k2", "f1k3", "f2k1", "f2k2", "f2k3", "f3k1"],
+    sosyal: ["s1k1", "s1k2", "s1k3", "s2k1", "s2k2", "s2k3", "s3k1"],
+    din: ["d1k1", "d1k2", "d1k3", "d2k1", "d2k2", "d2k3", "d3k1"],
+    ingilizce: ["en1k1", "en1k2", "en2k1", "en2k2", "en3k1", "en3k2"]
+  };
+  Object.keys(Y).forEach((d) => { (K[d] = K[d] || {})["1-2"] = Y[d]; });
+})();

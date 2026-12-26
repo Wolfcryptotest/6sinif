@@ -54,3 +54,21 @@ window.SINIF = {
     ]
   }
 };
+
+// 1. dönem 2. yazılı kapsamı (konu kimlikleri): MEB ÖDSGM 2026-2027 1. dönem konu soru dağılım tabloları,
+// 2. sınav senaryolarında en az bir sorusu olan öğrenme çıktılarının karşılığı olan konular (kontrol: 2026-12-27).
+(function () {
+  const K = (window.SINIF.kapsam = window.SINIF.kapsam || {});
+  const Y = {
+    matematik: ["mat1k1", "mat2k1", "mat2k2", "mat3k1", "mat4k1"],
+    fizik: ["fiz1k1", "fiz2k1"],
+    kimya: ["kim1k1", "kim1k2"],
+    biyoloji: ["bio1k1", "bio1k2"],
+    edebiyat: ["edb2k1"],
+    tarih: ["tar1k1", "tar1k2", "tar2k1", "tar2k2"],
+    cografya: ["cog2k1", "cog3k1"],
+    felsefe: ["fel1k1", "fel2k1", "fel3k1"],
+    din: ["din10a", "din1k1", "din3k1"]
+  };
+  Object.keys(Y).forEach((d) => { (K[d] = K[d] || {})["1-2"] = Y[d]; });
+})();

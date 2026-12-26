@@ -26,8 +26,7 @@ window.SINIF = {
   // Resmî konu-soru dağılım tablolarına göre kapsam (konu kimlikleri). "*" = dersin tamamı
   kapsam: {
     matematik: {
-      "1-1": ["t1k1", "t1k2", "t1k3", "t1k4", "t4k1", "t4k2"],
-      "1-2": ["t1k1", "t1k2", "t1k3", "t1k4", "t3k1", "t3k2", "t3k3", "t3k4", "t4k1", "t4k2"]
+      "1-1": ["t1k1", "t1k2", "t1k3", "t1k4", "t4k1", "t4k2"]
     },
     turkce: { "2-2": "*" }
   },
@@ -43,3 +42,18 @@ window.SINIF = {
     tam: [0, 1]
   }
 };
+
+// 1. dönem 2. yazılı kapsamı (konu kimlikleri): MEB ÖDSGM 2026-2027 1. dönem konu soru dağılım tabloları,
+// 2. sınav senaryolarında en az bir sorusu olan öğrenme çıktılarının karşılığı olan konular (kontrol: 2026-12-27).
+(function () {
+  const K = (window.SINIF.kapsam = window.SINIF.kapsam || {});
+  const Y = {
+    matematik: ["t3k1", "t3k2", "t3k3", "t3k4", "t4k1", "t4k2", "t2k1"],
+    turkce: ["tr1k1", "tr1k2", "tr1k3", "tr4k1", "tr4k2", "tr4k3", "tr4k4", "tr5k1", "tr6k1", "tr6k2"],
+    fen: ["f1k1", "f1k3", "f2k1", "f2k3", "f3k1", "f3k2", "f3k3", "f3k4", "f4k1", "f4k2"],
+    sosyal: ["s1k1", "s1k2", "s1k3", "s2k1", "s2k2", "s2k3", "s2k4", "s3k1", "s3k2", "s3k3"],
+    din: ["d1k2", "d1k3", "d2k1", "d2k2", "d3k1"],
+    ingilizce: ["en1k1", "en1k2", "en2k1", "en2k2", "en3k1", "en3k2"]
+  };
+  Object.keys(Y).forEach((d) => { (K[d] = K[d] || {})["1-2"] = Y[d]; });
+})();

@@ -20,13 +20,11 @@ window.SINIF = {
     { ders: "tarih", donem: 1, yazili: 1, bas: "2026-11-04" },
     { ders: "matematik", donem: 1, yazili: 1, bas: "2026-11-05" },
     { ders: "fizik", donem: 1, yazili: 1, bas: "2026-11-06" },
-    { ders: "felsefe", donem: 1, yazili: 1, bas: "2026-11-06" },
     { ders: "cografya", donem: 1, yazili: 1, bas: "2026-11-10" },
     { ders: "edebiyat", donem: 1, yazili: 1, bas: "2026-11-11" },
     { ders: "din", donem: 1, yazili: 1, bas: "2026-11-11" },
     { ders: "ingilizce", donem: 1, yazili: 1, bas: "2026-11-13" },
     { ders: "fizik", donem: 1, yazili: 2, bas: "2027-01-04" },
-    { ders: "felsefe", donem: 1, yazili: 2, bas: "2027-01-04" },
     { ders: "biyoloji", donem: 1, yazili: 2, bas: "2027-01-05" },
     { ders: "tarih", donem: 1, yazili: 2, bas: "2027-01-05" },
     { ders: "kimya", donem: 1, yazili: 2, bas: "2027-01-07" },
@@ -41,3 +39,19 @@ window.SINIF = {
     { ders: "edebiyat", donem: 2, yazili: 1, bas: "2027-04-07", bit: "2027-04-07" }
   ]
 };
+
+// 1. dönem 2. yazılı kapsamı (konu kimlikleri): MEB ÖDSGM 2026-2027 1. dönem konu soru dağılım tabloları,
+// 2. sınav senaryolarında en az bir sorusu olan öğrenme çıktılarının karşılığı olan konular (kontrol: 2026-12-27).
+(function () {
+  const K = (window.SINIF.kapsam = window.SINIF.kapsam || {});
+  const Y = {
+    fizik: ["fiz1k1", "fiz2k1"],
+    kimya: ["kim2k1", "kim2k2", "kim3k1"],
+    biyoloji: ["bio1k1"],
+    tarih: ["tar1k1", "tar2k1"],
+    cografya: ["cog2k1"],
+    din: ["din1k1", "din2k1"],
+    ingilizce: ["ing1k1", "ing2k1"]
+  };
+  Object.keys(Y).forEach((d) => { (K[d] = K[d] || {})["1-2"] = Y[d]; });
+})();

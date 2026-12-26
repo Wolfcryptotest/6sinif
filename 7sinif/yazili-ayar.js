@@ -23,8 +23,7 @@ window.SINIF = {
   donem: { matematik: [1, 2, 2, 2, 1, 2, 2, 1, 2] },
   // Resmî konu-soru dağılım tablolarına göre kapsam (konu kimlikleri). "*" = dersin tamamı
   kapsam: {
-    matematik: { "1-2": ["m1k3", "m1k4", "m5k1", "m5k2", "m5k3", "m8k1"] },
-    turkce: { "1-2": "*" }
+    matematik: {}
   },
   lgs: {
     baslik: "LGS'ye hazırlık",
@@ -38,3 +37,16 @@ window.SINIF = {
     tam: [0, 1]
   }
 };
+
+// 1. dönem 2. yazılı kapsamı (konu kimlikleri): MEB ÖDSGM 2026-2027 1. dönem konu soru dağılım tabloları,
+// 2. sınav senaryolarında en az bir sorusu olan öğrenme çıktılarının karşılığı olan konular (kontrol: 2026-12-27).
+(function () {
+  const K = (window.SINIF.kapsam = window.SINIF.kapsam || {});
+  const Y = {
+    matematik: ["m1k4", "m5k1", "m5k2", "m5k3", "m8k1"],
+    fen: ["f1k1", "f2k1", "f2k2", "f2k3", "f3k1", "f3k2", "f3k3"],
+    sosyal: ["s1k1", "s1k2", "s1k3", "s2k1", "s2k2", "s3k1", "s3k2", "s3k3"],
+    din: ["d1k1", "d1k2", "d1k3", "d2k1", "d2k2", "d2k3", "d3k1"]
+  };
+  Object.keys(Y).forEach((d) => { (K[d] = K[d] || {})["1-2"] = Y[d]; });
+})();
