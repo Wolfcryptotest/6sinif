@@ -24,7 +24,17 @@ window.SINIF = {
     { ders: "felsefe", donem: 1, yazili: 1, bas: "2026-11-06" },
     { ders: "cografya", donem: 1, yazili: 1, bas: "2026-11-10" },
     { ders: "din", donem: 1, yazili: 1, bas: "2026-11-11" },
-    { ders: "ingilizce", donem: 1, yazili: 1, bas: "2026-11-13" }
+    { ders: "ingilizce", donem: 1, yazili: 1, bas: "2026-11-13" },
+    { ders: "fizik", donem: 1, yazili: 2, bas: "2027-01-04" },
+    { ders: "felsefe", donem: 1, yazili: 2, bas: "2027-01-04" },
+    { ders: "biyoloji", donem: 1, yazili: 2, bas: "2027-01-05" },
+    { ders: "tarih", donem: 1, yazili: 2, bas: "2027-01-05" },
+    { ders: "kimya", donem: 1, yazili: 2, bas: "2027-01-07" },
+    { ders: "cografya", donem: 1, yazili: 2, bas: "2027-01-07" },
+    { ders: "din", donem: 1, yazili: 2, bas: "2027-01-08" },
+    { ders: "edebiyat", donem: 1, yazili: 2, bas: "2027-01-08" },
+    { ders: "ingilizce", donem: 1, yazili: 2, bas: "2027-01-11" },
+    { ders: "matematik", donem: 1, yazili: 2, bas: "2027-01-12" }
   ],
   // Ülke geneli ortak yazılı: takvimdeki not — "10. sınıf Türk dili ve edebiyatı dersi 1. dönem 1. sınavı, ülke geneli ortak yazılı sınav kapsamında 12 Kasım 2026 Perşembe"
   ortak: [

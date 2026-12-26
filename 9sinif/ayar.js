@@ -13,7 +13,7 @@ window.SINIF = {
     { key: "ingilizce", ad: "İngilizce", ikon: "🔤", renk: "#8b5cf6" },
     { key: "din", ad: "Din Kültürü", ikon: "🕌", renk: "#0ea5a4" }
   ],
-  // Okul geneli ortak yazılılar (MEB Ortak Yazılı Sınav Sistemi, 2026-2027 1. dönem 1. yazılı takvimi)
+  // Okul geneli ortak yazılılar (MEB Ortak Yazılı Sınav Sistemi, 2026-2027 1. dönem 1. ve 2. yazılı takvimi; 2. yazılı: MEB duyurusu 22.12.2026)
   okul: [
     { ders: "biyoloji", donem: 1, yazili: 1, bas: "2026-11-03" },
     { ders: "kimya", donem: 1, yazili: 1, bas: "2026-11-04" },
@@ -24,7 +24,16 @@ window.SINIF = {
     { ders: "cografya", donem: 1, yazili: 1, bas: "2026-11-10" },
     { ders: "edebiyat", donem: 1, yazili: 1, bas: "2026-11-11" },
     { ders: "din", donem: 1, yazili: 1, bas: "2026-11-11" },
-    { ders: "ingilizce", donem: 1, yazili: 1, bas: "2026-11-13" }
+    { ders: "ingilizce", donem: 1, yazili: 1, bas: "2026-11-13" },
+    { ders: "fizik", donem: 1, yazili: 2, bas: "2027-01-04" },
+    { ders: "felsefe", donem: 1, yazili: 2, bas: "2027-01-04" },
+    { ders: "biyoloji", donem: 1, yazili: 2, bas: "2027-01-05" },
+    { ders: "tarih", donem: 1, yazili: 2, bas: "2027-01-05" },
+    { ders: "kimya", donem: 1, yazili: 2, bas: "2027-01-07" },
+    { ders: "cografya", donem: 1, yazili: 2, bas: "2027-01-07" },
+    { ders: "din", donem: 1, yazili: 2, bas: "2027-01-08" },
+    { ders: "edebiyat", donem: 1, yazili: 2, bas: "2027-01-08" },
+    { ders: "ingilizce", donem: 1, yazili: 2, bas: "2027-01-11" }
   ],
   // 2026-2027 ülke geneli ortak yazılı sınavları (MEB takvimi)
   ortak: [
