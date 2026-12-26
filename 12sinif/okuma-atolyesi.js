@@ -499,6 +499,25 @@
       "Oğuz beyleri yurda döndü. Yigenek kazandıklarından Bayındır Han'a armağanlar sundu. Herkes, babasını kurtaran yiğidi kutladı.",
       "Dedem Korkut gelip bu hikâyeyi anlattı. Hikâye bize şunu öğretir: Cesaret yaşa bakmaz; anne babasına vefalı olan evlat, onları zor günde yalnız bırakmaz."
     ] },
+    "Dede Korkut: Salur Kazan'ın Evinin Yağmalanması": { ad: "Salur Kazan'ın Evinin Yağmalanması", yazar: "Dede Korkut (sadeleştirilmiş)", tur: "Hikâye", sinif: 6, kaynak: DK_KAYNAK, par: [
+      "Oğuzlar zamanında Salur Kazan adında yiğit bir bey vardı. Oğuz beyleri onu çok severdi. Eşinin adı Burla Hatun, oğlunun adı Uruz'du.",
+      "Bir gün Kazan Bey, Oğuz beyleriyle birlikte ava gitmeye karar verdi. Giderken oğlunu çağırdı: \"Oğlum Uruz, üç yüz yiğitle birlikte evimizin başında dur\" dedi. Sonra beylerle yola çıktı.",
+      "Ama Oğuzların arasında düşmana haber taşıyan bir casus vardı. Casus hemen Gürcistan'ın beyi Şöklü Melik'e koştu: \"Kazan Bey ava gitti, yurdunda pek kimse kalmadı\" diye haber verdi.",
+      "Şöklü Melik yedi bin askeriyle Kazan'ın yurduna saldırdı. Uruz ve yanındaki yiğitler bu kadar büyük bir orduya karşı koyamadı. Düşman evleri yağmaladı, Kazan'ın hazinesini ve atlarını aldı.",
+      "Düşman, Burla Hatun'u, yanındaki kırk kızı ve Uruz'u da tutsak edip kendi ülkesine götürdü.",
+      "Casus bir haber daha verdi: \"Kazan'ın on bin koyunu Kapılı Derbent denen geçitte otluyor.\" Şöklü Melik koyunları da almak için altı yüz asker gönderdi.",
+      "Koyunların başında Karacuk Çoban ile iki kardeşi vardı. Çoban düşmanın geldiğini görünce geçidin ağzını kapattı, yanına yığın yığın taş topladı. Eline sapanını aldı.",
+      "Düşman askerleri saldırınca Karacuk Çoban sapanıyla taş fırlatmaya başladı. Her taşı bir askeri yere seriyordu. Bir avuç çoban, altı yüz askere karşı yiğitçe dövüştü.",
+      "Bu savaşta çobanın iki kardeşi şehit düştü, kendisi de yaralandı. Ama Karacuk Çoban yerinden kıpırdamadı. Sonunda düşman askerleri kaçtı; Kazan'ın koyunları kurtuldu.",
+      "Avdan dönen Kazan Bey yurdunu bomboş buldu. Ne evi vardı ne eşi ne oğlu. Kazan'ın yüreği yandı. Koyunlarına ne olduğunu öğrenmek için geçide, Karacuk Çoban'ın yanına gitti.",
+      "Kazan, yurduna ne olduğunu bilmediği için önce çobana kızdı. Ama çoban olanları bir bir anlatınca, onun yaralarını ve kardeşlerini kaybettiğini öğrenince sözlerinden pişman oldu. Çoban: \"Beyim, ben de seninle geleceğim. Senin evini ve aileni birlikte kurtaralım\" dedi.",
+      "Bu sırada düşmanın ülkesinde Şöklü Melik, Burla Hatun'u kırk kızın arasından tanımak istiyordu. Burla Hatun kendini belli etmedi. Düşman beyi, Uruz'u cezalandırmakla tehdit etti.",
+      "Uruz korkmadı. Annesine \"Ana, sakın kendini belli etme\" dedi. Anne ile oğul, düşmanın tehditlerine boyun eğmediler.",
+      "Tam o sırada Kazan Bey ile Karacuk Çoban düşman ülkesine vardı. Oğuz beyleri de haber alıp yardıma yetişti; aralarında Kara Budak gibi nice yiğit vardı.",
+      "Büyük bir savaş oldu. Oğuz yiğitleri düşmanı dağıttı, Şöklü Melik'in ordusu yenildi. Kazan Bey eşini, oğlunu ve kırk kızı kurtardı; yağmalanan malını da geri aldı.",
+      "Kazan Bey yurduna dönünce, canını hiçe sayıp malını koruyan Karacuk Çoban'ı unutmadı. Onu ödüllendirdi ve atlarının, ahırlarının başına geçirdi; çoban artık Kazan'ın imrahoruydu.",
+      "Dedem Korkut gelip bu hikâyeyi anlattı. Hikâye bize şunu öğretir: Bir insanın değeri işinden değil, yiğitliğinden ve vefasından belli olur; zor günde yanımızda duranları unutmamalıyız."
+    ] },
     "Dede Korkut: Bamsı Beyrek": { ad: "Kam Püre Oğlu Bamsı Beyrek", yazar: "Dede Korkut (sadeleştirilmiş)", tur: "Hikâye", sinif: 7, kaynak: DK_KAYNAK, par: [
       "Bir gün Bayındır Han, Oğuz beylerine büyük bir şölen verdi. Beylerden Kam Püre'nin hiç oğlu yoktu. Öbür beylerin oğullarını görünce boynu büküldü, gözleri doldu. Beyler ellerini kaldırıp onun için dua ettiler: \"Allah sana bir oğul versin!\"",
       "Bay Bican Bey de ayağa kalktı: \"Allah bana da bir kız versin. Kızım olursa onu Kam Püre'nin oğluna beşik kertmesi nişanlı olarak veririm\" dedi. Beylerin duası kabul oldu: Kam Püre'nin bir oğlu, Bay Bican'ın da bir kızı oldu. Kıza Banu Çiçek adını verdiler.",
@@ -550,6 +569,13 @@
       ["Kazılık Koca kalede kaç yıl tutsak kaldı?", "On altı yıl", ["Yedi yıl", "Kırk yıl", "Bir yıl"]],
       ["Bayındır Han, Yigenek'e yardım etmek için ne yaptı?", "Yanına yirmi dört sancak beyini yoldaş olarak verdi.", ["Direk Tekür'e barış için elçi gönderdi.", "Kazılık Koca'yı kurtarmak için kaleye fidye yolladı.", "Yigenek'i kaleye gitmekten vazgeçirdi."]],
       ["Bu hikâyenin ana düşüncesi hangisidir?", "Cesaret yaşa bakmaz; vefalı evlat anne babasını zor günde yalnız bırakmaz.", ["Yaşlı insanlar akına çıkmamalı, işi gençlere bırakmalıdır.", "Kaleler her zaman kolayca alınır.", "Güçlü olan her dövüşü mutlaka kazanır."]]
+    ],
+    "Dede Korkut: Salur Kazan'ın Evinin Yağmalanması": [
+      ["Şöklü Melik, Kazan'ın yurduna saldırmak için hangi zamanı seçti?", "Kazan Bey, Oğuz beyleriyle ava gittiği zamanı", ["Kazan Bey'in büyük bir şölen verdiği zamanı", "Oğuzların yaylaya göç ettiği zamanı", "Kazan Bey'in hastalanıp yattığı zamanı"]],
+      ["Şöklü Melik, Kazan Bey'in yurdunda kimse kalmadığını nasıl öğrendi?", "Oğuzların arasındaki bir casus ona haber verdi.", ["Uruz ona bir mektup gönderdi.", "Askerleri dağın tepesinden yurdu gözledi.", "Kazan Bey'in koyunlarını otlatan çobana sordu."]],
+      ["Karacuk Çoban düşman askerlerine karşı hangi silahla dövüştü?", "Sapanla taş atarak", ["Ok ve yayla", "Kılıç ve kalkanla", "Mızrakla"]],
+      ["Uruz, düşmanın tehditleri karşısında annesine ne söyledi?", "Kendini belli etmemesini söyledi.", ["Düşmana yalvarmasını söyledi.", "Kazan'ın yerini söylemesini istedi.", "Gizlice kaçıp yurda dönmesini istedi."]],
+      ["Bu hikâyenin ana düşüncesi hangisidir?", "Bir insanın değeri yiğitliğinden ve vefasından belli olur; zor günde yanımızda olanlar unutulmamalıdır.", ["Avcılık tehlikeli bir iştir, ava çıkılmamalıdır.", "Koyunlar her zaman evden daha değerlidir.", "Güçlü bir ordusu olan her savaşı kazanır."]]
     ],
     "Dede Korkut: Bamsı Beyrek": [
       ["Kam Püre'nin oğluna neden uzun süre ad konmamıştı?", "Oğuzlarda yiğitlik göstermeyen oğlana ad konmadığı için", ["Babası ona ad vermek istemediği için", "Dedem Korkut uzak bir yerde olduğu için", "Beşik kertmesi nişanlısı henüz doğmadığı için"]],
