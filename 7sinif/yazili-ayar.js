@@ -46,7 +46,11 @@ window.SINIF = {
     matematik: ["m1k4", "m5k1", "m5k2", "m5k3", "m8k1"],
     fen: ["f1k1", "f2k1", "f2k2", "f2k3", "f3k1", "f3k2", "f3k3"],
     sosyal: ["s1k1", "s1k2", "s1k3", "s2k1", "s2k2", "s3k1", "s3k2", "s3k3"],
-    din: ["d1k1", "d1k2", "d1k3", "d2k1", "d2k2", "d2k3", "d3k1"]
+    din: ["d1k1", "d1k2", "d1k3", "d2k1", "d2k2", "d2k3", "d3k1"],
+    // Ülke geneli (5 Ocak 2027, 7 açık uçlu soru, 40 dk; MEB Ülke Geneli 1. Dönem 2. Ortak Yazılı Sınavlar Kılavuzu, Ek-1):
+    // T.O.7.4 söz varlığı anlam tahmini, T.O.7.8 derin anlam çıkarımı, T.O.7.15 bilgilendirici metinde anahtar kelimeler,
+    // T.O.7.18 düşünceyi geliştirme yolları, T.O.7.19 söz sanatları, T.O.7.20 ikna etme teknikleri (henüz ayrı konu yok), T.Y.7.1 yazma süreci.
+    turkce: ["tr1k1", "tr1k3", "tr4k3", "t5e", "t5c", "tr5k1", "tr6k1", "tr6k2"]
   };
   Object.keys(Y).forEach((d) => { (K[d] = K[d] || {})["1-2"] = Y[d]; });
 })();
