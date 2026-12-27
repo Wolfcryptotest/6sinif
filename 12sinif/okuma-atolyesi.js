@@ -603,7 +603,7 @@
     ["Parayı Veren Düdüğü Çalar", "Nasreddin Hoca", "Fıkra", 5], ["O Konuşursa Bu da Düşünür", "Nasreddin Hoca", "Fıkra", 5], ["Beni Baş Aşağı Gömün", "Nasreddin Hoca", "Fıkra", 5],
     ["Çok Gezseydi Bizim Eve de Uğrardı", "Nasreddin Hoca", "Fıkra", 5], ["Allah Versin", "Nasreddin Hoca", "Fıkra", 5],
     ["Küfe", "Mehmet Âkif Ersoy", "Şiir", 7], ["Seyfi Baba", "Mehmet Âkif Ersoy", "Şiir", 8], ["Küçük Asker", "Tevfik Fikret", "Şiir", 5], ["Ağustos Böceği ile Karınca", "Tevfik Fikret", "Şiir", 5],
-    ["Han-ı Yağma", "Tevfik Fikret", "Şiir", 9], ["Anlatamıyorum", "Orhan Veli Kanık", "Şiir", 7], ["Bedava", "Orhan Veli Kanık", "Şiir", 6], ["Gemilerim", "Orhan Veli Kanık", "Şiir", 6], ["Deniz", "Orhan Veli Kanık", "Şiir", 6]
+    ["Han-ı Yağma", "Tevfik Fikret", "Şiir", 9], ["Vatan Şarkısı", "Namık Kemal", "Şiir", 9], ["Hürriyet Kasidesi", "Namık Kemal", "Şiir", 9], ["Anlatamıyorum", "Orhan Veli Kanık", "Şiir", 7], ["Bedava", "Orhan Veli Kanık", "Şiir", 6], ["Gemilerim", "Orhan Veli Kanık", "Şiir", 6], ["Deniz", "Orhan Veli Kanık", "Şiir", 6]
   ].filter((x) => LISE || x[3] <= 8);
   const RAFLAR = [
     { id: "oyku", ad: "Ömer Seyfettin Hikâyeleri", ikon: "📕", kat: "Ömer Seyfettin hikayeleri", yazar: "Ömer Seyfettin", tur: "Hikâye", hepsi: LISE },
@@ -611,6 +611,7 @@
     { id: "orhan", ad: "Orhan Veli Şiirleri", ikon: "✒️", kat: "Orhan Veli şiirleri", yazar: "Orhan Veli Kanık", tur: "Şiir", hepsi: true },
     { id: "akif", ad: "Mehmet Âkif Ersoy Şiirleri", ikon: "🇹🇷", kat: "Mehmet Âkif Ersoy şiirleri", yazar: "Mehmet Âkif Ersoy", tur: "Şiir", hepsi: true },
     { id: "fikret", ad: "Tevfik Fikret Şiirleri", ikon: "🖋️", kat: "Tevfik Fikret şiirleri", yazar: "Tevfik Fikret", tur: "Şiir", hepsi: true },
+    { id: "kemal", ad: "Namık Kemal Şiirleri", ikon: "🕊️", kat: "Namık Kemal şiirleri", yazar: "Namık Kemal", tur: "Şiir", hepsi: LISE },
     { id: "gokalp", ad: "Ziya Gökalp Şiirleri", ikon: "📜", kat: "Ziya Gökalp Şiirleri", yazar: "Ziya Gökalp", tur: "Şiir", hepsi: true },
     { id: "sabahattin", ad: "Sabahattin Ali Şiirleri", ikon: "🌙", kat: "Sabahattin Ali şiirleri", yazar: "Sabahattin Ali", tur: "Şiir", hepsi: LISE },
     { id: "turku", ad: "Türkü Hikâyeleri", ikon: "🎶", kat: "Türkü hikâyeleri", yazar: "Anonim (halk anlatısı)", tur: "Hikâye", hepsi: true },
@@ -637,6 +638,8 @@
   Object.entries(YEREL).forEach(([t, e]) => { if (katalog[t]) Object.assign(katalog[t], { ad: e.ad, kaynak: e.kaynak, yerel: true }); });
   // Eserin ilk sayfasında gösterilen kısa not. agir: true → ağır konulu; kendiliğinden önerilmez ("sınıfına önerilenler", "bana bir eser seç", sıradaki eser), öğrenci isterse listeden açar.
   const ESER_NOTU = {
+    "Vatan Şarkısı": { not: "Namık Kemal (1840–1888), Tanzimat döneminin \"vatan şairi\"dir. Küçük sözlük: âmâl: emeller; efkâr: düşünceler; ikbâl: yükselme; serhat: sınır; hâk: toprak; kâm: istek; nâm: ün, şan; lerze-resân: titreten; şîr: aslan; ihvân: kardeşler." },
+    "Hürriyet Kasidesi": { not: "Namık Kemal (1840–1888) bu kasidede hürriyeti ve vatanı över; dili ağır Osmanlıcadır. Küçük sözlük: ahkâm: hükümler; münharif: sapmış; bâb-ı hükûmet: hükûmet kapısı; hakir: hor görülen; cevher: değerli taş; sâkıt: düşmüş; cihangir: dünyayı fetheden; bîdâd: zulüm; idrâk: anlayış; âdemiyet: insanlık; şîr-i jeyân: kükreyen aslan; hâb-ı gaflet: gaflet uykusu." },
     "And": { not: "Çocukların kan karıştırması o dönemin bir âdetidir. Kanla hastalık bulaşabilir, sakın deneme! Bir hayvan ısırırsa yara hemen bol su ve sabunla yıkanır, bir büyüğe haber verilir ve vakit kaybetmeden sağlık kuruluşuna gidilir." },
     "Bomba": { agir: true, not: "Bu hikâyede ağır şiddet, bir kadına yönelik saldırı ve sarsıcı bir son var. Okumak istemezsen başka bir eser seçebilirsin." },
     "Zeytin Ekmek": { agir: true, not: "Bu hikâye, savaş yıllarında yoksul bir kadının kandırılıp kötüye kullanılmak istenmesini ve çaresizliğini anlatıyor. Konusu ağırdır; okurken üzülürsen güvendiğin bir yetişkinle konuş." },
@@ -1095,6 +1098,21 @@
       ["Şair \"Yiyin, doyunca, tıksırınca, çatlayıncaya kadar yiyin!\" derken ne yapıyor?", "Alay ederek onları eleştiriyor.", ["Onlara gerçekten afiyet diliyor.", "Onları cömertlikleri için övüyor.", "Kendisini de sofraya çağırmalarını istiyor."]],
       ["\"Hemen yutun düşünmeyin haramını, helalini\" dizesinde eleştirilen davranış hangisidir?", "Hak hukuk gözetmeden her şeye el koymak", ["Yemeği çok hızlı yemek", "Sofrada konuşmadan oturmak", "Misafire yemek ikram etmemek"]],
       ["\"Yarın bakarsınız söner bugün çıtırdayan ocak!\" dizesi neyi anlatır?", "Bu yağma düzeninin sonsuza dek sürmeyeceğini", ["Kışın odunun hızla tükendiğini", "Yemeğin soğumadan yenmesi gerektiğini", "Ocağı yakmanın tehlikeli olduğunu"]]
+    ],
+    // Namık Kemal (öl. 1888); sorular Vikikaynak metni okunarak yazıldı (2026-12-27).
+    "Vatan Şarkısı": [
+      ["\"Âmâlimiz efkârımız ikbâl-i vatandır\" dizesine göre şiirdeki \"biz\"in en büyük amacı nedir?", "Vatanın yükselmesi ve mutluluğu", ["Savaştan uzak, sakin bir hayat sürmek", "Uzak ülkeleri gezip görmek", "Çok zengin olup rahat yaşamak"]],
+      ["\"Serhadimize kal'a bizim hâk-i bedendir\" dizesinde anlatılmak istenen hangisidir?", "Sınırın kalesi, vatan için feda edilen bedenlerimizdir.", ["Sınırlara taştan, yüksek ve sağlam kaleler yapılmalıdır.", "Sınır boylarındaki boş topraklar mutlaka işlenmelidir.", "Kalelerde asker yerine köylüler yerleşip oturmalıdır."]],
+      ["Her bölümün sonunda tekrarlanan \"Gavgâda şehâdetle bütün kâm alırız biz\" dizesi neyi vurgular?", "Vatan için canını vermekten çekinmemeyi", ["Savaşın bir an önce bitmesini istemeyi", "Sorunları kavga etmeden, konuşarak çözmeyi", "Yalnızca ganimet için savaşa girmeyi"]],
+      ["\"Fıtrat değişir sanma! Bu kan yine o kandır\" dizesiyle şair ne söylemek istiyor?", "Bugünkü neslin de atalarının cesaretini taşıdığını", ["İnsanların zamanla huy ve karakterce tamamen değiştiğini", "Ataların yaptıklarının artık tamamen unutulduğunu", "Savaşlarda her zaman çok kan döküldüğünü"]],
+      ["\"Dünyâda ne bulduk ki ölümden de kaçılsın\" dizesinde hangi duygu baskındır?", "Vatan uğruna ölümden korkmama", ["Ölümden korkup saklanma isteği", "Dünyanın güzelliklerine hayranlık", "Savaşın bitmesine duyulan sevinç"]]
+    ],
+    "Hürriyet Kasidesi": [
+      ["İlk beyitte (\"Görüp ahkâm-ı asrı münharif sıdk u selametten / Çekildik izzet ü ikbal ile bab-ı hükûmetten\") şair neyi anlatıyor?", "Yönetimi doğruluktan sapmış bulup onuruyla görevden çekildiğini", ["Devlette yüksek bir göreve atanıp bundan büyük onur duyduğunu", "Hükûmetin adaletinden ve doğruluğundan çok memnun olduğunu", "Ticaret yapmak için ailesiyle uzak bir yola çıktığını"]],
+      ["\"Hakir olduysa millet şanına noksan gelir sanma / Yere düşmekle cevher sakıt olmaz kadr ü kıymetten\" beytinde millet neye benzetiliyor?", "Yere düşse de değerini yitirmeyen değerli bir taşa", ["Yuvasını ve yavrularını kaybetmiş bir kuşa", "Kökü kurumuş, yaprakları dökülmüş yaşlı bir ağaca", "Sönmek üzere olan soğuk bir ocağa"]],
+      ["\"Cihangirâne bir devlet çıkardık bir aşiretten\" dizesiyle şair neyi hatırlatıyor?", "Küçük bir aşiretten dünyaya hükmeden bir devlet kurulduğunu", ["Aşiretlerin her zaman devletten daha güçlü olduğunu", "Devletin bir gün yeniden küçük bir aşirete döneceğini", "Göçebe hayatın şehir hayatından daha iyi olduğunu"]],
+      ["\"Ne mümkün zulm ile bidâd ile imhâ-yı hürriyet / Çalış idrâki kaldır muktedirsen âdemiyetten\" beytine göre özgürlük neden yok edilemez?", "İnsandan anlayış (idrak) koparılamadığı için", ["Özgürlük kanunlarla sonsuza dek güvence altına alındığı için", "Zalimler halka göre sayıca çok az olduğu için", "Özgürlük yalnızca savaş meydanında kazanılabildiği için"]],
+      ["Son beyitte \"Uyan ey yâreli şîr-i jeyân bu hâb-ı gafletten\" diye uyanmaya çağrılan kimdir?", "Millet", ["Padişah", "Şairin kendisi", "Avcılar"]]
     ]
   };
   const KITAP_SORU = Object.assign({}, YEREL_SORU, VK_SORU, window.KITAP_SORU || {});
