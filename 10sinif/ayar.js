@@ -68,7 +68,9 @@ window.SINIF = {
     tarih: ["tar1k1", "tar1k2", "tar2k1", "tar2k2"],
     cografya: ["cog2k1", "cog3k1"],
     felsefe: ["fel1k1", "fel10m", "fel2k1", "fel3k1"],
-    din: ["din10a", "din1k1", "din3k1"]
+    din: ["din10a", "din1k1", "din3k1"],
+    // Revision 1–2 (9. sınıf) + School Life & Education + Classroom Life & Learning + Personal Life & Well-Being
+    ingilizce: ["ing10r", "ing1k1", "ing10c", "ing1k2", "ing10p"]
   };
   Object.keys(Y).forEach((d) => { (K[d] = K[d] || {})["1-2"] = Y[d]; });
 })();

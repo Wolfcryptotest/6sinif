@@ -45,6 +45,10 @@ window.SINIF = {
 (function () {
   const K = (window.SINIF.kapsam = window.SINIF.kapsam || {});
   const Y = {
+    // Ülke geneli (6 Ocak 2027, 8 soru): MAT.9.1.3, 9.1.4, 9.2.1 (3), 9.2.2, 9.2.3 (2); 9.1.1 ve 9.1.2 kapsam dışı (ykskocum.com'un aktardığı MEB kılavuzu tablosu, 2026-12-27)
+    matematik: ["mat1k3", "mat2k1", "mat2k2", "mat9rf", "mat9md", "mat9de"],
+    // TDE2.2 Sözün İnceliği (şiir, deneme) + TDE2.2 Anlam Arayışı (hikâye, anı) + TDE4.3 kural uygulama
+    edebiyat: ["ede2k2", "ede9dn", "ede9an", "ede4k2", "ede9yn"],
     fizik: ["fiz1k1", "fiz2k1"],
     kimya: ["kim2k1", "kim2k2", "kim3k1", "kim9m"],
     biyoloji: ["bio1k1"],
