@@ -603,7 +603,7 @@
     ["Parayı Veren Düdüğü Çalar", "Nasreddin Hoca", "Fıkra", 5], ["O Konuşursa Bu da Düşünür", "Nasreddin Hoca", "Fıkra", 5], ["Beni Baş Aşağı Gömün", "Nasreddin Hoca", "Fıkra", 5],
     ["Çok Gezseydi Bizim Eve de Uğrardı", "Nasreddin Hoca", "Fıkra", 5], ["Allah Versin", "Nasreddin Hoca", "Fıkra", 5],
     ["Küfe", "Mehmet Âkif Ersoy", "Şiir", 7], ["Seyfi Baba", "Mehmet Âkif Ersoy", "Şiir", 8], ["Küçük Asker", "Tevfik Fikret", "Şiir", 5], ["Ağustos Böceği ile Karınca", "Tevfik Fikret", "Şiir", 5],
-    ["Han-ı Yağma", "Tevfik Fikret", "Şiir", 9], ["Vatan Şarkısı", "Namık Kemal", "Şiir", 9], ["Hürriyet Kasidesi", "Namık Kemal", "Şiir", 9], ["Anlatamıyorum", "Orhan Veli Kanık", "Şiir", 7], ["Bedava", "Orhan Veli Kanık", "Şiir", 6], ["Gemilerim", "Orhan Veli Kanık", "Şiir", 6], ["Deniz", "Orhan Veli Kanık", "Şiir", 6]
+    ["Han-ı Yağma", "Tevfik Fikret", "Şiir", 9], ["Vatan Şarkısı", "Namık Kemal", "Şiir", 9], ["Hürriyet Kasidesi", "Namık Kemal", "Şiir", 9], ["Merdiven", "Ahmet Haşim", "Şiir", 9], ["Bir Günün Sonunda Arzu", "Ahmet Haşim", "Şiir", 9], ["Anlatamıyorum", "Orhan Veli Kanık", "Şiir", 7], ["Bedava", "Orhan Veli Kanık", "Şiir", 6], ["Gemilerim", "Orhan Veli Kanık", "Şiir", 6], ["Deniz", "Orhan Veli Kanık", "Şiir", 6]
   ].filter((x) => LISE || x[3] <= 8);
   const RAFLAR = [
     { id: "oyku", ad: "Ömer Seyfettin Hikâyeleri", ikon: "📕", kat: "Ömer Seyfettin hikayeleri", yazar: "Ömer Seyfettin", tur: "Hikâye", hepsi: LISE },
@@ -640,6 +640,8 @@
   const ESER_NOTU = {
     "Vatan Şarkısı": { not: "Namık Kemal (1840–1888), Tanzimat döneminin \"vatan şairi\"dir. Küçük sözlük: âmâl: emeller; efkâr: düşünceler; ikbâl: yükselme; serhat: sınır; hâk: toprak; kâm: istek; nâm: ün, şan; lerze-resân: titreten; şîr: aslan; ihvân: kardeşler." },
     "Hürriyet Kasidesi": { not: "Namık Kemal (1840–1888) bu kasidede hürriyeti ve vatanı över; dili ağır Osmanlıcadır. Küçük sözlük: ahkâm: hükümler; münharif: sapmış; bâb-ı hükûmet: hükûmet kapısı; hakir: hor görülen; cevher: değerli taş; sâkıt: düşmüş; cihangir: dünyayı fetheden; bîdâd: zulüm; idrâk: anlayış; âdemiyet: insanlık; şîr-i jeyân: kükreyen aslan; hâb-ı gaflet: gaflet uykusu." },
+    "Merdiven": { not: "Ahmet Haşim (1884–1933), Türk şiirinde sembolizmin en önemli temsilcisidir; şiirlerinde akşam, hüzün ve renkler öne çıkar. Küçük sözlük: semâ: gökyüzü; arz: yer, toprak; muttasıl: durmadan; tunç: kızıla çalan sarı metal; lisân-ı hafî: gizli dil, sessiz anlatım." },
+    "Bir Günün Sonunda Arzu": { not: "Ahmet Haşim (1884–1933) bu şiirinde gün sonunun yorgunluğunu ve akşamın büyüsünü anlatır. Küçük sözlük: arzu: istek; fecr: tan vakti, şafak; nümâyân: görünen; nâlân: inleyen, inleyici; i'lân: duyurma; sefer eylemek: yolculuğa çıkmak; sırma: altın ya da gümüş tel; bu dem: şu an." },
     "And": { not: "Çocukların kan karıştırması o dönemin bir âdetidir. Kanla hastalık bulaşabilir, sakın deneme! Bir hayvan ısırırsa yara hemen bol su ve sabunla yıkanır, bir büyüğe haber verilir ve vakit kaybetmeden sağlık kuruluşuna gidilir." },
     "Bomba": { agir: true, not: "Bu hikâyede ağır şiddet, bir kadına yönelik saldırı ve sarsıcı bir son var. Okumak istemezsen başka bir eser seçebilirsin." },
     "Zeytin Ekmek": { agir: true, not: "Bu hikâye, savaş yıllarında yoksul bir kadının kandırılıp kötüye kullanılmak istenmesini ve çaresizliğini anlatıyor. Konusu ağırdır; okurken üzülürsen güvendiğin bir yetişkinle konuş." },
@@ -1098,6 +1100,21 @@
       ["Şair \"Yiyin, doyunca, tıksırınca, çatlayıncaya kadar yiyin!\" derken ne yapıyor?", "Alay ederek onları eleştiriyor.", ["Onlara gerçekten afiyet diliyor.", "Onları cömertlikleri için övüyor.", "Kendisini de sofraya çağırmalarını istiyor."]],
       ["\"Hemen yutun düşünmeyin haramını, helalini\" dizesinde eleştirilen davranış hangisidir?", "Hak hukuk gözetmeden her şeye el koymak", ["Yemeği çok hızlı yemek", "Sofrada konuşmadan oturmak", "Misafire yemek ikram etmemek"]],
       ["\"Yarın bakarsınız söner bugün çıtırdayan ocak!\" dizesi neyi anlatır?", "Bu yağma düzeninin sonsuza dek sürmeyeceğini", ["Kışın odunun hızla tükendiğini", "Yemeğin soğumadan yenmesi gerektiğini", "Ocağı yakmanın tehlikeli olduğunu"]]
+    ],
+    // Ahmet Haşim (öl. 1933); sorular Vikikaynak metni okunarak yazıldı (2026-12-28).
+    "Merdiven": [
+      ["Şiirde merdivenden nasıl çıkılacağı söyleniyor?", "Ağır ağır", ["Koşarak ve sevinçle", "Şarkı söyleyerek", "Hiç durmadan, hızla"]],
+      ["Şiirde iki kez tekrarlanan \"Kızıl havaları seyret ki akşam olmakta\" dizesi hangi zamanı anlatır?", "Gün batımını, akşamın gelişini", ["Sabahın erken saatlerini", "Gece yarısının karanlığını ve sessizliğini", "Öğle vaktini"]],
+      ["\"Eteklerinde güneş rengi bir yığın yaprak\" dizesine göre şiirde hangi mevsimin havası sezilir?", "Sonbahar", ["İlkbahar", "Yaz", "Kış"]],
+      ["\"Sular sarardı\", \"kanlı bülbüller\", \"Neden tunca benziyor mermer?\" gibi dizelerde şair en çok neyi kullanıyor?", "Akşam ışığının renklerini", ["Kahramanların konuşmalarını", "Bir savaşın olaylarını", "Şehrin seslerini"]],
+      ["\"Bu bir lisân-ı hafîdir ki ruha dolmakta\" dizesine göre akşam insana nasıl seslenir?", "Sözsüz, gizli bir dille ruha seslenir.", ["Yüksek sesle bağırarak insanları uyarır.", "Mektuplar ve yazılar gönderir.", "Hiçbir duygu uyandırmaz."]]
+    ],
+    "Bir Günün Sonunda Arzu": [
+      ["Şiirin ilk bölümünde şair, yorgun gözlerinin önünde neyin göründüğünü söylüyor?", "Güller gibi beliren şafağın", ["Denizde batan bir geminin", "Karla kaplı dağların", "Kalabalık ve gürültülü bir şehrin"]],
+      ["\"Gün doğdu yazık arkalarından!\" dizesinde şairin duygusu nedir?", "Günün doğmasından üzüntü duyar.", ["Güneşin doğuşuna çok sevinir.", "Gün doğunca rahatlar ve güler.", "Sabahı sabırsızlıkla bekler."]],
+      ["\"Altın kulelerden yine kuşlar / Tekrârını ömrün eder i'lân\" dizelerinde kuşların her gün yeniden görünmesi neyi duyurur?", "Hayatın aynı biçimde tekrarlanıp durduğunu", ["Baharın geldiğini ve kışın artık bittiğini", "Bir savaşın bittiğini", "Kuşların göç ettiğini"]],
+      ["Son bölümde \"Akşam, yine akşam, yine akşam\" dizesinin tekrar edilmesi neyi vurgular?", "Akşamın şair için büyüleyici ve vazgeçilmez oluşunu", ["Şairin akşamdan korkup ondan kaçmak istemesini", "Günlerin çok kısa geçtiğini", "Akşam yemeğinin geciktiğini"]],
+      ["Şiirin başlığındaki \"arzu\" son dizede söylenir. Şairin isteği nedir?", "Akşamüstü göllerde bir kamış olmak", ["Altın bir kulede yaşamak", "Kuşlar gibi uzak ülkelere uçup gitmek", "Sabahı uyanık karşılamak"]]
     ],
     // Namık Kemal (öl. 1888); sorular Vikikaynak metni okunarak yazıldı (2026-12-27).
     "Vatan Şarkısı": [
