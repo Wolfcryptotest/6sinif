@@ -603,7 +603,7 @@
     ["Parayı Veren Düdüğü Çalar", "Nasreddin Hoca", "Fıkra", 5], ["O Konuşursa Bu da Düşünür", "Nasreddin Hoca", "Fıkra", 5], ["Beni Baş Aşağı Gömün", "Nasreddin Hoca", "Fıkra", 5],
     ["Çok Gezseydi Bizim Eve de Uğrardı", "Nasreddin Hoca", "Fıkra", 5], ["Allah Versin", "Nasreddin Hoca", "Fıkra", 5],
     ["Küfe", "Mehmet Âkif Ersoy", "Şiir", 7], ["Seyfi Baba", "Mehmet Âkif Ersoy", "Şiir", 8], ["Küçük Asker", "Tevfik Fikret", "Şiir", 5], ["Ağustos Böceği ile Karınca", "Tevfik Fikret", "Şiir", 5],
-    ["Han-ı Yağma", "Tevfik Fikret", "Şiir", 9], ["Vatan Şarkısı", "Namık Kemal", "Şiir", 9], ["Hürriyet Kasidesi", "Namık Kemal", "Şiir", 9], ["Merdiven", "Ahmet Haşim", "Şiir", 9], ["Bir Günün Sonunda Arzu", "Ahmet Haşim", "Şiir", 9], ["Anlatamıyorum", "Orhan Veli Kanık", "Şiir", 7], ["Bedava", "Orhan Veli Kanık", "Şiir", 6], ["Gemilerim", "Orhan Veli Kanık", "Şiir", 6], ["Deniz", "Orhan Veli Kanık", "Şiir", 6]
+    ["Han-ı Yağma", "Tevfik Fikret", "Şiir", 9], ["Vatan Şarkısı", "Namık Kemal", "Şiir", 9], ["Hürriyet Kasidesi", "Namık Kemal", "Şiir", 9], ["Merdiven", "Ahmet Haşim", "Şiir", 9], ["Bir Günün Sonunda Arzu", "Ahmet Haşim", "Şiir", 9], ["Ramazan Sadakası", "Tevfik Fikret", "Şiir", 9], ["Ferdâ", "Tevfik Fikret", "Şiir", 9], ["Anlatamıyorum", "Orhan Veli Kanık", "Şiir", 7], ["Bedava", "Orhan Veli Kanık", "Şiir", 6], ["Gemilerim", "Orhan Veli Kanık", "Şiir", 6], ["Deniz", "Orhan Veli Kanık", "Şiir", 6]
   ].filter((x) => LISE || x[3] <= 8);
   const RAFLAR = [
     { id: "oyku", ad: "Ömer Seyfettin Hikâyeleri", ikon: "📕", kat: "Ömer Seyfettin hikayeleri", yazar: "Ömer Seyfettin", tur: "Hikâye", hepsi: LISE },
@@ -642,6 +642,8 @@
     "Hürriyet Kasidesi": { not: "Namık Kemal (1840–1888) bu kasidede hürriyeti ve vatanı över; dili ağır Osmanlıcadır. Küçük sözlük: ahkâm: hükümler; münharif: sapmış; bâb-ı hükûmet: hükûmet kapısı; hakir: hor görülen; cevher: değerli taş; sâkıt: düşmüş; cihangir: dünyayı fetheden; bîdâd: zulüm; idrâk: anlayış; âdemiyet: insanlık; şîr-i jeyân: kükreyen aslan; hâb-ı gaflet: gaflet uykusu." },
     "Merdiven": { not: "Ahmet Haşim (1884–1933), Türk şiirinde sembolizmin en önemli temsilcisidir; şiirlerinde akşam, hüzün ve renkler öne çıkar. Küçük sözlük: semâ: gökyüzü; arz: yer, toprak; muttasıl: durmadan; tunç: kızıla çalan sarı metal; lisân-ı hafî: gizli dil, sessiz anlatım." },
     "Bir Günün Sonunda Arzu": { not: "Ahmet Haşim (1884–1933) bu şiirinde gün sonunun yorgunluğunu ve akşamın büyüsünü anlatır. Küçük sözlük: arzu: istek; fecr: tan vakti, şafak; nümâyân: görünen; nâlân: inleyen, inleyici; i'lân: duyurma; sefer eylemek: yolculuğa çıkmak; sırma: altın ya da gümüş tel; bu dem: şu an." },
+    "Ramazan Sadakası": { not: "Tevfik Fikret (1867–1915) bu şiirinde, soğuk ve yağmurlu bir ramazan akşamında köprüde dilenen yoksul ve sakat bir çocuğu, yanından umursamadan geçen varlıklı insanları anlatır. Küçük sözlük: nevha: ağıt; enîn: inilti; riyâh: rüzgârlar; girye: ağlama; tıfl: çocuk; sefâlet: yoksulluk; mebhût: şaşkın; istirhâm: yalvarma; refah: bolluk, varlık; istikrâh: tiksinme; sehâb: bulut; burûdet: soğukluk." },
+    "Ferdâ": { not: "Tevfik Fikret (1867–1915) bu şiirinde \"bugünün gençlerine\" seslenir: Gelecek onlarındır ama aynı zamanda onlara bir emanettir. Küçük sözlük: ferdâ: yarın, gelecek; teceddüd: yenileşme; şebâb: gençlik; ma'kes: yansıma; âfitâb: güneş; âfâk: ufuklar; mâzî: geçmiş; müebbeden: sonsuza dek; makber: mezar; vedîa: emanet; âtî: gelecek; terakkî: ilerleme; inhitât: gerileme." },
     "And": { not: "Çocukların kan karıştırması o dönemin bir âdetidir. Kanla hastalık bulaşabilir, sakın deneme! Bir hayvan ısırırsa yara hemen bol su ve sabunla yıkanır, bir büyüğe haber verilir ve vakit kaybetmeden sağlık kuruluşuna gidilir." },
     "Bomba": { agir: true, not: "Bu hikâyede ağır şiddet, bir kadına yönelik saldırı ve sarsıcı bir son var. Okumak istemezsen başka bir eser seçebilirsin." },
     "Zeytin Ekmek": { agir: true, not: "Bu hikâye, savaş yıllarında yoksul bir kadının kandırılıp kötüye kullanılmak istenmesini ve çaresizliğini anlatıyor. Konusu ağırdır; okurken üzülürsen güvendiğin bir yetişkinle konuş." },
@@ -1115,6 +1117,21 @@
       ["\"Altın kulelerden yine kuşlar / Tekrârını ömrün eder i'lân\" dizelerinde kuşların her gün yeniden görünmesi neyi duyurur?", "Hayatın aynı biçimde tekrarlanıp durduğunu", ["Baharın geldiğini ve kışın artık bittiğini", "Bir savaşın bittiğini", "Kuşların göç ettiğini"]],
       ["Son bölümde \"Akşam, yine akşam, yine akşam\" dizesinin tekrar edilmesi neyi vurgular?", "Akşamın şair için büyüleyici ve vazgeçilmez oluşunu", ["Şairin akşamdan korkup ondan kaçmak istemesini", "Günlerin çok kısa geçtiğini", "Akşam yemeğinin geciktiğini"]],
       ["Şiirin başlığındaki \"arzu\" son dizede söylenir. Şairin isteği nedir?", "Akşamüstü göllerde bir kamış olmak", ["Altın bir kulede yaşamak", "Kuşlar gibi uzak ülkelere uçup gitmek", "Sabahı uyanık karşılamak"]]
+    ],
+    // Tevfik Fikret (öl. 1915); sorular Vikikaynak metni okunarak yazıldı (2026-12-29).
+    "Ramazan Sadakası": [
+      ["Şiirin \"Köprü'de\" alt başlığına göre olay nerede geçer?", "Bir köprünün üzerinde", ["Bir caminin avlusunda", "Kalabalık bir pazar yerinde", "Bir okulun bahçesinde"]],
+      ["Dilenen çocuk geçenlerden yardım isterken hangi zamanı hatırlatır?", "Mübarek bir ramazan akşamı olduğunu", ["Bayram sabahı olduğunu", "Kendi doğum günü olduğunu", "Okulların o gün açıldığını"]],
+      ["Varlıklı ve itibarlı kişiler çocuğa nasıl davranır?", "Kirli, yırtık sesinden tiksinip geçip giderler.", ["Durup ona sıcak bir yemek ve biraz para verirler.", "Onu kendi evlerine götürüp ısıtırlar.", "Onunla birlikte köprüde beklerler."]],
+      ["Şiirde tekrar edilen \"Soğuk, soğuk...\" sözü neyi vurgular?", "Çocuğun bu soğukta harap olacağını", ["Geçenlerin buz gibi bir içecek istediğini", "Kışın sevinçle beklendiğini", "Denizin buz tutup donduğunu"]],
+      ["Son bölümde şair, \"verin, susturun şu hasta sesi!\" diyerek kime ne söyler?", "Varlıklılara, artık çalışamayacak bu çocuğa yardım etmelerini", ["Çocuğa, köprüden hemen gidip evine dönmesini", "Yağmura ve rüzgâra, biraz olsun dinmelerini", "Gemicilere, köprüyü kalabalıktan kurtarmalarını"]]
+    ],
+    "Ferdâ": [
+      ["Şiirin alt başlığına göre şair kime sesleniyor?", "Bugünün gençlerine", ["Yaşlı dedelere", "Savaştaki askerlere", "Okulun öğretmenlerine"]],
+      ["Şair \"Zümrüd bakışlı, inci şetâretli kızcağız\" diye kimi anlatıyor?", "Vatanı", ["Kendi küçük kızını", "Bir masal kahramanını", "Sınıftaki bir öğrenciyi"]],
+      ["\"Bir şey senin değil, sana ferdâ vedîadır\" dizesiyle şair ne demek istiyor?", "Gelecek gençlere bir emanettir, bunun hesabı sorulacaktır.", ["Gençler her şeye sahiptir, istediklerini yapabilir.", "Geçmiş tümüyle unutulmalı, geleceğin önemi yoktur.", "Gençlerin hiçbir sorumluluğu yoktur, yalnızca eğlenmelidir."]],
+      ["\"Yükselmeyen düşer: ya terakkî, ya inhitât!\" dizesine göre hangisi doğrudur?", "İlerlemeyen geriler, yerinde saymak olmaz.", ["En güvenli yol yerinde durmaktır.", "Düşmek kaçınılmazdır, çalışmak boşunadır.", "Yalnızca göğe bakmak yeterlidir."]],
+      ["Şiirin son dizesinde gençlere verilen öğüt nedir?", "Durmadan çalışmak", ["Dinlenip beklemek", "Geçmişi özlemek", "Başkalarının işini izlemek"]]
     ],
     // Namık Kemal (öl. 1888); sorular Vikikaynak metni okunarak yazıldı (2026-12-27).
     "Vatan Şarkısı": [
