@@ -679,6 +679,129 @@ window.ICERIK.turkce = {
      ]
     },
     {
+     "id": "t7ik",
+     "ad": "İkna Etme Teknikleri",
+     "ozet": [
+      "İkna etme: okuru ya da dinleyeni bir düşünceyi kabul etmeye veya bir davranışı yapmaya yöneltmek",
+      "Karşılıkta bulunma: yapılan bir iyiliğe karşılık verme isteğinden yararlanılır (ücretsiz ikram, sonra öneri)",
+      "Tutarlılık: kişinin önceki sözüne ya da davranışına uygun davranması beklenir",
+      "Toplumsal kanıt: başkalarının tercihi örnek gösterilir (herkes bunu kullanıyor)",
+      "Sevgi (hoşlanma): sevilen, güvenilen kişilerin etkisinden yararlanılır",
+      "Otorite: uzman ya da yetkili kişinin görüşüne başvurulur",
+      "Kıtlık (azlık): fırsatın sınırlı sayıda ya da sürede olduğu vurgulanır",
+      "Karşıtlık: iki seçenek karşılaştırılıp biri daha avantajlı gösterilir",
+      "Uzlaşma: farklı istekler dikkate alınarak ortak bir çözüm bulunur",
+      "İpucu: Cümle kime ya da neye dayanarak ikna etmeye çalışıyor? Uzmana mı (otorite), çoğunluğa mı (toplumsal kanıt), sınırlı fırsata mı (kıtlık)?"
+     ],
+     "anlatim": [
+      "Reklamlar, duyurular, afişler ve kampanya metinleri okuru bir şeye inandırmak ya da bir şey yaptırmak için yazılır. Bunun için kullanılan yollara ikna etme teknikleri denir. Bu teknikleri tanıyan okur, metnin kendisini nasıl etkilemeye çalıştığını fark eder ve bilinçli karar verir.",
+      "Bazı teknikler insanlar arasındaki ilişkiye dayanır. Karşılıkta bulunmada önce bir iyilik yapılır, karşı tarafta da karşılık verme isteği doğar: Bir pastane girişte ücretsiz kurabiye ikram edip ardından yeni pastasını tanıtır. Tutarlılıkta kişinin daha önceki sözü ya da davranışı hatırlatılır: \"Doğayı sevdiğini söylüyorsun; o hâlde çöpünü yere atmamalısın.\" Sevgi (hoşlanma) tekniğinde çocukların sevdiği bir kahraman ya da güvenilen bir yakın öneride bulunur. Uzlaşmada iki tarafın isteği de gözetilerek ortak bir çözüm bulunur.",
+      "Bazı teknikler ise kanıta ve duruma dayanır. Otoritede uzman ya da yetkili bir kişinin görüşüne başvurulur: \"Diş hekimlerine göre dişler günde iki kez fırçalanmalıdır.\" Toplumsal kanıtta çoğunluğun tercihi örnek gösterilir: \"Sınıfımızın neredeyse tamamı bu kulübe katıldı.\" Kıtlıkta (azlıkta) fırsatın sınırlı olduğu vurgulanır: \"Atölyede yalnızca beş kişilik yer kaldı.\" Karşıtlıkta iki seçenek yan yana konup biri daha avantajlı gösterilir: \"Asansörü beklemek yerine merdiveni kullanırsan hem zaman kazanırsın hem de spor yapmış olursun.\"",
+      "Bir metinde birden çok teknik birlikte kullanılabilir. Tekniği bulmak için cümlenin neye dayandığına bakarız: uzmanın sözüne mi, çoğunluğun davranışına mı, sınırlı bir fırsata mı, verilen bir iyiliğe mi? Yazılıda çoğu zaman tekniğin adını yazmak yetmez; metindeki hangi ifadenin o tekniği gösterdiğini ve okuru nasıl etkilediğini de açıklamak gerekir."
+     ],
+     "sorular": [
+      {
+       "soru": "\"Bilim atölyemizde yalnızca beş kişilik yer kaldı, kaydını hemen yaptır!\" cümlesinde hangi ikna etme tekniği kullanılmıştır?",
+       "secenekler": [
+        "Kıtlık (azlık)",
+        "Otorite",
+        "Uzlaşma",
+        "Tutarlılık"
+       ],
+       "dogru": 0,
+       "cozum": "Fırsatın sınırlı olduğu (yalnızca beş kişilik yer) vurgulanıyor."
+      },
+      {
+       "soru": "\"Çocuk doktorlarına göre her gün en az bir saat hareket etmek çocukların gelişimini destekler.\" cümlesinde hangi ikna etme tekniği kullanılmıştır?",
+       "secenekler": [
+        "Otorite",
+        "Toplumsal kanıt",
+        "Kıtlık (azlık)",
+        "Karşılıkta bulunma"
+       ],
+       "dogru": 0,
+       "cozum": "Konunun uzmanlarının (çocuk doktorları) görüşüne başvuruluyor."
+      },
+      {
+       "soru": "\"Sınıfımızdaki öğrencilerin neredeyse hepsi bu okuma uygulamasını kullanıyor, sen de dene!\" cümlesinde hangi ikna etme tekniği kullanılmıştır?",
+       "secenekler": [
+        "Toplumsal kanıt",
+        "Otorite",
+        "Sevgi (hoşlanma)",
+        "Tutarlılık"
+       ],
+       "dogru": 0,
+       "cozum": "Çoğunluğun tercihi örnek gösteriliyor."
+      },
+      {
+       "soru": "Bir pastane, girişte her müşteriye ücretsiz bir kurabiye ikram ediyor, ardından yeni çıkardığı pastayı tanıtıyor. Pastane hangi ikna etme tekniğinden yararlanmıştır?",
+       "secenekler": [
+        "Karşılıkta bulunma",
+        "Kıtlık (azlık)",
+        "Otorite",
+        "Karşıtlık"
+       ],
+       "dogru": 0,
+       "cozum": "Önce bir iyilik yapılıyor; müşteride karşılık verme (pastayı alma) isteği doğuyor."
+      },
+      {
+       "soru": "\"Doğaya saygılı biri olduğunu hep söylüyorsun; o hâlde piknikte çöplerini toplamalısın.\" cümlesinde hangi ikna etme tekniği kullanılmıştır?",
+       "secenekler": [
+        "Tutarlılık",
+        "Sevgi (hoşlanma)",
+        "Toplumsal kanıt",
+        "Uzlaşma"
+       ],
+       "dogru": 0,
+       "cozum": "Kişinin daha önceki sözü hatırlatılıp ona uygun davranması bekleniyor."
+      },
+      {
+       "soru": "\"Asansörü beklersen bir dakika kaybedersin ve hiç hareket etmezsin; merdiveni kullanırsan hem beklemezsin hem de spor yapmış olursun.\" cümlesinde hangi ikna etme tekniği kullanılmıştır?",
+       "secenekler": [
+        "Karşıtlık",
+        "Kıtlık (azlık)",
+        "Otorite",
+        "Karşılıkta bulunma"
+       ],
+       "dogru": 0,
+       "cozum": "İki seçenek karşılaştırılıyor ve merdiven daha avantajlı gösteriliyor."
+      },
+      {
+       "soru": "Kardeşim parka, ben kütüphaneye gitmek istiyordum. Annem \"Sabah kütüphaneye, öğleden sonra parka gidelim.\" dedi, ikimiz de kabul ettik. Annem hangi ikna etme tekniğini kullanmıştır?",
+       "secenekler": [
+        "Uzlaşma",
+        "Karşıtlık",
+        "Tutarlılık",
+        "Toplumsal kanıt"
+       ],
+       "dogru": 0,
+       "cozum": "İki tarafın isteği de gözetilerek ortak bir çözüm bulunuyor."
+      },
+      {
+       "soru": "Bir diş macunu reklamında, çocukların çok sevdiği bir çizgi film kahramanı izleyicilere dişlerini düzenli fırçalamalarını söylüyor. Bu reklamda hangi ikna etme tekniği kullanılmıştır?",
+       "secenekler": [
+        "Sevgi (hoşlanma)",
+        "Kıtlık (azlık)",
+        "Uzlaşma",
+        "Tutarlılık"
+       ],
+       "dogru": 0,
+       "cozum": "Çocukların sevdiği bir kahramanın etkisinden yararlanılıyor. (Kahraman diş hekimi olmadığı için otorite değildir.)"
+      },
+      {
+       "soru": "Aşağıdaki eşleştirmelerden hangisi YANLIŞTIR?",
+       "secenekler": [
+        "\"Uzmanlar bu yöntemi öneriyor.\" → Kıtlık (azlık)",
+        "\"Kampanya yalnızca bu hafta sonu geçerli.\" → Kıtlık (azlık)",
+        "\"Herkes bu kitabı okuyor.\" → Toplumsal kanıt",
+        "\"Sözünü tutan biri olarak bu işi de bitireceğine eminim.\" → Tutarlılık"
+       ],
+       "dogru": 0,
+       "cozum": "Uzmanın görüşüne başvurmak otoritedir, kıtlık değildir."
+      }
+     ]
+    },
+    {
      "id": "t5f",
      "ad": "Görsel, Tablo ve Grafik Okuma",
      "video": "Y-lHGmGvDaE",
