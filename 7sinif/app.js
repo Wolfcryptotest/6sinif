@@ -246,16 +246,18 @@ function ilerlemePaneli() {
     <div class="pn-cipler">${iyiHTML}</div>
     <h2>📖 Okuma</h2>
     <p class="pn-cumle">${okuma}${window.OKUMA_ATOLYESI_AC ? ` <button class="btn2" id="pnOkuma" style="margin-top:8px">📖 Okuma Atölyesi</button>` : ""}</p>
-    <details class="grafik-kart pn-ayar"><summary><b>⚙️ Ayarlar</b> — günlük hedef${window.SES ? ", ses" : ""}</summary>
+    <details class="grafik-kart pn-ayar"><summary><b>⚙️ Ayarlar</b> — günlük hedef${window.SES ? ", ses" : ""}, yazı boyutu</summary>
       ${secim("Günlük soru hedefi", "soru", [10, 20, 30, 50])}
       ${secim("İngilizce kelime hedefi", "kelime", [0, 10, 20, 30])}
       ${window.SES ? `<div id="sesAyar" style="margin-top:10px">${SES.ayarHTML()}</div>` : ""}
+      ${window.ERISIM ? `<div id="erisimAyar" style="margin-top:10px">${ERISIM.ayarHTML()}</div>` : ""}
     </details>`;
   ekran.querySelectorAll(".konu-satir").forEach((b) => (b.onclick = () => { const k = konuDers[b.dataset.id].konu; git(() => konuSayfa(k), k.ad); }));
   ekran.querySelectorAll(".pn-ders").forEach((b) => (b.onclick = () => { const d = DERSLER.find((x) => x.key === b.dataset.d); git(() => uniteler(d.key), d.ad); }));
   ekran.querySelectorAll(".cip[data-alan]").forEach((b) => (b.onclick = () => { kayit.hedef[b.dataset.alan] = +b.dataset.v; kaydet(); git(ilerlemePaneli, "İlerleme Paneli", false); }));
   if ($("pnOkuma")) $("pnOkuma").onclick = () => window.OKUMA_ATOLYESI_AC();
   if (window.SES && $("sesAyar")) { SES.ayarBagla($("sesAyar")); SES.rehberGoster($("sesAyar")); }
+  if (window.ERISIM && $("erisimAyar")) ERISIM.bagla($("erisimAyar"));
 }
 
 function uniteler(dersKey) {
