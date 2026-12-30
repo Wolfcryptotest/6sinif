@@ -603,7 +603,7 @@
     ["Parayı Veren Düdüğü Çalar", "Nasreddin Hoca", "Fıkra", 5], ["O Konuşursa Bu da Düşünür", "Nasreddin Hoca", "Fıkra", 5], ["Beni Baş Aşağı Gömün", "Nasreddin Hoca", "Fıkra", 5],
     ["Çok Gezseydi Bizim Eve de Uğrardı", "Nasreddin Hoca", "Fıkra", 5], ["Allah Versin", "Nasreddin Hoca", "Fıkra", 5],
     ["Küfe", "Mehmet Âkif Ersoy", "Şiir", 7], ["Seyfi Baba", "Mehmet Âkif Ersoy", "Şiir", 8], ["Küçük Asker", "Tevfik Fikret", "Şiir", 5], ["Ağustos Böceği ile Karınca", "Tevfik Fikret", "Şiir", 5],
-    ["Han-ı Yağma", "Tevfik Fikret", "Şiir", 9], ["Vatan Şarkısı", "Namık Kemal", "Şiir", 9], ["Hürriyet Kasidesi", "Namık Kemal", "Şiir", 9], ["Merdiven", "Ahmet Haşim", "Şiir", 9], ["Bir Günün Sonunda Arzu", "Ahmet Haşim", "Şiir", 9], ["Ramazan Sadakası", "Tevfik Fikret", "Şiir", 9], ["Ferdâ", "Tevfik Fikret", "Şiir", 9], ["Anlatamıyorum", "Orhan Veli Kanık", "Şiir", 7], ["Bedava", "Orhan Veli Kanık", "Şiir", 6], ["Gemilerim", "Orhan Veli Kanık", "Şiir", 6], ["Deniz", "Orhan Veli Kanık", "Şiir", 6]
+    ["Han-ı Yağma", "Tevfik Fikret", "Şiir", 9], ["Vatan Şarkısı", "Namık Kemal", "Şiir", 9], ["Hürriyet Kasidesi", "Namık Kemal", "Şiir", 9], ["Merdiven", "Ahmet Haşim", "Şiir", 9], ["Bir Günün Sonunda Arzu", "Ahmet Haşim", "Şiir", 9], ["Ramazan Sadakası", "Tevfik Fikret", "Şiir", 9], ["Ferdâ", "Tevfik Fikret", "Şiir", 9], ["Çanakkale Şehitlerine", "Mehmet Âkif Ersoy", "Şiir", 9], ["Bülbül (Mehmet Âkif Ersoy)", "Mehmet Âkif Ersoy", "Şiir", 9], ["Anlatamıyorum", "Orhan Veli Kanık", "Şiir", 7], ["Bedava", "Orhan Veli Kanık", "Şiir", 6], ["Gemilerim", "Orhan Veli Kanık", "Şiir", 6], ["Deniz", "Orhan Veli Kanık", "Şiir", 6]
   ].filter((x) => LISE || x[3] <= 8);
   const RAFLAR = [
     { id: "oyku", ad: "Ömer Seyfettin Hikâyeleri", ikon: "📕", kat: "Ömer Seyfettin hikayeleri", yazar: "Ömer Seyfettin", tur: "Hikâye", hepsi: LISE },
@@ -634,7 +634,7 @@
   const yerel = { al: (a) => { try { return JSON.parse(localStorage.getItem(a)); } catch (e) { return null; } }, koy: (a, v) => { try { localStorage.setItem(a, JSON.stringify(v)); return true; } catch (e) { return false; } }, sil: (a) => { try { localStorage.removeItem(a); } catch (e) {} } };
   const vkv = () => { const k = kv(); k.vk = k.vk || {}; k.alinti = k.alinti || []; k.ayar = k.ayar || { boy: NO <= 8 ? 21 : 19, aralik: 1.75, font: "serif", tema: "acik" }; k.dk = k.dk || {}; return k; };
   const katalog = {}; // sayfa adı → {ad, yazar, tur, raf}
-  SECKI.forEach((x, i) => (katalog[x[0]] = { ad: x[0], yazar: x[1], tur: x[2], sira: i, sinif: x[3] }));
+  SECKI.forEach((x, i) => (katalog[x[0]] = { ad: x[0].replace(/ \((Mehmet Âkif Ersoy|Ahmet Haşim|Orhan Veli|şiir|hikâye)\)$/, ""), yazar: x[1], tur: x[2], sira: i, sinif: x[3] }));
   Object.entries(YEREL).forEach(([t, e]) => { if (katalog[t]) Object.assign(katalog[t], { ad: e.ad, kaynak: e.kaynak, yerel: true }); });
   // Eserin ilk sayfasında gösterilen kısa not. agir: true → ağır konulu; kendiliğinden önerilmez ("sınıfına önerilenler", "bana bir eser seç", sıradaki eser), öğrenci isterse listeden açar.
   const ESER_NOTU = {
@@ -643,6 +643,8 @@
     "Merdiven": { not: "Ahmet Haşim (1884–1933), Türk şiirinde sembolizmin en önemli temsilcisidir; şiirlerinde akşam, hüzün ve renkler öne çıkar. Küçük sözlük: semâ: gökyüzü; arz: yer, toprak; muttasıl: durmadan; tunç: kızıla çalan sarı metal; lisân-ı hafî: gizli dil, sessiz anlatım." },
     "Bir Günün Sonunda Arzu": { not: "Ahmet Haşim (1884–1933) bu şiirinde gün sonunun yorgunluğunu ve akşamın büyüsünü anlatır. Küçük sözlük: arzu: istek; fecr: tan vakti, şafak; nümâyân: görünen; nâlân: inleyen, inleyici; i'lân: duyurma; sefer eylemek: yolculuğa çıkmak; sırma: altın ya da gümüş tel; bu dem: şu an." },
     "Ramazan Sadakası": { not: "Tevfik Fikret (1867–1915) bu şiirinde, soğuk ve yağmurlu bir ramazan akşamında köprüde dilenen yoksul ve sakat bir çocuğu, yanından umursamadan geçen varlıklı insanları anlatır. Küçük sözlük: nevha: ağıt; enîn: inilti; riyâh: rüzgârlar; girye: ağlama; tıfl: çocuk; sefâlet: yoksulluk; mebhût: şaşkın; istirhâm: yalvarma; refah: bolluk, varlık; istikrâh: tiksinme; sehâb: bulut; burûdet: soğukluk." },
+    "Çanakkale Şehitlerine": { not: "Mehmet Âkif Ersoy (1873–1936), İstiklal Marşı'nın şairidir. Bu şiir, Safahat'ın altıncı kitabı Âsım'ın bir bölümüdür (Sebîlürreşâd, 1924) ve Çanakkale Savaşı'nda (1915) vatan için şehit düşen askerleri anar. Savaş sahneleri sert anlatılır; düşmana yönelik ağır sözler savaş yıllarının öfkesini yansıtır. Küçük sözlük: kesîf: yoğun; tehaşşüd: yığılma; akvâm-ı beşer: insan toplulukları; lağam: patlayıcı konan yer altı tüneli; enkâz: yıkıntı; tabya: savunma yeri; istihkâm: sağlam savunma yapısı; şühedâ: şehitler; makber, lahd: mezar; Süreyyâ: Ülker yıldız kümesi; ehl-i salîb: Haçlılar; savlet: saldırı." },
+    "Bülbül (Mehmet Âkif Ersoy)": { not: "Mehmet Âkif Ersoy (1873–1936) bu şiiri Millî Mücadele yıllarında, 1921'de Ankara'da Tâceddin Dergâhı'nda yazdı; şiir Sebîlürreşâd'da yayımlandı, sonra Safahat'ın yedinci kitabı Gölgeler'e girdi. Yazıldığı günlerde Yunan işgali altındaki topraklardan, özellikle Bursa'dan acı haberler geliyordu. Küçük sözlük: hilkat: yaratılış, evren; lâl: dilsiz; istiğrak: kendinden geçme; zalâm: karanlık; enîn: inilti; aşiyan: yuva; hazan: sonbahar; hân u mân: ev bark; eb'ad: boyutlar, uzaklıklar; âfâk: ufuklar; hâk-i ecdâd: ataların toprağı; nâkûs: kilise çanı; turab: toprak; mevasız: barınaksız." },
     "Ferdâ": { not: "Tevfik Fikret (1867–1915) bu şiirinde \"bugünün gençlerine\" seslenir: Gelecek onlarındır ama aynı zamanda onlara bir emanettir. Küçük sözlük: ferdâ: yarın, gelecek; teceddüd: yenileşme; şebâb: gençlik; ma'kes: yansıma; âfitâb: güneş; âfâk: ufuklar; mâzî: geçmiş; müebbeden: sonsuza dek; makber: mezar; vedîa: emanet; âtî: gelecek; terakkî: ilerleme; inhitât: gerileme." },
     "And": { not: "Çocukların kan karıştırması o dönemin bir âdetidir. Kanla hastalık bulaşabilir, sakın deneme! Bir hayvan ısırırsa yara hemen bol su ve sabunla yıkanır, bir büyüğe haber verilir ve vakit kaybetmeden sağlık kuruluşuna gidilir." },
     "Bomba": { agir: true, not: "Bu hikâyede ağır şiddet, bir kadına yönelik saldırı ve sarsıcı bir son var. Okumak istemezsen başka bir eser seçebilirsin." },
@@ -1117,6 +1119,21 @@
       ["\"Altın kulelerden yine kuşlar / Tekrârını ömrün eder i'lân\" dizelerinde kuşların her gün yeniden görünmesi neyi duyurur?", "Hayatın aynı biçimde tekrarlanıp durduğunu", ["Baharın geldiğini ve kışın artık bittiğini", "Bir savaşın bittiğini", "Kuşların göç ettiğini"]],
       ["Son bölümde \"Akşam, yine akşam, yine akşam\" dizesinin tekrar edilmesi neyi vurgular?", "Akşamın şair için büyüleyici ve vazgeçilmez oluşunu", ["Şairin akşamdan korkup ondan kaçmak istemesini", "Günlerin çok kısa geçtiğini", "Akşam yemeğinin geciktiğini"]],
       ["Şiirin başlığındaki \"arzu\" son dizede söylenir. Şairin isteği nedir?", "Akşamüstü göllerde bir kamış olmak", ["Altın bir kulede yaşamak", "Kuşlar gibi uzak ülkelere uçup gitmek", "Sabahı uyanık karşılamak"]]
+    ],
+    // Mehmet Âkif Ersoy (öl. 1936); sorular Vikikaynak metni (Sayfa: …pdf) okunarak yazıldı (2026-12-30).
+    "Çanakkale Şehitlerine": [
+      ["Şiirin başındaki \"«Âsım»dan bir parça\" notu neyi gösterir?", "Âsım adlı uzun eserden alındığını", ["Şiiri Âsım adlı bir askerin yazdığını", "Şiirin Âsım adlı bir köyde geçtiğini", "Şiirin yarım kalmış bir taslak olduğunu"]],
+      ["\"Eski dünyâ, yeni dünyâ, bütün akvâm-ı beşer, / Kaynıyor kum gibi\" dizelerinde anlatılan nedir?", "Dünyanın dört bir yanından gelen kalabalık düşman orduları", ["Boğaz'dan geçen ticaret gemileri", "Kumsalda dinlenen yorgun askerler", "Mehmetçiğe yardıma koşan dost milletler"]],
+      ["\"Alınır kal'a mı göğsündeki kat kat iman?\" dizesine göre Mehmetçiği yenilmez kılan nedir?", "Göğsündeki sarsılmaz iman", ["Çelik tabyaları ve siperleri", "Sayısız uçağı ve topu", "Denizdeki büyük donanması"]],
+      ["\"Bir hilâl uğruna yâ Rab, ne güneşler batıyor!\" dizesinde \"güneşler\" kimleri anlatır?", "Şehit düşen genç askerleri", ["Akşam batan güneşi", "Gökteki parlak yıldızları", "Düşman ordusunun komutanlarını"]],
+      ["\"'Gömelim gel seni tarihe.' desem, sığmazsın.\" dizesiyle şair ne söylemek istiyor?", "Şehidin büyüklüğünü tarih bile anlatmaya yetmez.", ["Şehitlerin adları tarih kitaplarında yazılı değildir.", "Çanakkale'de şehitlere yetecek mezar yeri yoktur.", "Tarih bu savaşı zamanla unutup gidecektir."]]
+    ],
+    "Bülbül (Mehmet Âkif Ersoy)": [
+      ["Şiirin başında şair nasıl bir ruh hâlindedir?", "Dünyaya küskün, bunalmış", ["Neşeli ve umut dolu", "Yorgun ama çok mutlu", "Meraklı ve heyecanlı"]],
+      ["Issız ve karanlık vadide şairin daldığı derin sessizliği ne bozar?", "Bir bülbülün yanık ötüşü", ["Bir çobanın kaval sesi", "Köyden gelen çocuk sesleri", "Bir derenin şırıltısı"]],
+      ["Şair bülbüle \"Kıyametler koparmak neydi, ey bülbül, nedir derdin?\" diye neden sorar?", "Her şeyi olan bülbülün neden ağladığını anlamaz.", ["Bülbülün sesi köylüleri uyandırdığı için ona kızar.", "Bülbülün bir kafeste tutsak olduğunu düşünür.", "Bülbülün kış gelince göç edeceğini bilir."]],
+      ["Şaire göre matem kimin hakkıdır?", "Şairin; çünkü yurdu çiğnenmiştir.", ["Bülbülün; çünkü eşini kaybetmiştir.", "Köylülerin; çünkü ürünleri kurumuştur.", "Hiç kimsenin; çünkü her şey yolundadır."]],
+      ["\"Bugün bir hân u mansız serseriyim öz diyarımda!\" dizesiyle şair ne anlatıyor?", "Vatanında yurtsuz kalmış gibi olduğunu", ["Uzak ülkeleri gezmek istediğini", "Köyde rahat bir ev bulduğunu", "Şehirde çok sayıda evi olduğunu"]]
     ],
     // Tevfik Fikret (öl. 1915); sorular Vikikaynak metni okunarak yazıldı (2026-12-29).
     "Ramazan Sadakası": [
