@@ -1066,11 +1066,19 @@ function ayar(){
   <div class="sec"><h2>Hedefin</h2><div class="sheet stack">${alanSec(true)}<div class="note">AYT derslerini, günün dersini ve akıllı testi buna göre seçeriz. Çözdüğün sorular ve bitirdiğin konular silinmez.</div></div></div>
   <div class="sec"><h2>Günlük soru hedefi</h2><div class="sheet chips">${[20,40,60,100,150,200].map(n=>`<button class="chip ${S.goal===n?"on":""}" aria-pressed="${S.goal===n}" onclick="A.goal(${n})">${n}</button>`).join("")}</div></div>`;
 }
+/* MEB'in MEBİ platformundaki Türkiye geneli YKS denemeleri (MEB, YKS Deneme Takvimi 2026-2027; her deneme TYT, AYT ve YDT oturumlu) */
+const MEBI_YKS=[["2026-09-21","2026-09-27"],["2026-10-12","2026-10-18"],["2026-11-09","2026-11-15"],["2026-12-14","2026-12-20"],["2027-01-11","2027-01-17"],["2027-02-15","2027-02-21"],["2027-03-15","2027-03-21"],["2027-04-12","2027-04-18"],["2027-05-10","2027-05-16"],["2027-05-17","2027-05-23"],["2027-05-31","2027-06-06"],["2027-06-07","2027-06-13"]];
+function mebiDeneme(){
+  const bugun=new Date().toISOString().slice(0,10),kalan=MEBI_YKS.filter(x=>x[1]>=bugun);if(!kalan.length)return"";
+  const AY=["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"],y=d=>`${+d.slice(8)} ${AY[+d.slice(5,7)-1]}`;
+  return `<div class="sec"><h2>MEBİ Türkiye geneli denemeleri</h2><div class="note">MEB'in ücretsiz YKS denemeleri (TYT, AYT, YDT). <a class="lnk" href="https://mebi.eba.gov.tr/" target="_blank" rel="noopener">mebi.eba.gov.tr</a> › Denemeler/Taramalar</div><div class="sheet dag">${kalan.map(x=>`<div><span><b>${y(x[0])} – ${y(x[1])} ${x[1].slice(0,4)}</b>${x[0]<=bugun?"<small>Şu an açık</small>":""}</span></div>`).join("")}</div></div>`;
+}
 function takvim(){
   const t=(b,alt,l)=>`<div class="sec"><h2>${b}</h2><div class="note">${alt}</div><div class="sheet dag">${l.map(([a,n,d])=>`<div><span><b>${a}</b>${d?`<small>${d}</small>`:""}</span><span class="mono">${n}</span></div>`).join("")}</div></div>`;
   return ust("Sınav takvimi","menu","Menü")+`
   <div class="sheet dag" style="margin-top:14px"><div><span><b>TYT</b><small>19 Haziran 2027</small></span><span class="mono">${gunKaldi(TYT_DATE)} gün</span></div><div><span><b>AYT ve YDT</b><small>20 Haziran 2027</small></span><span class="mono">${gunKaldi(AYT_DATE)} gün</span></div><div><span><b>Başvuru</b><small>4 Şubat – 2 Mart 2027</small></span></div><div><span><b>Sonuçlar</b><small>21 Temmuz 2027</small></span></div></div>
   <div class="note" style="margin-top:8px">Tarihler ÖSYM takvimindendir. Güncel bilgi için <a class="lnk" href="https://www.osym.gov.tr/" target="_blank" rel="noopener">osym.gov.tr</a></div>
+  ${mebiDeneme()}
   ${t("TYT soru dağılımı","120 soru · 165 dakika",[["Türkçe",40],["Temel Matematik",40,"Geometri ≈10"],["Sosyal Bilimler",20,"Tarih 5, Coğrafya 5, Felsefe 5, Din 5"],["Fen Bilimleri",20,"Fizik 7, Kimya 7, Biyoloji 6"]])}
   ${t("AYT soru dağılımı","160 soru · 180 dakika",[["Matematik",40,"Geometri ≈10"],["Fen Bilimleri",40,"Fizik 14, Kimya 13, Biyoloji 13"],["Edebiyat - Sosyal Bilimler 1",40,"Edebiyat 24, Tarih-1 10, Coğrafya-1 6"],["Sosyal Bilimler 2",40,"Tarih-2 11, Coğrafya-2 11, Felsefe Grubu 12, Din 6"]])}
   ${t("YDT","20 Haziran 2027",[["Yabancı Dil",80]])}

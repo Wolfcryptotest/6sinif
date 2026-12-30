@@ -37,8 +37,18 @@
     const enCok = Math.max(1, ...son.map(topNet));
     const TAM = L.tam === false ? [] : (L.tam || L.oturumlar.map((_, i) => i)).map((i) => L.oturumlar[i]);
     const tamSoru = TAM.reduce((a, o) => a + o.dersler.reduce((b, x) => b + x[1], 0), 0), tamSure = TAM.reduce((a, o) => a + o.sure, 0);
+    // MEB'in MEBİ platformundaki Türkiye geneli LGS denemeleri (MEB, LGS Deneme Takvimi 2026-2027; yalnızca LGS tarihi olan sınıfta gösterilir)
+    const mebiNot = () => {
+      if (!L.tarih) return "";
+      const T = [["2026-11-02", "2026-11-08"], ["2026-12-02", "2026-12-08"], ["2027-01-02", "2027-01-08"], ["2027-02-02", "2027-02-08"], ["2027-03-02", "2027-03-08"], ["2027-04-02", "2027-04-08"], ["2027-04-19", "2027-04-25"], ["2027-05-02", "2027-05-08"], ["2027-05-24", "2027-05-30"], ["2027-06-02", "2027-06-08"]];
+      const bugun = new Date().toISOString().slice(0, 10), s = T.find((x) => x[1] >= bugun);
+      if (!s) return "";
+      const AY = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"], g = (d) => +d.slice(8), ay = (d) => AY[+d.slice(5, 7) - 1];
+      const yazi = `${g(s[0])}–${g(s[1])} ${ay(s[1])} ${s[1].slice(0, 4)}`;
+      return `<div class="duyuru" style="margin-top:8px"><b>🏁 MEBİ Türkiye geneli LGS denemesi: ${s[0] <= bugun ? "şu an açık (" + yazi + ")" : yazi}</b>MEB'in ücretsiz denemesi; Sözel ve Sayısal oturum. <a href="https://mebi.eba.gov.tr/" target="_blank" rel="noopener">mebi.eba.gov.tr</a> › Denemeler/Taramalar.</div>`;
+    };
     ekran.innerHTML = `
-      <div class="duyuru"><b>🗓️ ${L.tarih ? "LGS: " + H.tarihYaz(L.tarih) : esc(L.baslik || "LGS")}${L.tarihNot ? " " + esc(L.tarihNot) : ""}</b>${L.aciklama ? esc(L.aciklama) + "<br>" : ""}${g > 0 ? `<span class="kalan">${g} gün kaldı</span> · ` : ""}${oturumYazi}. 3 yanlış 1 doğruyu götürür.</div>
+      <div class="duyuru"><b>🗓️ ${L.tarih ? "LGS: " + H.tarihYaz(L.tarih) : esc(L.baslik || "LGS")}${L.tarihNot ? " " + esc(L.tarihNot) : ""}</b>${L.aciklama ? esc(L.aciklama) + "<br>" : ""}${g > 0 ? `<span class="kalan">${g} gün kaldı</span> · ` : ""}${oturumYazi}. 3 yanlış 1 doğruyu götürür.</div>${mebiNot()}
       <h2>Deneme Kapsamı</h2>
       <div class="secim"><span>Konular</span><button class="cip ${!kapsamTum ? "secili" : ""}" id="k1">1. dönem konuları</button><button class="cip ${kapsamTum ? "secili" : ""}" id="k2">Tüm yıl</button></div>
       <h2>📋 LGS Denemeleri</h2>
