@@ -4,6 +4,14 @@
 (function () {
   if (typeof kayit === "undefined" || !window.ICERIK) return;
   const S = window.SINIF || {};
+  // MEB'in resmî örnek yazılıları (yalnız bağlantı; soru metni siteye kopyalanmaz). 5–7: MEBİ, 9–11: OGM Materyal; 8 ve 12 ortak sınav dışında.
+  function resmiOrnek() {
+    const no = parseInt(S.anahtar || document.title, 10) || 6, L = [];
+    if (no >= 5 && no <= 7) L.push(`<a href="https://mebi.eba.gov.tr" target="_blank" rel="noopener">📝 MEB'in örnek yazılı soruları — MEBİ › Deneme/Tarama › "Yazılıya Hazırlanıyorum" (EBA ile giriş)</a>`);
+    if (no >= 9 && no <= 11) L.push(`<a href="https://ogmmateryal.eba.gov.tr/yaziliya-hazirlaniyorum" target="_blank" rel="noopener">📝 MEB'in örnek yazılı soruları — OGM Materyal › "Yazılıya Hazırlanıyorum" (ders ders örnek sorular ve cevapları)</a>`);
+    if (no === 7 || no === 9) L.push(`<a href="https://odsgm.meb.gov.tr/www/ulke-geneli-1-donem-2-ortak-yazili-sinavlar-kilavuzu-yayimlandi/icerik/1806/tr" target="_blank" rel="noopener">📋 Ülke geneli 2. ortak yazılı kılavuzu (${no === 7 ? "7. sınıf Türkçe, 5 Ocak" : "9. sınıf Matematik, 6 Ocak"}; kapsam ve biçim)</a>`);
+    return L.join("");
+  }
   kayit.yazili = kayit.yazili || [];   // [{ t, ders, sinav, puan }]
 
   // ---------- Ortak stiller (yazılı + LGS + havuz) ----------
@@ -151,6 +159,7 @@
       ${son.length ? `<h2>Son Provalarım</h2><div class="grafik-kart">${son.map((x) => `<div class="konu-satir"><span>${esc(ICERIK[x.ders] ? ICERIK[x.ders].ad : x.ders)} · ${esc(sinavBul(x.sinav).ad)}<br><span class="not">${new Date(x.t).toLocaleDateString("tr-TR")}</span></span><span class="yuzde ${x.puan < 50 ? "dusuk" : x.puan < 85 ? "orta" : "yuksek"}">${x.puan}</span></div>`).join("")}</div>` : ""}
       <h2>🔗 Resmî Kaynaklar</h2>
       <div class="grafik-kart kaynak">
+        ${resmiOrnek()}
         <a href="https://mebi.eba.gov.tr" target="_blank" rel="noopener">🤖 MEBİ — MEB'in yapay zekâ destekli bireysel öğrenme platformu (yazılı örnek soruları, denemeler)</a>
         <a href="https://odsgm.meb.gov.tr" target="_blank" rel="noopener">📄 ODSGM — Ortak sınav konu-soru dağılım tabloları ve örnek senaryolar</a>
         <a href="https://www.eba.gov.tr" target="_blank" rel="noopener">🎓 EBA — Konu anlatım videoları ve ders içerikleri</a>

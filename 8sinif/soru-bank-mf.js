@@ -254,3 +254,35 @@ Mikserde elektrik enerjisi hangi enerjiye dönüşür? | Hareket enerjisi | Iş�
 Akümülatörün (akünün) şarj edilmesinde elektrik enerjisi hangi enerjiye dönüşür? | Kimyasal enerji | Işık enerjisi ; Ses enerjisi ; Hareket enerjisi | Enerji kimyasal olarak depolanır.
 Yıldırımdan korunmak için binalara takılan düzenek hangisidir? | Paratoner | Anten ; Baca ; Uydu çanağı | Paratoner yükü toprağa iletir.`
 });
+
+// LGS tarzı sorular — 2. dönem konuları (2026-12-30). Var olan konularda eskilerin sonuna eklenir.
+(function () {
+  const E = {
+mat7k1: `Bir sinema salonunda yetişkin bileti 120 TL, öğrenci bileti 80 TL'dir. Bir grup 15 bilet için toplam 1 440 TL ödemiştir. Grupta kaç öğrenci vardır? | 9 | 6 ; 7 ; 8 | Öğrenci sayısı x olsun; yetişkin 15 − x. 80x + 120(15 − x) = 1 440 → 1 800 − 40x = 1 440 → 40x = 360 → x = 9. Kontrol: 9·80 + 6·120 = 720 + 720 = 1 440.
+Bir telefon tarifesinde aylık sabit ücret 150 TL'dir; pakete ek kullanılan her 1 GB internet için 25 TL ödenmektedir. Faturası 275 TL gelen Ece pakete ek kaç GB kullanmıştır? | 5 | 4 ; 6 ; 11 | 150 + 25x = 275 → 25x = 125 → x = 5. (11, sabit ücret çıkarılmadan 275 ÷ 25 yapılınca bulunur.)
+Ardışık üç çift doğal sayının toplamı 78'dir. Bu sayıların en büyüğü kaçtır? | 28 | 24 ; 26 ; 30 | Sayılar x, x + 2, x + 4: 3x + 6 = 78 → x = 24. En büyüğü 24 + 4 = 28.`,
+mat7k2: `Bir su deposundaki su miktarı y (litre), musluk açıldıktan sonra geçen süre x (dakika) olmak üzere y = 600 − 15x denklemiyle veriliyor. Depo kaç dakikada tamamen boşalır? | 40 | 15 ; 45 ; 585 | Depo boşalınca y = 0: 600 − 15x = 0 → x = 40 dakika.
+A(1, 2) ve B(5, 10) noktalarından geçen doğrunun eğimi kaçtır? | 2 | 1/2 ; 4 ; 8 | Eğim = dikey değişim ÷ yatay değişim = (10 − 2) ÷ (5 − 1) = 8 ÷ 4 = 2. (1/2, oranı ters almaktır.)
+Bir taksinin açılış ücreti 40 TL, kilometre başına ücreti 30 TL'dir. Ödenen ücret y TL, gidilen yol x km ise y ile x arasındaki ilişkiyi gösteren denklem hangisidir? | y = 30x + 40 | y = 40x + 30 ; y = 70x ; y = 30x − 40 | Her kilometre için 30 TL (30x), buna bir kez açılış ücreti 40 TL eklenir: y = 30x + 40.`,
+mat8k1: `Bir asansörün taşıma sınırı 600 kg'dır. 75 kg'lık bir görevli, her biri 45 kg olan kolilerden en çok kaç tanesini asansörle tek seferde taşıyabilir? | 11 | 12 ; 13 ; 10 | 75 + 45n ≤ 600 → 45n ≤ 525 → n ≤ 11,6… En çok 11 koli. (12 koliyle 75 + 540 = 615 kg olur, sınır aşılır.)
+Ali'nin üç sınavdan aldığı notlar 70, 85 ve 90'dır. Dördüncü sınavdan sonra ortalamasının en az 80 olması için dördüncü sınavdan en az kaç alması gerekir? | 75 | 80 ; 70 ; 85 | (70 + 85 + 90 + x) ÷ 4 ≥ 80 → 245 + x ≥ 320 → x ≥ 75.
+2x − 3 < 9 eşitsizliğini sağlayan en büyük doğal sayı kaçtır? | 5 | 6 ; 4 ; 3 | 2x < 12 → x < 6. 6 dahil değildir; en büyük doğal sayı 5'tir.`,
+mat9k1: `Kenar uzunlukları 5 cm, 9 cm ve x cm olan bir üçgende x bir tam sayıdır. x'in alabileceği kaç farklı değer vardır? | 9 | 8 ; 10 ; 13 | Üçgen eşitsizliği: 9 − 5 < x < 9 + 5 → 4 < x < 14. x = 5, 6, …, 13 → 9 değer.
+Bir köyün kasabaya uzaklığı 12 km, şehre uzaklığı 20 km'dir. Köy, kasaba ve şehir aynı doğru üzerinde değildir. Kasaba ile şehir arasındaki uzaklık tam sayı olarak en çok kaç km olabilir? | 31 | 32 ; 28 ; 30 | Üç yer bir üçgen oluşturur: 20 − 12 < d < 20 + 12 → 8 < d < 32. En büyük tam sayı 31'dir (32 olsaydı üç yer aynı doğru üzerinde olurdu).
+İç açıları 40°, 65° ve 75° olan bir üçgenin en kısa kenarı hangi açının karşısındadır? | 40° | 65° ; 75° ; Kenarların hepsi eşittir | Üçgende en küçük açının karşısında en kısa kenar bulunur.`,
+mat10k1: `Boyu 1,6 m olan Ece'nin gölgesi 2 m iken, aynı anda yanındaki ağacın gölgesi 10 m'dir. Ağacın boyu kaç metredir? | 8 | 12,5 ; 6,4 ; 10 | Güneş ışınları paralel olduğundan oluşan üçgenler benzerdir: 1,6 ÷ 2 = h ÷ 10 → h = 8 m.
+Ölçeği 1 : 200 000 olan bir haritada iki şehir arası 4,5 cm'dir. Bu iki şehir arası gerçekte kaç km'dir? | 9 | 90 ; 0,9 ; 45 | 4,5 × 200 000 = 900 000 cm = 9 000 m = 9 km.
+Benzerlik oranı 2/3 olan iki dikdörtgenden küçüğünün kenarları 4 cm ve 6 cm'dir. Büyük dikdörtgenin çevresi kaç cm'dir? | 30 | 20 ; 45 ; 36 | Büyük dikdörtgenin kenarları 4 · 3/2 = 6 cm ve 6 · 3/2 = 9 cm; çevresi 2 · (6 + 9) = 30 cm. (Çevreler de 2/3 oranındadır: 20 · 3/2 = 30.)`,
+mat10k2: `Koordinat düzleminde A(3, −2) noktası önce 4 birim sola, sonra 5 birim yukarı öteleniyor. Noktanın son konumu hangisidir? | (−1, 3) | (7, 3) ; (−1, −7) ; (8, 2) | Sola öteleme x'ten çıkarır: 3 − 4 = −1. Yukarı öteleme y'ye ekler: −2 + 5 = 3.
+B(−4, 1) noktasının x eksenine göre yansıması hangisidir? | (−4, −1) | (4, 1) ; (4, −1) ; (1, −4) | x eksenine göre yansımada x aynı kalır, y'nin işareti değişir.
+Bir şekil önce y eksenine göre yansıtılıyor, sonra 3 birim sağa öteleniyor. Şeklin üzerindeki P(2, 5) noktasının son konumu nedir? | (1, 5) | (5, 5) ; (−5, 5) ; (1, −5) | y eksenine göre yansıma: (−2, 5). 3 birim sağa: (−2 + 3, 5) = (1, 5).`,
+mat11k1: `Taban yarıçapı 10 cm, yüksekliği 20 cm olan silindir biçimindeki bir sürahi tamamen suyla doludur. Bu su, taban ayrıtları 15 cm ve 20 cm olan, yeterince yüksek, dikdörtgenler prizması biçimindeki boş bir kaba boşaltılıyor. Kaptaki suyun yüksekliği kaç cm olur? (π'yi 3 alınız.) | 20 | 15 ; 10 ; 30 | Su hacmi = π · r² · h = 3 · 100 · 20 = 6 000 cm³. Kabın taban alanı 15 · 20 = 300 cm². Yükseklik = 6 000 ÷ 300 = 20 cm.
+Bir ayrıtı 6 cm olan küp biçimindeki şekerler, ayrıtları 30 cm, 24 cm ve 18 cm olan dikdörtgenler prizması biçimindeki bir kutuya boşluk kalmadan yerleştiriliyor. Kutuya en çok kaç şeker sığar? | 60 | 72 ; 48 ; 90 | Her ayrıt boyunca sığan şeker: 30 ÷ 6 = 5, 24 ÷ 6 = 4, 18 ÷ 6 = 3. Toplam 5 · 4 · 3 = 60.
+Taban çapı 8 cm, yüksekliği 10 cm olan bir silindirin yanal alanı kaç cm²'dir? (π'yi 3 alınız.) | 240 | 480 ; 336 ; 120 | Yarıçap 4 cm. Yanal alan = 2 · π · r · h = 2 · 3 · 4 · 10 = 240 cm². (336, iki taban da eklenince bulunan tüm yüzey alanıdır; 480, çap yarıçap yerine alınınca çıkar.)`,
+mat11k2: `Kare piramidin kaç yüzü ve kaç ayrıtı vardır? | 5 yüz, 8 ayrıt | 4 yüz, 8 ayrıt ; 5 yüz, 5 ayrıt ; 6 yüz, 12 ayrıt | 1 kare taban + 4 üçgen yan yüz = 5 yüz. Tabanda 4, yan yüzlerde 4 ayrıt = 8 ayrıt.
+Bir dik koninin açınımında yanal yüz hangi şekildir? | Daire dilimi | Dikdörtgen ; Üçgen ; Kare | Koninin açınımı bir daire (taban) ve bir daire diliminden (yanal yüz) oluşur. Dikdörtgen silindirin yanal yüzüdür.
+Tabanı düzgün altıgen olan bir piramidin kaç köşesi vardır? | 7 | 6 ; 12 ; 8 | Tabanda 6 köşe ve tepe noktası: 6 + 1 = 7. (12, ayrıt sayısıdır.)`
+  };
+  const H = (window.SORU_EK = window.SORU_EK || {});
+  Object.keys(E).forEach((k) => { H[k] = H[k] ? H[k] + "\n" + E[k] : E[k]; });
+})();
