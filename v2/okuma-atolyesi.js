@@ -603,7 +603,7 @@
     ["Parayı Veren Düdüğü Çalar", "Nasreddin Hoca", "Fıkra", 5], ["O Konuşursa Bu da Düşünür", "Nasreddin Hoca", "Fıkra", 5], ["Beni Baş Aşağı Gömün", "Nasreddin Hoca", "Fıkra", 5],
     ["Çok Gezseydi Bizim Eve de Uğrardı", "Nasreddin Hoca", "Fıkra", 5], ["Allah Versin", "Nasreddin Hoca", "Fıkra", 5],
     ["Küfe", "Mehmet Âkif Ersoy", "Şiir", 7], ["Seyfi Baba", "Mehmet Âkif Ersoy", "Şiir", 8], ["Küçük Asker", "Tevfik Fikret", "Şiir", 5], ["Ağustos Böceği ile Karınca", "Tevfik Fikret", "Şiir", 5],
-    ["Han-ı Yağma", "Tevfik Fikret", "Şiir", 9], ["Vatan Şarkısı", "Namık Kemal", "Şiir", 9], ["Hürriyet Kasidesi", "Namık Kemal", "Şiir", 9], ["Merdiven", "Ahmet Haşim", "Şiir", 9], ["Bir Günün Sonunda Arzu", "Ahmet Haşim", "Şiir", 9], ["Ramazan Sadakası", "Tevfik Fikret", "Şiir", 9], ["Ferdâ", "Tevfik Fikret", "Şiir", 9], ["Çanakkale Şehitlerine", "Mehmet Âkif Ersoy", "Şiir", 9], ["Bülbül (Mehmet Âkif Ersoy)", "Mehmet Âkif Ersoy", "Şiir", 9], ["Münâcât (İbrahim Şinâsî)", "İbrahim Şinâsî", "Şiir", 9], ["Şiir ve İnşâ", "Ziya Paşa", "Makale", 9], ["Anlatamıyorum", "Orhan Veli Kanık", "Şiir", 7], ["Bedava", "Orhan Veli Kanık", "Şiir", 6], ["Gemilerim", "Orhan Veli Kanık", "Şiir", 6], ["Deniz", "Orhan Veli Kanık", "Şiir", 6]
+    ["Han-ı Yağma", "Tevfik Fikret", "Şiir", 9], ["Vatan Şarkısı", "Namık Kemal", "Şiir", 9], ["Hürriyet Kasidesi", "Namık Kemal", "Şiir", 9], ["Merdiven", "Ahmet Haşim", "Şiir", 9], ["Bir Günün Sonunda Arzu", "Ahmet Haşim", "Şiir", 9], ["Ramazan Sadakası", "Tevfik Fikret", "Şiir", 9], ["Ferdâ", "Tevfik Fikret", "Şiir", 9], ["Çanakkale Şehitlerine", "Mehmet Âkif Ersoy", "Şiir", 9], ["Bülbül (Mehmet Âkif Ersoy)", "Mehmet Âkif Ersoy", "Şiir", 9], ["Münâcât (İbrahim Şinâsî)", "İbrahim Şinâsî", "Şiir", 9], ["Şiir ve İnşâ", "Ziya Paşa", "Makale", 9], ["Öksüz", "Tevfik Fikret", "Şiir", 6], ["Rübâb-ı Şikeste/Verin Zavallılara!", "Tevfik Fikret", "Şiir", 9], ["Anlatamıyorum", "Orhan Veli Kanık", "Şiir", 7], ["Bedava", "Orhan Veli Kanık", "Şiir", 6], ["Gemilerim", "Orhan Veli Kanık", "Şiir", 6], ["Deniz", "Orhan Veli Kanık", "Şiir", 6]
   ].filter((x) => LISE || x[3] <= 8);
   const RAFLAR = [
     { id: "oyku", ad: "Ömer Seyfettin Hikâyeleri", ikon: "📕", kat: "Ömer Seyfettin hikayeleri", yazar: "Ömer Seyfettin", tur: "Hikâye", hepsi: LISE },
@@ -634,7 +634,7 @@
   const yerel = { al: (a) => { try { return JSON.parse(localStorage.getItem(a)); } catch (e) { return null; } }, koy: (a, v) => { try { localStorage.setItem(a, JSON.stringify(v)); return true; } catch (e) { return false; } }, sil: (a) => { try { localStorage.removeItem(a); } catch (e) {} } };
   const vkv = () => { const k = kv(); k.vk = k.vk || {}; k.alinti = k.alinti || []; k.ayar = k.ayar || { boy: NO <= 8 ? 21 : 19, aralik: 1.75, font: "serif", tema: "acik" }; k.dk = k.dk || {}; return k; };
   const katalog = {}; // sayfa adı → {ad, yazar, tur, raf}
-  SECKI.forEach((x, i) => (katalog[x[0]] = { ad: x[0].replace(/ \((Mehmet Âkif Ersoy|Ahmet Haşim|İbrahim Şinâsî|Orhan Veli|şiir|hikâye)\)$/, ""), yazar: x[1], tur: x[2], sira: i, sinif: x[3] }));
+  SECKI.forEach((x, i) => (katalog[x[0]] = { ad: x[0].replace(/ \((Mehmet Âkif Ersoy|Ahmet Haşim|İbrahim Şinâsî|Orhan Veli|şiir|hikâye)\)$/, "").replace(/^Rübâb-ı Şikeste\//, ""), yazar: x[1], tur: x[2], sira: i, sinif: x[3] }));
   Object.entries(YEREL).forEach(([t, e]) => { if (katalog[t]) Object.assign(katalog[t], { ad: e.ad, kaynak: e.kaynak, yerel: true }); });
   // Eserin ilk sayfasında gösterilen kısa not. agir: true → ağır konulu; kendiliğinden önerilmez ("sınıfına önerilenler", "bana bir eser seç", sıradaki eser), öğrenci isterse listeden açar.
   const ESER_NOTU = {
@@ -647,6 +647,8 @@
     "Bülbül (Mehmet Âkif Ersoy)": { not: "Mehmet Âkif Ersoy (1873–1936) bu şiiri Millî Mücadele yıllarında, 1921'de Ankara'da Tâceddin Dergâhı'nda yazdı; şiir Sebîlürreşâd'da yayımlandı, sonra Safahat'ın yedinci kitabı Gölgeler'e girdi. Yazıldığı günlerde Yunan işgali altındaki topraklardan, özellikle Bursa'dan acı haberler geliyordu. Küçük sözlük: hilkat: yaratılış, evren; lâl: dilsiz; istiğrak: kendinden geçme; zalâm: karanlık; enîn: inilti; aşiyan: yuva; hazan: sonbahar; hân u mân: ev bark; eb'ad: boyutlar, uzaklıklar; âfâk: ufuklar; hâk-i ecdâd: ataların toprağı; nâkûs: kilise çanı; turab: toprak; mevasız: barınaksız." },
     "Münâcât (İbrahim Şinâsî)": { not: "İbrahim Şinâsî (1826?–1871), Tanzimat edebiyatının öncülerindendir. Münâcât \"Allah'a yakarış\" demektir; şiir 1862'de Müntehabât-ı Eş'âr adlı kitabında yayımlandı. Beyitlerle ve aruz ölçüsüyle yazılmıştır; şair son bölümde kendi adını (mahlas) anar. Küçük sözlük: azamet: büyüklük; lâ-mekân: mekânı olmayan; bünyâd: temel, yapı; pertev: ışık; lem'a: parıltı; hışm: öfke; bürhân: kanıt; zerre: en küçük parça; basiret: gönül gözü; vahdet: birlik; havf: korku; nedâmet: pişmanlık; ye's: umutsuzluk; mağfiret: bağışlama; bî-nihâye: sonsuz; kerem: cömertlik; şefî': aracı, şefaatçi." },
     "Şiir ve İnşâ": { not: "Ziya Paşa (1829–1880), Tanzimat'ın önemli şair ve yazarlarındandır. Bu makale Eylül 1868'de Londra'da çıkan Hürriyet gazetesinde yayımlandı. Yazar, divan şiirinin ve resmî yazı dilinin taklide dayandığını, halkın bunları anlamadığını; asıl şiirimizin halk şiiri olduğunu savunur. Dil çok ağırdır: ağır gelen cümleleri atlayıp ana düşünceyi izleyebilirsin. Küçük sözlük: inşâ: düzyazı, yazı yazma; kelâm-ı mevzûn: ölçülü söz; melez: karışık; münşeât: mektup ve resmî yazı örnekleri; ibâre: söz dizisi; muharrerât-ı resmîye: resmî yazılar; avâm-ı nâs, ahâli: halk; Düstûr: kanunlar kitabı; istintak: sorgu; kâtip: yazıcı memur; irticâlen: hazırlıksız, doğaçlama; tabiata ittiba': doğallığa uymak." },
+    "Öksüz": { not: "Tevfik Fikret (1867–1915) çocuklar için de şiirler yazdı. Bu şiir, okuldan dönen bir çocuk ile onu büyüten halası arasında geçen bir konuşmadır. Küçük sözlük: öksüz: annesini (ya da annesini ve babasını) kaybetmiş çocuk; yarım öksüz: anne ya da babasından birini kaybetmiş; vakıa: gerçi; âlem: dünya; cihan: dünya; teselli: avuntu; haşr: kıyamet günü (\"ta haşre kadar\": sonsuza dek)." },
+    "Rübâb-ı Şikeste/Verin Zavallılara!": { not: "Tevfik Fikret (1867–1915) bu şiiri 1898'deki Balıkesir depremi için, depremzedelere yardım çağrısı olarak yazdı; şiir Servet-i Fünûn dergisinde yayımlandı, sonra Rübâb-ı Şikeste'ye girdi. Küçük sözlük: harâb-ı zelzele: depremle yıkılmış; manzûr: görünen; sukut: çökme; levha: tablo, manzara; münkir: inkâr eden; haşîn: kaba; mülevves: kirli; kenâr-ı bârid: soğuk bir köşe; ridâ-yi berf: kar örtüsü; sûziş: yanma, acı; ye's: umutsuzluk; girye: ağlama; hamiyyet: yurt sevgisi; rikkat: acıma, incelik; sîne-i hâk: toprağın göğsü; eytâm: yetimler; enîn: inilti." },
     "Ferdâ": { not: "Tevfik Fikret (1867–1915) bu şiirinde \"bugünün gençlerine\" seslenir: Gelecek onlarındır ama aynı zamanda onlara bir emanettir. Küçük sözlük: ferdâ: yarın, gelecek; teceddüd: yenileşme; şebâb: gençlik; ma'kes: yansıma; âfitâb: güneş; âfâk: ufuklar; mâzî: geçmiş; müebbeden: sonsuza dek; makber: mezar; vedîa: emanet; âtî: gelecek; terakkî: ilerleme; inhitât: gerileme." },
     "And": { not: "Çocukların kan karıştırması o dönemin bir âdetidir. Kanla hastalık bulaşabilir, sakın deneme! Bir hayvan ısırırsa yara hemen bol su ve sabunla yıkanır, bir büyüğe haber verilir ve vakit kaybetmeden sağlık kuruluşuna gidilir." },
     "Bomba": { agir: true, not: "Bu hikâyede ağır şiddet, bir kadına yönelik saldırı ve sarsıcı bir son var. Okumak istemezsen başka bir eser seçebilirsin." },
@@ -673,16 +675,22 @@
     if (l.length) yerel.koy(an, { t: Date.now(), l });
     return l.length ? l : (c && c.l) || [];
   };
-  const rafEserleri = (raf, l) => l.filter((t) => !vkv().bos || !vkv().bos[t]).map((t) => (katalog[t] = katalog[t] || { ad: t.replace(/ \((hikâye|Nasreddin Hoca fıkrası|Orhan Veli|Sabahattin Ali|Mehmet Âkif Ersoy|Ahmet Haşim|şiir)\)$/, ""), yazar: raf.yazar, tur: raf.tur, raf: raf.id }, t));
+  const rafEserleri = (raf, l) => l.filter((t) => !vkv().bos || !vkv().bos[t]).map((t) => (katalog[t] = katalog[t] || { ad: t.replace(/ \((hikâye|Nasreddin Hoca fıkrası|Orhan Veli|Sabahattin Ali|Mehmet Âkif Ersoy|Ahmet Haşim|şiir)\)$/, "").replace(/^Rübâb-ı Şikeste\//, ""), yazar: raf.yazar, tur: raf.tur, raf: raf.id }, t));
 
   // Bazı sayfalarda (ör. And) metnin içine dil bilgisi ödevi notları karışmış: "doğan(-an,sıfat fiil)", "bildiğim()". Bunlar atılır; yapışan kelimeler ayrılır.
   const NOT_KALIP = /\(\s*\)|\(\s*-\s*[a-zçğıöşü]+\s*[,.]?\s*(?:isim|sıfat|zarf)\s*-?\s*fiil/i;
-  const notTemizle = (s) => !NOT_KALIP.test(s) ? s : String(s).replace(/\s*\((?:\s*-\s*[a-zçğıöşü]+\s*[,.]?\s*(?:isim|sıfat|zarf)\s*-?\s*fiil\s*\)?|\s*\))(\s*)(?=(.?))/gi, (m, b, c) => (b || /[\p{L}\d"“—]/u.test(c) ? " " : "")).replace(/ +([,.;:!?…])/g, "$1");
+  // Vikikaynak metnindeki bilinen yazım hataları (Öksüz: "VakIa", "Oksüzüz", "YaşasIn"); hem yeni hem cihazda saklı metne uygulanır.
+  const YAZIM_DUZELT = [[/\bVakIa\b/g, "Vakıa"], [/\bOksüzüz\b/g, "Öksüzüz"], [/\bYaşasIn\b/g, "Yaşasın"]];
+  const yazimDuzelt = (s) => YAZIM_DUZELT.reduce((x, [r, y]) => x.replace(r, y), String(s));
+  const notTemizle0 = (s) => !NOT_KALIP.test(s) ? s : String(s).replace(/\s*\((?:\s*-\s*[a-zçğıöşü]+\s*[,.]?\s*(?:isim|sıfat|zarf)\s*-?\s*fiil\s*\)?|\s*\))(\s*)(?=(.?))/gi, (m, b, c) => (b || /[\p{L}\d"“—]/u.test(c) ? " " : "")).replace(/ +([,.;:!?…])/g, "$1");
+  const notTemizle = (s) => yazimDuzelt(notTemizle0(s));
   // HTML → paragraflar (şiirlerde satır sonları korunur) + alt sayfa (bölüm) bağlantıları
   function vkCoz(html, baslik) {
     const d = new DOMParser().parseFromString(html, "text/html"), kok = d.querySelector(".mw-parser-output") || d.body;
     const eksik = /tamamlanmamış olduğu yönünde/i.test(kok.textContent);
     const alt = [...new Set([...kok.querySelectorAll("a[title]:not(.new)")].map((a) => a.getAttribute("title")).filter((t) => t && t.indexOf(baslik + "/") === 0))];
+    // Bazı şiirler {{söz}} alıntı şablonuyla bir tablonun içine konmuş (ör. Verin Zavallılara!, Bir İçim Su); tablolar atılmadan önce şiir dışarı alınır.
+    kok.querySelectorAll("table").forEach((tb) => { const ps = [...tb.querySelectorAll(".poem")].filter((x) => x.closest("table") === tb); if (ps.length && tb.isConnected) tb.replaceWith(...ps); });
     kok.querySelectorAll("table,style,script,.ambox,[class*='mbox'],[class*='sister'],[class*='kardes'],[class*='license'],[class*='lisans'],[class*='metadata'],[role='navigation'],.toc,#toc,sup.reference,ol.references,.reference,.mw-references-wrap,.mw-editsection,.noprint,.ws-noexport,.navbox,img,figure,.thumb,.licenseContainer,#headertemplate,.header_template,.ws-header,.catlinks,.pagenum,.ws-pagenum,.mw-empty-elt,.mw-kartographer-maplink").forEach((e) => e.remove());
     kok.querySelectorAll("br").forEach((b) => b.replaceWith("\n"));
     kok.querySelectorAll("p,div,h1,h2,h3,h4,h5,h6,li,dd,dt,blockquote,center,pre,section").forEach((b) => b.append("\n\n"));
@@ -1159,6 +1167,21 @@
       ["Varlıklı ve itibarlı kişiler çocuğa nasıl davranır?", "Kirli, yırtık sesinden tiksinip geçip giderler.", ["Durup ona sıcak bir yemek ve biraz para verirler.", "Onu kendi evlerine götürüp ısıtırlar.", "Onunla birlikte köprüde beklerler."]],
       ["Şiirde tekrar edilen \"Soğuk, soğuk...\" sözü neyi vurgular?", "Çocuğun bu soğukta harap olacağını", ["Geçenlerin buz gibi bir içecek istediğini", "Kışın sevinçle beklendiğini", "Denizin buz tutup donduğunu"]],
       ["Son bölümde şair, \"verin, susturun şu hasta sesi!\" diyerek kime ne söyler?", "Varlıklılara, artık çalışamayacak bu çocuğa yardım etmelerini", ["Çocuğa, köprüden hemen gidip evine dönmesini", "Yağmura ve rüzgâra, biraz olsun dinmelerini", "Gemicilere, köprüyü kalabalıktan kurtarmalarını"]]
+    ],
+    // Tevfik Fikret (öl. 1915): Öksüz ve Verin Zavallılara!; sorular Vikikaynak metni okunarak yazıldı (2027-01-01).
+    "Öksüz": [
+      ["Çocuk, \"Öksüz nedir?\" sorusunu neden sorar?", "Hocası derste öksüz kalacak bir çocuktan söz ettiği için", ["Bir kitapta bu sözcüğü okuyup anlamadığı için", "Arkadaşları ona bu sözcükle takıldığı için", "Annesi ona bir masal anlattığı için"]],
+      ["Hocaefendi derste öğrencilerden ne yapmalarını ister?", "Hasta kadın ve çocuğu için dua etmelerini", ["Kadının kulübesini onarmalarını", "Çocuğa oyuncak götürmelerini", "Okul yolunu değiştirmelerini"]],
+      ["Çocukla konuşan kişi kimdir?", "Onu annesi gibi büyüten halası", ["Uzaklardan dönen babası", "Okuldaki hocaefendi", "Komşudaki hasta kadın"]],
+      ["Şiire göre çocuğun babası neden yanında değildir?", "Asker olduğu için uzak yerlerde", ["Başka bir şehirde çalıştığı için", "Hastanede yattığı için", "Denize açılan bir gemide olduğu için"]],
+      ["Şiirin sonundaki \"Vatan, öksüzler anası\" sözüyle ne anlatılıyor?", "Vatan, kimsesiz kalanları da bağrına basan bir anadır.", ["Öksüz çocuklar başka ülkelere gönderilmelidir.", "Vatan, yalnızca anası babası olanları korur.", "Öksüzler büyüyünce mutlaka asker olmalıdır."]]
+    ],
+    "Rübâb-ı Şikeste/Verin Zavallılara!": [
+      ["Şiirin başında nasıl bir manzara anlatılıyor?", "Depremle yıkılmış, çatıları çökmüş bir köy", ["Selde sular altında kalmış bir kasaba", "Savaşta yakılmış büyük bir şehir", "Kuraklıktan kurumuş tarlalar"]],
+      ["Şaire göre bu acı manzarayı görünce hangi yürek sızlamaz?", "Hiçbiri; kaba ve inançsız olanınki bile sızlar.", ["Yalnızca o köyde yaşamamış olanlarınki", "Yalnızca zengin ve rahat insanlarınki", "Depremi daha önce görmüş olanlarınki"]],
+      ["Şair, okuyucudan bu manzarayı nasıl düşünmesini ister?", "Vatanın soğuk bir köşesinde, karla örtülmüş olarak", ["Sıcak bir yaz gününde, güneş altında", "Uzak ve yabancı bir ülkede olmuş gibi", "Yıllar önce olmuş ve unutulmuş gibi"]],
+      ["\"Yabancı gözlere göstermesin sefâletini\" dizesi felaketzedeler hakkında ne söylüyor?", "Acılarını içlerinde saklayıp dışarıya belli etmezler.", ["Yabancılardan yardım almak için beklerler.", "Köylerini bırakıp uzaklara göç ederler.", "Yaşadıkları felaketi çabucak unuturlar."]],
+      ["Şiirin sonunda şair okuyucudan ne istiyor?", "Dullara, yetimlere ve yıkımdan kurtulanlara yardım etmesini", ["Depremin nedenlerini araştırıp öğrenmesini", "Köyü terk edip şehre yerleşmesini", "Bu acıyı hiç düşünmeden yaşamasını"]]
     ],
     "Ferdâ": [
       ["Şiirin alt başlığına göre şair kime sesleniyor?", "Bugünün gençlerine", ["Yaşlı dedelere", "Savaştaki askerlere", "Okulun öğretmenlerine"]],
