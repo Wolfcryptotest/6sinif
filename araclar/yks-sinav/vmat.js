@@ -134,9 +134,10 @@ for (const [ad, P, d, ops] of [[`x${X(15)} + x${X(4)} + 2`, (x) => x ** 15 + x *
  const keys = [d, ...Object.keys(ops).filter((k) => k != d)];
  AM("Polinomlar", 3, `P(x) = ${ad} polinomunun x² − 1 ile bölümünden kalan aşağıdakilerden hangisidir?`, keys,
   ["Bölen ikinci dereceden olduğundan kalan mx + n biçimindedir; x² yerine 1 yazılabilir.", `Çift kuvvetler 1’e, tek kuvvetler x’e dönüşür.`, `Kalan <b>${d}</b>. Kontrol: P(1) = ${P(1)} ve P(−1) = ${P(-1)}.`], () => Object.keys(ops).filter((k) => ops[k](1) == P(1) && ops[k](-1) == P(-1)).join()); }
-for (const [ad, D] of [["x² − (m + 1)x + m + 4 = 0", (m) => (m + 1) ** 2 - 4 * (m + 4)], ["x² − 2mx + 3m − 2 = 0", (m) => 4 * m * m - 4 * (3 * m - 2)], ["x² − (m − 3)x + m + 9 = 0", (m) => (m - 3) ** 2 - 4 * (m + 9)]]) { const k = R(-60, 60).filter((m) => D(m) == 0), p = k.reduce((a, b) => a * b, 1);
+for (const [ad, D] of [["x² − (m + 1)x + m + 4 = 0", (m) => (m + 1) ** 2 - 4 * (m + 4)], ["x² − 2mx + 3m − 2 = 0", (m) => 4 * m * m - 4 * (3 * m - 2)], ["x² − mx + m + 3 = 0", (m) => m * m - 4 * (m + 3)]]) { const k = R(-60, 60).filter((m) => D(m) == 0), p = k.reduce((a, b) => a * b, 1);
+ if (k.length != 2) throw new Error("İkinci dereceden denklem sorusu: Δ = 0 için iki tam sayı m bulunamadı: " + ad); // 2027-01-02: kökü tam sayı olmayan denklem "NaN" şıkkı üretiyordu
  AM("İkinci Dereceden Denklemler", 3, `${ad}<br>denkleminin birbirine eşit iki gerçel kökü olduğuna göre m’nin alabileceği değerlerin çarpımı kaçtır?`, O(p, k[0] + k[1], -p, k[0], k[1]),
-  ["Eşit iki kök için Δ = b² − 4ac = 0 olmalıdır.", `Δ = 0 denkleminin kökleri m = ${k.map(f).join(" ve m = ")}.`, `Çarpım <b>${f(p)}</b>.`], () => p); }
+  ["Eşit iki kök için Δ = b² − 4ac = 0 olmalıdır.", `Δ = 0 denkleminin kökleri m = ${k.map(f).join(" ve m = ")}.`, `Çarpım <b>${f(p)}</b>.`], () => R(-600, 600).map((i) => i / 10).filter((m) => Math.abs(D(m)) < 1e-9).reduce((a, b) => a * b, 1)); }
 for (const [a, b, c] of [[2, 3, 6], [1, 2, 4], [4, 1, 7]]) { const s = R(1, 80).filter((x) => x != c && (x - a) * (x + b) / (x - c) <= 0).reduce((t, x) => t + x, 0);
  AM("Eşitsizlikler", 3, `${K(`(x − ${a})(x + ${b})`, `x − ${c}`)} ≤ 0<br>eşitsizliğini sağlayan pozitif tam sayıların toplamı kaçtır?`, O(s, s + c, s - a, s + a, c),
   [`Pay kökleri −${b} ve ${a} (dâhil), payda kökü ${c} (dâhil değil).`, "İşaret tablosu en sağdan + ile başlar ve her kökte değişir.", `Çözüm (−∞, −${b}] ∪ [${a}, ${c}); pozitif tam sayıların toplamı <b>${s}</b>.`], () => s); }
