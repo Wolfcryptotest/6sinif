@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCn6dNfiRE_Xunu7iMyvD7AA"/>
+ <id>yt:channel:n6dNfiRE_Xunu7iMyvD7AA</id>
+ <yt:channelId>n6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+ <title>Habertürk TV</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA"/>
+ <author>
+  <name>Habertürk TV</name>
+  <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+ </author>
+ <published>2012-04-05T07:48:26+00:00</published>
+ <entry>
+  <id>yt:video:cGdR2onoEmE</id>
+  <yt:videoId>cGdR2onoEmE</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>#CANLI - #HabertürkGündem'de Semiha Şahin soruyor, konukları yanıtlıyor.</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=cGdR2onoEmE"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2027-01-02T17:34:31+00:00</published>
+  <updated>2027-01-02T17:34:38+00:00</updated>
+  <media:group>
+   <media:title>#CANLI - #HabertürkGündem'de Semiha Şahin soruyor, konukları yanıtlıyor.</media:title>
+   <media:content url="https://www.youtube.com/v/cGdR2onoEmE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/cGdR2onoEmE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Habertürk TV YouTube Kanalına Abone Ol ➤ https://hbr.tk/2mdILN</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="1748"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:51ejWWD58bI</id>
+  <yt:videoId>51ejWWD58bI</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Demokratlar Trump'ın Savaş Yetkisini Durdurabilir Mi?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=51ejWWD58bI"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2027-01-02T18:00:02+00:00</published>
+  <updated>2027-01-02T18:00:02+00:00</updated>
+  <media:group>
+   <media:title>Demokratlar Trump'ın Savaş Yetkisini Durdurabilir Mi?</media:title>
+   <media:content url="https://www.youtube.com/v/51ejWWD58bI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/51ejWWD58bI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Hülya Hökenek'in sunduğu Habertürk TV Ana Haber'de Dumlupınar Üniversitesi Öğretim Üyesi Dr. Barış Adıbelli ve Emekli Başkonsolos Gülru Gezer, ABD ile İsrail'in İran'a yönelik &quot;Destansı Öfke&quot; operasyonunun siyasi ve diplomatik şifrelerini değerlendirdi.
+
+Dr. Barış Adıbelli, 3 Ocak'ta yeni Kongre'nin göreve başlamasıyla birlikte asıl siyasi mücadelenin Donald Trump ile Demokratlar arasında yaşanacağını belirterek Chuck Schumer ve Hakeem Jeffries'in savaş yetkisi çıkışlarını, Kongre'deki lobi dengelerini ve İsrail Başbakanı Gadi Eisenkot hükümetinin karşı karşıya olduğu yol ayrımını analiz etti. Emekli Başkonsolos Gülru Gezer ise Trump yönetiminin &quot;zorlayıcı diplomasi&quot; stratejisini ve açıklamalarındaki çelişkileri ele alarak, önceki operasyonlarda İran'ın nükleer kapasitesinin tamamen yok edildiği iddiasına rağmen bugün Fordo ve Natanz'ın yeniden hedef alınmasının siyasi ve askeri hedefler açısından ne anlama geldiğini yorumladı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="0"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:17vUzP5dVa0</id>
+  <yt:videoId>17vUzP5dVa0</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>#CANLI - ABD, İsrail ve İran savaşında son durum ne?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=17vUzP5dVa0"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2027-01-02T17:41:07+00:00</published>
+  <updated>2027-01-02T17:58:59+00:00</updated>
+  <media:group>
+   <media:title>#CANLI - ABD, İsrail ve İran savaşında son durum ne?</media:title>
+   <media:content url="https://www.youtube.com/v/17vUzP5dVa0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/17vUzP5dVa0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Habertürk TV YouTube Kanalına Abone Ol ➤ https://hbr.tk/2mdILN</media:description>
+   <media:community>
+    <media:starRating count="47" average="5.00" min="1" max="5"/>
+    <media:statistics views="10985"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:YuGvEet8lhk</id>
+  <yt:videoId>YuGvEet8lhk</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>JD Vance Basın Toplantısında Neden Yoktu?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=YuGvEet8lhk"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2027-01-02T17:30:21+00:00</published>
+  <updated>2027-01-02T17:30:42+00:00</updated>
+  <media:group>
+   <media:title>JD Vance Basın Toplantısında Neden Yoktu?</media:title>
+   <media:content url="https://www.youtube.com/v/YuGvEet8lhk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/YuGvEet8lhk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Habertürk Yazarı Oray Eğin, Hülya Hökenek'in sunduğu Habertürk TV Ana Haber canlı yayınına New York'tan bağlanarak ABD ve İsrail'in İran'a yönelik &quot;Destansı Öfke&quot; operasyonunun Washington ve Tel Aviv iç siyasetindeki arka planını değerlendirdi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="72"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:1IJiI-TM5Fg</id>
+  <yt:videoId>1IJiI-TM5Fg</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Mescid-i Aksa Kapatıldı! Kudüs'te Neler Yaşanıyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=1IJiI-TM5Fg"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2027-01-02T17:00:05+00:00</published>
+  <updated>2027-01-02T17:50:35+00:00</updated>
+  <media:group>
+   <media:title>Mescid-i Aksa Kapatıldı! Kudüs'te Neler Yaşanıyor?</media:title>
+   <media:content url="https://www.youtube.com/v/1IJiI-TM5Fg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/1IJiI-TM5Fg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail’in İran’a yönelik &quot;Destansı Öfke&quot; operasyonu ve İran’ın İsrail ile Körfez ülkelerine düzenlediği misilleme saldırıları sürerken, bölgedeki son gelişmeler işgal altındaki Doğu Kudüs’ten aktarıldı. Habertürk TV Ana Haber’de Hülya Hökenek’in sorularını yanıtlayan Anadolu Ajansı Kudüs Muhabiri Faruk Hanedar, İsrail kentlerinde çalan sirenleri, sığınaklardaki atmosferi ve İsrail siyasetindeki dikkat çeken açıklamaları paylaştı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="557"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:iRzxgTGomH8</id>
+  <yt:videoId>iRzxgTGomH8</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>ABD Ve İsrail'in İran Operasyonu Stratejik Hedefe Ulaştı Mı?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=iRzxgTGomH8"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2027-01-02T16:25:25+00:00</published>
+  <updated>2027-01-02T17:26:44+00:00</updated>
+  <media:group>
+   <media:title>ABD Ve İsrail'in İran Operasyonu Stratejik Hedefe Ulaştı Mı?</media:title>
+   <media:content url="https://www.youtube.com/v/iRzxgTGomH8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/iRzxgTGomH8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD Başkanı Donald Trump’ın Florida’daki basın toplantısında İran operasyonuna ilişkin yaptığı &quot;görülmemiş bir saldırı yaptık&quot; ve &quot;İran bir daha toparlanamayacak&quot; açıklamalarının ardından, harekatın sahadaki gerçek sonuçları masaya yatırıldı. Habertürk TV canlı yayınında Esra Toptaş’ın sorularını yanıtlayan Prof. Dr. İsmail Ermağan ve Dr. Özgür Tör, ABD ve İsrail’in İran’a yönelik &quot;Destansı Öfke&quot; operasyonunu siyasi, ekonomik ve askeri boyutlarıyla analiz etti.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="15" average="5.00" min="1" max="5"/>
+    <media:statistics views="746"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:1wZ-rXNm-rQ</id>
+  <yt:videoId>1wZ-rXNm-rQ</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>ABD Ve İsrail'in İran'a &quot;Destansı Öfke&quot; Operasyonu: Savaşı Kim Başlattı, Diplomasi Masası Bitti Mi?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=1wZ-rXNm-rQ"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2027-01-02T15:45:33+00:00</published>
+  <updated>2027-01-02T17:09:00+00:00</updated>
+  <media:group>
+   <media:title>ABD Ve İsrail'in İran'a &quot;Destansı Öfke&quot; Operasyonu: Savaşı Kim Başlattı, Diplomasi Masası Bitti Mi?</media:title>
+   <media:content url="https://www.youtube.com/v/1wZ-rXNm-rQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/1wZ-rXNm-rQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail’in gece 01.15’te başlattığı &quot;Destansı Öfke&quot; operasyonuyla İran’da 27 bölgede 159 noktayı hedef almasının ardından Ortadoğu’da gerilim yeni bir boyuta ulaştı. Habertürk TV canlı yayınında Esra Toptaş’ın sorularını yanıtlayan Kırıkkale Üniversitesi Öğretim Üyesi Doç. Dr. Merve Suna Özcan ve Ortadoğu Uzmanı Haydar Oruç, operasyonun siyasi arka planını, kullanılan ağır mühimmatları ve diplomasi ihtimalini tüm yönleriyle masaya yatırdı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="21" average="5.00" min="1" max="5"/>
+    <media:statistics views="2520"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:TFbo3o9RseU</id>
+  <yt:videoId>TFbo3o9RseU</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>#CANLI - ABD, İsrail ve İran savaşında son durum ne?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=TFbo3o9RseU"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2027-01-02T15:26:36+00:00</published>
+  <updated>2027-01-02T16:27:49+00:00</updated>
+  <media:group>
+   <media:title>#CANLI - ABD, İsrail ve İran savaşında son durum ne?</media:title>
+   <media:content url="https://www.youtube.com/v/TFbo3o9RseU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/TFbo3o9RseU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail, İran'a yönelik &quot;Destansı Öfke&quot; operasyonunu başlattı. Operasyon kapsamında İran'da birçok nokta hedef alınırken, İran da bölgedeki ABD üslerini ve İsrail'in başkenti Telaviv'i hedef aldı.
+
+Habertürk TV YouTube Kanalına Abone Ol ➤ https://hbr.tk/2mdILN</media:description>
+   <media:community>
+    <media:starRating count="52" average="5.00" min="1" max="5"/>
+    <media:statistics views="27305"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:PmVz40vrgYg</id>
+  <yt:videoId>PmVz40vrgYg</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>ABD, İsrail ve İran Geriliminde Diplomasi Trafiği: Bölge Ülkelerinden Müzakere Çağrısı!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=PmVz40vrgYg"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2027-01-02T15:15:07+00:00</published>
+  <updated>2027-01-02T15:15:08+00:00</updated>
+  <media:group>
+   <media:title>ABD, İsrail ve İran Geriliminde Diplomasi Trafiği: Bölge Ülkelerinden Müzakere Çağrısı!</media:title>
+   <media:content url="https://www.youtube.com/v/PmVz40vrgYg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/PmVz40vrgYg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail’in İran’a yönelik saldırıları yeniden başlatması ile Tahran’ın misillemelerinin ardından uluslararası camiada diplomasi çağrıları öne çıktı. Bültende; Katar ve Pakistan’ın arabuluculuk mesajları, Suudi Arabistan ile Umman’ın hukuk ve diyalog vurgusu, Almanya, Norveç ve Belçika’nın müzakere talepleri, Çin’in kınama ve diyalog çağrısı, AB yönetiminin nükleer ve balistik füze başlıklarındaki değerlendirmeleri ile İngiltere’nin vatandaşlarına yönelik Katar seyahat uyarısı aktarılıyor.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="12" average="5.00" min="1" max="5"/>
+    <media:statistics views="2386"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:nsOavAMZXV4</id>
+  <yt:videoId>nsOavAMZXV4</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>ABD–İsrail Saldırıları ve İran Misillemeleri: 27 Bölgede 159 Hedef, Sahada Son Durum!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=nsOavAMZXV4"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2027-01-02T14:45:04+00:00</published>
+  <updated>2027-01-02T17:19:24+00:00</updated>
+  <media:group>
+   <media:title>ABD–İsrail Saldırıları ve İran Misillemeleri: 27 Bölgede 159 Hedef, Sahada Son Durum!</media:title>
+   <media:content url="https://www.youtube.com/v/nsOavAMZXV4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/nsOavAMZXV4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail’in İran’a yönelik saldırıları ile İran’ın misillemeleri sürerken bölgedeki can kaybı, diplomatik gerilim ve askeri hareketlilik stüdyoda değerlendirildi. Bültende İran, Irak, Kuveyt ve Suudi Arabistan hattındaki son bilanço, Basra Körfezi ile Umman Denizi’ndeki tanker kısıtlaması, ABD Kongresi’ndeki 3 Ocak takvimi, Eizenkot–Netanyahu dengesi ve yayında paylaşılan mühimmat animasyonları ele alındı. Esra’nın moderasyonunda Merve Hanım ve Haydar Bey; istihbarat iddialarını, İran’daki komuta kademesine ilişkin tartışmaları ve müzakere ihtimalini analiz etti.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="58" average="5.00" min="1" max="5"/>
+    <media:statistics views="11020"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:c8TJbS6OK1Y</id>
+  <yt:videoId>c8TJbS6OK1Y</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Bağdat’ta Büyükelçilik Vuruldu, Cephe Genişledi: ABD, İsrail ve İran Denkleminde Son Durum!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=c8TJbS6OK1Y"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2027-01-02T14:15:01+00:00</published>
+  <updated>2027-01-02T14:15:01+00:00</updated>
+  <media:group>
+   <media:title>Bağdat’ta Büyükelçilik Vuruldu, Cephe Genişledi: ABD, İsrail ve İran Denkleminde Son Durum!</media:title>
+   <media:content url="https://www.youtube.com/v/c8TJbS6OK1Y?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/c8TJbS6OK1Y/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Yeni yılın ilk gününde ABD ve İsrail’in İran’a yönelik yeniden başlayan operasyonları, 2025’teki 12 Gün Savaşı ile 2026’daki 40 Gün Savaşı’nın ardından oluşan tablo ve canlı yayına yansıyan Bağdat ABD Büyükelçiliği saldırısı görüntüleri masaya yatırıldı. Esra’nın moderasyonunda Özcan ve Nuri Hoca; rejim değişikliği iddialarını, 17 Haziran 2026 İstanbul Mutabakatı ile İslamabad Mutabakatı’nın akıbetini, Hürmüz ve nükleer başlıkları ile Washington–Tel Aviv–Tahran hattındaki siyasi hesapları değerlendirdi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="55" average="5.00" min="1" max="5"/>
+    <media:statistics views="7990"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:shMlLpaGxIs</id>
+  <yt:videoId>shMlLpaGxIs</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>Katarlı Hayranından Yılmaz Morgül’e Altın Takı: Sahnedeki Sözleri Gündem Oldu! #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/shMlLpaGxIs"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2027-01-02T14:00:07+00:00</published>
+  <updated>2027-01-02T17:10:09+00:00</updated>
+  <media:group>
+   <media:title>Katarlı Hayranından Yılmaz Morgül’e Altın Takı: Sahnedeki Sözleri Gündem Oldu! #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/shMlLpaGxIs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/shMlLpaGxIs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Yılbaşı gecesi Diyarbakır’da sahne alan sanatçı Yılmaz Morgül, Katarlı bir hayranının hediye ettiği altın takılarla gündeme geldi. Kendisine uzatılan takılar karşısında şaşkınlık ve mutluluk yaşayan Morgül, sahne konuşmasında “Playback yaparak sanatçı olunmaz” ifadelerini kullandı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="2519"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:FauwIWqVBUE</id>
+  <yt:videoId>FauwIWqVBUE</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>ABD ve İsrail'in İran Operasyonunda 12. Saatte Hürmüz ve Küresel Dengeler Nasıl Değişiyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=FauwIWqVBUE"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2027-01-02T13:45:06+00:00</published>
+  <updated>2027-01-02T13:45:07+00:00</updated>
+  <media:group>
+   <media:title>ABD ve İsrail'in İran Operasyonunda 12. Saatte Hürmüz ve Küresel Dengeler Nasıl Değişiyor?</media:title>
+   <media:content url="https://www.youtube.com/v/FauwIWqVBUE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/FauwIWqVBUE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kübranur Uslu'nun sunduğu bültende Dr. Filiz Katman ve Dr. Mehmet Turan Çağlar; ABD ve İsrail'in İran'a yönelik operasyonunun 12. saatindeki gelişmeleri, Devlet Bahçeli'nin çatışma uyarısını, Hizbullah'ın kınama açıklamasını ve bölgesel aktörlerin tutumunu değerlendirdi. Görüşmelerde müzakere başlıklarının Hürmüz eksenine kayması, istihbarat/meşrulaştırma iddialarının güvenilirliği ve Washington–Pekin–Moskova hattındaki olası hamleler incelendi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="1753"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:SWJQXT_nNyg</id>
+  <yt:videoId>SWJQXT_nNyg</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>ABD, İsrail ve İran Hattında Yeni Savaş Başladı: Hürmüz, Petrol ve Piyasalar Alarmda! #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/SWJQXT_nNyg"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2027-01-02T13:30:18+00:00</published>
+  <updated>2027-01-02T15:49:24+00:00</updated>
+  <media:group>
+   <media:title>ABD, İsrail ve İran Hattında Yeni Savaş Başladı: Hürmüz, Petrol ve Piyasalar Alarmda! #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/SWJQXT_nNyg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/SWJQXT_nNyg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail’in İran’a yönelik askeri operasyonları yeniden başlatmasının ardından bölgede gerilim tırmandı. Bültende; Tahran, Meşhed ve Senendec’teki petrokimya tesisinin hedef alındığı iddiaları, İran’ın misilleme saldırıları ve Körfez ile bölge ülkelerinde çalan sirenler aktarıldı. İran Meclis Başkanı Muhammed Bakır Kalibaf’ın sert çıkışı, ABD Başkanı Donald Trump’ın liderlik ve komuta kademesine ilişkin iddiaları, İsrail ordusunun “Gerçek İttifak” duyurusu ile ABD’de Demokratların kontrolündeki yeni Kongre’nin savaşı sonlandırma girişimleri de yer aldı.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+
+➤ YouTube http://youtube.com/HaberturkTV 
+
+DAHA FAZLASI İÇİN ABONE OL
+
+➤  Web Site https://www.haberturk.com
+
+➤ X http://twitter.com/HaberturkTV
+
+➤ Facebook http://facebook.com/HaberturkTV
+
+➤ Instagram http://instagram.com/HaberturkTV
+
+➤ TikTok http://www.tiktok.com/@haberturktv
+
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="44" average="5.00" min="1" max="5"/>
+    <media:statistics views="2751"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:FFr75Sh1uOA</id>
+  <yt:videoId>FFr75Sh1uOA</yt:videoId>
+  <yt:channelId>UCn6dNfiRE_Xunu7iMyvD7AA</yt:channelId>
+  <title>#CANLI - ABD ve İsrail, İran'a yönelik saldırı başlattı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=FFr75Sh1uOA"/>
+  <author>
+   <name>Habertürk TV</name>
+   <uri>https://www.youtube.com/channel/UCn6dNfiRE_Xunu7iMyvD7AA</uri>
+  </author>
+  <published>2027-01-02T13:16:23+00:00</published>
+  <updated>2027-01-02T15:47:12+00:00</updated>
+  <media:group>
+   <media:title>#CANLI - ABD ve İsrail, İran'a yönelik saldırı başlattı</media:title>
+   <media:content url="https://www.youtube.com/v/FFr75Sh1uOA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/FFr75Sh1uOA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail, İran'a yönelik &quot;Destansı Öfke&quot; operasyonunu başlattı. Operasyon kapsamında İran'da birçok nokta hedef alınırken, İran da bölgedeki ABD üslerini ve İsrail'in başkenti Telaviv'i hedef aldı.
+
+Habertürk TV YouTube Kanalına Abone Ol ➤ https://hbr.tk/2mdILN</media:description>
+   <media:community>
+    <media:starRating count="91" average="5.00" min="1" max="5"/>
+    <media:statistics views="67966"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

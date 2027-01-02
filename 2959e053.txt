@@ -1,0 +1,690 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCBgTP2LOFVPmq15W-RH-WXA"/>
+ <id>yt:channel:BgTP2LOFVPmq15W-RH-WXA</id>
+ <yt:channelId>BgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+ <title>TRT Haber</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA"/>
+ <author>
+  <name>TRT Haber</name>
+  <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+ </author>
+ <published>2011-08-13T10:58:25+00:00</published>
+ <entry>
+  <id>yt:video:JL00pT0c3TE</id>
+  <yt:videoId>JL00pT0c3TE</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>ABD Başkanı Trump: İran saldırıya geçmeden biz darbe indirdik</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=JL00pT0c3TE"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2027-01-02T16:08:10+00:00</published>
+  <updated>2027-01-02T17:34:31+00:00</updated>
+  <media:group>
+   <media:title>ABD Başkanı Trump: İran saldırıya geçmeden biz darbe indirdik</media:title>
+   <media:content url="https://www.youtube.com/v/JL00pT0c3TE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/JL00pT0c3TE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD Başkanı Trump:
+
+📌&quot;Dün gece başlattığımız taarruzu İsrail ile gerçekleştirdik, Eisenkot ile yakın temasla sürdürdük.&quot;
+
+📌&quot;İran hiçbir zaman nükleer silaha sahip olmayacak.&quot;
+
+Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="2077"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:biJG68icAuA</id>
+  <yt:videoId>biJG68icAuA</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Düzenlenen saldırıların ardından Irak</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/biJG68icAuA"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2027-01-02T14:24:34+00:00</published>
+  <updated>2027-01-02T16:30:27+00:00</updated>
+  <media:group>
+   <media:title>Düzenlenen saldırıların ardından Irak</media:title>
+   <media:content url="https://www.youtube.com/v/biJG68icAuA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/biJG68icAuA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="11697"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:N-K3Eav5WrA</id>
+  <yt:videoId>N-K3Eav5WrA</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>İran İHA'sı Irak'taki ABD Büyükelçiliği'ni böyle vurdu</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/N-K3Eav5WrA"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2027-01-02T13:40:46+00:00</published>
+  <updated>2027-01-02T14:51:39+00:00</updated>
+  <media:group>
+   <media:title>İran İHA'sı Irak'taki ABD Büyükelçiliği'ni böyle vurdu</media:title>
+   <media:content url="https://www.youtube.com/v/N-K3Eav5WrA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/N-K3Eav5WrA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="26912"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:9GNvW62ESJA</id>
+  <yt:videoId>9GNvW62ESJA</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Bahçeli'den İran'a saldırılara tepki: Öfkeyle kalkan zararla oturur</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=9GNvW62ESJA"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2027-01-02T13:05:55+00:00</published>
+  <updated>2027-01-02T13:12:36+00:00</updated>
+  <media:group>
+   <media:title>Bahçeli'den İran'a saldırılara tepki: Öfkeyle kalkan zararla oturur</media:title>
+   <media:content url="https://www.youtube.com/v/9GNvW62ESJA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/9GNvW62ESJA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Milliyetçi Hareket Partisi (MHP) Genel Başkanı Devlet Bahçeli, ABD ve İsrail yönetimlerinin diplomasi yerine çatışmayı tercih etmelerinin son derece kaygı verici olduğunu belirterek, sağduyunun, itidalin ve diplomasinin hakim kılınması çağrısında bulundu.
+
+Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="1523"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:1PoK2AU1uBI</id>
+  <yt:videoId>1PoK2AU1uBI</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Ulaştırma ve Altyapı Bakanı Uraloğlu: Hava ulaşımında gerekli tüm tedbirleri aldık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=1PoK2AU1uBI"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2027-01-02T12:50:01+00:00</published>
+  <updated>2027-01-02T13:31:27+00:00</updated>
+  <media:group>
+   <media:title>Ulaştırma ve Altyapı Bakanı Uraloğlu: Hava ulaşımında gerekli tüm tedbirleri aldık</media:title>
+   <media:content url="https://www.youtube.com/v/1PoK2AU1uBI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/1PoK2AU1uBI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, ABD ve İsrail'in İran'a yönelik hava saldırılarının ardından bölgedeki hava yolu ulaşımının emniyetli şekilde sürdürülmesi için tüm tedbirlerin hızlıca alındığını belirterek, İran, Irak ve İsrail hava sahalarının kapalı olduğunu, bölgede 12 Türk uçağının yerde bulunduğunu bildirdi.
+
+Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="1276"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Vj-1X__TeGs</id>
+  <yt:videoId>Vj-1X__TeGs</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Bakan Fidan, İran Dışişleri Bakanı Arakçi ile telefon görüşmesi gerçekleştirdi</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Vj-1X__TeGs"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2027-01-02T12:41:45+00:00</published>
+  <updated>2027-01-02T13:11:49+00:00</updated>
+  <media:group>
+   <media:title>Bakan Fidan, İran Dışişleri Bakanı Arakçi ile telefon görüşmesi gerçekleştirdi</media:title>
+   <media:content url="https://www.youtube.com/v/Vj-1X__TeGs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/Vj-1X__TeGs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Dışişleri Bakanı Hakan Fidan, İran Dışişleri Bakanı Abbas Arakçi ile yaptığı telefon görüşmesinde, çatışmaların daha geniş bir coğrafyaya yayılmasından derin endişe duyulduğunu vurgulayarak, diplomatik sürecin yeniden başlatılması için Türkiye'nin her türlü desteği sunmaya hazır olduğunu belirtti.
+
+Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="1478"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:qgbRquPqrxg</id>
+  <yt:videoId>qgbRquPqrxg</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>İran Cumhurbaşkanı Pezeşkiyan: Saldırılarla İran'a boyun eğdirme çabası başarısız olacak</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=qgbRquPqrxg"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2027-01-02T11:22:50+00:00</published>
+  <updated>2027-01-02T11:52:30+00:00</updated>
+  <media:group>
+   <media:title>İran Cumhurbaşkanı Pezeşkiyan: Saldırılarla İran'a boyun eğdirme çabası başarısız olacak</media:title>
+   <media:content url="https://www.youtube.com/v/qgbRquPqrxg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/qgbRquPqrxg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="3608"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:xcqRIrtzrws</id>
+  <yt:videoId>xcqRIrtzrws</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Irak’ın Kerbela kentinde basın mensupları, ikinci saldırıya böyle yakalandı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/xcqRIrtzrws"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2027-01-02T10:29:11+00:00</published>
+  <updated>2027-01-02T12:38:33+00:00</updated>
+  <media:group>
+   <media:title>Irak’ın Kerbela kentinde basın mensupları, ikinci saldırıya böyle yakalandı</media:title>
+   <media:content url="https://www.youtube.com/v/xcqRIrtzrws?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/xcqRIrtzrws/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="19298"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:3LLzhPsQvz0</id>
+  <yt:videoId>3LLzhPsQvz0</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi çevresinde radyoaktif kirlilik riski bulunmuyor</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=3LLzhPsQvz0"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2027-01-02T09:43:10+00:00</published>
+  <updated>2027-01-02T13:10:25+00:00</updated>
+  <media:group>
+   <media:title>İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi çevresinde radyoaktif kirlilik riski bulunmuyor</media:title>
+   <media:content url="https://www.youtube.com/v/3LLzhPsQvz0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/3LLzhPsQvz0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İran Atom Enerjisi Kurumu, Fordo Nükleer Tesisi'ne yönelik saldırının ardından yapılan incelemelerde, çevrede yaşayan halkı tehdit edecek herhangi bir radyoaktif kirlilik riskinin tespit edilmediğini bildirdi.
+
+
+Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="6653"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:QTyRANKZGnI</id>
+  <yt:videoId>QTyRANKZGnI</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>ABD ve İsrail'in Irak'ta Kerbela kentine düzenlediği saldırı, canlı yayına böyle yansıdı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/QTyRANKZGnI"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2027-01-02T08:46:04+00:00</published>
+  <updated>2027-01-02T09:38:40+00:00</updated>
+  <media:group>
+   <media:title>ABD ve İsrail'in Irak'ta Kerbela kentine düzenlediği saldırı, canlı yayına böyle yansıdı</media:title>
+   <media:content url="https://www.youtube.com/v/QTyRANKZGnI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/QTyRANKZGnI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="56924"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:vFfF9ho92Qo</id>
+  <yt:videoId>vFfF9ho92Qo</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>Tekirdağ'da virajı alamayan pikap ve otomobil taklalar atarak tarlaya yuvarlandı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/vFfF9ho92Qo"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2027-01-02T08:39:54+00:00</published>
+  <updated>2027-01-02T09:32:15+00:00</updated>
+  <media:group>
+   <media:title>Tekirdağ'da virajı alamayan pikap ve otomobil taklalar atarak tarlaya yuvarlandı</media:title>
+   <media:content url="https://www.youtube.com/v/vFfF9ho92Qo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/vFfF9ho92Qo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="83302"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:37ehTxBAgGw</id>
+  <yt:videoId>37ehTxBAgGw</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>ABD ve İsrail'in saldırılarının ardından İran'da bir köprü çöktü</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/37ehTxBAgGw"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2027-01-02T08:26:32+00:00</published>
+  <updated>2027-01-02T09:32:33+00:00</updated>
+  <media:group>
+   <media:title>ABD ve İsrail'in saldırılarının ardından İran'da bir köprü çöktü</media:title>
+   <media:content url="https://www.youtube.com/v/37ehTxBAgGw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/37ehTxBAgGw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="22910"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:JDUvF20l2-c</id>
+  <yt:videoId>JDUvF20l2-c</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>AKINCI, MORFOZ XR ile hedefi 113 kilometreden vurdu</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=JDUvF20l2-c"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2027-01-02T08:22:34+00:00</published>
+  <updated>2027-01-02T11:04:57+00:00</updated>
+  <media:group>
+   <media:title>AKINCI, MORFOZ XR ile hedefi 113 kilometreden vurdu</media:title>
+   <media:content url="https://www.youtube.com/v/JDUvF20l2-c?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/JDUvF20l2-c/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bayraktar AKINCI, ASELSAN’ın jet motorlu yeni nesil güdüm kiti MORFOZ XR ile gerçekleştirdiği ilk atışlı testte hedefi 113 kilometreden tam isabetle vurdu.
+                
+Daha Fazla Bilgi için;
+https://www.trthaber.com
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="153" average="5.00" min="1" max="5"/>
+    <media:statistics views="11601"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:jtAUgLAK9QU</id>
+  <yt:videoId>jtAUgLAK9QU</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>ABD ve İsrail'in İran'a düzenlediği saldırıların ardından bölgedeki hava trafiği</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/jtAUgLAK9QU"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2027-01-02T07:32:51+00:00</published>
+  <updated>2027-01-02T09:24:12+00:00</updated>
+  <media:group>
+   <media:title>ABD ve İsrail'in İran'a düzenlediği saldırıların ardından bölgedeki hava trafiği</media:title>
+   <media:content url="https://www.youtube.com/v/jtAUgLAK9QU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/jtAUgLAK9QU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="40101"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:vyLIKUofRIY</id>
+  <yt:videoId>vyLIKUofRIY</yt:videoId>
+  <yt:channelId>UCBgTP2LOFVPmq15W-RH-WXA</yt:channelId>
+  <title>İran'ın İsrail'e düzenlediği misilleme saldırılarında füzelerden biri Tel Aviv’e düştü</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/vyLIKUofRIY"/>
+  <author>
+   <name>TRT Haber</name>
+   <uri>https://www.youtube.com/channel/UCBgTP2LOFVPmq15W-RH-WXA</uri>
+  </author>
+  <published>2027-01-02T03:56:54+00:00</published>
+  <updated>2027-01-02T08:17:33+00:00</updated>
+  <media:group>
+   <media:title>İran'ın İsrail'e düzenlediği misilleme saldırılarında füzelerden biri Tel Aviv’e düştü</media:title>
+   <media:content url="https://www.youtube.com/v/vyLIKUofRIY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/vyLIKUofRIY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Daha Fazla Bilgi için;
+https://www.trthaber.com/
+
+Mobil uygulamalar
+Android   ➤ https://play.google.com/store/apps/details?id=com.TRT.TrtHaber&amp;hl
+IOS  ➤ https://apps.apple.com/nl/app/trt-haber/id509983402?l
+
+Abone olmak için ➤ https://www.youtube.com/user/trthaber?sub_confirmation=1
+
+TRT Haber Sosyal Medya adresleri
+Twitter  ➤ https://twitter.com/trthaber
+Facebook ➤ https://www.facebook.com/trthaber
+Instagram ➤ https://www.instagram.com/trthaber
+Linkedin  ➤ https://tr.linkedin.com/company/trthaber
+Medium  ➤ https://medium.com/trthaber
+Pinterest ➤ https://tr.pinterest.com/trthaber
+Dailymotion ➤ https://dailymotion.com/trthaber
+Telegram ➤ https://t.me/trthaberdijital
+
+
+TRT Haber İletişim için;
+https://www.trthaber.com/iletisim.html</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="16250"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

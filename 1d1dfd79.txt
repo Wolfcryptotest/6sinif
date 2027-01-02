@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Gaziantep Haber</title>
+	<atom:link href="https://gaziantephaber.net/feed/" rel="self" type="application/rss+xml" />
+	<link>https://gaziantephaber.net</link>
+	<description>Gaziantep son dakika haberlerini GaziantepHaber.net ile anlık öğrenin.</description>
+	<lastBuildDate>Tue, 15 Dec 2026 22:03:55 +0000</lastBuildDate>
+	<language>tr</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+
+<image>
+	<url>https://gaziantephaber.net/wp-content/uploads/2025/09/cropped-512-fav-32x32.webp</url>
+	<title>Gaziantep Haber</title>
+	<link>https://gaziantephaber.net</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Gaziantep Basketbol Darüşşafaka Deplasmanına Hazırlanıyor</title>
+		<link>https://gaziantephaber.net/gaziantep-basketbol-darussafaka-deplasmanina-hazirlaniyor/</link>
+					<comments>https://gaziantephaber.net/gaziantep-basketbol-darussafaka-deplasmanina-hazirlaniyor/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 22:03:55 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[Darüşşafaka]]></category>
+		<category><![CDATA[Gaziantep Basketbol]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/gaziantep-basketbol-darussafaka-deplasmanina-hazirlaniyor/</guid>
+
+					<description><![CDATA[Türkiye Basketbol Ligi'nde zirve takibini sürdüren Gaziantep Basketbol, pazar günkü Darüşşafaka maçı hazırlıklarına başladı.]]></description>
+										<content:encoded><![CDATA[<p>Türkiye Sigorta Türkiye Basketbol Ligi ekiplerinden <strong>Gaziantep Basketbol</strong>, ligin gelecek haftasında oynayacağı Darüşşafaka karşılaşması için antrenmanlara start verdi. Başantrenör Şemsettin Baş yönetimindeki ekip, İstanbul deplasmanından galibiyetle dönmeyi hedefliyor.</p>
+<h2>Zirve Takibi Sürüyor</h2>
+<p>Kendi sahasındaki son iki mücadelesinden galibiyetle ayrılan kırmızı-siyahlı takım, Kamil Ocak Spor Salonu’nda gerçekleştirdiği çalışma ile hazırlıklarını başlattı. Ligin ilk yarısının sonlarına yaklaşılırken, <strong>zirve yarışındaki rakipleriyle galibiyet farkını 1’e indiren</strong> Gaziantep temsilcisi, devreyi lider kapatmak için çalışmalarını sürdürüyor.</p>
+<p>Pazar günü oynanacak kritik maç öncesinde hazırlıklarını yoğunlaştıran teknik ekip ve oyuncular, tüm planlarını galibiyet üzerine kurguluyor. Takım, İstanbul deplasmanındaki puan kaybını önleyerek sıralamadaki avantajını korumayı amaçlıyor.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/gaziantep-basketbol-darussafaka-deplasmanina-hazirlaniyor/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Yeni Parti Gaziantep Teşkilatında Avukata Baskı İddiası</title>
+		<link>https://gaziantephaber.net/yeni-parti-gaziantep-teskilatinda-avukata-baski-iddiasi/</link>
+					<comments>https://gaziantephaber.net/yeni-parti-gaziantep-teskilatinda-avukata-baski-iddiasi/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 21:39:01 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[İbrahim Kaya]]></category>
+		<category><![CDATA[Yeni Parti]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/yeni-parti-gaziantep-teskilatinda-avukata-baski-iddiasi/</guid>
+
+					<description><![CDATA[Yeni Parti Gaziantep'te İl Başkan Yardımcısı İbrahim Kaya'nın, milletvekili saldırısı davasındaki avukatlık görevi nedeniyle istifaya zorlandığı iddia edildi.]]></description>
+										<content:encoded><![CDATA[<p>Yeni Parti Gaziantep İl Başkan Yardımcısı <strong>Avukat İbrahim Kaya</strong>, milletvekili Melih Meriç’e yönelik saldırı davasındaki savunma görevi nedeniyle parti yönetimiyle karşı karşıya kaldı. Kaya’nın, saldırı şüphelisi Seydi Ahmet Keleş’in avukatlığını üstlenmesi il teşkilatında kriz yarattı.</p>
+<h2>İl Başkanından İstifa Baskısı İddiası</h2>
+<p>İl Başkanı Erhan Deniz Güngen’in, davanın ilk duruşmasının ardından Kaya ile görüştüğü ve kendisine iki seçenek sunduğu belirtildi. Güngen’in, Kaya’ya görevinden istifa etmesi ya da <strong>Seydi Ahmet Keleş</strong>’in avukatlığını bırakması yönünde ültimatom verdiği öne sürüldü.</p>
+<h2>Dava Sürecinde Kritik Gelişme</h2>
+<p>Baskı iddialarının ardından Avukat İbrahim Kaya, şüpheli Keleş’in müdafiiliğinden ayrılma kararı aldı. Kaya’nın bu kararını mahkemeye sunduğu ifade edilirken, yaşanan süreç savunma hakkına müdahale tartışmalarını beraberinde getirdi.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/yeni-parti-gaziantep-teskilatinda-avukata-baski-iddiasi/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Gaziantep İslahiyede Değerli Arsa İcradan Satışa Çıkarıldı</title>
+		<link>https://gaziantephaber.net/gaziantep-islahiyede-degerli-arsa-icradan-satisa-cikarildi/</link>
+					<comments>https://gaziantephaber.net/gaziantep-islahiyede-degerli-arsa-icradan-satisa-cikarildi/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 20:59:03 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[#islahiye]]></category>
+		<category><![CDATA[İcra İhalesi]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/gaziantep-islahiyede-degerli-arsa-icradan-satisa-cikarildi/</guid>
+
+					<description><![CDATA[Gaziantep İslahiye'de bulunan 495 metrekarelik arsa, icra yoluyla satışa çıkarıldı. İhale süreci 2027 yılı Ocak ayında başlıyor.]]></description>
+										<content:encoded><![CDATA[<p>T.C. İslahiye İcra Dairesi, borç nedeniyle Değirmencik Mahallesi&#8217;nde bulunan 495,44 metrekare büyüklüğündeki arsayı satışa sundu. <strong>2026/270 TLMT.</strong> sayılı dosya kapsamında gerçekleştirilecek ihalede taşınmazın kıymeti 1.981.760,00 TL olarak belirlendi.</p>
+<h2>Arsanın Konumu ve İmar Özellikleri</h2>
+<p>Gaziantep ili, İslahiye ilçesi, Değirmencik Mahallesi, Çakalağızı mevkiinde yer alan 505 parseldeki arsa, ilçe merkezine 2 kilometre mesafede bulunuyor. İslahiye Kaymakamlığına 280 metre, sanayi sitesine ise 600 metre uzaklıkta konumlanan taşınmaz, ayrık nizam 3 katlı yapılaşmaya uygun imar durumuna sahip. Bölge, konut fonksiyonunun geliştiği ve belediye hizmetlerinden faydalanan bir noktada yer alıyor.</p>
+<h2>İhale Tarihleri ve Satış Detayları</h2>
+<p>Taşınmaz için satış işlemleri esatis.uyap.gov.tr adresi üzerinden yürütülecek. Birinci artırma <strong>08 Ocak 2027</strong> tarihinde saat 14:00&#8217;te başlayıp 15 Ocak 2027 saat 14:00&#8217;te sona erecek. İkinci artırma süreci ise 03 Şubat 2027 ile 10 Şubat 2027 tarihleri arasında yapılacak. Söz konusu gayrimenkulün satışında KDV oranı yüzde 20 olarak uygulanacak.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/gaziantep-islahiyede-degerli-arsa-icradan-satisa-cikarildi/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Cumhurbaşkanı Erdoğan Adli Yargı Kura Töreninde Konuştu</title>
+		<link>https://gaziantephaber.net/cumhurbaskani-erdogan-adli-yargi-kura-toreninde-konustu/</link>
+					<comments>https://gaziantephaber.net/cumhurbaskani-erdogan-adli-yargi-kura-toreninde-konustu/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 20:29:01 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[#recep tayyip erdoğan]]></category>
+		<category><![CDATA[Yargı]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/cumhurbaskani-erdogan-adli-yargi-kura-toreninde-konustu/</guid>
+
+					<description><![CDATA[Cumhurbaşkanı Erdoğan, Beştepe'de düzenlenen hâkim ve savcı kura töreninde adaletin hukuk devleti ve devlet gücü için önemine dikkat çekti.]]></description>
+										<content:encoded><![CDATA[<p>Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi’nde düzenlenen Adli Yargı Hâkim ve Cumhuriyet Savcıları ile İdari Yargı Hâkim Adayları Kura Töreni&#8217;ne katıldı. Erdoğan, törende gerçekleştirdiği konuşmada yargı sisteminin toplumsal düzen ve devlet otoritesi açısından taşıdığı kritik öneme dikkat çekti.</p>
+<h2>Adaletin Devlet Gücü İçin Vazgeçilmezliği</h2>
+<p>Adaletin kişilere veya zamanın şartlarına göre farklılık göstermemesi gerektiğini vurgulayan Erdoğan, hukukun güneşin hareketi gibi şaşmaz bir istikrarla işlemesinin zorunluluğuna işaret etti. Toplumun tüm kesimlerini kapsayan bu değerin, müşterek bir sorumluluk olduğunu ifade etti.</p>
+<h2>Yargının Kurumsal Güvence Rolü</h2>
+<p>Modern hukuk sistemlerinde yargı organlarının, bireysel ihtilafları çözümleyen hakemlik vasfıyla hayati bir işlev üstlendiğini belirtti. Cumhurbaşkanı Erdoğan, denge ve denetim mekanizması olarak yargının <strong>hukuk devleti</strong> için vazgeçilmez bir son durak olduğunu vurgulayarak, <strong>adaletin güçlü olduğu yerde devletin de güçlü olacağını</strong> kaydetti.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/cumhurbaskani-erdogan-adli-yargi-kura-toreninde-konustu/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Gaziantep FK Aliağa Maçının Kadrosunu Belirledi</title>
+		<link>https://gaziantephaber.net/gaziantep-fk-aliaga-macinin-kadrosunu-belirledi/</link>
+					<comments>https://gaziantephaber.net/gaziantep-fk-aliaga-macinin-kadrosunu-belirledi/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 19:44:00 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[#Gaziantep FK]]></category>
+		<category><![CDATA[Volkan Demirel]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/gaziantep-fk-aliaga-macinin-kadrosunu-belirledi/</guid>
+
+					<description><![CDATA[Gaziantep FK, Aliağa ile oynayacağı kupa maçında rotasyona gitti. Volkan Demirel'in belirlediği ilk 11 belli oldu.]]></description>
+										<content:encoded><![CDATA[<p>Gaziantep Futbol Kulübü, bugün saat 15.30&#8217;da Büyükşehir Stadyumu&#8217;nda Aliağa ekibini konuk ediyor. Teknik direktör <strong>Volkan Demirel</strong>, ligde fazla forma şansı bulamayan oyunculara kupa mücadelesinde görev vererek sahaya farklı bir 11 ile çıkıyor.</p>
+<h2>Kritik Randevu Öncesi Hedef Galibiyet</h2>
+<p>Ligde oynadığı son 9 karşılaşmada galibiyet alamayan kırmızı-siyahlı ekip, Aliağa karşısında hem tur atlamayı hem de Konyaspor maçı öncesi moral depolamayı hedefliyor. Takım, zorlu süreçten çıkış yolu arıyor.</p>
+<h2>Sahadaki İlk 11</h2>
+<p>Gaziantep Futbol Kulübü&#8217;nün Aliağa karşısındaki ilk 11&#8217;i şu isimlerden oluştu: <strong>Ataberk, Arda, Kerim, Efe, Hansen, Bacuna, Mirza, Kozlowski, Maxim, Sabahaddin ve Serdar</strong>. Ev sahibi ekip, kendi sahasındaki bu karşılaşmada galibiyetle ayrılmayı amaçlıyor.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/gaziantep-fk-aliaga-macinin-kadrosunu-belirledi/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Şehitkamil Belediye Başkanı Umut Yılmaz Karşıyaka İçin Yatırım Sözü Verdi</title>
+		<link>https://gaziantephaber.net/sehitkamil-belediye-baskani-umut-yilmaz-karsiyaka-icin-yatirim-sozu-verdi/</link>
+					<comments>https://gaziantephaber.net/sehitkamil-belediye-baskani-umut-yilmaz-karsiyaka-icin-yatirim-sozu-verdi/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 19:08:56 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[Şehitkamil Belediyesi]]></category>
+		<category><![CDATA[Umut Yılmaz]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/sehitkamil-belediye-baskani-umut-yilmaz-karsiyaka-icin-yatirim-sozu-verdi/</guid>
+
+					<description><![CDATA[Şehitkamil Belediye Başkanı Umut Yılmaz, Karşıyaka Mahallesi'nde kütüphane ve Gölbox projelerini içeren yeni yatırımların müjdesini verdi.]]></description>
+										<content:encoded><![CDATA[<p>Şehitkamil Belediye Başkanı Umut Yılmaz, Karşıyaka Mahallesi&#8217;ni ziyaret ederek bölge esnafı ve vatandaşlarla bir araya geldi. Mahalle sakinlerinin taleplerini yerinde dinleyen Yılmaz, belediyenin ilçedeki hizmet anlayışını sahada çözüm üretmek üzerine kurduklarını ifade etti.</p>
+<h2>Karşıyaka Sosyal Kompleksi İnşa Ediliyor</h2>
+<p>Ziyaret kapsamında bölgedeki projeler hakkında bilgi veren Yılmaz, <strong>Karşıyaka Sosyal Kompleksi</strong>&#8216;nin mahalle için önemine dikkat çekti. Kompleks içerisinde yer alacak kütüphane ile gençlerin eğitim süreçlerine destek olmayı hedeflediklerini belirten Yılmaz, ayrıca <strong>Gölbox</strong> projesiyle vatandaşlara yeni sosyal buluşma alanları kazandıracaklarını açıkladı.</p>
+<h2>Esnafa Destek Mesajı</h2>
+<p>AK Parti Şehitkamil İlçe Başkanı İsmail Güler&#8217;in de eşlik ettiği ziyarette Yılmaz, kent ekonomisinin bel kemiği olarak tanımladığı esnafın sorunlarını dinledi. Görev anlayışlarını makam odasında değil, sokaklarda vatandaşla iç içe kurguladıklarını belirten Yılmaz, Karşıyaka&#8217;ya yönelik yatırımların artarak devam edeceğini vurguladı. Belediye yetkililerinin de katıldığı incelemelerde, vatandaşlardan gelen taleplerin yeni hizmet planlamalarına yön vereceği kaydedildi.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/sehitkamil-belediye-baskani-umut-yilmaz-karsiyaka-icin-yatirim-sozu-verdi/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Gaziantep FK Süper Lig tarihindeki en kötü başlangıcını yaşadı</title>
+		<link>https://gaziantephaber.net/gaziantep-fk-super-lig-tarihindeki-en-kotu-baslangicini-yasadi/</link>
+					<comments>https://gaziantephaber.net/gaziantep-fk-super-lig-tarihindeki-en-kotu-baslangicini-yasadi/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 18:18:56 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[#Gaziantep FK]]></category>
+		<category><![CDATA[#süper lig]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/gaziantep-fk-super-lig-tarihindeki-en-kotu-baslangicini-yasadi/</guid>
+
+					<description><![CDATA[Gaziantep FK, Süper Lig'de geride kalan 13 haftada sadece 8 puan toplayarak kulüp tarihinin en verimsiz lig başlangıcını gerçekleştirdi.]]></description>
+										<content:encoded><![CDATA[<p>Trendyol Süper Lig&#8217;de mücadele eden Gaziantep FK, geride kalan 13 haftada sergilediği performansla kulüp tarihinin en kötü sezon başlangıcına imza attı. Ligde çıktığı 13 karşılaşmada sadece <strong>2 galibiyet ve 2 beraberlik</strong> alabilen kırmızı-siyahlı ekip, 9 kez sahadan mağlubiyetle ayrılarak küme düşme hattında kaldı.</p>
+<h2>Hücum hattında büyük kriz</h2>
+<p>Gol yollarında ciddi sorunlar yaşayan Gaziantep temsilcisi, son 8 müsabakasının 5&#8217;inde rakip fileleri havalandıramadı. Söz konusu 8 maçlık periyotta yalnızca 3 gol kaydedebilen takım, kalesinde ise 17 gol görerek savunma zaafiyetini gözler önüne serdi. İç sahada ise galibiyet hasreti çeken ekip, evinde oynadığı 7 maçta 2 beraberlik ve 5 mağlubiyetle toplamda 19 puan kaybetti.</p>
+<h2>Teknik ekip değişimleri sonuç vermedi</h2>
+<p>Sezona Mirel Radoi yönetiminde başlayan ekipte teknik direktör değişiklikleri de kötü gidişatı durduramadı. Radoi ile 3 maçta 4 puan toplayan takım, ardından göreve gelen Orhan Ak döneminde 8 maçta aynı puanı elde edebildi. Son olarak takımın başına getirilen Volkan Demirel ise çıktığı iki karşılaşmadan da mağlubiyetle ayrıldı. Ligin 17. sırasında yer alan Gaziantep FK, önümüzdeki hafta deplasmanda oynayacağı TÜMOSAN Konyaspor maçında puan arayacak.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/gaziantep-fk-super-lig-tarihindeki-en-kotu-baslangicini-yasadi/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Araban Kaymakamı Hasan Burak Bilir tarımsal üretim potansiyelini inceledi</title>
+		<link>https://gaziantephaber.net/araban-kaymakami-hasan-burak-bilir-tarimsal-uretim-potansiyelini-inceledi/</link>
+					<comments>https://gaziantephaber.net/araban-kaymakami-hasan-burak-bilir-tarimsal-uretim-potansiyelini-inceledi/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 17:49:26 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[#araban]]></category>
+		<category><![CDATA[Hasan Burak Bilir]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/araban-kaymakami-hasan-burak-bilir-tarimsal-uretim-potansiyelini-inceledi/</guid>
+
+					<description><![CDATA[Araban Kaymakamı Hasan Burak Bilir, Ziraat Odası ve Sarımsak Üretici Birliği temsilcileriyle ilçenin tarımsal potansiyelini görüştü.]]></description>
+										<content:encoded><![CDATA[<p>Gaziantep&#8217;in Araban ilçesinde göreve yeni başlayan Kaymakam <strong>Hasan Burak Bilir</strong>, ilçe tarımının temsilcilerini makamında ağırladı. Ziraat Odası ve Sarımsak Üretici Birliği Başkanı Hasan Altun ile bir araya gelen Bilir, bölgedeki tarımsal faaliyetler hakkında kapsamlı bilgi aldı.</p>
+<h2>Araban Ovası&#8217;nın tarımsal gücü</h2>
+<p>Görüşmede Araban Ovası&#8217;nın verimli topraklarında elde edilen ürün çeşitliliği ön plana çıkarıldı. Başkan Hasan Altun, Avrupa Birliği tarafından tescillenen <strong>Araban sarımsağı</strong> başta olmak üzere, bölgede üretimi yapılan sert buğday, firik, karpuz ve kavun gibi ürünlerin ekonomik değerini aktardı.</p>
+<p>Kırsal mahalle muhtarlarının da katıldığı ziyarette, ilçenin tarımsal üretim merkezi olma özelliği vurgulandı. Kaymakam Bilir, heyetin bilgilendirmeleri için teşekkürlerini ileterek ziyaretin ilçenin kalkınma potansiyeli açısından önemine değindi.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/araban-kaymakami-hasan-burak-bilir-tarimsal-uretim-potansiyelini-inceledi/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>81 İlde Dev Sahte Tıbbi ve Zirai Ürün Operasyonu</title>
+		<link>https://gaziantephaber.net/81-ilde-dev-sahte-tibbi-ve-zirai-urun-operasyonu/</link>
+					<comments>https://gaziantephaber.net/81-ilde-dev-sahte-tibbi-ve-zirai-urun-operasyonu/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 17:24:04 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[#emniyet genel müdürlüğü]]></category>
+		<category><![CDATA[#operasyon]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/81-ilde-dev-sahte-tibbi-ve-zirai-urun-operasyonu/</guid>
+
+					<description><![CDATA[81 ilde düzenlenen operasyonlarda 168 kişi hakkında işlem yapıldı, 22 milyon TL değerinde sahte tıbbi ve zirai ürün ele geçirildi.]]></description>
+										<content:encoded><![CDATA[<p>Emniyet Genel Müdürlüğü Güvenlik Daire Başkanlığı koordinasyonunda, Sağlık ve Tarım bakanlıklarına bağlı birimlerin katılımıyla 81 ilde eş zamanlı operasyon gerçekleştirildi. <strong>168 şahıs</strong> hakkında adli ve idari işlem başlatılan denetimlerde, piyasa değeri 22 milyon TL olan çok sayıda kaçak ve sahte ürün ele geçirildi.</p>
+<h2>Binlerce Ürün Ele Geçirildi</h2>
+<p>Operasyon kapsamında eczaneler, güzellik merkezleri, veteriner klinikleri ve üretim tesisleri gibi 2 bin 549 farklı noktada arama yapıldı. Denetimler neticesinde 180 bin 488 adet veya kilogram cinsinden sahte, taklit ya da son kullanma tarihi geçmiş tıbbi ve zirai ürün bulundu. Ele geçirilenler arasında 40 bin 958 anne ve çocuk sağlığı ürünü ile 24 bin 420 medikal estetik malzemesi öne çıktı.</p>
+<h2>E-Ticaret Sitelerine Erişim Engeli</h2>
+<p>Toplam 3 bin 900 personelin sahada yer aldığı çalışmalarda, mevzuata aykırı faaliyet gösteren 71 iş yeri mühürlendi. Ayrıca internet üzerinden ilaç satışının yasak olması sebebiyle, Türkiye İlaç ve Tıbbi Cihaz Kurumu ile yürütülen koordineli çalışma sonucunda <strong>571 e-ticaret sitesine</strong> erişim engeli getirildi.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/81-ilde-dev-sahte-tibbi-ve-zirai-urun-operasyonu/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Erdem Koleji öğrencileri Türkiye Karate Ligi finalinde zirvede</title>
+		<link>https://gaziantephaber.net/erdem-koleji-ogrencileri-turkiye-karate-ligi-finalinde-zirvede/</link>
+					<comments>https://gaziantephaber.net/erdem-koleji-ogrencileri-turkiye-karate-ligi-finalinde-zirvede/#respond</comments>
+		
+		<dc:creator><![CDATA[Mustafa Kürşat]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 16:35:13 +0000</pubDate>
+				<category><![CDATA[Gaziantep]]></category>
+		<category><![CDATA[Erdem Koleji]]></category>
+		<category><![CDATA[Türkiye Karate Federasyonu]]></category>
+		<guid isPermaLink="false">https://gaziantephaber.net/erdem-koleji-ogrencileri-turkiye-karate-ligi-finalinde-zirvede/</guid>
+
+					<description><![CDATA[İstanbul'daki Spor Toto Türkiye Yıldızlar Ligi finalinde Erdem Koleji öğrencileri 3 altın ve 1 bronz madalya ile büyük başarıya imza attı.]]></description>
+										<content:encoded><![CDATA[<p>İstanbul&#8217;da gerçekleştirilen Spor Toto Türkiye Yıldızlar Ligi 4. Etap Ferhat Dilek Final Etabı&#8217;nda Erdem Koleji sporcuları <strong>3 Türkiye şampiyonluğu ve 1 Türkiye üçüncülüğü</strong> elde etti. Türkiye Karate Federasyonu tarafından 27-29 Kasım 2026 tarihlerinde Hidayet Türkoğlu Spor Salonu&#8217;nda düzenlenen organizasyon, Türkiye genelinden yoğun katılımla gerçekleşti.</p>
+<h2>Şampiyonluk kürsüsüne üç isim çıktı</h2>
+<p>Turnuvada üstün performans sergileyen Rüzgar Bekir Akyüz, Oğuzhan Kurtoğlu ve Ali Bilen kendi kategorilerinde altın madalyaya uzanarak Türkiye şampiyonu oldu. Aynı müsabakalarda yer alan Muhammed Deniz Akyüz ise başarılı bir grafik çizerek Türkiye üçüncülüğü ile bronz madalyanın sahibi oldu.</p>
+<h2>Disiplinli çalışmanın meyveleri toplandı</h2>
+<p>Erdem Koleji Genel Müdürü Mehmet Örfi Sönmez, kazanılan derecelerin sezon boyu süren disiplinli antrenmanların bir neticesi olduğunu belirtti. Sönmez, sporcuları ve antrenörlerini tebrik ederek, okulun akademik eğitimin yanı sıra öğrencilerin sportif gelişimlerini desteklemeye devam edeceklerini ifade etti.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://gaziantephaber.net/erdem-koleji-ogrencileri-turkiye-karate-ligi-finalinde-zirvede/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>

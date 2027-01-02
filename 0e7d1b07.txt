@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+<lastBuildDate>Sat, 02 Jan 2027 21:07:01 +0300</lastBuildDate>
+<title>TRT Haber Manşet Haberleri</title>
+<description>Haber ve son dakika güncel gelişmeler, spor ve ekonomi haberleri, dünyadan haberler ile hava durumu Türkiye’nin güvenilir haber kaynağı TRT Haber`de.</description>
+<link>https://www.trthaber.com/</link>
+<language>tr-TR</language>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/trump-ayetullah-mucteba-hamaney-oldu-969070.html</guid>
+<pubDate>Sat, 02 Jan 2027 20:33:00 +0300</pubDate>
+<title>Trump: Ayetullah Mücteba Hamaney öldü</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/trump-2514574.jpg"/>ABD Başkanı Donald Trump, İran lideri Ayetullah Mücteba Hamaney'in ve çok sayıda üst düzey generalin öldürüldüğünü duyurdu. İsrail Dışişleri Bakanı ise Hamaney'in ölüp ölmediğini henüz bilmediklerini açıkladı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/trump-2514574.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/trump-2514574.jpg" length="91329" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/trump-ayetullah-mucteba-hamaney-oldu-969070.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/trump-2514574.jpg" class="type:primaryImage"/><h2>ABD Başkanı Donald Trump, İran lideri Ayetullah Mücteba Hamaney'in ve çok sayıda üst düzey generalin öldürüldüğünü duyurdu. İsrail Dışişleri Bakanı ise Hamaney'in ölüp ölmediğini henüz bilmediklerini açıkladı.</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 20:33:00 +0300">02/01/2027 20:33</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/bakan-fidan-cumhurbaskani-erdogan-abd-baskani-trump-ile-gorustu-969064.html</guid>
+<pubDate>Sat, 02 Jan 2027 20:09:00 +0300</pubDate>
+<title>Bakan Fidan: Cumhurbaşkanı Erdoğan, ABD Başkanı Trump ile görüştü</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/fidan-aa-2494426.jpg"/>Dışişleri Bakanı Hakan Fidan, "Sebepler ne olursa olsun İran'a yapılan saldırıyı tasvip etmemiz mümkün değil" açıklamasını yaptı. Bakan Fidan, Cumhurbaşkanı Erdoğan'ın ABD Başkanı Trump ile görüştüğünü duyurdu.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/fidan-aa-2494426.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/fidan-aa-2494426.jpg" length="62072" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/bakan-fidan-cumhurbaskani-erdogan-abd-baskani-trump-ile-gorustu-969064.html</link>
+<author>TRT Haber, AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/fidan-aa-2494426.jpg" class="type:primaryImage"/><h2>Dışişleri Bakanı Hakan Fidan, "Sebepler ne olursa olsun İran'a yapılan saldırıyı tasvip etmemiz mümkün değil" açıklamasını yaptı. Bakan Fidan, Cumhurbaşkanı Erdoğan'ın ABD Başkanı Trump ile görüştüğünü duyurdu.</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 20:09:00 +0300">02/01/2027 20:09</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/abd-ve-israilin-irana-yonelik-yeni-saldirilarinda-son-durum-dun-geceden-bu-yana-neler-yasandi-969002.html</guid>
+<pubDate>Sat, 02 Jan 2027 16:28:00 +0300</pubDate>
+<title>ABD ve İsrail'in İran'a yönelik yeni saldırılarında son durum: Dün geceden bu yana neler yaşandı?</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-2514549.jpg"/>ABD ve İsrail, 1 Ocak'ta İran'a yönelik saldırılarını yeniden başlatarak başta başkent Tahran, Meşhed ve İsfahan olmak üzere birçok kenti hedef aldı. İran Sağlık Bakanlığı gece saatlerinden bu yana 161 kişinin öldüğünü, 765 kişinin yaralandığını açıkladı. İran ordusu, "Kuveyt ve BAE'deki ABD üsleri İHA ve füzelerle hedef alındı" dedi]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-2514549.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-2514549.jpg" length="240473" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/abd-ve-israilin-irana-yonelik-yeni-saldirilarinda-son-durum-dun-geceden-bu-yana-neler-yasandi-969002.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-2514549.jpg" class="type:primaryImage"/><h2>ABD ve İsrail, 1 Ocak'ta İran'a yönelik saldırılarını yeniden başlatarak başta başkent Tahran, Meşhed ve İsfahan olmak üzere birçok kenti hedef aldı. İran Sağlık Bakanlığı gece saatlerinden bu yana 161 kişinin öldüğünü, 765 kişinin yaralandığını açıkladı. İran ordusu, "Kuveyt ve BAE'deki ABD üsleri İHA ve füzelerle hedef alındı" dedi</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 16:28:00 +0300">02/01/2027 16:28</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/turkiyeden-saldirilara-iliskin-suratle-ateskes-ve-diplomasi-cagrisi-969013.html</guid>
+<pubDate>Sat, 02 Jan 2027 16:25:00 +0300</pubDate>
+<title>Türkiye'den saldırılara ilişkin süratle ateşkes ve diplomasi çağrısı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1552000/disisleri-bakanligi-1553228.jpg"/>Dışişleri Bakanlığı, ABD ve İsrail'in İran'a yönelik hava saldırıları ile İran'ın bölgedeki çeşitli ülkelere mukabil saldırılarının daha geniş çaplı ve yıkıcı bir savaşa yol açma ihtimalinden derin endişe duyulduğunu belirterek, taraflara süratle ateşkes ilan etmeleri ve barış müzakerelerine geri dönmeleri çağrısında bulundu.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1552000/disisleri-bakanligi-1553228.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1552000/disisleri-bakanligi-1553228.jpg" length="153536" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/turkiyeden-saldirilara-iliskin-suratle-ateskes-ve-diplomasi-cagrisi-969013.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1552000/disisleri-bakanligi-1553228.jpg" class="type:primaryImage"/><h2>Dışişleri Bakanlığı, ABD ve İsrail'in İran'a yönelik hava saldırıları ile İran'ın bölgedeki çeşitli ülkelere mukabil saldırılarının daha geniş çaplı ve yıkıcı bir savaşa yol açma ihtimalinden derin endişe duyulduğunu belirterek, taraflara süratle ateşkes ilan etmeleri ve barış müzakerelerine geri dönmeleri çağrısında bulundu.</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 16:25:00 +0300">02/01/2027 16:25</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/devrim-muhafizlari-komutani-vahidi-suikast-iddialarini-yalanladi-969000.html</guid>
+<pubDate>Sat, 02 Jan 2027 15:38:00 +0300</pubDate>
+<title>Devrim Muhafızları Komutanı Vahidi suikast iddialarını yalanladı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/ahmed-vahidi-ap-2514552.jpg"/>İran Devrim Muhafızları Ordusu Genel Komutanı Tümgeneral Ahmed Vahidi, ABD ve İsrail medyasında İran lideri Mücteba Hamaney ile birlikte suikasta uğradığı yönündeki iddiaları yalanlayarak, “Bu röportajı sizinle yapıyor olmam bile düşmanın ne kadar yalan söylediğini gösteriyor” dedi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/ahmed-vahidi-ap-2514552.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/ahmed-vahidi-ap-2514552.jpg" length="102943" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/devrim-muhafizlari-komutani-vahidi-suikast-iddialarini-yalanladi-969000.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/ahmed-vahidi-ap-2514552.jpg" class="type:primaryImage"/><h2>İran Devrim Muhafızları Ordusu Genel Komutanı Tümgeneral Ahmed Vahidi, ABD ve İsrail medyasında İran lideri Mücteba Hamaney ile birlikte suikasta uğradığı yönündeki iddiaları yalanlayarak, “Bu röportajı sizinle yapıyor olmam bile düşmanın ne kadar yalan söylediğini gösteriyor” dedi.</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 15:38:00 +0300">02/01/2027 15:38</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/disisleri-bakani-fidan-iranli-mevkidasi-arakci-ile-gorustu-968981.html</guid>
+<pubDate>Sat, 02 Jan 2027 14:43:00 +0300</pubDate>
+<title>Dışişleri Bakanı Fidan, İranlı mevkidaşı Arakçi ile görüştü</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2434000/hakan-fidan-2434389.jpg"/>Dışişleri Bakanı Hakan Fidan, İran Dışişleri Bakanı Abbas Arakçi ile yaptığı telefon görüşmesinde, çatışmaların daha geniş bir coğrafyaya yayılmasından derin endişe duyulduğunu vurgulayarak, diplomatik sürecin yeniden başlatılması için Türkiye'nin her türlü desteği sunmaya hazır olduğunu belirtti.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2434000/hakan-fidan-2434389.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2434000/hakan-fidan-2434389.jpg" length="67973" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/disisleri-bakani-fidan-iranli-mevkidasi-arakci-ile-gorustu-968981.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2434000/hakan-fidan-2434389.jpg" class="type:primaryImage"/><h2>Dışişleri Bakanı Hakan Fidan, İran Dışişleri Bakanı Abbas Arakçi ile yaptığı telefon görüşmesinde, çatışmaların daha geniş bir coğrafyaya yayılmasından derin endişe duyulduğunu vurgulayarak, diplomatik sürecin yeniden başlatılması için Türkiye'nin her türlü desteği sunmaya hazır olduğunu belirtti.</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 14:43:00 +0300">02/01/2027 14:43</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/bakan-uraloglu-hava-ulasiminda-gerekli-tum-tedbirleri-aldik-968991.html</guid>
+<pubDate>Sat, 02 Jan 2027 15:03:00 +0300</pubDate>
+<title>Bakan Uraloğlu: Hava ulaşımında gerekli tüm tedbirleri aldık</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2504000/abdulkadir-uralogluaa-2505810.jpg"/>Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, ABD ve İsrail'in İran'a yönelik hava saldırılarının ardından bölgedeki hava yolu ulaşımının emniyetli şekilde sürdürülmesi için tüm tedbirlerin hızlıca alındığını belirterek, İran, Irak ve İsrail hava sahalarının kapalı olduğunu, bölgede 12 Türk uçağının yerde bulunduğunu bildirdi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2504000/abdulkadir-uralogluaa-2505810.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2504000/abdulkadir-uralogluaa-2505810.jpg" length="54189" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/bakan-uraloglu-hava-ulasiminda-gerekli-tum-tedbirleri-aldik-968991.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2504000/abdulkadir-uralogluaa-2505810.jpg" class="type:primaryImage"/><h2>Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, ABD ve İsrail'in İran'a yönelik hava saldırılarının ardından bölgedeki hava yolu ulaşımının emniyetli şekilde sürdürülmesi için tüm tedbirlerin hızlıca alındığını belirterek, İran, Irak ve İsrail hava sahalarının kapalı olduğunu, bölgede 12 Türk uçağının yerde bulunduğunu bildirdi.</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 15:03:00 +0300">02/01/2027 15:03</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/msb-kaynaklari-saldirilarda-turk-hava-sahasi-kullanilmadi-968934.html</guid>
+<pubDate>Sat, 02 Jan 2027 12:28:00 +0300</pubDate>
+<title>MSB kaynakları: Saldırılarda Türk hava sahası kullanılmadı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2230000/milli-savunma-bakanligi-2230027.jpg"/>Milli Savunma Bakanlığı (MSB) kaynakları, ABD ve İsrail'in İran'a yönelik saldırılarında Türk hava sahasının kullanılmadığını bildirdi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2230000/milli-savunma-bakanligi-2230027.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2230000/milli-savunma-bakanligi-2230027.jpg" length="139383" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/msb-kaynaklari-saldirilarda-turk-hava-sahasi-kullanilmadi-968934.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2230000/milli-savunma-bakanligi-2230027.jpg" class="type:primaryImage"/><h2>Milli Savunma Bakanlığı (MSB) kaynakları, ABD ve İsrail'in İran'a yönelik saldırılarında Türk hava sahasının kullanılmadığını bildirdi.</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 12:28:00 +0300">02/01/2027 12:28</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/iran-saglik-bakanligi-abd-ve-israilin-duzenledigi-saldirilarda-97-kisi-hayatini-kaybetti-968978.html</guid>
+<pubDate>Sat, 02 Jan 2027 14:28:00 +0300</pubDate>
+<title>İran Sağlık Bakanlığı: ABD ve İsrail'in düzenlediği saldırılarda 97 kişi hayatını kaybetti</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-saldiri-2514485.jpg"/>İran Sağlık Bakanlığı sözcüsü Hüseyin Kirmanpur, ABD ve İsrail'in gece saatlerinden bu yana ülkesine düzenlediği saldırılarda 97 kişinin hayatını kaybettiğini, 389 kişinin yaralandığını bildirdi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-saldiri-2514485.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-saldiri-2514485.jpg" length="153243" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/iran-saglik-bakanligi-abd-ve-israilin-duzenledigi-saldirilarda-97-kisi-hayatini-kaybetti-968978.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-saldiri-2514485.jpg" class="type:primaryImage"/><h2>İran Sağlık Bakanlığı sözcüsü Hüseyin Kirmanpur, ABD ve İsrail'in gece saatlerinden bu yana ülkesine düzenlediği saldırılarda 97 kişinin hayatını kaybettiğini, 389 kişinin yaralandığını bildirdi.</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 14:28:00 +0300">02/01/2027 14:28</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/trump-iranin-dini-lideri-mucteba-hamaney-yuzde-50-belki-de-yuzde-70-oldu-968851.html</guid>
+<pubDate>Sat, 02 Jan 2027 06:07:00 +0300</pubDate>
+<title>Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2446000/mucteba-hamaney-reu-2446067.jpg"/>ABD Başkanı Donald Trump, bu gece İran'a yönelik saldırılarda İran lideri Mücteba Hamaney ve Devrim Muhafızları Ordusu Komutanı Ahmed Vahidi'nin katıldığı bir toplantının hedef alındığını ve söz konusu liderlerin ölmüş olabileceğini ileri sürdü.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2446000/mucteba-hamaney-reu-2446067.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2446000/mucteba-hamaney-reu-2446067.jpg" length="86189" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/trump-iranin-dini-lideri-mucteba-hamaney-yuzde-50-belki-de-yuzde-70-oldu-968851.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2446000/mucteba-hamaney-reu-2446067.jpg" class="type:primaryImage"/><h2>ABD Başkanı Donald Trump, bu gece İran'a yönelik saldırılarda İran lideri Mücteba Hamaney ve Devrim Muhafızları Ordusu Komutanı Ahmed Vahidi'nin katıldığı bir toplantının hedef alındığını ve söz konusu liderlerin ölmüş olabileceğini ileri sürdü.</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 06:07:00 +0300">02/01/2027 06:07</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/iran-cumhurbaskani-pezeskiyan-ezici-bir-yanit-verecegiz-968873.html</guid>
+<pubDate>Sat, 02 Jan 2027 09:36:00 +0300</pubDate>
+<title>İran Cumhurbaşkanı Pezeşkiyan: Ezici bir yanıt vereceğiz</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2436000/pezeskiyan-aa-2436597.jpg"/>İran Cumhurbaşkanı Mesud Pezeşkiyan, ABD ve İsrail'in ülkesine yönelik saldırılarını kınayarak İran güçlerinin "ezici" bir yanıt vereceğini açıkladı. Pezeşkiyan, hükümetin savunma çabalarının yanı sıra kesintisiz hizmet sunmayı sürdüreceğini belirterek ulusal birlik çağrısı yaptı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2436000/pezeskiyan-aa-2436597.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2436000/pezeskiyan-aa-2436597.jpg" length="69483" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/iran-cumhurbaskani-pezeskiyan-ezici-bir-yanit-verecegiz-968873.html</link>
+<author>BBC</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2436000/pezeskiyan-aa-2436597.jpg" class="type:primaryImage"/><h2>İran Cumhurbaşkanı Mesud Pezeşkiyan, ABD ve İsrail'in ülkesine yönelik saldırılarını kınayarak İran güçlerinin "ezici" bir yanıt vereceğini açıkladı. Pezeşkiyan, hükümetin savunma çabalarının yanı sıra kesintisiz hizmet sunmayı sürdüreceğini belirterek ulusal birlik çağrısı yaptı.</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 09:36:00 +0300">02/01/2027 09:36</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/katar-ve-suudi-arabistan-hedef-alindi-968878.html</guid>
+<pubDate>Sat, 02 Jan 2027 09:58:00 +0300</pubDate>
+<title>Katar ve Suudi Arabistan hedef alındı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2444000/katar-afp-2444740.jpg"/>Suudi Arabistan'ın başkenti Riyad'daki ABD Büyükelçiliğine 2 füze isabet etti
+Katar İçişleri Bakanlığı ise El Vakra kentindeki bir lojistik tesis İHA ile hedef alındı açıklaması yaptı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2444000/katar-afp-2444740.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2444000/katar-afp-2444740.jpg" length="36470" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/katar-ve-suudi-arabistan-hedef-alindi-968878.html</link>
+<author>BBC</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2444000/katar-afp-2444740.jpg" class="type:primaryImage"/><h2>Suudi Arabistan'ın başkenti Riyad'daki ABD Büyükelçiliğine 2 füze isabet etti
+Katar İçişleri Bakanlığı ise El Vakra kentindeki bir lojistik tesis İHA ile hedef alındı açıklaması yaptı.</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 09:58:00 +0300">02/01/2027 09:58</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/irak-savunma-bakanligi-karargaha-duzenlenen-hava-saldirisinda-4-asker-hayatini-kaybetti-968882.html</guid>
+<pubDate>Sat, 02 Jan 2027 10:12:00 +0300</pubDate>
+<title>Irak Savunma Bakanlığı: Karargaha düzenlenen hava saldırısında 4 asker hayatını kaybetti</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2450000/irak-2451191.jpg"/>Irak Savunma Bakanlığı: Rutba bölgesinde orduya ait bir karargaha düzenlenen hava saldırısında 4 asker hayatını kaybetti, 14 asker yaralandı. Irak Sivil Havacılık Kurumu "Hava sahası 24 saat boyunca tüm uçuşlar için kapatıldı" açıklaması yaptı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2450000/irak-2451191.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2450000/irak-2451191.jpg" length="42795" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/irak-savunma-bakanligi-karargaha-duzenlenen-hava-saldirisinda-4-asker-hayatini-kaybetti-968882.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2450000/irak-2451191.jpg" class="type:primaryImage"/><h2>Irak Savunma Bakanlığı: Rutba bölgesinde orduya ait bir karargaha düzenlenen hava saldırısında 4 asker hayatını kaybetti, 14 asker yaralandı. Irak Sivil Havacılık Kurumu "Hava sahası 24 saat boyunca tüm uçuşlar için kapatıldı" açıklaması yaptı.</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 10:12:00 +0300">02/01/2027 10:12</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/trumpin-vurabiliriz-dedigi-kazma-dagi-neden-onemli-968859.html</guid>
+<pubDate>Sat, 02 Jan 2027 06:25:00 +0300</pubDate>
+<title>Trump'ın vurabiliriz dediği Kazma Dağı neden önemli?</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kazma-dagi-aa-2514444.jpg"/>ABD Başkanı Donald Trump'ın savaş sona ermeden Kazma Dağı'nın hedef alınabileceğini açıklaması İran'ın yer altı nükleer tesisine ev sahipliği yaptığı iddia edilen Kazma Dağı'nı yeniden gündeme taşıdı. ]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kazma-dagi-aa-2514444.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kazma-dagi-aa-2514444.jpg" length="100169" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/trumpin-vurabiliriz-dedigi-kazma-dagi-neden-onemli-968859.html</link>
+<author>TRT Haber/AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kazma-dagi-aa-2514444.jpg" class="type:primaryImage"/><h2>ABD Başkanı Donald Trump'ın savaş sona ermeden Kazma Dağı'nın hedef alınabileceğini açıklaması İran'ın yer altı nükleer tesisine ev sahipliği yaptığı iddia edilen Kazma Dağı'nı yeniden gündeme taşıdı. </h2><time class="op-published" dateTime="Sat, 02 Jan 2027 06:25:00 +0300">02/01/2027 06:25</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/nyt-irana-yonelik-saldirilarda-ust-duzey-yetkililerin-konutlari-da-hedef-alindi-968836.html</guid>
+<pubDate>Sat, 02 Jan 2027 03:55:00 +0300</pubDate>
+<title>NYT: İran'a yönelik saldırılarda üst düzey yetkililerin konutları da hedef alındı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2454000/abd-iran-2454861.jpg"/>ABD ve İsrail’in İran’a yönelik saldırılarında İran Cumhurbaşkanı Birinci Yardımcısı Muhammed Rıza Arif, Meclis Başkanı General Muhammed Bakır Galibaf, İran Yargı Erki Başkanı Gulamhüseyin Muhseni Ejei ve İçişleri Bakanı İskender Mümini'nin evlerinin de hedef alındığı öne sürüldü.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2454000/abd-iran-2454861.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2454000/abd-iran-2454861.jpg" length="309145" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/nyt-irana-yonelik-saldirilarda-ust-duzey-yetkililerin-konutlari-da-hedef-alindi-968836.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2454000/abd-iran-2454861.jpg" class="type:primaryImage"/><h2>ABD ve İsrail’in İran’a yönelik saldırılarında İran Cumhurbaşkanı Birinci Yardımcısı Muhammed Rıza Arif, Meclis Başkanı General Muhammed Bakır Galibaf, İran Yargı Erki Başkanı Gulamhüseyin Muhseni Ejei ve İçişleri Bakanı İskender Mümini'nin evlerinin de hedef alındığı öne sürüldü.</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 03:55:00 +0300">02/01/2027 03:55</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi-968853.html</guid>
+<pubDate>Sat, 02 Jan 2027 06:17:00 +0300</pubDate>
+<title>İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi, ABD ve İsrail tarafından saldırıya uğradı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2372000/fordo-nukleer-tesisi-2373477.jpg"/>İran Atom Enerjisi Kurumu, ABD ve İsrail’in Kum kentindeki Fordo Nükleer Tesisi'ne saldırı düzenlediğini açıkladı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2372000/fordo-nukleer-tesisi-2373477.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2372000/fordo-nukleer-tesisi-2373477.jpg" length="261377" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi-968853.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2372000/fordo-nukleer-tesisi-2373477.jpg" class="type:primaryImage"/><h2>İran Atom Enerjisi Kurumu, ABD ve İsrail’in Kum kentindeki Fordo Nükleer Tesisi'ne saldırı düzenlediğini açıkladı.</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 06:17:00 +0300">02/01/2027 06:17</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-amerikan-siyonist-dusman-hain-hedeflerine-ulasamadi-968842.html</guid>
+<pubDate>Sat, 02 Jan 2027 04:47:00 +0300</pubDate>
+<title>İran Devrim Muhafızları: AmerikanSiyonist düşman hain hedeflerine ulaşamadı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2450000/abd-iran-israil-2451783.jpg"/>İran Devrim Muhafızları Ordusu, ABD ve İsrail’in İran’a başlattığı saldırılara ilişkin, “Amerikan-Siyonist düşman hain hedeflerine ulaşamadı.” açıklamasında bulundu.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2450000/abd-iran-israil-2451783.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2450000/abd-iran-israil-2451783.jpg" length="98321" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-amerikan-siyonist-dusman-hain-hedeflerine-ulasamadi-968842.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2450000/abd-iran-israil-2451783.jpg" class="type:primaryImage"/><h2>İran Devrim Muhafızları Ordusu, ABD ve İsrail’in İran’a başlattığı saldırılara ilişkin, “Amerikan-Siyonist düşman hain hedeflerine ulaşamadı.” açıklamasında bulundu.</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 04:47:00 +0300">02/01/2027 04:47</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/iran-basini-abd-ve-israilin-duzenledigi-saldirilarda-1-cocuk-hayatini-kaybetti-968833.html</guid>
+<pubDate>Sat, 02 Jan 2027 03:53:00 +0300</pubDate>
+<title>İran basını: ABD ve İsrail'in düzenlediği saldırılarda 1 çocuk hayatını kaybetti</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-fuze-misilleme-2514414.jpg"/>ABD ve İsrail'in İran'a düzenlediği saldırılarda 2 yaşındaki çocuğun hayatını kaybettiği bildirildi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-fuze-misilleme-2514414.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-fuze-misilleme-2514414.jpg" length="64784" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/iran-basini-abd-ve-israilin-duzenledigi-saldirilarda-1-cocuk-hayatini-kaybetti-968833.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-fuze-misilleme-2514414.jpg" class="type:primaryImage"/><h2>ABD ve İsrail'in İran'a düzenlediği saldırılarda 2 yaşındaki çocuğun hayatını kaybettiği bildirildi.</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 03:53:00 +0300">02/01/2027 03:53</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/katil-israilin-yeni-yilin-ilk-gununde-gazzeye-yaptigi-saldirilarda-20-kisi-hayatini-kaybetti-968807.html</guid>
+<pubDate>Fri, 01 Jan 2027 20:19:00 +0300</pubDate>
+<title>Katil İsrailin yeni yılın ilk gününde Gazze'ye yaptığı saldırılarda 20 kişi hayatını kaybetti</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-2514402.jpg"/>Ölenlerden en az 2'sinin çocuk, 2'sinin kadın olduğu aktarılırken, net sayıya ilişkin henüz bilgi alınamadı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-2514402.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-2514402.jpg" length="106165" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/katil-israilin-yeni-yilin-ilk-gununde-gazzeye-yaptigi-saldirilarda-20-kisi-hayatini-kaybetti-968807.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-2514402.jpg" class="type:primaryImage"/><h2>Ölenlerden en az 2'sinin çocuk, 2'sinin kadın olduğu aktarılırken, net sayıya ilişkin henüz bilgi alınamadı.</h2><time class="op-published" dateTime="Fri, 01 Jan 2027 20:19:00 +0300">01/01/2027 20:19</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/galata-koprusunden-dunyaya-gazze-mesaji-968728.html</guid>
+<pubDate>Fri, 01 Jan 2027 08:12:00 +0300</pubDate>
+<title>Galata Köprüsü'nden dünyaya Gazze mesajı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-yuruyus-aa-2514365.jpg"/>Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında, Filistin'deki katliamın durdurulması amacıyla "Herkes sussa biz susmayız, Filistin için Galata'dayız!" sloganıyla Galata Köprüsü'nde yüz binlerce kişi bir araya geldi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-yuruyus-aa-2514365.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-yuruyus-aa-2514365.jpg" length="267093" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/galata-koprusunden-dunyaya-gazze-mesaji-968728.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-yuruyus-aa-2514365.jpg" class="type:primaryImage"/><h2>Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında, Filistin'deki katliamın durdurulması amacıyla "Herkes sussa biz susmayız, Filistin için Galata'dayız!" sloganıyla Galata Köprüsü'nde yüz binlerce kişi bir araya geldi.</h2><time class="op-published" dateTime="Fri, 01 Jan 2027 08:12:00 +0300">01/01/2027 08:12</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/dunyada-cocuklara-sosyal-medya-kisitlamalari-yayginlasiyor-968772.html</guid>
+<pubDate>Fri, 01 Jan 2027 13:05:00 +0300</pubDate>
+<title>Dünyada çocuklara sosyal medya kısıtlamaları yaygınlaşıyor</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2302000/sosyal-medya-begeni-cocuk-getty-2303048.jpg"/>Dünya genelinde birçok ülke, çocukların sağlığı ve güvenliği konusundaki endişeler nedeniyle 2026'da reşit olmayanların sosyal medya erişimini kısıtladı. En yaygın yaş eşiğinin 16 olduğu bu süreçte, aralarında Türkiye'nin de bulunduğu çok sayıda ülkede erişim yasağı, yaş doğrulama veya ebeveyn onayı düzenlemeleri devreye alındı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2302000/sosyal-medya-begeni-cocuk-getty-2303048.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2302000/sosyal-medya-begeni-cocuk-getty-2303048.jpg" length="65760" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/dunyada-cocuklara-sosyal-medya-kisitlamalari-yayginlasiyor-968772.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2302000/sosyal-medya-begeni-cocuk-getty-2303048.jpg" class="type:primaryImage"/><h2>Dünya genelinde birçok ülke, çocukların sağlığı ve güvenliği konusundaki endişeler nedeniyle 2026'da reşit olmayanların sosyal medya erişimini kısıtladı. En yaygın yaş eşiğinin 16 olduğu bu süreçte, aralarında Türkiye'nin de bulunduğu çok sayıda ülkede erişim yasağı, yaş doğrulama veya ebeveyn onayı düzenlemeleri devreye alındı.</h2><time class="op-published" dateTime="Fri, 01 Jan 2027 13:05:00 +0300">01/01/2027 13:05</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-bir-hafta-tatil-edildi-968801.html</guid>
+<pubDate>Fri, 01 Jan 2027 17:55:00 +0300</pubDate>
+<title>Van'ın Muradiye ilçesinde okullar bir hafta tatil edildi</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2162000/okul-sinif-2162021.jpg"/>Van'ın Muradiye ilçesinde, 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle eğitime bir hafta ara verildi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2162000/okul-sinif-2162021.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2162000/okul-sinif-2162021.jpg" length="134934" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-bir-hafta-tatil-edildi-968801.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2162000/okul-sinif-2162021.jpg" class="type:primaryImage"/><h2>Van'ın Muradiye ilçesinde, 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle eğitime bir hafta ara verildi.</h2><time class="op-published" dateTime="Fri, 01 Jan 2027 17:55:00 +0300">01/01/2027 17:55</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/abd-ve-israilden-irana-yeni-saldiri-968821.html</guid>
+<pubDate>Sat, 02 Jan 2027 01:27:00 +0300</pubDate>
+<title>ABD ve İsrail'den İran'a yeni saldırı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2446000/iran-saldiri-aa-2446883.jpg"/>ABD ve İsrail, İran'a yeni saldırı başlattı. Başta başkent Tahran, Meşhed, İsfahan olmak üzere İran’ın birçok kentinde patlama sesleri duyuldu. İran da saldırıların ardından İsrail'e misilleme saldırıları düzenledi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2446000/iran-saldiri-aa-2446883.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2446000/iran-saldiri-aa-2446883.jpg" length="21515" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/abd-ve-israilden-irana-yeni-saldiri-968821.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2446000/iran-saldiri-aa-2446883.jpg" class="type:primaryImage"/><h2>ABD ve İsrail, İran'a yeni saldırı başlattı. Başta başkent Tahran, Meşhed, İsfahan olmak üzere İran’ın birçok kentinde patlama sesleri duyuldu. İran da saldırıların ardından İsrail'e misilleme saldırıları düzenledi.</h2><time class="op-published" dateTime="Sat, 02 Jan 2027 01:27:00 +0300">02/01/2027 01:27</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/ilkokul-ogrencilerinin-kaan-sevinci-968794.html</guid>
+<pubDate>Fri, 01 Jan 2027 16:24:00 +0300</pubDate>
+<title>İlkokul öğrencilerinin KAAN sevinci</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kaan-ucus-ogrenci-2514374.jpg"/>Ankara'nın Kahramankazan ilçesindeki bir ilkokulda öğrenciler, okul bahçesinde bulundukları sırada Milli Muharip Uçak KAAN P1'in uçuşuna tanıklık etti.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kaan-ucus-ogrenci-2514374.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kaan-ucus-ogrenci-2514374.jpg" length="58073" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/ilkokul-ogrencilerinin-kaan-sevinci-968794.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kaan-ucus-ogrenci-2514374.jpg" class="type:primaryImage"/><h2>Ankara'nın Kahramankazan ilçesindeki bir ilkokulda öğrenciler, okul bahçesinde bulundukları sırada Milli Muharip Uçak KAAN P1'in uçuşuna tanıklık etti.</h2><time class="op-published" dateTime="Fri, 01 Jan 2027 16:24:00 +0300">01/01/2027 16:24</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/kultur-sanat/kekova-batigi-bbcnin-2026-bilimsel-kesifler-listesinde-zirvede-968782.html</guid>
+<pubDate>Fri, 01 Jan 2027 14:41:00 +0300</pubDate>
+<title>Kekova batığı BBC'nin 2026 bilimsel keşifler listesinde zirvede</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2500000/kekova-batigi-2501094.jpg"/>Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Antalya'nın Kekova Adası açıklarında keşfedilen 4 bin 700 yıllık dünyanın bilinen en eski gemi batığının, BBC'nin 2026'nın en önemli 7 bilimsel keşfi listesinde ilk sırada yer aldığını duyurdu.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2500000/kekova-batigi-2501094.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2500000/kekova-batigi-2501094.jpg" length="98429" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/kultur-sanat/kekova-batigi-bbcnin-2026-bilimsel-kesifler-listesinde-zirvede-968782.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2500000/kekova-batigi-2501094.jpg" class="type:primaryImage"/><h2>Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Antalya'nın Kekova Adası açıklarında keşfedilen 4 bin 700 yıllık dünyanın bilinen en eski gemi batığının, BBC'nin 2026'nın en önemli 7 bilimsel keşfi listesinde ilk sırada yer aldığını duyurdu.</h2><time class="op-published" dateTime="Fri, 01 Jan 2027 14:41:00 +0300">01/01/2027 14:41</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/katil-israil-yilin-ilk-gununde-gazzeyi-kana-buladi-18-olu-968729.html</guid>
+<pubDate>Fri, 01 Jan 2027 08:44:00 +0300</pubDate>
+<title>Katil İsrail yılın ilk gününde Gazze'yi kana buladı: 18 ölü</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-2514375.jpg"/>Katil İsrail'in yeni yılın ilk gününde Gazze Şeridi'ne yönelik saldırılarında, Tuffah Mahallesi'nde bir evde katledilen aynı aileden 7 kişi dahil aralarında kadın ve çocukların da bulunduğu 18 Filistinli hayatını kaybetti.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-2514375.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-2514375.jpg" length="108832" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/katil-israil-yilin-ilk-gununde-gazzeyi-kana-buladi-18-olu-968729.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-2514375.jpg" class="type:primaryImage"/><h2>Katil İsrail'in yeni yılın ilk gününde Gazze Şeridi'ne yönelik saldırılarında, Tuffah Mahallesi'nde bir evde katledilen aynı aileden 7 kişi dahil aralarında kadın ve çocukların da bulunduğu 18 Filistinli hayatını kaybetti.</h2><time class="op-published" dateTime="Fri, 01 Jan 2027 08:44:00 +0300">01/01/2027 08:44</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-memleketi-rizede-968778.html</guid>
+<pubDate>Fri, 01 Jan 2027 13:49:00 +0300</pubDate>
+<title>Cumhurbaşkanı Erdoğan memleketi Rize'de</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/erdogan-2514371.jpg"/>Cumhurbaşkanı Recep Tayyip Erdoğan, memleketi Rize'ye gitti. Cumhurbaşkanı Erdoğan, cuma namazını Sahil Camii’nde kıldı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/erdogan-2514371.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/erdogan-2514371.jpg" length="101943" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-memleketi-rizede-968778.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/erdogan-2514371.jpg" class="type:primaryImage"/><h2>Cumhurbaşkanı Recep Tayyip Erdoğan, memleketi Rize'ye gitti. Cumhurbaşkanı Erdoğan, cuma namazını Sahil Camii’nde kıldı.</h2><time class="op-published" dateTime="Fri, 01 Jan 2027 13:49:00 +0300">01/01/2027 13:49</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/ekonomi/gidada-yeni-donem-basladi-etiketten-menuye-bircok-kural-degisti-968738.html</guid>
+<pubDate>Fri, 01 Jan 2027 10:16:00 +0300</pubDate>
+<title>Gıdada yeni dönem başladı: Etiketten menüye birçok kural değişti</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2160000/market-alisveris-enflasyon-depo-photos-2161465.jpg"/>Tarım ve Orman Bakanlığı'nca yapılan düzenlemeler kapsamında sanayi işletmelerine, marketlere ve restoranlara tanınan geçiş süresinin tamamlanmasıyla market raflarındaki ürünlerde etiket kuralları değişti.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2160000/market-alisveris-enflasyon-depo-photos-2161465.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2160000/market-alisveris-enflasyon-depo-photos-2161465.jpg" length="117303" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/ekonomi/gidada-yeni-donem-basladi-etiketten-menuye-bircok-kural-degisti-968738.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2160000/market-alisveris-enflasyon-depo-photos-2161465.jpg" class="type:primaryImage"/><h2>Tarım ve Orman Bakanlığı'nca yapılan düzenlemeler kapsamında sanayi işletmelerine, marketlere ve restoranlara tanınan geçiş süresinin tamamlanmasıyla market raflarındaki ürünlerde etiket kuralları değişti.</h2><time class="op-published" dateTime="Fri, 01 Jan 2027 10:16:00 +0300">01/01/2027 10:16</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/savunma/kaan-test-ucusunda-ilk-kez-inis-takimlarini-kapatti-968692.html</guid>
+<pubDate>Thu, 31 Dec 2026 23:07:00 +0300</pubDate>
+<title>KAAN test uçuşunda ilk kez iniş takımlarını kapattı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kaan-2514235.jpg"/>Savunma Sanayii Başkanı Haluk Görgün, Milli Muharip Uçak KAAN'ın 31 Aralık 2026'da gerçekleştirdiği test uçuşuna ilişkin görüntüleri paylaştı. 15 bin feet irtifaya ulaşan ve 295 knot hıza çıkan KAAN, 34 dakika havada kaldığı uçuşta ilk kez iniş takımlarını da başarıyla kapattı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kaan-2514235.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kaan-2514235.jpg" length="59817" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/savunma/kaan-test-ucusunda-ilk-kez-inis-takimlarini-kapatti-968692.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kaan-2514235.jpg" class="type:primaryImage"/><h2>Savunma Sanayii Başkanı Haluk Görgün, Milli Muharip Uçak KAAN'ın 31 Aralık 2026'da gerçekleştirdiği test uçuşuna ilişkin görüntüleri paylaştı. 15 bin feet irtifaya ulaşan ve 295 knot hıza çıkan KAAN, 34 dakika havada kaldığı uçuşta ilk kez iniş takımlarını da başarıyla kapattı.</h2><time class="op-published" dateTime="Thu, 31 Dec 2026 23:07:00 +0300">31/12/2026 23:07</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/2027nin-ilk-bebekleri-dunyaya-geldi-968705.html</guid>
+<pubDate>Fri, 01 Jan 2027 01:36:00 +0300</pubDate>
+<title>2027'nin ilk bebekleri dünyaya geldi</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/van-2027nin-ilk-bebekleri-aa-2514238.jpg"/>Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş İstanbul'da, Sağlık Bakanı Kemal Memişoğlu da Rize'de yeni yılın ilk bebeklerini ve ailelerini ziyaret etti.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/van-2027nin-ilk-bebekleri-aa-2514238.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/van-2027nin-ilk-bebekleri-aa-2514238.jpg" length="74052" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/2027nin-ilk-bebekleri-dunyaya-geldi-968705.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/van-2027nin-ilk-bebekleri-aa-2514238.jpg" class="type:primaryImage"/><h2>Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş İstanbul'da, Sağlık Bakanı Kemal Memişoğlu da Rize'de yeni yılın ilk bebeklerini ve ailelerini ziyaret etti.</h2><time class="op-published" dateTime="Fri, 01 Jan 2027 01:36:00 +0300">01/01/2027 01:36</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/ekonomi/yollara-cikan-togg-sayisi-150-bini-asti-968696.html</guid>
+<pubDate>Thu, 31 Dec 2026 23:38:00 +0300</pubDate>
+<title>Yollara çıkan Togg sayısı 150 bini aştı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2084000/togg-2084821.jpg"/>Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını bildirdi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2084000/togg-2084821.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2084000/togg-2084821.jpg" length="124736" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/ekonomi/yollara-cikan-togg-sayisi-150-bini-asti-968696.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2084000/togg-2084821.jpg" class="type:primaryImage"/><h2>Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını bildirdi.</h2><time class="op-published" dateTime="Thu, 31 Dec 2026 23:38:00 +0300">31/12/2026 23:38</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/turkiyeden-israilin-suriyenin-guneyindeki-saldirilarina-tepki-968651.html</guid>
+<pubDate>Thu, 31 Dec 2026 18:12:00 +0300</pubDate>
+<title>Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1552000/disisleri-bakanligi-1553228.jpg"/>Dışişleri Bakanlığı, katil İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerindeki saldırılarına ve sivillere yönelik ihlallerine sert tepki göstererek bu saldırılara derhal son verilmesini istedi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1552000/disisleri-bakanligi-1553228.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1552000/disisleri-bakanligi-1553228.jpg" length="153536" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/turkiyeden-israilin-suriyenin-guneyindeki-saldirilarina-tepki-968651.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1552000/disisleri-bakanligi-1553228.jpg" class="type:primaryImage"/><h2>Dışişleri Bakanlığı, katil İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerindeki saldırılarına ve sivillere yönelik ihlallerine sert tepki göstererek bu saldırılara derhal son verilmesini istedi.</h2><time class="op-published" dateTime="Thu, 31 Dec 2026 18:12:00 +0300">31/12/2026 18:12</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/savunma/haluk-gorgun-celik-kubbemizi-katman-katman-guclendiriyoruz-968649.html</guid>
+<pubDate>Thu, 31 Dec 2026 17:58:00 +0300</pubDate>
+<title>Haluk Görgün: Çelik Kubbe'mizi katman katman güçlendiriyoruz</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/siper-hava-savunma-sistemi-2514230.jpg"/>Savunma Sanayii Başkanı Haluk Görgün, Uzun Menzilli Hava ve Füze Savunma Sistemi SİPER 1'in seri üretim kabul atışının yapılarak bir batarya sisteminin daha envantere kazandırıldığını belirterek, "Çelik Kubbe'mizi milli sistemlerimizle katman katman güçlendiriyoruz" dedi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/siper-hava-savunma-sistemi-2514230.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/siper-hava-savunma-sistemi-2514230.jpg" length="93165" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/savunma/haluk-gorgun-celik-kubbemizi-katman-katman-guclendiriyoruz-968649.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/siper-hava-savunma-sistemi-2514230.jpg" class="type:primaryImage"/><h2>Savunma Sanayii Başkanı Haluk Görgün, Uzun Menzilli Hava ve Füze Savunma Sistemi SİPER 1'in seri üretim kabul atışının yapılarak bir batarya sisteminin daha envantere kazandırıldığını belirterek, "Çelik Kubbe'mizi milli sistemlerimizle katman katman güçlendiriyoruz" dedi.</h2><time class="op-published" dateTime="Thu, 31 Dec 2026 17:58:00 +0300">31/12/2026 17:58</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/savunma/tayfun-fuzesinde-seri-uretimin-ikinci-donemi-icin-imzalar-atildi-968632.html</guid>
+<pubDate>Thu, 31 Dec 2026 15:59:00 +0300</pubDate>
+<title>TAYFUN füzesinde seri üretimin ikinci dönemi için imzalar atıldı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/tayfun-sozlesme-aa-2514158.jpg"/>Savunma Sanayii Başkanı Haluk Görgün, milli balistik füze TAYFUN için ROKETSAN ile Seri Üretim Dönem-2 Sözleşmesi'nin imzalandığını belirtti.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/tayfun-sozlesme-aa-2514158.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/tayfun-sozlesme-aa-2514158.jpg" length="72845" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/savunma/tayfun-fuzesinde-seri-uretimin-ikinci-donemi-icin-imzalar-atildi-968632.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/tayfun-sozlesme-aa-2514158.jpg" class="type:primaryImage"/><h2>Savunma Sanayii Başkanı Haluk Görgün, milli balistik füze TAYFUN için ROKETSAN ile Seri Üretim Dönem-2 Sözleşmesi'nin imzalandığını belirtti.</h2><time class="op-published" dateTime="Thu, 31 Dec 2026 15:59:00 +0300">31/12/2026 15:59</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/ankara-ve-istanbulun-simge-noktalarina-filistin-kefiyesi-asildi-968569.html</guid>
+<pubDate>Thu, 31 Dec 2026 10:15:00 +0300</pubDate>
+<title>Ankara ve İstanbul'un simge noktalarına Filistin kefiyesi asıldı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/atakule-aa-2513981.jpg"/>Ankara'da Atakule'ye ve İstanbul'da Galata Köprüsü ile Kız Kulesi'ne Gazze soykırımına dikkati çekmek amacıyla Filistin kefiyesi asıldı.
+]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/atakule-aa-2513981.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/atakule-aa-2513981.jpg" length="100191" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/ankara-ve-istanbulun-simge-noktalarina-filistin-kefiyesi-asildi-968569.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/atakule-aa-2513981.jpg" class="type:primaryImage"/><h2>Ankara'da Atakule'ye ve İstanbul'da Galata Köprüsü ile Kız Kulesi'ne Gazze soykırımına dikkati çekmek amacıyla Filistin kefiyesi asıldı.
+</h2><time class="op-published" dateTime="Thu, 31 Dec 2026 10:15:00 +0300">31/12/2026 10:15</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/bakan-ciftci-su-an-itibariyla-7-vatandasimiz-entube-edilmis-durumda-968641.html</guid>
+<pubDate>Thu, 31 Dec 2026 16:49:00 +0300</pubDate>
+<title>Bakan Çiftçi: Şu an itibarıyla 7 vatandaşımız entübe edilmiş durumda</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/ciftci-aa-2514186.jpg"/>İçişleri Bakanı Mustafa Çiftçi, Erzurum'un Tortum ilçesindeki otobüs kazasında yolcuların şoförü hızlı gitmemesi konusunda uyardığına dair beyanları bulunduğunu ve aşırı hız iddiasının araştırılacağını söyledi.
+
+]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/ciftci-aa-2514186.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/ciftci-aa-2514186.jpg" length="85155" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/bakan-ciftci-su-an-itibariyla-7-vatandasimiz-entube-edilmis-durumda-968641.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/ciftci-aa-2514186.jpg" class="type:primaryImage"/><h2>İçişleri Bakanı Mustafa Çiftçi, Erzurum'un Tortum ilçesindeki otobüs kazasında yolcuların şoförü hızlı gitmemesi konusunda uyardığına dair beyanları bulunduğunu ve aşırı hız iddiasının araştırılacağını söyledi.
+
+</h2><time class="op-published" dateTime="Thu, 31 Dec 2026 16:49:00 +0300">31/12/2026 16:49</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/soykirimci-netanyahu-basbakanlik-konutunu-da-isgal-etti-968542.html</guid>
+<pubDate>Thu, 31 Dec 2026 07:14:00 +0300</pubDate>
+<title>Soykırımcı Netanyahu başbakanlık konutunu da işgal etti</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/netanyahu-2495398.jpg"/>İsrail'in yeni başbakanı, katil Netanyahu başbakanlık konutu olarak kullanılan daireden çıkmadığı için otelde kalıyor]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/netanyahu-2495398.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/netanyahu-2495398.jpg" length="178134" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/soykirimci-netanyahu-basbakanlik-konutunu-da-isgal-etti-968542.html</link>
+<author>CNN International</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/netanyahu-2495398.jpg" class="type:primaryImage"/><h2>İsrail'in yeni başbakanı, katil Netanyahu başbakanlık konutu olarak kullanılan daireden çıkmadığı için otelde kalıyor</h2><time class="op-published" dateTime="Thu, 31 Dec 2026 07:14:00 +0300">31/12/2026 07:14</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-surecinde-cok-onemli-mesafeler-katettik-968599.html</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0300</pubDate>
+<title>Cumhurbaşkanı Erdoğan: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/recep-tayyip-erdogan-2513957.jpg"/>Cumhurbaşkanı Recep Tayyip Erdoğan, "Bir devlet projesi olarak yürüttüğümüz "Terörsüz Türkiye" sürecinde 2026 yılında çok önemli mesafeler katettik. Temennimiz, demokrasimizi geleneğimizde yeni bir eşiği temsil eden 467 ruhunun özellikle milli meselelerde 2027 yılında da korunmasıdır." dedi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/recep-tayyip-erdogan-2513957.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/recep-tayyip-erdogan-2513957.jpg" length="78460" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-surecinde-cok-onemli-mesafeler-katettik-968599.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/recep-tayyip-erdogan-2513957.jpg" class="type:primaryImage"/><h2>Cumhurbaşkanı Recep Tayyip Erdoğan, "Bir devlet projesi olarak yürüttüğümüz "Terörsüz Türkiye" sürecinde 2026 yılında çok önemli mesafeler katettik. Temennimiz, demokrasimizi geleneğimizde yeni bir eşiği temsil eden 467 ruhunun özellikle milli meselelerde 2027 yılında da korunmasıdır." dedi.</h2><time class="op-published" dateTime="Thu, 31 Dec 2026 12:00:00 +0300">31/12/2026 12:00</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/savunma/aselsan-celik-kubbe-kapsaminda-yeni-teslimatlar-gerceklestirdi-968621.html</guid>
+<pubDate>Thu, 31 Dec 2026 14:10:00 +0300</pubDate>
+<title>ASELSAN, Çelik Kubbe kapsamında yeni teslimatlar gerçekleştirdi</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/ceiik-kubbe-aa-2514002.jpg"/>ASELSAN Genel Müdürü Ahmet Akyol, Çelik Kubbe kapsamında muhtelif miktarlarda hava savunma sistemi ve erken ihbar radarının Türk Silahlı Kuvvetlerine (TSK) teslim edildiğini belirtti.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/ceiik-kubbe-aa-2514002.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/ceiik-kubbe-aa-2514002.jpg" length="209463" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/savunma/aselsan-celik-kubbe-kapsaminda-yeni-teslimatlar-gerceklestirdi-968621.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/ceiik-kubbe-aa-2514002.jpg" class="type:primaryImage"/><h2>ASELSAN Genel Müdürü Ahmet Akyol, Çelik Kubbe kapsamında muhtelif miktarlarda hava savunma sistemi ve erken ihbar radarının Türk Silahlı Kuvvetlerine (TSK) teslim edildiğini belirtti.</h2><time class="op-published" dateTime="Thu, 31 Dec 2026 14:10:00 +0300">31/12/2026 14:10</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/ekonomi/tasinmaz-satisinda-guvenli-odeme-donemi-basliyor-968560.html</guid>
+<pubDate>Thu, 31 Dec 2026 09:26:00 +0300</pubDate>
+<title>Taşınmaz satışında güvenli ödeme dönemi başlıyor</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2440000/emlak-konut-2441744.jpg"/>Ticaret Bakanlığı, taşınmaz satışlarında Güvenli Ödeme Sistemi'nin 1 Ocak 2027 itibarıyla zorunlu uygulamaya alınacağını duyurdu.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2440000/emlak-konut-2441744.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2440000/emlak-konut-2441744.jpg" length="67686" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/ekonomi/tasinmaz-satisinda-guvenli-odeme-donemi-basliyor-968560.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2440000/emlak-konut-2441744.jpg" class="type:primaryImage"/><h2>Ticaret Bakanlığı, taşınmaz satışlarında Güvenli Ödeme Sistemi'nin 1 Ocak 2027 itibarıyla zorunlu uygulamaya alınacağını duyurdu.</h2><time class="op-published" dateTime="Thu, 31 Dec 2026 09:26:00 +0300">31/12/2026 09:26</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/ediz-gurel-dunya-satranc-sampiyonasinda-ikinci-oldu-968499.html</guid>
+<pubDate>Wed, 30 Dec 2026 19:23:00 +0300</pubDate>
+<title>Ediz Gürel, Dünya Satranç Şampiyonası'nda ikinci oldu</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/ediz-gurel-aa-2513807.jpg"/>2026 Dünya Yıldırım Satranç Şampiyonası sona erdi. Milli satranççı Ediz Gürel, organizasyonu ikinci sırada bitirdi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/ediz-gurel-aa-2513807.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/ediz-gurel-aa-2513807.jpg" length="91456" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/ediz-gurel-dunya-satranc-sampiyonasinda-ikinci-oldu-968499.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/ediz-gurel-aa-2513807.jpg" class="type:primaryImage"/><h2>2026 Dünya Yıldırım Satranç Şampiyonası sona erdi. Milli satranççı Ediz Gürel, organizasyonu ikinci sırada bitirdi.</h2><time class="op-published" dateTime="Wed, 30 Dec 2026 19:23:00 +0300">30/12/2026 19:23</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/msb-s-400-hava-savunma-sistemi-ulkemizden-ayrildi-968415.html</guid>
+<pubDate>Wed, 30 Dec 2026 10:48:00 +0300</pubDate>
+<title>MSB: S400 hava savunma sistemi ülkemizden ayrıldı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1896000/s400-aa-1897788.jpg"/>Milli Savunma Bakanlığı (MSB) S-400 Uzun Menzilli Hava ve Füze Savunma Sistemlerinin Türkiye'den ayrıldığını duyurdu. Konuya dair mektup Bakan Yaşar Güler tarafından ABD Savaş Bakanı'na gönderildi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1896000/s400-aa-1897788.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1896000/s400-aa-1897788.jpg" length="143589" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/msb-s-400-hava-savunma-sistemi-ulkemizden-ayrildi-968415.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1896000/s400-aa-1897788.jpg" class="type:primaryImage"/><h2>Milli Savunma Bakanlığı (MSB) S-400 Uzun Menzilli Hava ve Füze Savunma Sistemlerinin Türkiye'den ayrıldığını duyurdu. Konuya dair mektup Bakan Yaşar Güler tarafından ABD Savaş Bakanı'na gönderildi.</h2><time class="op-published" dateTime="Wed, 30 Dec 2026 10:48:00 +0300">30/12/2026 10:48</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/unlu-isimlerden-gazzeye-destek-yuruyusune-katilim-cagrisi-968502.html</guid>
+<pubDate>Wed, 30 Dec 2026 20:24:00 +0300</pubDate>
+<title>Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/galata-koprusu-filistine-destek-2513581.jpg"/>Türkiye'nin sanat, televizyon ve spor dünyasından isimler, Filistin ve Gazze'de yaşanan insanlık dramına dikkati çekmek amacıyla 1 Ocak'ta Galata Köprüsü'nde düzenlenecek destek yürüyüşüne katılım çağrısında bulundu.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/galata-koprusu-filistine-destek-2513581.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/galata-koprusu-filistine-destek-2513581.jpg" length="257775" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/unlu-isimlerden-gazzeye-destek-yuruyusune-katilim-cagrisi-968502.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/galata-koprusu-filistine-destek-2513581.jpg" class="type:primaryImage"/><h2>Türkiye'nin sanat, televizyon ve spor dünyasından isimler, Filistin ve Gazze'de yaşanan insanlık dramına dikkati çekmek amacıyla 1 Ocak'ta Galata Köprüsü'nde düzenlenecek destek yürüyüşüne katılım çağrısında bulundu.</h2><time class="op-published" dateTime="Wed, 30 Dec 2026 20:24:00 +0300">30/12/2026 20:24</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/7-ilde-egitime-kar-engeli-968507.html</guid>
+<pubDate>Wed, 30 Dec 2026 21:40:00 +0300</pubDate>
+<title>7 ilde eğitime kar engeli</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2144000/kar-tatili-aa-2144208.jpg"/>Kars, Şırnak, Ağrı, Van, Muş, Hakkari ve Iğdır'da etkili olan kar yağışı ve olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2144000/kar-tatili-aa-2144208.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2144000/kar-tatili-aa-2144208.jpg" length="113758" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/7-ilde-egitime-kar-engeli-968507.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2144000/kar-tatili-aa-2144208.jpg" class="type:primaryImage"/><h2>Kars, Şırnak, Ağrı, Van, Muş, Hakkari ve Iğdır'da etkili olan kar yağışı ve olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi.</h2><time class="op-published" dateTime="Wed, 30 Dec 2026 21:40:00 +0300">30/12/2026 21:40</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/yilbasi-gecesi-hava-nasil-olacak-968465.html</guid>
+<pubDate>Wed, 30 Dec 2026 14:41:00 +0300</pubDate>
+<title>Yılbaşı gecesi hava nasıl olacak?</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2384000/istanbul-hava-aa-2384357.jpg"/>Yılbaşı gecesi yurdun doğu kesimlerinde yağmur ve kar, diğer bölgelerde ise parçalı bulutlu hava bekleniyor. Hava sıcaklıkları yarından itibaren batı bölgelerinden başlayarak artacak ve mevsim normallerinin üzerine çıkacak.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2384000/istanbul-hava-aa-2384357.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2384000/istanbul-hava-aa-2384357.jpg" length="48546" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/yilbasi-gecesi-hava-nasil-olacak-968465.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2384000/istanbul-hava-aa-2384357.jpg" class="type:primaryImage"/><h2>Yılbaşı gecesi yurdun doğu kesimlerinde yağmur ve kar, diğer bölgelerde ise parçalı bulutlu hava bekleniyor. Hava sıcaklıkları yarından itibaren batı bölgelerinden başlayarak artacak ve mevsim normallerinin üzerine çıkacak.</h2><time class="op-published" dateTime="Wed, 30 Dec 2026 14:41:00 +0300">30/12/2026 14:41</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/ekonomi/turkiye-ab-ticaretinde-yeni-donem-968385.html</guid>
+<pubDate>Wed, 30 Dec 2026 09:03:00 +0300</pubDate>
+<title>TürkiyeAB ticaretinde yeni dönem</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1476000/turkiye-abavrupa-birligi-1476101.jpg"/>Türkiye-AB ticaretinde yeni dönem başlıyor. Gümrük işlemleri hızlanacak, maliyetler azalacak. Türkiye ile Avrupa Birliği arasında Yetkilendirilmiş Yükümlü Statüsü programlarının karşılıklı tanınması 1 Ocak 2027’de yürürlüğe giriyor.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1476000/turkiye-abavrupa-birligi-1476101.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1476000/turkiye-abavrupa-birligi-1476101.jpg" length="163768" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/ekonomi/turkiye-ab-ticaretinde-yeni-donem-968385.html</link>
+<author>TRT Haber-AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1476000/turkiye-abavrupa-birligi-1476101.jpg" class="type:primaryImage"/><h2>Türkiye-AB ticaretinde yeni dönem başlıyor. Gümrük işlemleri hızlanacak, maliyetler azalacak. Türkiye ile Avrupa Birliği arasında Yetkilendirilmiş Yükümlü Statüsü programlarının karşılıklı tanınması 1 Ocak 2027’de yürürlüğe giriyor.</h2><time class="op-published" dateTime="Wed, 30 Dec 2026 09:03:00 +0300">30/12/2026 09:03</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/tek-ucak-yuzlerce-yerli-firma-kaanin-ardindaki-kahramanlar-968409.html</guid>
+<pubDate>Wed, 30 Dec 2026 10:30:00 +0300</pubDate>
+<title>Tek uçak yüzlerce yerli firma: KAANın ardındaki kahramanlar</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/kaan-parcalar-yapay-zeka-2513774.jpg"/>Türk savunma sanayiinin gurur projesi KAAN yalnızca TUSAŞ'ın geliştirdiği bir hava aracı değil... Bu meydan okumanın arkasında irili ufaklı 750 yerli firmanın katkısı var. Türkiye’nin kurduğu ekosistem çok kritik unsurların yerli/milli imkanlarla gerçekleşmesini sağlıyor. Kazanılan kabiliyetler başka alanlarda da Ankara'nın önünü açacak.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/kaan-parcalar-yapay-zeka-2513774.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/kaan-parcalar-yapay-zeka-2513774.jpg" length="133954" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/tek-ucak-yuzlerce-yerli-firma-kaanin-ardindaki-kahramanlar-968409.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/kaan-parcalar-yapay-zeka-2513774.jpg" class="type:primaryImage"/><h2>Türk savunma sanayiinin gurur projesi KAAN yalnızca TUSAŞ'ın geliştirdiği bir hava aracı değil... Bu meydan okumanın arkasında irili ufaklı 750 yerli firmanın katkısı var. Türkiye’nin kurduğu ekosistem çok kritik unsurların yerli/milli imkanlarla gerçekleşmesini sağlıyor. Kazanılan kabiliyetler başka alanlarda da Ankara'nın önünü açacak.</h2><time class="op-published" dateTime="Wed, 30 Dec 2026 10:30:00 +0300">30/12/2026 10:30</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/kultur-sanat/2026-yilinin-kelimesi-gerceklik-oldu-968454.html</guid>
+<pubDate>Wed, 30 Dec 2026 14:00:00 +0300</pubDate>
+<title>2026 yılının kelimesi gerçeklik oldu</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/tdk-kelime-2513790.jpg"/>Türk Dil Kurumu'nun 317 bini aşkın kişinin katılımıyla düzenlediği halk oylamasında 2026 yılının kelimesi "gerçeklik" seçildi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/tdk-kelime-2513790.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/tdk-kelime-2513790.jpg" length="160733" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/kultur-sanat/2026-yilinin-kelimesi-gerceklik-oldu-968454.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/tdk-kelime-2513790.jpg" class="type:primaryImage"/><h2>Türk Dil Kurumu'nun 317 bini aşkın kişinin katılımıyla düzenlediği halk oylamasında 2026 yılının kelimesi "gerçeklik" seçildi.</h2><time class="op-published" dateTime="Wed, 30 Dec 2026 14:00:00 +0300">30/12/2026 14:00</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/bakan-ciftci-yilbasi-tedbirleri-kapsaminda-310-bini-askin-personel-gorev-yapacak-968414.html</guid>
+<pubDate>Wed, 30 Dec 2026 10:47:00 +0300</pubDate>
+<title>Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2414000/polis-denetim-aa-2414417.jpg"/>İçişleri Bakanı Mustafa Çiftçi, vatandaşların 2027 yılına huzur ve güven içinde girmesi amacıyla 81 ilde yılbaşı tedbirlerinin alındığını belirterek, 30 Aralık 2026-1 Ocak 2027 tarihleri arasında 18 bin 204 uygulama noktasında 310 bin 548 personelin görev yapacağını duyurdu.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2414000/polis-denetim-aa-2414417.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2414000/polis-denetim-aa-2414417.jpg" length="214607" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/bakan-ciftci-yilbasi-tedbirleri-kapsaminda-310-bini-askin-personel-gorev-yapacak-968414.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2414000/polis-denetim-aa-2414417.jpg" class="type:primaryImage"/><h2>İçişleri Bakanı Mustafa Çiftçi, vatandaşların 2027 yılına huzur ve güven içinde girmesi amacıyla 81 ilde yılbaşı tedbirlerinin alındığını belirterek, 30 Aralık 2026-1 Ocak 2027 tarihleri arasında 18 bin 204 uygulama noktasında 310 bin 548 personelin görev yapacağını duyurdu.</h2><time class="op-published" dateTime="Wed, 30 Dec 2026 10:47:00 +0300">30/12/2026 10:47</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/turkiye/yeni-yilda-hava-nasil-olacak-968381.html</guid>
+<pubDate>Wed, 30 Dec 2026 08:29:00 +0300</pubDate>
+<title>Yeni yılda hava nasıl olacak?</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1834000/hava-durumu-kolaj-1835004.jpg"/>Meteoroloji Genel Müdürlüğü'nün tahminlerine göre 31 Aralık ve yeni yılın ilk günlerinde ülke genelinde havanın genellikle parçalı ve az bulutlu olacağı tahmin ediliyor.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1834000/hava-durumu-kolaj-1835004.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1834000/hava-durumu-kolaj-1835004.jpg" length="133969" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/turkiye/yeni-yilda-hava-nasil-olacak-968381.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1834000/hava-durumu-kolaj-1835004.jpg" class="type:primaryImage"/><h2>Meteoroloji Genel Müdürlüğü'nün tahminlerine göre 31 Aralık ve yeni yılın ilk günlerinde ülke genelinde havanın genellikle parçalı ve az bulutlu olacağı tahmin ediliyor.</h2><time class="op-published" dateTime="Wed, 30 Dec 2026 08:29:00 +0300">30/12/2026 08:29</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeye-cok-nitelikli-cok-sahsiyetli-ufuk-ve-vizyon-sahibi-guclu-bir-nesil-kazandirdik-968282.html</guid>
+<pubDate>Tue, 29 Dec 2026 14:35:00 +0300</pubDate>
+<title>Cumhurbaşkanı Erdoğan: Türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/erdogan-aa-2513733.jpg"/>Cumhurbaşkanı Erdoğan, 2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde konuştu. Cumhurbaşkanı Erdoğan, "Türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık. Savunmadan siber güvenliğe, teknolojik imkan ve kabiliyetlerimizi tarihimizin zirvesine çıkardık" dedi.
+
+]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/erdogan-aa-2513733.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/erdogan-aa-2513733.jpg" length="123948" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeye-cok-nitelikli-cok-sahsiyetli-ufuk-ve-vizyon-sahibi-guclu-bir-nesil-kazandirdik-968282.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/erdogan-aa-2513733.jpg" class="type:primaryImage"/><h2>Cumhurbaşkanı Erdoğan, 2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde konuştu. Cumhurbaşkanı Erdoğan, "Türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık. Savunmadan siber güvenliğe, teknolojik imkan ve kabiliyetlerimizi tarihimizin zirvesine çıkardık" dedi.
+
+</h2><time class="op-published" dateTime="Tue, 29 Dec 2026 14:35:00 +0300">29/12/2026 14:35</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/ekonomi/6-atak-helikopteri-icin-banglades-ile-imzalar-atildi-968242.html</guid>
+<pubDate>Tue, 29 Dec 2026 11:15:00 +0300</pubDate>
+<title>6 ATAK helikopteri için Bangladeş ile imzalar atıldı</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2356000/atak-aa-2356234.jpg"/>TUSAŞ tarafından geliştirilen T129 ATAK'ın yerli ve milli silah sistemleriyle Bangladeş Hava Kuvvetlerine tedarikine ilişkin nihai sözleşmenin Dakka'da imzalanmasıyla, Nijerya ve Filipinler'in ardından helikopterin ihraç edildiği ülke sayısı üçe yükseldi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2356000/atak-aa-2356234.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2356000/atak-aa-2356234.jpg" length="55476" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/ekonomi/6-atak-helikopteri-icin-banglades-ile-imzalar-atildi-968242.html</link>
+<author>TRT Haber-AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2356000/atak-aa-2356234.jpg" class="type:primaryImage"/><h2>TUSAŞ tarafından geliştirilen T129 ATAK'ın yerli ve milli silah sistemleriyle Bangladeş Hava Kuvvetlerine tedarikine ilişkin nihai sözleşmenin Dakka'da imzalanmasıyla, Nijerya ve Filipinler'in ardından helikopterin ihraç edildiği ülke sayısı üçe yükseldi.</h2><time class="op-published" dateTime="Tue, 29 Dec 2026 11:15:00 +0300">29/12/2026 11:15</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/ekonomi/akaryakitta-otv-artisi-uygulanmayacak-968266.html</guid>
+<pubDate>Tue, 29 Dec 2026 12:38:00 +0300</pubDate>
+<title>Akaryakıtta ÖTV artışı uygulanmayacak</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1474000/benzin-akaryakit-1475191.jpg"/>Enflasyonla mücadele kapsamında akaryakıt ÖTV'sine ilişkin yeni bir adım planlanıyor.
+Hazine ve Maliye Bakanlığı, ocak ayında otomatik olarak güncellenen akaryakıtta ÖTV artışının uygulanmaması yönünde çalışma yürütüyor. Söz konusu adım ile dezenflasyon sürecine katkı sağlanması amaçlanıyor.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1474000/benzin-akaryakit-1475191.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1474000/benzin-akaryakit-1475191.jpg" length="58573" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/ekonomi/akaryakitta-otv-artisi-uygulanmayacak-968266.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1474000/benzin-akaryakit-1475191.jpg" class="type:primaryImage"/><h2>Enflasyonla mücadele kapsamında akaryakıt ÖTV'sine ilişkin yeni bir adım planlanıyor.
+Hazine ve Maliye Bakanlığı, ocak ayında otomatik olarak güncellenen akaryakıtta ÖTV artışının uygulanmaması yönünde çalışma yürütüyor. Söz konusu adım ile dezenflasyon sürecine katkı sağlanması amaçlanıyor.</h2><time class="op-published" dateTime="Tue, 29 Dec 2026 12:38:00 +0300">29/12/2026 12:38</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/memur-ve-emeklinin-gozu-4-ocakta-aciklanacak-enflasyon-rakamlarinda-968233.html</guid>
+<pubDate>Tue, 29 Dec 2026 10:42:00 +0300</pubDate>
+<title>Memur ve emeklinin gözü 4 Ocak'ta açıklanacak enflasyon rakamlarında</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2374000/emekli-zam-2375714.jpg"/>17 milyondan fazla emekli ve hak sahibi ile 4,5 milyon memur ve memur emeklisinin gözü 4 Ocak Pazartesi gününde. Türkiye İstatistik Kurumu, aralık enflasyonunu açıklayacak. Böylece, memur ve emeklilere yapılacak 6 aylık zam oranı netleşecek.
+Emeklilere ise ilave artış yapılması gündemde...]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2374000/emekli-zam-2375714.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2374000/emekli-zam-2375714.jpg" length="193425" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/memur-ve-emeklinin-gozu-4-ocakta-aciklanacak-enflasyon-rakamlarinda-968233.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2374000/emekli-zam-2375714.jpg" class="type:primaryImage"/><h2>17 milyondan fazla emekli ve hak sahibi ile 4,5 milyon memur ve memur emeklisinin gözü 4 Ocak Pazartesi gününde. Türkiye İstatistik Kurumu, aralık enflasyonunu açıklayacak. Böylece, memur ve emeklilere yapılacak 6 aylık zam oranı netleşecek.
+Emeklilere ise ilave artış yapılması gündemde...</h2><time class="op-published" dateTime="Tue, 29 Dec 2026 10:42:00 +0300">29/12/2026 10:42</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/milyonlarca-televizyon-2038de-bozulabilir-968243.html</guid>
+<pubDate>Tue, 29 Dec 2026 11:25:00 +0300</pubDate>
+<title>Milyonlarca televizyon 2038'de bozulabilir</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1484000/televizyontv-1484734.jpg"/>İngiltere'de milyonlarca televizyonun, 2038 yılında ortaya çıkabilecek yazılım hataları nedeniyle bazı işlevlerini kaybedebileceği belirtildi. ]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1484000/televizyontv-1484734.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1484000/televizyontv-1484734.jpg" length="55674" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/milyonlarca-televizyon-2038de-bozulabilir-968243.html</link>
+<author>The Guardian</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1484000/televizyontv-1484734.jpg" class="type:primaryImage"/><h2>İngiltere'de milyonlarca televizyonun, 2038 yılında ortaya çıkabilecek yazılım hataları nedeniyle bazı işlevlerini kaybedebileceği belirtildi. </h2><time class="op-published" dateTime="Tue, 29 Dec 2026 11:25:00 +0300">29/12/2026 11:25</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/istanbulda-yilbasinda-52-bin-guvenlik-personeli-gorev-yapacak-968201.html</guid>
+<pubDate>Tue, 29 Dec 2026 08:21:00 +0300</pubDate>
+<title>İstanbul'da yılbaşında 52 bin güvenlik personeli görev yapacak</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2426000/istanbul-yilbasi-aa-2427818.jpg"/>İstanbul Valiliği, yılbaşı güvenlik tedbirleri kapsamında 1667 noktada toplam 52 bin 239 personelin görev yapacağını, sağlık, gıda ve fahiş fiyat denetimlerinin aralıksız süreceğini, ayrıca 8 ilçeye ağır tonajlı araç girişinin yasaklandığını bildirdi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2426000/istanbul-yilbasi-aa-2427818.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2426000/istanbul-yilbasi-aa-2427818.jpg" length="200381" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/istanbulda-yilbasinda-52-bin-guvenlik-personeli-gorev-yapacak-968201.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2426000/istanbul-yilbasi-aa-2427818.jpg" class="type:primaryImage"/><h2>İstanbul Valiliği, yılbaşı güvenlik tedbirleri kapsamında 1667 noktada toplam 52 bin 239 personelin görev yapacağını, sağlık, gıda ve fahiş fiyat denetimlerinin aralıksız süreceğini, ayrıca 8 ilçeye ağır tonajlı araç girişinin yasaklandığını bildirdi.</h2><time class="op-published" dateTime="Tue, 29 Dec 2026 08:21:00 +0300">29/12/2026 08:21</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/kaan-gokyuzunde-kazasiz-ilk-ucus-basarili-baslangic-968119.html</guid>
+<pubDate>Mon, 28 Dec 2026 14:00:00 +0300</pubDate>
+<title>KAAN gökyüzünde: Kazasız ilk uçuş başarılı başlangıç</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/kaan-milli-muharip-ucak-yapay-zeka-2513165.jpg"/>KAAN-1’in son derece başarılı test uçuşu Türk mühendisliğinin geldiğini noktayı göstermesi adına da hayli önemli. Türkiye, dünyada 5. nesil savaş uçağı projesini kendi imkanlarıyla geliştiren sayılı ülkeden. Geliştirilmesi son derece zor olan yeni nesil savaş uçağında ilk uçuşların sıkıntısız atlatılması KAAN’ın geleceğine dair umutları artırıyor.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/kaan-milli-muharip-ucak-yapay-zeka-2513165.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/kaan-milli-muharip-ucak-yapay-zeka-2513165.jpg" length="90539" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/kaan-gokyuzunde-kazasiz-ilk-ucus-basarili-baslangic-968119.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/kaan-milli-muharip-ucak-yapay-zeka-2513165.jpg" class="type:primaryImage"/><h2>KAAN-1’in son derece başarılı test uçuşu Türk mühendisliğinin geldiğini noktayı göstermesi adına da hayli önemli. Türkiye, dünyada 5. nesil savaş uçağı projesini kendi imkanlarıyla geliştiren sayılı ülkeden. Geliştirilmesi son derece zor olan yeni nesil savaş uçağında ilk uçuşların sıkıntısız atlatılması KAAN’ın geleceğine dair umutları artırıyor.</h2><time class="op-published" dateTime="Mon, 28 Dec 2026 14:00:00 +0300">28/12/2026 14:00</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-milli-gururumuz-gokbey-2027de-milletimizin-hizmetinde-olacak-968132.html</guid>
+<pubDate>Mon, 28 Dec 2026 13:13:00 +0300</pubDate>
+<title>Cumhurbaşkanı Erdoğan: Milli gururumuz GÖKBEY 2027'de milletimizin hizmetinde olacak</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/cumhurbaskani-erdogan-ambulans-toren-aa-2513533.jpg"/>Cumhurbaşkanı Recep Tayyip Erdoğan, kara, hava ve deniz ambulanslarıyla en kritik anlarda vatandaşların yanında olduklarını belirterek, "Coğrafi engellerin, mesafelerin insan hayatının önüne geçmesine izin vermedik. 2027 yılında milli gururumuz GÖKBEY helikopter ambulansımızda milletimizin hizmetinde olacak" dedi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/cumhurbaskani-erdogan-ambulans-toren-aa-2513533.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/cumhurbaskani-erdogan-ambulans-toren-aa-2513533.jpg" length="75477" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-milli-gururumuz-gokbey-2027de-milletimizin-hizmetinde-olacak-968132.html</link>
+<author>TRT Haber-AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/cumhurbaskani-erdogan-ambulans-toren-aa-2513533.jpg" class="type:primaryImage"/><h2>Cumhurbaşkanı Recep Tayyip Erdoğan, kara, hava ve deniz ambulanslarıyla en kritik anlarda vatandaşların yanında olduklarını belirterek, "Coğrafi engellerin, mesafelerin insan hayatının önüne geçmesine izin vermedik. 2027 yılında milli gururumuz GÖKBEY helikopter ambulansımızda milletimizin hizmetinde olacak" dedi.</h2><time class="op-published" dateTime="Mon, 28 Dec 2026 13:13:00 +0300">28/12/2026 13:13</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/gundem/yilbasi-oncesinde-81-ilde-es-zamanli-gida-denetimi-968093.html</guid>
+<pubDate>Mon, 28 Dec 2026 10:12:00 +0300</pubDate>
+<title>Yılbaşı öncesinde 81 ilde eş zamanlı gıda denetimi</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/denetim-aa-2513561.jpg"/>Tarım ve Orman Bakanı İbrahim Yumaklı, yeni yıla sayılı günler kala sofraların güvenilirliği için 81 ilde eş zamanlı gıda denetimlerinin sürdüğünü belirterek, "Vatandaşlarımızın sağlığını tehdit eden hiçbir olumsuzluğa geçit vermiyor, sıfır tolerans anlayışımızla sahada olmaya devam ediyoruz." ifadesini kullandı.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/denetim-aa-2513561.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/denetim-aa-2513561.jpg" length="112654" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/gundem/yilbasi-oncesinde-81-ilde-es-zamanli-gida-denetimi-968093.html</link>
+<author>TRT Haber</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/denetim-aa-2513561.jpg" class="type:primaryImage"/><h2>Tarım ve Orman Bakanı İbrahim Yumaklı, yeni yıla sayılı günler kala sofraların güvenilirliği için 81 ilde eş zamanlı gıda denetimlerinin sürdüğünü belirterek, "Vatandaşlarımızın sağlığını tehdit eden hiçbir olumsuzluğa geçit vermiyor, sıfır tolerans anlayışımızla sahada olmaya devam ediyoruz." ifadesini kullandı.</h2><time class="op-published" dateTime="Mon, 28 Dec 2026 10:12:00 +0300">28/12/2026 10:12</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+<item>
+<guid>https://www.trthaber.com/haber/dunya/trump-abd-kubayi-vurdu-968092.html</guid>
+<pubDate>Mon, 28 Dec 2026 10:14:00 +0300</pubDate>
+<title>Trump: ABD Küba'yı vurdu</title>
+<description><![CDATA[<img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/abd-kub-2513456.jpg"/>ABD Başkanı Donald Trump, Küba'ya yönelik askeri saldırı düzenlediklerini, Havana Limanı'ndaki askeri tesis ve donanma tersanesini imha ettiklerini açıkladı. Trump, Küba'nın karşılık vermesi halinde çok daha şiddetli bir saldırı düzenleyeceklerini söyledi.]]></description>
+<media:content url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/abd-kub-2513456.jpg" type="image/jpeg" expression="full" width="1280" height="720"/>
+<enclosure url="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/abd-kub-2513456.jpg" length="179533" type="image/jpeg"/>
+<link>https://www.trthaber.com/haber/dunya/trump-abd-kubayi-vurdu-968092.html</link>
+<author>AA</author>
+<content:encoded><![CDATA[<article><header><img src="https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/abd-kub-2513456.jpg" class="type:primaryImage"/><h2>ABD Başkanı Donald Trump, Küba'ya yönelik askeri saldırı düzenlediklerini, Havana Limanı'ndaki askeri tesis ve donanma tersanesini imha ettiklerini açıkladı. Trump, Küba'nın karşılık vermesi halinde çok daha şiddetli bir saldırı düzenleyeceklerini söyledi.</h2><time class="op-published" dateTime="Mon, 28 Dec 2026 10:14:00 +0300">28/12/2026 10:14</time></header><footer><small>© TRT HABER</small></footer></article>]]></content:encoded></item>
+</channel>
+</rss>

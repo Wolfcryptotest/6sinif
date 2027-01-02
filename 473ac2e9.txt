@@ -1,0 +1,729 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCV6zcRug6Hqp1UX_FdyUeBg"/>
+ <id>yt:channel:V6zcRug6Hqp1UX_FdyUeBg</id>
+ <yt:channelId>V6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+ <title>CNN TÜRK</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg"/>
+ <author>
+  <name>CNN TÜRK</name>
+  <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+ </author>
+ <published>2006-07-14T23:54:41+00:00</published>
+ <entry>
+  <id>yt:video:8u_BS7VULzA</id>
+  <yt:videoId>8u_BS7VULzA</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Hakan Fidan CNN TÜRK'te! &quot;Yarınki Tahran Ziyareti İptal&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=8u_BS7VULzA"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2027-01-02T18:00:24+00:00</published>
+  <updated>2027-01-02T18:03:03+00:00</updated>
+  <media:group>
+   <media:title>Hakan Fidan CNN TÜRK'te! &quot;Yarınki Tahran Ziyareti İptal&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/8u_BS7VULzA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/8u_BS7VULzA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Hakan Fidan CNN TÜRK'te! &quot;Yarınki Tahran Ziyareti İptal&quot;
+
+ABD SON DAKİKA
+İRAN SON DAKİKA
+İSRAİL SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#iran</media:description>
+   <media:community>
+    <media:starRating count="41" average="5.00" min="1" max="5"/>
+    <media:statistics views="874"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:TaWHyEhwXiY</id>
+  <yt:videoId>TaWHyEhwXiY</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>İran'dan Sıcak Açıklama: ABD Umman Büyükelçiliği Vuruldu!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=TaWHyEhwXiY"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2027-01-02T17:35:54+00:00</published>
+  <updated>2027-01-02T17:55:31+00:00</updated>
+  <media:group>
+   <media:title>İran'dan Sıcak Açıklama: ABD Umman Büyükelçiliği Vuruldu!</media:title>
+   <media:content url="https://www.youtube.com/v/TaWHyEhwXiY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/TaWHyEhwXiY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+İran'dan Sıcak Açıklama: ABD Umman Büyükelçiliği Vuruldu!
+
+ABD SON DAKİKA
+İRAN SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#iran</media:description>
+   <media:community>
+    <media:starRating count="47" average="5.00" min="1" max="5"/>
+    <media:statistics views="2263"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ZlyzHSDCU1Y</id>
+  <yt:videoId>ZlyzHSDCU1Y</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>ABD-İsrail Hangi İranlı Yetkilileri Hedef Aldı? Saldırılarda Kimler Öldü?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=ZlyzHSDCU1Y"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2027-01-02T17:00:29+00:00</published>
+  <updated>2027-01-02T17:27:41+00:00</updated>
+  <media:group>
+   <media:title>ABD-İsrail Hangi İranlı Yetkilileri Hedef Aldı? Saldırılarda Kimler Öldü?</media:title>
+   <media:content url="https://www.youtube.com/v/ZlyzHSDCU1Y?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/ZlyzHSDCU1Y/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+ABD-İsrail Hangi İranlı Yetkilileri Hedef Aldı? Saldırılarda Kimler Öldü?
+
+ABD SON DAKİKA
+İRAN SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#iran</media:description>
+   <media:community>
+    <media:starRating count="30" average="5.00" min="1" max="5"/>
+    <media:statistics views="1104"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:BM-eqSKd11A</id>
+  <yt:videoId>BM-eqSKd11A</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>SON DAKİKA🚨Trump'tan İran Açıklaması: Bu Savaş Olabilecek En İyi Şey!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=BM-eqSKd11A"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2027-01-02T16:31:55+00:00</published>
+  <updated>2027-01-02T17:28:42+00:00</updated>
+  <media:group>
+   <media:title>SON DAKİKA🚨Trump'tan İran Açıklaması: Bu Savaş Olabilecek En İyi Şey!</media:title>
+   <media:content url="https://www.youtube.com/v/BM-eqSKd11A?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/BM-eqSKd11A/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Trump'tan İran Açıklaması: Bu Savaş Olabilecek En İyi Şey!
+
+ABD SON DAKİKA
+İRAN SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#iran</media:description>
+   <media:community>
+    <media:starRating count="54" average="5.00" min="1" max="5"/>
+    <media:statistics views="2705"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:9irsaC4wydM</id>
+  <yt:videoId>9irsaC4wydM</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>2027'de Hangi Ücret Ne Oldu? Bankadan Markete İşte Yeni Tutarlar...</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=9irsaC4wydM"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2027-01-02T15:59:18+00:00</published>
+  <updated>2027-01-02T15:59:19+00:00</updated>
+  <media:group>
+   <media:title>2027'de Hangi Ücret Ne Oldu? Bankadan Markete İşte Yeni Tutarlar...</media:title>
+   <media:content url="https://www.youtube.com/v/9irsaC4wydM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/9irsaC4wydM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+2027'de Hangi Ücret Ne Oldu? Bankadan Markete İşte Yeni Tutarlar...
+
+2027 SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#2027</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="983"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ZhYKrByVHSQ</id>
+  <yt:videoId>ZhYKrByVHSQ</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>2027'nin Kazandıranı Ne Olacak? Altın Yükselecek Mi?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=ZhYKrByVHSQ"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2027-01-02T15:26:58+00:00</published>
+  <updated>2027-01-02T15:26:59+00:00</updated>
+  <media:group>
+   <media:title>2027'nin Kazandıranı Ne Olacak? Altın Yükselecek Mi?</media:title>
+   <media:content url="https://www.youtube.com/v/ZhYKrByVHSQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/ZhYKrByVHSQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+2027'nin Kazandıranı Ne Olacak? Altın Yükselecek Mi?
+
+ALTIN SON DAKİKA
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#altın</media:description>
+   <media:community>
+    <media:starRating count="13" average="5.00" min="1" max="5"/>
+    <media:statistics views="4255"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:pXbheO19VQU</id>
+  <yt:videoId>pXbheO19VQU</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>60 bine yakın ABD askeri bölgede: İran'da asıl savaş şimdi mi başlayacak? - Akıl Çemberi 01.01.2027</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=pXbheO19VQU"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2027-01-02T15:25:10+00:00</published>
+  <updated>2027-01-02T15:29:09+00:00</updated>
+  <media:group>
+   <media:title>60 bine yakın ABD askeri bölgede: İran'da asıl savaş şimdi mi başlayacak? - Akıl Çemberi 01.01.2027</media:title>
+   <media:content url="https://www.youtube.com/v/pXbheO19VQU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/pXbheO19VQU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+ABD/İsrail'in İran'a olası saldırısı öncesi sıcak gelişmeler Akıl Çemberi'nde değerlendirildi. Fulya Öztürk sordu; Ekonomiden Sorumlu eski Devlet Bakanı Dr. Masum Türker, Akademisyen Prof. Dr. Oytun Erbaş, Siyasal İletişimci-Yazar Nur Tuğba Aktay, emekli Kurmay Albay Dr. Çağlar Özer, Gazeteci Güngör Yavuzaslan, CNN TÜRK ABD Temsilcisi Yunus Paksoy ve CNN TÜRK İran Temsilcisi Muhammed Agayarlu yanıtladı.
+
+0:00 Giriş
+1:58 Dışişleri Bakanı Hakan Fidan pazar günü Tahran'a gidiyor
+17:25 Axios: Trump yeniden İran'ı vurabilir
+23:54 İngiltere: İran'dan personeli çektik
+32:06 İran'da teyakkuz: ABD her an vurabilir
+56:09 İran medyası: Hamaney'den ilk görüntü
+1:04:41 CENTCOM: İran'da 20'den fazla savaş gemisi hazır
+1:07:48 Pezeşkiyan: Isınmak için gaz kalmadı
+1:27:24 İran'da asıl savaş şimdi mi başlayacak?
+1:51:37 Bölgede 60.000'e yakın ABD askeri var
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#AkılÇemberi</media:description>
+   <media:community>
+    <media:starRating count="41" average="5.00" min="1" max="5"/>
+    <media:statistics views="4045"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:WfZuxOUBBk0</id>
+  <yt:videoId>WfZuxOUBBk0</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Ankara'dan &quot;Made In Europe&quot; Hamlesi: Türkiye de Dahil Olacak Mı? Mustafa Tuzcu CNN TÜRK'te Anlattı!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=WfZuxOUBBk0"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2027-01-02T14:30:16+00:00</published>
+  <updated>2027-01-02T15:18:57+00:00</updated>
+  <media:group>
+   <media:title>Ankara'dan &quot;Made In Europe&quot; Hamlesi: Türkiye de Dahil Olacak Mı? Mustafa Tuzcu CNN TÜRK'te Anlattı!</media:title>
+   <media:content url="https://www.youtube.com/v/WfZuxOUBBk0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/WfZuxOUBBk0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Ankara'dan &quot;Made In Europe&quot; Hamlesi: Türkiye de Dahil Olacak Mı? Mustafa Tuzcu CNN TÜRK'te Anlattı!
+
+SON DAKİKA AVRUPA HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#MadeInEurope</media:description>
+   <media:community>
+    <media:starRating count="44" average="5.00" min="1" max="5"/>
+    <media:statistics views="8681"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:7WR9D2cakZA</id>
+  <yt:videoId>7WR9D2cakZA</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>ABD Uçakları 30 Saat Uçup İran'ı Vurdu! CNN TÜRK Akıllı Ekranda: İşte Savaşın Detayları!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=7WR9D2cakZA"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2027-01-02T14:00:08+00:00</published>
+  <updated>2027-01-02T14:00:09+00:00</updated>
+  <media:group>
+   <media:title>ABD Uçakları 30 Saat Uçup İran'ı Vurdu! CNN TÜRK Akıllı Ekranda: İşte Savaşın Detayları!</media:title>
+   <media:content url="https://www.youtube.com/v/7WR9D2cakZA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/7WR9D2cakZA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+ABD Uçakları 30 Saat Uçup İran'ı Vurdu! CNN TÜRK Akıllı Ekranda: İşte Savaşın Detayları!
+
+SON DAKİKA ABD HABERLERİ
+SON DAKİKA İRAN HABERLERİ
+SON DAKİKA İSRAİL HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#İran 
+#İsrail 
+#ABD</media:description>
+   <media:community>
+    <media:starRating count="34" average="5.00" min="1" max="5"/>
+    <media:statistics views="10466"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:nOj9r1lhXg8</id>
+  <yt:videoId>nOj9r1lhXg8</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>ABD/İsrail ve İran Arasında Büyük Savaş! Kim, Nereyi, Nasıl Vurdu? Bekir Atacan Değerlendirdi!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=nOj9r1lhXg8"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2027-01-02T13:30:09+00:00</published>
+  <updated>2027-01-02T13:30:10+00:00</updated>
+  <media:group>
+   <media:title>ABD/İsrail ve İran Arasında Büyük Savaş! Kim, Nereyi, Nasıl Vurdu? Bekir Atacan Değerlendirdi!</media:title>
+   <media:content url="https://www.youtube.com/v/nOj9r1lhXg8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/nOj9r1lhXg8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+ABD/İsrail ve İran Arasında Büyük Savaş! Kim, Nereyi, Nasıl Vurdu? Bekir Atacan Değerlendirdi!
+
+SON DAKİKA ABD HABERLERİ
+SON DAKİKA İRAN HABERLERİ
+SON DAKİKA İSRAİL HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#İran 
+#İsrail 
+#ABD</media:description>
+   <media:community>
+    <media:starRating count="19" average="5.00" min="1" max="5"/>
+    <media:statistics views="6659"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:oXlFRoYN41s</id>
+  <yt:videoId>oXlFRoYN41s</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>Saldırılar Sürüyor, CNN TÜRK Sıcak Bölge İran'da! İran Ne Söylüyor? Muhammed Agayarlu Aktardı!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=oXlFRoYN41s"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2027-01-02T13:22:53+00:00</published>
+  <updated>2027-01-02T17:25:49+00:00</updated>
+  <media:group>
+   <media:title>Saldırılar Sürüyor, CNN TÜRK Sıcak Bölge İran'da! İran Ne Söylüyor? Muhammed Agayarlu Aktardı!</media:title>
+   <media:content url="https://www.youtube.com/v/oXlFRoYN41s?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/oXlFRoYN41s/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+Saldırılar Sürüyor, CNN TÜRK Sıcak Bölge İran'da! İran Ne Söylüyor? Muhammed Agayarlu Aktardı!
+
+SON DAKİKA ABD HABERLERİ
+SON DAKİKA İRAN HABERLERİ
+SON DAKİKA İSRAİL HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#İran 
+#İsrail 
+#ABD</media:description>
+   <media:community>
+    <media:starRating count="242" average="5.00" min="1" max="5"/>
+    <media:statistics views="43152"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Gz5n_osPujA</id>
+  <yt:videoId>Gz5n_osPujA</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>🚨ABD/İsrail-İran Savaşında Son Bilgiler: NELER OLUYOR? | CANLI HABER</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Gz5n_osPujA"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2027-01-02T13:20:43+00:00</published>
+  <updated>2027-01-02T17:20:05+00:00</updated>
+  <media:group>
+   <media:title>🚨ABD/İsrail-İran Savaşında Son Bilgiler: NELER OLUYOR? | CANLI HABER</media:title>
+   <media:content url="https://www.youtube.com/v/Gz5n_osPujA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/Gz5n_osPujA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#CANLI</media:description>
+   <media:community>
+    <media:starRating count="821" average="5.00" min="1" max="5"/>
+    <media:statistics views="307453"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:j1gvHMnE7QU</id>
+  <yt:videoId>j1gvHMnE7QU</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>🚨ARAKÇİ'DEN ÇOK ÖNEMLİ AÇIKLAMALAR: &quot;HAMANEY İYİ YAKINDA GÖRECEKSİNİZ&quot; | CANLI HABER</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=j1gvHMnE7QU"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2027-01-02T12:55:23+00:00</published>
+  <updated>2027-01-02T13:39:41+00:00</updated>
+  <media:group>
+   <media:title>🚨ARAKÇİ'DEN ÇOK ÖNEMLİ AÇIKLAMALAR: &quot;HAMANEY İYİ YAKINDA GÖRECEKSİNİZ&quot; | CANLI HABER</media:title>
+   <media:content url="https://www.youtube.com/v/j1gvHMnE7QU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/j1gvHMnE7QU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#CANLI</media:description>
+   <media:community>
+    <media:starRating count="387" average="5.00" min="1" max="5"/>
+    <media:statistics views="109108"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:71xWuE0Soyk</id>
+  <yt:videoId>71xWuE0Soyk</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>🚨YENİ GÖRÜNTÜ | İran/Kirmanşah'a Saldırının Görüntüsü Ortaya Çıktı!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=71xWuE0Soyk"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2027-01-02T12:44:38+00:00</published>
+  <updated>2027-01-02T17:26:15+00:00</updated>
+  <media:group>
+   <media:title>🚨YENİ GÖRÜNTÜ | İran/Kirmanşah'a Saldırının Görüntüsü Ortaya Çıktı!</media:title>
+   <media:content url="https://www.youtube.com/v/71xWuE0Soyk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/71xWuE0Soyk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+🚨YENİ GÖRÜNTÜ | İran/Kirmanşah'a Saldırının Görüntüsü Ortaya Çıktı!
+
+SON DAKİKA ABD HABERLERİ
+SON DAKİKA İRAN HABERLERİ
+SON DAKİKA İSRAİL HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#İran 
+#İsrail 
+#ABD</media:description>
+   <media:community>
+    <media:starRating count="44" average="5.00" min="1" max="5"/>
+    <media:statistics views="13686"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:r3oJVwigyzw</id>
+  <yt:videoId>r3oJVwigyzw</yt:videoId>
+  <yt:channelId>UCV6zcRug6Hqp1UX_FdyUeBg</yt:channelId>
+  <title>İran'da Nükleer-Petrol Tesisi Vuruldu! İsrail Duyurdu: &quot;Natanz Nükleer Tesisini Vurduk&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=r3oJVwigyzw"/>
+  <author>
+   <name>CNN TÜRK</name>
+   <uri>https://www.youtube.com/channel/UCV6zcRug6Hqp1UX_FdyUeBg</uri>
+  </author>
+  <published>2027-01-02T12:30:35+00:00</published>
+  <updated>2027-01-02T18:06:40+00:00</updated>
+  <media:group>
+   <media:title>İran'da Nükleer-Petrol Tesisi Vuruldu! İsrail Duyurdu: &quot;Natanz Nükleer Tesisini Vurduk&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/r3oJVwigyzw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/r3oJVwigyzw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haber ve Güncel Haberleri İlk Bilen Siz Olun...
+
+İran'da Nükleer-Petrol Tesisi Vuruldu! İsrail Duyurdu: &quot;Natanz Nükleer Tesisini Vurduk&quot;
+
+SON DAKİKA ABD HABERLERİ
+SON DAKİKA İRAN HABERLERİ
+SON DAKİKA İSRAİL HABERLERİ
+
+CNN TÜRK YOUTUBE KANALINA ABONE OL ➤ https://bit.ly/2LzuZ1H
+
+CNN TÜRK Canlı Yayın İçin Tıkla ➤ https://buff.ly/FQXX6Q6  | CANLI HABER
+
+➤TÜM PROGRAM İÇERİKLERİ İÇİN: https://www.cnnturk.com/tv
+➤http://twitter.com/cnnturk
+➤https://twitter.com/cnnturkprogram
+➤https://www.facebook.com/cnnturk
+➤https://www.facebook.com/cnnturkprogramlar
+➤https://www.instagram.com/cnnturk
+➤http://youtube.com/cnnturk
+➤Google News: https://buff.ly/47rtuxi
+
+7 gün 24 saat haber canlı yayınla size ulaşıyor! CNN TÜRK YouTube kanalına abone olarak son dakika haberlerini ilk siz öğrenin! En son haberler, güncel gelişmeler ve uzman yorumcuların haber analizleri CNN TÜRK ekranında canlı yayın ile izleyicisiyle buluşuyor. Sahadan haberler ve tartışma programları ile zirveyi bırakmayan CNN TÜRK'ün YouTube kanalına hemen abone olabilirsiniz. 
+
+#Haber
+#Sondakika
+#İran 
+#İsrail 
+#ABD</media:description>
+   <media:community>
+    <media:starRating count="28" average="5.00" min="1" max="5"/>
+    <media:statistics views="4974"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

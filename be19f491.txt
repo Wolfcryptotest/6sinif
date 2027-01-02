@@ -1,0 +1,913 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCKQhfw-lzz0uKnE1fY1PsAA"/>
+ <id>yt:channel:KQhfw-lzz0uKnE1fY1PsAA</id>
+ <yt:channelId>KQhfw-lzz0uKnE1fY1PsAA</yt:channelId>
+ <title>A Haber</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA"/>
+ <author>
+  <name>A Haber</name>
+  <uri>https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA</uri>
+ </author>
+ <published>2011-11-25T14:46:44+00:00</published>
+ <entry>
+  <id>yt:video:spVdUcBAa_Y</id>
+  <yt:videoId>spVdUcBAa_Y</yt:videoId>
+  <yt:channelId>UCKQhfw-lzz0uKnE1fY1PsAA</yt:channelId>
+  <title>Devlet Bahçeli'den Özgür Özel'e &quot;Anayasa&quot; Çağrısı! | A Haber</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=spVdUcBAa_Y"/>
+  <author>
+   <name>A Haber</name>
+   <uri>https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA</uri>
+  </author>
+  <published>2026-12-07T20:54:16+00:00</published>
+  <updated>2026-12-07T20:54:16+00:00</updated>
+  <media:group>
+   <media:title>Devlet Bahçeli'den Özgür Özel'e &quot;Anayasa&quot; Çağrısı! | A Haber</media:title>
+   <media:content url="https://www.youtube.com/v/spVdUcBAa_Y?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/spVdUcBAa_Y/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haberleri ve Güncel Haberler
+#Haber #SonDakika #AHaber #Canlı #Gündem
+
+Devlet Bahçeli'den Özgür Özel'e &quot;Anayasa&quot; Çağrısı! | A Haber
+
+🔔 Dünyadan ve Türkiye'den en güncel haberlere anında ulaşmak için A Haber YouTube kanalına abone olup bildirimleri açabilirsiniz.
+
+🔔A Haber YouTube kanalına abone olmak için;
+►https://turkuvazvideo.com/lslc2l
+
+🔔A Haber YouTube kanalına üye olmak için;
+https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA/join
+
+
+📌#Haber #AHaber #sondakika oynatma listesini izlemek için: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugpo1Dpbg69QXKXpZhzLwWtd
+📌Gece Ajansı: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoZSJ3pqFCwKV3VpeAdirRz
+📌Arka Plan: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrOUJ4GeSMjLFu2b115r5oE
+📌Melih Altınok ile Sebep Sonuç: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugo48S27p4p7O6LAQ9kdbHGh
+📌Memleket Meselesi: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrZXFDvC1UzqD0t1CWNPhMq
+📌Canan Barlas İle Gündem: https://www.youtube.com/playlist?list=PLi8qaM3d2UgqEiaSsD-imaecjRrgt9yCP
+📌Satır Arası: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoVBw9kYrlXAKI9avqZes7P
+📌Aklın Yolu: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugr6cY6TyOjzbcnt9Rp98opZ
+📌Perspektif: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoHh2_UUe9qBJhjDYAnx7zL
+📌Analiz: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrIKKa-HSUohv5oV30FbBVD
+
+A Haber Resmi Web Sitesi
+► https://www.ahaber.com.tr
+
+Sosyal Medya Adreslerimiz
+► https://facebook.com/ahaber.com.tr
+► https://twitter.com/ahaber
+► https://instagram.com/tvahaber
+► https://tiktok.com/@ahaber
+► http://t.me/ahabercomtr 
+
+#AHaber
+#Haber
+#SonDakika</media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="163"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:I5iBzkTEJfU</id>
+  <yt:videoId>I5iBzkTEJfU</yt:videoId>
+  <yt:channelId>UCKQhfw-lzz0uKnE1fY1PsAA</yt:channelId>
+  <title>Eisenkot Güven Oylamasından Geçer Mi? | A Haber</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=I5iBzkTEJfU"/>
+  <author>
+   <name>A Haber</name>
+   <uri>https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA</uri>
+  </author>
+  <published>2026-12-07T20:41:24+00:00</published>
+  <updated>2026-12-07T20:41:25+00:00</updated>
+  <media:group>
+   <media:title>Eisenkot Güven Oylamasından Geçer Mi? | A Haber</media:title>
+   <media:content url="https://www.youtube.com/v/I5iBzkTEJfU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/I5iBzkTEJfU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haberleri ve Güncel Haberler
+#Haber #SonDakika #AHaber #Canlı #Gündem
+
+Eisenkot Güven Oylamasından Geçer Mi? | A Haber
+
+🔔 Dünyadan ve Türkiye'den en güncel haberlere anında ulaşmak için A Haber YouTube kanalına abone olup bildirimleri açabilirsiniz.
+
+🔔A Haber YouTube kanalına abone olmak için;
+►https://turkuvazvideo.com/lslc2l
+
+🔔A Haber YouTube kanalına üye olmak için;
+https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA/join
+
+
+📌#Haber #AHaber #sondakika oynatma listesini izlemek için: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugpo1Dpbg69QXKXpZhzLwWtd
+📌Gece Ajansı: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoZSJ3pqFCwKV3VpeAdirRz
+📌Arka Plan: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrOUJ4GeSMjLFu2b115r5oE
+📌Melih Altınok ile Sebep Sonuç: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugo48S27p4p7O6LAQ9kdbHGh
+📌Memleket Meselesi: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrZXFDvC1UzqD0t1CWNPhMq
+📌Canan Barlas İle Gündem: https://www.youtube.com/playlist?list=PLi8qaM3d2UgqEiaSsD-imaecjRrgt9yCP
+📌Satır Arası: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoVBw9kYrlXAKI9avqZes7P
+📌Aklın Yolu: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugr6cY6TyOjzbcnt9Rp98opZ
+📌Perspektif: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoHh2_UUe9qBJhjDYAnx7zL
+📌Analiz: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrIKKa-HSUohv5oV30FbBVD
+
+A Haber Resmi Web Sitesi
+► https://www.ahaber.com.tr
+
+Sosyal Medya Adreslerimiz
+► https://facebook.com/ahaber.com.tr
+► https://twitter.com/ahaber
+► https://instagram.com/tvahaber
+► https://tiktok.com/@ahaber
+► http://t.me/ahabercomtr 
+
+#AHaber
+#Haber
+#SonDakika</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="138"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:TSPp8v4dPcY</id>
+  <yt:videoId>TSPp8v4dPcY</yt:videoId>
+  <yt:channelId>UCKQhfw-lzz0uKnE1fY1PsAA</yt:channelId>
+  <title>İsrail'de Yönetim Değişiyor, Ne Fark Edecek? | A Haber</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=TSPp8v4dPcY"/>
+  <author>
+   <name>A Haber</name>
+   <uri>https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA</uri>
+  </author>
+  <published>2026-12-07T20:10:06+00:00</published>
+  <updated>2026-12-07T21:01:01+00:00</updated>
+  <media:group>
+   <media:title>İsrail'de Yönetim Değişiyor, Ne Fark Edecek? | A Haber</media:title>
+   <media:content url="https://www.youtube.com/v/TSPp8v4dPcY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/TSPp8v4dPcY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haberleri ve Güncel Haberler
+#Haber #SonDakika #AHaber #Canlı #Gündem
+
+İsrail'de Yönetim Değişiyor, Ne Fark Edecek? | A Haber
+
+🔔 Dünyadan ve Türkiye'den en güncel haberlere anında ulaşmak için A Haber YouTube kanalına abone olup bildirimleri açabilirsiniz.
+
+🔔A Haber YouTube kanalına abone olmak için;
+►https://turkuvazvideo.com/lslc2l
+
+🔔A Haber YouTube kanalına üye olmak için;
+https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA/join
+
+
+📌#Haber #AHaber #sondakika oynatma listesini izlemek için: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugpo1Dpbg69QXKXpZhzLwWtd
+📌Gece Ajansı: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoZSJ3pqFCwKV3VpeAdirRz
+📌Arka Plan: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrOUJ4GeSMjLFu2b115r5oE
+📌Melih Altınok ile Sebep Sonuç: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugo48S27p4p7O6LAQ9kdbHGh
+📌Memleket Meselesi: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrZXFDvC1UzqD0t1CWNPhMq
+📌Canan Barlas İle Gündem: https://www.youtube.com/playlist?list=PLi8qaM3d2UgqEiaSsD-imaecjRrgt9yCP
+📌Satır Arası: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoVBw9kYrlXAKI9avqZes7P
+📌Aklın Yolu: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugr6cY6TyOjzbcnt9Rp98opZ
+📌Perspektif: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoHh2_UUe9qBJhjDYAnx7zL
+📌Analiz: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrIKKa-HSUohv5oV30FbBVD
+
+A Haber Resmi Web Sitesi
+► https://www.ahaber.com.tr
+
+Sosyal Medya Adreslerimiz
+► https://facebook.com/ahaber.com.tr
+► https://twitter.com/ahaber
+► https://instagram.com/tvahaber
+► https://tiktok.com/@ahaber
+► http://t.me/ahabercomtr 
+
+#AHaber
+#Haber
+#SonDakika</media:description>
+   <media:community>
+    <media:starRating count="22" average="5.00" min="1" max="5"/>
+    <media:statistics views="635"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:c0Dig8W8dgE</id>
+  <yt:videoId>c0Dig8W8dgE</yt:videoId>
+  <yt:channelId>UCKQhfw-lzz0uKnE1fY1PsAA</yt:channelId>
+  <title>Eisenkot'un Netanyahu'dan Farkı Var Mı? İsrail'de İktidar Yarışı! | A Haber</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=c0Dig8W8dgE"/>
+  <author>
+   <name>A Haber</name>
+   <uri>https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA</uri>
+  </author>
+  <published>2026-12-07T20:06:41+00:00</published>
+  <updated>2026-12-07T20:06:41+00:00</updated>
+  <media:group>
+   <media:title>Eisenkot'un Netanyahu'dan Farkı Var Mı? İsrail'de İktidar Yarışı! | A Haber</media:title>
+   <media:content url="https://www.youtube.com/v/c0Dig8W8dgE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/c0Dig8W8dgE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haberleri ve Güncel Haberler
+#Haber #SonDakika #AHaber #Canlı #Gündem
+
+Eisenkot'un Netanyahu'dan Farkı Var Mı? İsrail'de İktidar Yarışı! | A Haber
+
+🔔 Dünyadan ve Türkiye'den en güncel haberlere anında ulaşmak için A Haber YouTube kanalına abone olup bildirimleri açabilirsiniz.
+
+🔔A Haber YouTube kanalına abone olmak için;
+►https://turkuvazvideo.com/lslc2l
+
+🔔A Haber YouTube kanalına üye olmak için;
+https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA/join
+
+
+📌#Haber #AHaber #sondakika oynatma listesini izlemek için: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugpo1Dpbg69QXKXpZhzLwWtd
+📌Gece Ajansı: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoZSJ3pqFCwKV3VpeAdirRz
+📌Arka Plan: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrOUJ4GeSMjLFu2b115r5oE
+📌Melih Altınok ile Sebep Sonuç: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugo48S27p4p7O6LAQ9kdbHGh
+📌Memleket Meselesi: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrZXFDvC1UzqD0t1CWNPhMq
+📌Canan Barlas İle Gündem: https://www.youtube.com/playlist?list=PLi8qaM3d2UgqEiaSsD-imaecjRrgt9yCP
+📌Satır Arası: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoVBw9kYrlXAKI9avqZes7P
+📌Aklın Yolu: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugr6cY6TyOjzbcnt9Rp98opZ
+📌Perspektif: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoHh2_UUe9qBJhjDYAnx7zL
+📌Analiz: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrIKKa-HSUohv5oV30FbBVD
+
+A Haber Resmi Web Sitesi
+► https://www.ahaber.com.tr
+
+Sosyal Medya Adreslerimiz
+► https://facebook.com/ahaber.com.tr
+► https://twitter.com/ahaber
+► https://instagram.com/tvahaber
+► https://tiktok.com/@ahaber
+► http://t.me/ahabercomtr 
+
+#AHaber
+#Haber
+#SonDakika</media:description>
+   <media:community>
+    <media:starRating count="10" average="5.00" min="1" max="5"/>
+    <media:statistics views="393"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:IrImdBJBoPM</id>
+  <yt:videoId>IrImdBJBoPM</yt:videoId>
+  <yt:channelId>UCKQhfw-lzz0uKnE1fY1PsAA</yt:channelId>
+  <title>S-400 Ve F-35 Süreci Nasıl Şekillenecek? | A Haber</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=IrImdBJBoPM"/>
+  <author>
+   <name>A Haber</name>
+   <uri>https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA</uri>
+  </author>
+  <published>2026-12-07T20:05:20+00:00</published>
+  <updated>2026-12-07T20:33:00+00:00</updated>
+  <media:group>
+   <media:title>S-400 Ve F-35 Süreci Nasıl Şekillenecek? | A Haber</media:title>
+   <media:content url="https://www.youtube.com/v/IrImdBJBoPM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/IrImdBJBoPM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haberleri ve Güncel Haberler
+#Haber #SonDakika #AHaber #Canlı #Gündem
+
+S-400 Ve F-35 Süreci Nasıl Şekillenecek? | A Haber
+
+🔔 Dünyadan ve Türkiye'den en güncel haberlere anında ulaşmak için A Haber YouTube kanalına abone olup bildirimleri açabilirsiniz.
+
+🔔A Haber YouTube kanalına abone olmak için;
+►https://turkuvazvideo.com/lslc2l
+
+🔔A Haber YouTube kanalına üye olmak için;
+https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA/join
+
+
+📌#Haber #AHaber #sondakika oynatma listesini izlemek için: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugpo1Dpbg69QXKXpZhzLwWtd
+📌Gece Ajansı: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoZSJ3pqFCwKV3VpeAdirRz
+📌Arka Plan: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrOUJ4GeSMjLFu2b115r5oE
+📌Melih Altınok ile Sebep Sonuç: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugo48S27p4p7O6LAQ9kdbHGh
+📌Memleket Meselesi: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrZXFDvC1UzqD0t1CWNPhMq
+📌Canan Barlas İle Gündem: https://www.youtube.com/playlist?list=PLi8qaM3d2UgqEiaSsD-imaecjRrgt9yCP
+📌Satır Arası: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoVBw9kYrlXAKI9avqZes7P
+📌Aklın Yolu: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugr6cY6TyOjzbcnt9Rp98opZ
+📌Perspektif: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoHh2_UUe9qBJhjDYAnx7zL
+📌Analiz: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrIKKa-HSUohv5oV30FbBVD
+
+A Haber Resmi Web Sitesi
+► https://www.ahaber.com.tr
+
+Sosyal Medya Adreslerimiz
+► https://facebook.com/ahaber.com.tr
+► https://twitter.com/ahaber
+► https://instagram.com/tvahaber
+► https://tiktok.com/@ahaber
+► http://t.me/ahabercomtr 
+
+#AHaber
+#Haber
+#SonDakika</media:description>
+   <media:community>
+    <media:starRating count="12" average="5.00" min="1" max="5"/>
+    <media:statistics views="341"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:bqT2K4RniFY</id>
+  <yt:videoId>bqT2K4RniFY</yt:videoId>
+  <yt:channelId>UCKQhfw-lzz0uKnE1fY1PsAA</yt:channelId>
+  <title>S-400'lerde Formül Ne, Hangi Ülkeye Gidecek? | A Haber</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=bqT2K4RniFY"/>
+  <author>
+   <name>A Haber</name>
+   <uri>https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA</uri>
+  </author>
+  <published>2026-12-07T19:08:16+00:00</published>
+  <updated>2026-12-07T19:47:36+00:00</updated>
+  <media:group>
+   <media:title>S-400'lerde Formül Ne, Hangi Ülkeye Gidecek? | A Haber</media:title>
+   <media:content url="https://www.youtube.com/v/bqT2K4RniFY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/bqT2K4RniFY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haberleri ve Güncel Haberler
+#Haber #SonDakika #AHaber #Canlı #Gündem
+
+S-400'lerde Formül Ne, Hangi Ülkeye Gidecek? | A Haber
+
+🔔 Dünyadan ve Türkiye'den en güncel haberlere anında ulaşmak için A Haber YouTube kanalına abone olup bildirimleri açabilirsiniz.
+
+🔔A Haber YouTube kanalına abone olmak için;
+►https://turkuvazvideo.com/lslc2l
+
+🔔A Haber YouTube kanalına üye olmak için;
+https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA/join
+
+
+📌#Haber #AHaber #sondakika oynatma listesini izlemek için: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugpo1Dpbg69QXKXpZhzLwWtd
+📌Gece Ajansı: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoZSJ3pqFCwKV3VpeAdirRz
+📌Arka Plan: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrOUJ4GeSMjLFu2b115r5oE
+📌Melih Altınok ile Sebep Sonuç: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugo48S27p4p7O6LAQ9kdbHGh
+📌Memleket Meselesi: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrZXFDvC1UzqD0t1CWNPhMq
+📌Canan Barlas İle Gündem: https://www.youtube.com/playlist?list=PLi8qaM3d2UgqEiaSsD-imaecjRrgt9yCP
+📌Satır Arası: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoVBw9kYrlXAKI9avqZes7P
+📌Aklın Yolu: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugr6cY6TyOjzbcnt9Rp98opZ
+📌Perspektif: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoHh2_UUe9qBJhjDYAnx7zL
+📌Analiz: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrIKKa-HSUohv5oV30FbBVD
+
+A Haber Resmi Web Sitesi
+► https://www.ahaber.com.tr
+
+Sosyal Medya Adreslerimiz
+► https://facebook.com/ahaber.com.tr
+► https://twitter.com/ahaber
+► https://instagram.com/tvahaber
+► https://tiktok.com/@ahaber
+► http://t.me/ahabercomtr 
+
+#AHaber
+#Haber
+#SonDakika</media:description>
+   <media:community>
+    <media:starRating count="24" average="5.00" min="1" max="5"/>
+    <media:statistics views="1424"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:OZIC9CFRTdY</id>
+  <yt:videoId>OZIC9CFRTdY</yt:videoId>
+  <yt:channelId>UCKQhfw-lzz0uKnE1fY1PsAA</yt:channelId>
+  <title>Türk Savunması Meydan Okuyor: Sıradaki Hamle Ne? | A Haber</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=OZIC9CFRTdY"/>
+  <author>
+   <name>A Haber</name>
+   <uri>https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA</uri>
+  </author>
+  <published>2026-12-07T18:56:38+00:00</published>
+  <updated>2026-12-07T20:12:49+00:00</updated>
+  <media:group>
+   <media:title>Türk Savunması Meydan Okuyor: Sıradaki Hamle Ne? | A Haber</media:title>
+   <media:content url="https://www.youtube.com/v/OZIC9CFRTdY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/OZIC9CFRTdY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haberleri ve Güncel Haberler
+#Haber #SonDakika #AHaber #Canlı #Gündem
+
+Türk Savunması Meydan Okuyor: Sıradaki Hamle Ne? | A Haber
+
+🔔 Dünyadan ve Türkiye'den en güncel haberlere anında ulaşmak için A Haber YouTube kanalına abone olup bildirimleri açabilirsiniz.
+
+🔔A Haber YouTube kanalına abone olmak için;
+►https://turkuvazvideo.com/lslc2l
+
+🔔A Haber YouTube kanalına üye olmak için;
+https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA/join
+
+
+📌#Haber #AHaber #sondakika oynatma listesini izlemek için: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugpo1Dpbg69QXKXpZhzLwWtd
+📌Gece Ajansı: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoZSJ3pqFCwKV3VpeAdirRz
+📌Arka Plan: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrOUJ4GeSMjLFu2b115r5oE
+📌Melih Altınok ile Sebep Sonuç: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugo48S27p4p7O6LAQ9kdbHGh
+📌Memleket Meselesi: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrZXFDvC1UzqD0t1CWNPhMq
+📌Canan Barlas İle Gündem: https://www.youtube.com/playlist?list=PLi8qaM3d2UgqEiaSsD-imaecjRrgt9yCP
+📌Satır Arası: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoVBw9kYrlXAKI9avqZes7P
+📌Aklın Yolu: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugr6cY6TyOjzbcnt9Rp98opZ
+📌Perspektif: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoHh2_UUe9qBJhjDYAnx7zL
+📌Analiz: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrIKKa-HSUohv5oV30FbBVD
+
+A Haber Resmi Web Sitesi
+► https://www.ahaber.com.tr
+
+Sosyal Medya Adreslerimiz
+► https://facebook.com/ahaber.com.tr
+► https://twitter.com/ahaber
+► https://instagram.com/tvahaber
+► https://tiktok.com/@ahaber
+► http://t.me/ahabercomtr 
+
+#AHaber
+#Haber
+#SonDakika</media:description>
+   <media:community>
+    <media:starRating count="19" average="5.00" min="1" max="5"/>
+    <media:statistics views="1562"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:qMWr8Lw2TFc</id>
+  <yt:videoId>qMWr8Lw2TFc</yt:videoId>
+  <yt:channelId>UCKQhfw-lzz0uKnE1fY1PsAA</yt:channelId>
+  <title>Başkan Erdoğan'dan Muhalefete S-400 Tepkisi! | A Haber</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=qMWr8Lw2TFc"/>
+  <author>
+   <name>A Haber</name>
+   <uri>https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA</uri>
+  </author>
+  <published>2026-12-07T18:32:25+00:00</published>
+  <updated>2026-12-07T18:34:59+00:00</updated>
+  <media:group>
+   <media:title>Başkan Erdoğan'dan Muhalefete S-400 Tepkisi! | A Haber</media:title>
+   <media:content url="https://www.youtube.com/v/qMWr8Lw2TFc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/qMWr8Lw2TFc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haberleri ve Güncel Haberler
+#Haber #SonDakika #AHaber #Canlı #Gündem
+
+Başkan Erdoğan'dan Muhalefete S-400 Tepkisi! | A Haber
+
+🔔 Dünyadan ve Türkiye'den en güncel haberlere anında ulaşmak için A Haber YouTube kanalına abone olup bildirimleri açabilirsiniz.
+
+🔔A Haber YouTube kanalına abone olmak için;
+►https://turkuvazvideo.com/lslc2l
+
+🔔A Haber YouTube kanalına üye olmak için;
+https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA/join
+
+
+📌#Haber #AHaber #sondakika oynatma listesini izlemek için: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugpo1Dpbg69QXKXpZhzLwWtd
+📌Gece Ajansı: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoZSJ3pqFCwKV3VpeAdirRz
+📌Arka Plan: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrOUJ4GeSMjLFu2b115r5oE
+📌Melih Altınok ile Sebep Sonuç: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugo48S27p4p7O6LAQ9kdbHGh
+📌Memleket Meselesi: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrZXFDvC1UzqD0t1CWNPhMq
+📌Canan Barlas İle Gündem: https://www.youtube.com/playlist?list=PLi8qaM3d2UgqEiaSsD-imaecjRrgt9yCP
+📌Satır Arası: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoVBw9kYrlXAKI9avqZes7P
+📌Aklın Yolu: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugr6cY6TyOjzbcnt9Rp98opZ
+📌Perspektif: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoHh2_UUe9qBJhjDYAnx7zL
+📌Analiz: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrIKKa-HSUohv5oV30FbBVD
+
+A Haber Resmi Web Sitesi
+► https://www.ahaber.com.tr
+
+Sosyal Medya Adreslerimiz
+► https://facebook.com/ahaber.com.tr
+► https://twitter.com/ahaber
+► https://instagram.com/tvahaber
+► https://tiktok.com/@ahaber
+► http://t.me/ahabercomtr 
+
+#AHaber
+#Haber
+#SonDakika</media:description>
+   <media:community>
+    <media:starRating count="39" average="5.00" min="1" max="5"/>
+    <media:statistics views="3850"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:BuDMN4EtpLM</id>
+  <yt:videoId>BuDMN4EtpLM</yt:videoId>
+  <yt:channelId>UCKQhfw-lzz0uKnE1fY1PsAA</yt:channelId>
+  <title>Bartın'da Maden Ocağında Patlama! | Akşam Ajansı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=BuDMN4EtpLM"/>
+  <author>
+   <name>A Haber</name>
+   <uri>https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA</uri>
+  </author>
+  <published>2026-12-07T18:11:56+00:00</published>
+  <updated>2026-12-07T20:56:03+00:00</updated>
+  <media:group>
+   <media:title>Bartın'da Maden Ocağında Patlama! | Akşam Ajansı</media:title>
+   <media:content url="https://www.youtube.com/v/BuDMN4EtpLM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/BuDMN4EtpLM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haberleri ve Güncel Haberler
+#Haber #SonDakika #AHaber #Canlı #Gündem
+
+Bartın'da Maden Ocağında Patlama! | Akşam Ajansı
+
+🔔 Dünyadan ve Türkiye'den en güncel haberlere anında ulaşmak için A Haber YouTube kanalına abone olup bildirimleri açabilirsiniz.
+
+🔔A Haber YouTube kanalına abone olmak için;
+►https://turkuvazvideo.com/lslc2l
+
+🔔A Haber YouTube kanalına üye olmak için;
+https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA/join
+
+
+📌#Haber #AHaber #sondakika oynatma listesini izlemek için: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugpo1Dpbg69QXKXpZhzLwWtd
+📌Gece Ajansı: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoZSJ3pqFCwKV3VpeAdirRz
+📌Arka Plan: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrOUJ4GeSMjLFu2b115r5oE
+📌Melih Altınok ile Sebep Sonuç: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugo48S27p4p7O6LAQ9kdbHGh
+📌Memleket Meselesi: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrZXFDvC1UzqD0t1CWNPhMq
+📌Canan Barlas İle Gündem: https://www.youtube.com/playlist?list=PLi8qaM3d2UgqEiaSsD-imaecjRrgt9yCP
+📌Satır Arası: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoVBw9kYrlXAKI9avqZes7P
+📌Aklın Yolu: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugr6cY6TyOjzbcnt9Rp98opZ
+📌Perspektif: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoHh2_UUe9qBJhjDYAnx7zL
+📌Analiz: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrIKKa-HSUohv5oV30FbBVD
+
+A Haber Resmi Web Sitesi
+► https://www.ahaber.com.tr
+
+Sosyal Medya Adreslerimiz
+► https://facebook.com/ahaber.com.tr
+► https://twitter.com/ahaber
+► https://instagram.com/tvahaber
+► https://tiktok.com/@ahaber
+► http://t.me/ahabercomtr 
+
+#AHaber
+#Haber
+#SonDakika</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="1615"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:wZoffvHDnEY</id>
+  <yt:videoId>wZoffvHDnEY</yt:videoId>
+  <yt:channelId>UCKQhfw-lzz0uKnE1fY1PsAA</yt:channelId>
+  <title>Bartın'da Maden Ocağında Patlama! #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/wZoffvHDnEY"/>
+  <author>
+   <name>A Haber</name>
+   <uri>https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA</uri>
+  </author>
+  <published>2026-12-07T18:09:16+00:00</published>
+  <updated>2026-12-07T18:12:47+00:00</updated>
+  <media:group>
+   <media:title>Bartın'da Maden Ocağında Patlama! #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/wZoffvHDnEY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/wZoffvHDnEY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haberleri ve Güncel Haberler
+#Haber #SonDakika #AHaber #Canlı #Gündem
+
+Bartın'da Maden Ocağında Patlama! #shorts 
+
+🔔 Dünyadan ve Türkiye'den en güncel haberlere anında ulaşmak için A Haber YouTube kanalına abone olup bildirimleri açabilirsiniz.
+
+🔔A Haber YouTube kanalına abone olmak için;
+►https://turkuvazvideo.com/lslc2l
+
+🔔A Haber YouTube kanalına üye olmak için;
+https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA/join
+
+
+📌#Haber #AHaber #sondakika oynatma listesini izlemek için: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugpo1Dpbg69QXKXpZhzLwWtd
+📌Gece Ajansı: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoZSJ3pqFCwKV3VpeAdirRz
+📌Arka Plan: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrOUJ4GeSMjLFu2b115r5oE
+📌Melih Altınok ile Sebep Sonuç: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugo48S27p4p7O6LAQ9kdbHGh
+📌Memleket Meselesi: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrZXFDvC1UzqD0t1CWNPhMq
+📌Canan Barlas İle Gündem: https://www.youtube.com/playlist?list=PLi8qaM3d2UgqEiaSsD-imaecjRrgt9yCP
+📌Satır Arası: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoVBw9kYrlXAKI9avqZes7P
+📌Aklın Yolu: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugr6cY6TyOjzbcnt9Rp98opZ
+📌Perspektif: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoHh2_UUe9qBJhjDYAnx7zL
+📌Analiz: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrIKKa-HSUohv5oV30FbBVD
+
+A Haber Resmi Web Sitesi
+► https://www.ahaber.com.tr
+
+Sosyal Medya Adreslerimiz
+► https://facebook.com/ahaber.com.tr
+► https://twitter.com/ahaber
+► https://instagram.com/tvahaber
+► https://tiktok.com/@ahaber
+► http://t.me/ahabercomtr 
+
+#AHaber
+#Haber
+#SonDakika</media:description>
+   <media:community>
+    <media:starRating count="37" average="5.00" min="1" max="5"/>
+    <media:statistics views="5752"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:tlRc1tIXGe0</id>
+  <yt:videoId>tlRc1tIXGe0</yt:videoId>
+  <yt:channelId>UCKQhfw-lzz0uKnE1fY1PsAA</yt:channelId>
+  <title>Bartın Valisinden Patlamaya Dair İlk Açıklama! #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/tlRc1tIXGe0"/>
+  <author>
+   <name>A Haber</name>
+   <uri>https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA</uri>
+  </author>
+  <published>2026-12-07T18:08:05+00:00</published>
+  <updated>2026-12-07T18:17:17+00:00</updated>
+  <media:group>
+   <media:title>Bartın Valisinden Patlamaya Dair İlk Açıklama! #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/tlRc1tIXGe0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/tlRc1tIXGe0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haberleri ve Güncel Haberler
+#Haber #SonDakika #AHaber #Canlı #Gündem
+
+Bartın Valisinden Patlamaya Dair İlk Açıklama! #shorts 
+
+🔔 Dünyadan ve Türkiye'den en güncel haberlere anında ulaşmak için A Haber YouTube kanalına abone olup bildirimleri açabilirsiniz.
+
+🔔A Haber YouTube kanalına abone olmak için;
+►https://turkuvazvideo.com/lslc2l
+
+🔔A Haber YouTube kanalına üye olmak için;
+https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA/join
+
+
+📌#Haber #AHaber #sondakika oynatma listesini izlemek için: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugpo1Dpbg69QXKXpZhzLwWtd
+📌Gece Ajansı: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoZSJ3pqFCwKV3VpeAdirRz
+📌Arka Plan: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrOUJ4GeSMjLFu2b115r5oE
+📌Melih Altınok ile Sebep Sonuç: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugo48S27p4p7O6LAQ9kdbHGh
+📌Memleket Meselesi: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrZXFDvC1UzqD0t1CWNPhMq
+📌Canan Barlas İle Gündem: https://www.youtube.com/playlist?list=PLi8qaM3d2UgqEiaSsD-imaecjRrgt9yCP
+📌Satır Arası: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoVBw9kYrlXAKI9avqZes7P
+📌Aklın Yolu: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugr6cY6TyOjzbcnt9Rp98opZ
+📌Perspektif: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoHh2_UUe9qBJhjDYAnx7zL
+📌Analiz: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrIKKa-HSUohv5oV30FbBVD
+
+A Haber Resmi Web Sitesi
+► https://www.ahaber.com.tr
+
+Sosyal Medya Adreslerimiz
+► https://facebook.com/ahaber.com.tr
+► https://twitter.com/ahaber
+► https://instagram.com/tvahaber
+► https://tiktok.com/@ahaber
+► http://t.me/ahabercomtr 
+
+#AHaber
+#Haber
+#SonDakika</media:description>
+   <media:community>
+    <media:starRating count="46" average="5.00" min="1" max="5"/>
+    <media:statistics views="6065"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:TF_d1A9Au-Q</id>
+  <yt:videoId>TF_d1A9Au-Q</yt:videoId>
+  <yt:channelId>UCKQhfw-lzz0uKnE1fY1PsAA</yt:channelId>
+  <title>Eurofıghter'ı Uçuran İlk Türk Pilot Tarih Yazdı! | A Haber</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=TF_d1A9Au-Q"/>
+  <author>
+   <name>A Haber</name>
+   <uri>https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA</uri>
+  </author>
+  <published>2026-12-07T18:00:33+00:00</published>
+  <updated>2026-12-07T18:00:33+00:00</updated>
+  <media:group>
+   <media:title>Eurofıghter'ı Uçuran İlk Türk Pilot Tarih Yazdı! | A Haber</media:title>
+   <media:content url="https://www.youtube.com/v/TF_d1A9Au-Q?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/TF_d1A9Au-Q/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haberleri ve Güncel Haberler
+#Haber #SonDakika #AHaber #Canlı #Gündem
+
+Eurofıghter'ı Uçuran İlk Türk Pilot Tarih Yazdı! | A Haber
+
+🔔 Dünyadan ve Türkiye'den en güncel haberlere anında ulaşmak için A Haber YouTube kanalına abone olup bildirimleri açabilirsiniz.
+
+🔔A Haber YouTube kanalına abone olmak için;
+►https://turkuvazvideo.com/lslc2l
+
+🔔A Haber YouTube kanalına üye olmak için;
+https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA/join
+
+
+📌#Haber #AHaber #sondakika oynatma listesini izlemek için: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugpo1Dpbg69QXKXpZhzLwWtd
+📌Gece Ajansı: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoZSJ3pqFCwKV3VpeAdirRz
+📌Arka Plan: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrOUJ4GeSMjLFu2b115r5oE
+📌Melih Altınok ile Sebep Sonuç: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugo48S27p4p7O6LAQ9kdbHGh
+📌Memleket Meselesi: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrZXFDvC1UzqD0t1CWNPhMq
+📌Canan Barlas İle Gündem: https://www.youtube.com/playlist?list=PLi8qaM3d2UgqEiaSsD-imaecjRrgt9yCP
+📌Satır Arası: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoVBw9kYrlXAKI9avqZes7P
+📌Aklın Yolu: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugr6cY6TyOjzbcnt9Rp98opZ
+📌Perspektif: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoHh2_UUe9qBJhjDYAnx7zL
+📌Analiz: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrIKKa-HSUohv5oV30FbBVD
+
+A Haber Resmi Web Sitesi
+► https://www.ahaber.com.tr
+
+Sosyal Medya Adreslerimiz
+► https://facebook.com/ahaber.com.tr
+► https://twitter.com/ahaber
+► https://instagram.com/tvahaber
+► https://tiktok.com/@ahaber
+► http://t.me/ahabercomtr 
+
+#AHaber
+#Haber
+#SonDakika</media:description>
+   <media:community>
+    <media:starRating count="32" average="5.00" min="1" max="5"/>
+    <media:statistics views="4307"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:JV3Yn_vanXY</id>
+  <yt:videoId>JV3Yn_vanXY</yt:videoId>
+  <yt:channelId>UCKQhfw-lzz0uKnE1fY1PsAA</yt:channelId>
+  <title>İçişleri Bakanı Mustafa Çiftçi'den Bartın'daki Patlamaya Dair Açıklama! | A Haber</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=JV3Yn_vanXY"/>
+  <author>
+   <name>A Haber</name>
+   <uri>https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA</uri>
+  </author>
+  <published>2026-12-07T17:49:12+00:00</published>
+  <updated>2026-12-07T17:49:12+00:00</updated>
+  <media:group>
+   <media:title>İçişleri Bakanı Mustafa Çiftçi'den Bartın'daki Patlamaya Dair Açıklama! | A Haber</media:title>
+   <media:content url="https://www.youtube.com/v/JV3Yn_vanXY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/JV3Yn_vanXY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haberleri ve Güncel Haberler
+#Haber #SonDakika #AHaber #Canlı #Gündem
+
+İçişleri Bakanı Mustafa Çiftçi'den Bartın'daki Patlamaya Dair Açıklama! | A Haber
+
+🔔 Dünyadan ve Türkiye'den en güncel haberlere anında ulaşmak için A Haber YouTube kanalına abone olup bildirimleri açabilirsiniz.
+
+🔔A Haber YouTube kanalına abone olmak için;
+►https://turkuvazvideo.com/lslc2l
+
+🔔A Haber YouTube kanalına üye olmak için;
+https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA/join
+
+
+📌#Haber #AHaber #sondakika oynatma listesini izlemek için: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugpo1Dpbg69QXKXpZhzLwWtd
+📌Gece Ajansı: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoZSJ3pqFCwKV3VpeAdirRz
+📌Arka Plan: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrOUJ4GeSMjLFu2b115r5oE
+📌Melih Altınok ile Sebep Sonuç: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugo48S27p4p7O6LAQ9kdbHGh
+📌Memleket Meselesi: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrZXFDvC1UzqD0t1CWNPhMq
+📌Canan Barlas İle Gündem: https://www.youtube.com/playlist?list=PLi8qaM3d2UgqEiaSsD-imaecjRrgt9yCP
+📌Satır Arası: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoVBw9kYrlXAKI9avqZes7P
+📌Aklın Yolu: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugr6cY6TyOjzbcnt9Rp98opZ
+📌Perspektif: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoHh2_UUe9qBJhjDYAnx7zL
+📌Analiz: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrIKKa-HSUohv5oV30FbBVD
+
+A Haber Resmi Web Sitesi
+► https://www.ahaber.com.tr
+
+Sosyal Medya Adreslerimiz
+► https://facebook.com/ahaber.com.tr
+► https://twitter.com/ahaber
+► https://instagram.com/tvahaber
+► https://tiktok.com/@ahaber
+► http://t.me/ahabercomtr 
+
+#AHaber
+#Haber
+#SonDakika</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="1146"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:haFFbpHS4v8</id>
+  <yt:videoId>haFFbpHS4v8</yt:videoId>
+  <yt:channelId>UCKQhfw-lzz0uKnE1fY1PsAA</yt:channelId>
+  <title>Meteoroloji'den Sarı ve Turuncu Kodlu Uyarı! Kuvvetli Kar Yağışı ve Fırtınaya Dikkat! | A Haber</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=haFFbpHS4v8"/>
+  <author>
+   <name>A Haber</name>
+   <uri>https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA</uri>
+  </author>
+  <published>2026-12-07T17:30:18+00:00</published>
+  <updated>2026-12-07T17:30:18+00:00</updated>
+  <media:group>
+   <media:title>Meteoroloji'den Sarı ve Turuncu Kodlu Uyarı! Kuvvetli Kar Yağışı ve Fırtınaya Dikkat! | A Haber</media:title>
+   <media:content url="https://www.youtube.com/v/haFFbpHS4v8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/haFFbpHS4v8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haberleri ve Güncel Haberler
+#Haber #SonDakika #AHaber #Canlı #Gündem
+
+Meteoroloji'den Sarı ve Turuncu Kodlu Uyarı! Kuvvetli Kar Yağışı ve Fırtınaya Dikkat! | A Haber
+
+🔔 Dünyadan ve Türkiye'den en güncel haberlere anında ulaşmak için A Haber YouTube kanalına abone olup bildirimleri açabilirsiniz.
+
+🔔A Haber YouTube kanalına abone olmak için;
+►https://turkuvazvideo.com/lslc2l
+
+🔔A Haber YouTube kanalına üye olmak için;
+https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA/join
+
+
+📌#Haber #AHaber #sondakika oynatma listesini izlemek için: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugpo1Dpbg69QXKXpZhzLwWtd
+📌Gece Ajansı: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoZSJ3pqFCwKV3VpeAdirRz
+📌Arka Plan: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrOUJ4GeSMjLFu2b115r5oE
+📌Melih Altınok ile Sebep Sonuç: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugo48S27p4p7O6LAQ9kdbHGh
+📌Memleket Meselesi: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrZXFDvC1UzqD0t1CWNPhMq
+📌Canan Barlas İle Gündem: https://www.youtube.com/playlist?list=PLi8qaM3d2UgqEiaSsD-imaecjRrgt9yCP
+📌Satır Arası: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoVBw9kYrlXAKI9avqZes7P
+📌Aklın Yolu: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugr6cY6TyOjzbcnt9Rp98opZ
+📌Perspektif: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoHh2_UUe9qBJhjDYAnx7zL
+📌Analiz: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrIKKa-HSUohv5oV30FbBVD
+
+A Haber Resmi Web Sitesi
+► https://www.ahaber.com.tr
+
+Sosyal Medya Adreslerimiz
+► https://facebook.com/ahaber.com.tr
+► https://twitter.com/ahaber
+► https://instagram.com/tvahaber
+► https://tiktok.com/@ahaber
+► http://t.me/ahabercomtr 
+
+#AHaber
+#Haber
+#SonDakika</media:description>
+   <media:community>
+    <media:starRating count="62" average="5.00" min="1" max="5"/>
+    <media:statistics views="14853"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:noxp9vNnJWo</id>
+  <yt:videoId>noxp9vNnJWo</yt:videoId>
+  <yt:channelId>UCKQhfw-lzz0uKnE1fY1PsAA</yt:channelId>
+  <title>Bartın'da Maden Ocağında Patlama! Madendeki 14 İşçiden 13'ü Kurtarıldı! | A Haber</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=noxp9vNnJWo"/>
+  <author>
+   <name>A Haber</name>
+   <uri>https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA</uri>
+  </author>
+  <published>2026-12-07T17:19:50+00:00</published>
+  <updated>2026-12-07T17:20:59+00:00</updated>
+  <media:group>
+   <media:title>Bartın'da Maden Ocağında Patlama! Madendeki 14 İşçiden 13'ü Kurtarıldı! | A Haber</media:title>
+   <media:content url="https://www.youtube.com/v/noxp9vNnJWo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/noxp9vNnJWo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>HABER | Son Dakika Haberleri ve Güncel Haberler
+#Haber #SonDakika #AHaber #Canlı #Gündem
+
+Bartın'da Maden Ocağında Patlama! Madendeki 14 İşçiden 13'ü Kurtarıldı! | A Haber
+
+🔔 Dünyadan ve Türkiye'den en güncel haberlere anında ulaşmak için A Haber YouTube kanalına abone olup bildirimleri açabilirsiniz.
+
+🔔A Haber YouTube kanalına abone olmak için;
+►https://turkuvazvideo.com/lslc2l
+
+🔔A Haber YouTube kanalına üye olmak için;
+https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA/join
+
+
+📌#Haber #AHaber #sondakika oynatma listesini izlemek için: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugpo1Dpbg69QXKXpZhzLwWtd
+📌Gece Ajansı: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoZSJ3pqFCwKV3VpeAdirRz
+📌Arka Plan: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrOUJ4GeSMjLFu2b115r5oE
+📌Melih Altınok ile Sebep Sonuç: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugo48S27p4p7O6LAQ9kdbHGh
+📌Memleket Meselesi: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrZXFDvC1UzqD0t1CWNPhMq
+📌Canan Barlas İle Gündem: https://www.youtube.com/playlist?list=PLi8qaM3d2UgqEiaSsD-imaecjRrgt9yCP
+📌Satır Arası: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoVBw9kYrlXAKI9avqZes7P
+📌Aklın Yolu: https://www.youtube.com/playlist?list=PLi8qaM3d2Ugr6cY6TyOjzbcnt9Rp98opZ
+📌Perspektif: https://www.youtube.com/playlist?list=PLi8qaM3d2UgoHh2_UUe9qBJhjDYAnx7zL
+📌Analiz: https://www.youtube.com/playlist?list=PLi8qaM3d2UgrIKKa-HSUohv5oV30FbBVD
+
+A Haber Resmi Web Sitesi
+► https://www.ahaber.com.tr
+
+Sosyal Medya Adreslerimiz
+► https://facebook.com/ahaber.com.tr
+► https://twitter.com/ahaber
+► https://instagram.com/tvahaber
+► https://tiktok.com/@ahaber
+► http://t.me/ahabercomtr 
+
+#AHaber
+#Haber
+#SonDakika</media:description>
+   <media:community>
+    <media:starRating count="17" average="5.00" min="1" max="5"/>
+    <media:statistics views="3817"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

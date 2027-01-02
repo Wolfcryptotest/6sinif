@@ -1,0 +1,714 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title><![CDATA[Gaziantep Postası]]></title>
+    <link>https://www.gazianteppostasi.com</link>
+    <description><![CDATA[Haber yazılımımız, sektörün tüm ihtiyaçlarını karşılayacak şekilde tasarlanmıştır. Yenilenen altyapısı ve modern temalarıyla okuyucularınıza çağdaş bir deneyim sunar.
+
+
+Sistemimiz, haber sitesinde gerekli tüm modülleri içerir. Siz içerik üretmeye odaklanırken, yazılımımız zamandan tasarruf sağlar ve süreçlerinizi kolaylaştırır. Etkili arayüzü sayesinde ziyaretçileriniz haberleri hızlı ve keyifle takip edebilir.]]></description>
+    <language>tr</language>
+    <lastBuildDate>Sat, 02 Jan 2027 21:13:27 +0300</lastBuildDate>
+    <managingEditor>tayfun_antep@hotmail.com</managingEditor>
+    <item>
+      <title><![CDATA[HÜDA PAR Gaziantep Milletvekili Demir: Alın terine göz dikmek insanlığa saldırıdır]]></title>
+      <link>https://www.gazianteppostasi.com/haber/huda-par-gaziantep-milletvekili-demir-alin-terine-goz-dikmek-insanliga-saldiridir</link>
+      <guid>https://www.gazianteppostasi.com/haber/huda-par-gaziantep-milletvekili-demir-alin-terine-goz-dikmek-insanliga-saldiridir</guid>
+      <pubDate>Sat, 02 Jan 2027 03:30:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep'te Üstün Halı'da ücret ve tazminatları ödenmeden işten çıkarılan işçilerin eylemi sürerken, HÜDA PAR Gaziantep Milletvekili Şahzade Demir, emeğin korunması gerektiğini vurguladı.]]></description>
+      <image>
+        <url>news/2027/01/6b38453d18471_1798849853.png</url>
+        <title><![CDATA[HÜDA PAR Gaziantep Milletvekili Demir: Alın terine göz dikmek insanlığa saldırıdır]]></title>
+        <link>https://www.gazianteppostasi.com/haber/huda-par-gaziantep-milletvekili-demir-alin-terine-goz-dikmek-insanliga-saldiridir</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep’te park halindeki araç alevlere teslim oldu!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-te-park-halindeki-arac-alevlere-teslim-oldu</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-te-park-halindeki-arac-alevlere-teslim-oldu</guid>
+      <pubDate>Fri, 01 Jan 2027 19:05:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep’in Şehitkamil ilçesinde gece saatlerinde çıkan araç yangını paniğe neden oldu. Alevlerin kısa sürede sardığı otomobil, itfaiye ekiplerinin müdahalesine rağmen kullanılamaz hale geldi.]]></description>
+      <image>
+        <url>news/2027/01/6b37cf5029015_1798819664.png</url>
+        <title><![CDATA[Gaziantep’te park halindeki araç alevlere teslim oldu!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-te-park-halindeki-arac-alevlere-teslim-oldu</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[ASAYİŞ]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Bariyerleri aşan otomobil uçuruma yuvarlandı!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/bariyerleri-asan-otomobil-ucuruma-yuvarlandi</link>
+      <guid>https://www.gazianteppostasi.com/haber/bariyerleri-asan-otomobil-ucuruma-yuvarlandi</guid>
+      <pubDate>Fri, 01 Jan 2027 19:03:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep’te meydana gelen trafik kazasında kontrolden çıkan otomobil bariyerleri aşarak uçuruma yuvarlandı. Kazada 20 yaşındaki sürücü yaralanarak hastaneye kaldırıldı.]]></description>
+      <image>
+        <url>news/2027/01/6b37cee37e86d_1798819555.png</url>
+        <title><![CDATA[Bariyerleri aşan otomobil uçuruma yuvarlandı!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/bariyerleri-asan-otomobil-ucuruma-yuvarlandi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[ASAYİŞ]]></category>
+    </item>
+    <item>
+      <title><![CDATA[2027 yılı Gaziantep yılı olacak]]></title>
+      <link>https://www.gazianteppostasi.com/haber/2027-yili-gaziantep-yili-olacak</link>
+      <guid>https://www.gazianteppostasi.com/haber/2027-yili-gaziantep-yili-olacak</guid>
+      <pubDate>Fri, 01 Jan 2027 18:59:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Büyükşehir Belediye Başkanı Fatma Şahin'in öncülüğünde kentin plaka kodu 27 ile 2027 yılı buluşacak. Kültür, turizm, eğitim, sosyal yaşam, konut ve ulaşım alanlarındaki projelerle değerlendirecek.]]></description>
+      <image>
+        <url>news/2027/01/6b37ce5c28376_1798819420.jpg</url>
+        <title><![CDATA[2027 yılı Gaziantep yılı olacak]]></title>
+        <link>https://www.gazianteppostasi.com/haber/2027-yili-gaziantep-yili-olacak</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep’te 4 İlçeye Elektrik Kesintisi Uyarısı! 2 Ocak 2027]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-te-4-i-lceye-elektrik-kesintisi-uyarisi-2-ocak-2027</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-te-4-i-lceye-elektrik-kesintisi-uyarisi-2-ocak-2027</guid>
+      <pubDate>Fri, 01 Jan 2027 18:58:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep'te 2 Ocak 2027 Cumartesi günü şebeke iyileştirme çalışmaları nedeniyle birçok ilçede planlı elektrik kesintisi uygulanacak. Şahinbey, Şehitkamil, Oğuzeli ve Yavuzeli ilçelerinde kesintilerin yaşanacağı cadde ve sokaklar ile elektriklerin kesileceği saatler belli oldu.]]></description>
+      <image>
+        <url>news/2027/01/6b37cd5951a0d_1798819161.jpg</url>
+        <title><![CDATA[Gaziantep’te 4 İlçeye Elektrik Kesintisi Uyarısı! 2 Ocak 2027]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-te-4-i-lceye-elektrik-kesintisi-uyarisi-2-ocak-2027</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Ahmet Aslansoy, Gaziantep’te Son Yolculuğuna Uğurlandı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/ahmet-aslansoy-gaziantep-te-son-yolculuguna-ugurlandi</link>
+      <guid>https://www.gazianteppostasi.com/haber/ahmet-aslansoy-gaziantep-te-son-yolculuguna-ugurlandi</guid>
+      <pubDate>Fri, 01 Jan 2027 18:54:00 +0300</pubDate>
+      <description><![CDATA[AK Parti Gaziantep Milletvekili Derya Bakbak’ın babası, Şehitkamil Belediye Başkan Yardımcısı Hakan Aslansoy’un amcası Ahmet Aslansoy, düzenlenen cenaze töreninin ardından dualar ve gözyaşları eşliğinde toprağa verildi.]]></description>
+      <image>
+        <url>news/2027/01/6b37cce79002c_1798819047.jpg</url>
+        <title><![CDATA[Ahmet Aslansoy, Gaziantep’te Son Yolculuğuna Uğurlandı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/ahmet-aslansoy-gaziantep-te-son-yolculuguna-ugurlandi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep FK’da transfer hareketliliği! 5 futbolcu gündemde]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-fk-da-transfer-hareketliligi-5-futbolcu-gundemde</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-fk-da-transfer-hareketliligi-5-futbolcu-gundemde</guid>
+      <pubDate>Fri, 01 Jan 2027 18:52:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Futbol Kulübü, ligin ikinci yarısı öncesinde kadrosunu güçlendirmek için transfer çalışmalarını hızlandırdı. Kırmızı-siyahlı yönetim, öncelikle transfer yasağını kaldırarak anlaşma aşamasında olduğu futbolculara resmi sözleşme imzalatmayı hedefliyor.]]></description>
+      <image>
+        <url>news/2027/01/6b37cc49da2b9_1798818889.png</url>
+        <title><![CDATA[Gaziantep FK’da transfer hareketliliği! 5 futbolcu gündemde]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-fk-da-transfer-hareketliligi-5-futbolcu-gundemde</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SPOR]]></category>
+    </item>
+    <item>
+      <title><![CDATA[OKULLAR NE ZAMAN KAPANACAK? YARIYIL TATİLİ TARİHLERİ BELLİ OLDU!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/okullar-ne-zaman-kapanacak-yariyil-tati-li-tari-hleri-belli-oldu</link>
+      <guid>https://www.gazianteppostasi.com/haber/okullar-ne-zaman-kapanacak-yariyil-tati-li-tari-hleri-belli-oldu</guid>
+      <pubDate>Fri, 01 Jan 2027 18:51:00 +0300</pubDate>
+      <description><![CDATA[Milyonlarca öğrenci ve velinin merakla beklediği yarıyıl tatili için geri sayım başladı. Milli Eğitim Bakanlığının (MEB) 2026-2027 eğitim öğretim yılı takvimine göre ilk dönem 22 Ocak 2027 Cuma günü sona erecek. Öğrenciler bu tarihte karnelerini alarak yarıyıl tatiline çıkacak.]]></description>
+      <image>
+        <url>news/2027/01/6b37cbd9f37b8_1798818777.jpg</url>
+        <title><![CDATA[OKULLAR NE ZAMAN KAPANACAK? YARIYIL TATİLİ TARİHLERİ BELLİ OLDU!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/okullar-ne-zaman-kapanacak-yariyil-tati-li-tari-hleri-belli-oldu</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[AK Parti Milletvekili Bozgeyik: "Bütün dünya sussa da ümmetin liderinin arkasında bu millet susmayacak"]]></title>
+      <link>https://www.gazianteppostasi.com/haber/ak-parti-milletvekili-bozgeyik-butun-dunya-sussa-da-ummetin-liderinin-arkasinda-bu-millet-susmayacak</link>
+      <guid>https://www.gazianteppostasi.com/haber/ak-parti-milletvekili-bozgeyik-butun-dunya-sussa-da-ummetin-liderinin-arkasinda-bu-millet-susmayacak</guid>
+      <pubDate>Fri, 01 Jan 2027 18:49:00 +0300</pubDate>
+      <description><![CDATA[AK Parti Gaziantep Milletvekili Bünyamin Bozgeyik, İstanbul'da düzenlenen Gazze'ye destek buluşmasında yaptığı değerlendirmede Filistin halkına dayanışma mesajı verdi.]]></description>
+      <image>
+        <url>news/2027/01/6b37cb6f937ef_1798818671.jpg</url>
+        <title><![CDATA[AK Parti Milletvekili Bozgeyik: "Bütün dünya sussa da ümmetin liderinin arkasında bu millet susmayacak"]]></title>
+        <link>https://www.gazianteppostasi.com/haber/ak-parti-milletvekili-bozgeyik-butun-dunya-sussa-da-ummetin-liderinin-arkasinda-bu-millet-susmayacak</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Murat Üzümcü’den yeni yıl mesajı: Yarınlara güvenle ve barış içinde bakalım]]></title>
+      <link>https://www.gazianteppostasi.com/haber/murat-uzumcu-den-yeni-yil-mesaji-yarinlara-guvenle-ve-baris-icinde-bakalim</link>
+      <guid>https://www.gazianteppostasi.com/haber/murat-uzumcu-den-yeni-yil-mesaji-yarinlara-guvenle-ve-baris-icinde-bakalim</guid>
+      <pubDate>Fri, 01 Jan 2027 13:14:00 +0300</pubDate>
+      <description><![CDATA[Anahtar Parti Gaziantep Kurucu İl Başkanı Murat Üzümcü, yeni yıl mesajında umutların kaybolmadığı; üreten ve emek veren herkesin alın terinin karşılığını alacağı bir yıl diledi.]]></description>
+      <image>
+        <url>news/2027/01/6b377cf8281a2_1798798584.png</url>
+        <title><![CDATA[Murat Üzümcü’den yeni yıl mesajı: Yarınlara güvenle ve barış içinde bakalım]]></title>
+        <link>https://www.gazianteppostasi.com/haber/murat-uzumcu-den-yeni-yil-mesaji-yarinlara-guvenle-ve-baris-icinde-bakalim</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Abdulkadir Çay’dan yeni yıl mesajı: Gazeteciliğin en onurlu vazifesi hakikati duyurmaktır]]></title>
+      <link>https://www.gazianteppostasi.com/haber/abdulkadir-cay-dan-yeni-yil-mesaji-gazeteciligin-en-onurlu-vazifesi-hakikati-duyurmaktir</link>
+      <guid>https://www.gazianteppostasi.com/haber/abdulkadir-cay-dan-yeni-yil-mesaji-gazeteciligin-en-onurlu-vazifesi-hakikati-duyurmaktir</guid>
+      <pubDate>Fri, 01 Jan 2027 13:13:00 +0300</pubDate>
+      <description><![CDATA[Basın İlan Kurumu Genel Müdürü Abdulkadir Çay, 2027 yılı dolayısıyla yayımladığı yeni yıl mesajında gazetecilik mesleğinin değişen dinamiklerine, dijitalleşmeye ve yapay zekânın habercilik üzerindeki etkilerine dikkat çekti.]]></description>
+      <image>
+        <url>news/2027/01/6b377c950e25a_1798798485.jpg</url>
+        <title><![CDATA[Abdulkadir Çay’dan yeni yıl mesajı: Gazeteciliğin en onurlu vazifesi hakikati duyurmaktır]]></title>
+        <link>https://www.gazianteppostasi.com/haber/abdulkadir-cay-dan-yeni-yil-mesaji-gazeteciligin-en-onurlu-vazifesi-hakikati-duyurmaktir</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep'te yılın ilk bebekleri Masal İkra yılın ve ailesinin ilk bebeği]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-te-yilin-ilk-bebekleri-masal-i-kra-yilin-ve-ailesinin-ilk-bebegi</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-te-yilin-ilk-bebekleri-masal-i-kra-yilin-ve-ailesinin-ilk-bebegi</guid>
+      <pubDate>Fri, 01 Jan 2027 13:09:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep'te yılın ilk bebekleri sağlıklı bir şekilde dünyaya geldi. Yeni yılın ilk dakikalarında bir çift ilk bebeklerini kucaklarına alırken bir çift ise 3. çocuklarının dünyaya gelişiyle mutlu oldu.]]></description>
+      <image>
+        <url>news/2027/01/6b377bc8826c1_1798798280.png</url>
+        <title><![CDATA[Gaziantep'te yılın ilk bebekleri Masal İkra yılın ve ailesinin ilk bebeği]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-te-yilin-ilk-bebekleri-masal-i-kra-yilin-ve-ailesinin-ilk-bebegi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SAĞLIK]]></category>
+    </item>
+    <item>
+      <title><![CDATA[SON DAKİKA: Gaziantep'te yaşlı adam evinde ölü bulundu..]]></title>
+      <link>https://www.gazianteppostasi.com/haber/son-daki-ka-gaziantep-te-yasli-adam-evinde-olu-bulundu</link>
+      <guid>https://www.gazianteppostasi.com/haber/son-daki-ka-gaziantep-te-yasli-adam-evinde-olu-bulundu</guid>
+      <pubDate>Fri, 01 Jan 2027 13:05:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep’in Şahinbey ilçesinde, sokakta kalacak yeri olmadığı için evine aldığı kişiyi ertesi gün kontrol etmeye giden 85 yaşındaki vatandaş, acı manzarayla karşılaştı. Geceyi geçirmek için misafir edilen Ahmet Ç. hayatını kaybetmiş halde bulundu.]]></description>
+      <image>
+        <url>news/2027/01/6b377aaca5547_1798797996.png</url>
+        <title><![CDATA[SON DAKİKA: Gaziantep'te yaşlı adam evinde ölü bulundu..]]></title>
+        <link>https://www.gazianteppostasi.com/haber/son-daki-ka-gaziantep-te-yasli-adam-evinde-olu-bulundu</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[ASAYİŞ]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Seda Sayan'dan Fatma Şahin İtirafı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/seda-sayan-dan-fatma-sahin-i-tirafi</link>
+      <guid>https://www.gazianteppostasi.com/haber/seda-sayan-dan-fatma-sahin-i-tirafi</guid>
+      <pubDate>Fri, 01 Jan 2027 13:04:00 +0300</pubDate>
+      <description><![CDATA[Ünlü sanatçı Seda Sayan’ın O Ses Türkiye Yılbaşı Özel programında Gaziantep Büyükşehir Belediye Başkanı Fatma Şahin hakkında sarf ettiği sözler geceye damga vurdu. Yarışmacıları takımına katmak için Fatma Şahin’in yakın arkadaşı olduğunu söyleyen Sayan’a, Başkan Şahin sosyal medya hesabından "Bekliyoruz" diyerek yanıt verdi.]]></description>
+      <image>
+        <url>news/2027/01/6b377a654ed52_1798797925.png</url>
+        <title><![CDATA[Seda Sayan'dan Fatma Şahin İtirafı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/seda-sayan-dan-fatma-sahin-i-tirafi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep FK'da Volkan Demirel'i yıkan karar!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-fk-da-volkan-demirel-i-yikan-karar</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-fk-da-volkan-demirel-i-yikan-karar</guid>
+      <pubDate>Fri, 01 Jan 2027 13:02:00 +0300</pubDate>
+      <description><![CDATA[Ara transfer döneminin en hareketli takımlarından olması beklenen Gaziantep FK’ya TFF’den kötü haber geldi. Volkan Demirel’in planlarını bozacak karar açıklandı.]]></description>
+      <image>
+        <url>news/2027/01/6b377a181b818_1798797848.jpg</url>
+        <title><![CDATA[Gaziantep FK'da Volkan Demirel'i yıkan karar!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-fk-da-volkan-demirel-i-yikan-karar</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SPOR]]></category>
+    </item>
+    <item>
+      <title><![CDATA[YENİ YILIN İLK BEBEĞİ MEDICAL POINT GAZİANTEP HASTANESİ’NDE DÜNYAYA GELDİ!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/yeni-yilin-i-lk-bebegi-medical-point-gazi-antep-hastanesi-nde-dunyaya-geldi</link>
+      <guid>https://www.gazianteppostasi.com/haber/yeni-yilin-i-lk-bebegi-medical-point-gazi-antep-hastanesi-nde-dunyaya-geldi</guid>
+      <pubDate>Fri, 01 Jan 2027 13:01:00 +0300</pubDate>
+      <description><![CDATA[2027 yılının ilk dakikasında dünyaya gelen Göktürk Enver Bebek, ailesine yeni yılın en güzel hediyesini verdi. Medical Point Gaziantep Hastanesi’nde gerçekleşen anlamlı doğumun ardından hastane yönetimi aileyi ziyaret ederek mutluluklarına ortak oldu.]]></description>
+      <image>
+        <url>news/2027/01/6b3779b3a58fe_1798797747.jpg</url>
+        <title><![CDATA[YENİ YILIN İLK BEBEĞİ MEDICAL POINT GAZİANTEP HASTANESİ’NDE DÜNYAYA GELDİ!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/yeni-yilin-i-lk-bebegi-medical-point-gazi-antep-hastanesi-nde-dunyaya-geldi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SAĞLIK]]></category>
+    </item>
+    <item>
+      <title><![CDATA[YENİDEN REFAH PARTİSİ GAZİANTEP İL BAŞKANI SEDAT YILDIZ’IN ACI GÜNÜ!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/yeni-den-refah-parti-si-gazi-antep-i-l-baskani-sedat-yildiz-in-aci-gunu</link>
+      <guid>https://www.gazianteppostasi.com/haber/yeni-den-refah-parti-si-gazi-antep-i-l-baskani-sedat-yildiz-in-aci-gunu</guid>
+      <pubDate>Fri, 01 Jan 2027 11:44:00 +0300</pubDate>
+      <description><![CDATA[Yeniden Refah Partisi Gaziantep İl Başkanı Sedat Yıldız’ın annesi Gülümser Yıldız hayatını kaybetti. Merhume, Sakarya’nın Pamukova ilçesinde son yolculuğuna uğurlanacak.]]></description>
+      <image>
+        <url>news/2027/01/6b3767e0503f1_1798793184.png</url>
+        <title><![CDATA[YENİDEN REFAH PARTİSİ GAZİANTEP İL BAŞKANI SEDAT YILDIZ’IN ACI GÜNÜ!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/yeni-den-refah-parti-si-gazi-antep-i-l-baskani-sedat-yildiz-in-aci-gunu</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep’te yeni yılın ilk gecesinde korkutan olay!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-te-yeni-yilin-ilk-gecesinde-korkutan-olay</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-te-yeni-yilin-ilk-gecesinde-korkutan-olay</guid>
+      <pubDate>Fri, 01 Jan 2027 03:06:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep’te yeni yıl gecesi yaşanan bıçaklı saldırı, mahallede paniğe neden oldu. Kimliği henüz belirlenemeyen kişilerin saldırısına uğrayan 19 yaşındaki genç, aldığı bıçak darbesiyle ağır yaralandı.]]></description>
+      <image>
+        <url>news/2027/01/6b36ee66c85ea_1798762086.jpg</url>
+        <title><![CDATA[Gaziantep’te yeni yılın ilk gecesinde korkutan olay!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-te-yeni-yilin-ilk-gecesinde-korkutan-olay</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[ASAYİŞ]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Milli Piyango’da kazanan numaralar belli oldu: İşte tam liste]]></title>
+      <link>https://www.gazianteppostasi.com/haber/milli-piyango-da-kazanan-numaralar-belli-oldu-i-ste-tam-liste</link>
+      <guid>https://www.gazianteppostasi.com/haber/milli-piyango-da-kazanan-numaralar-belli-oldu-i-ste-tam-liste</guid>
+      <pubDate>Fri, 01 Jan 2027 03:05:00 +0300</pubDate>
+      <description><![CDATA[Milli Piyango 2027 Yılbaşı Özel Çekilişi’nde kazanan numaralar belli oldu. Büyük ikramiyeden amorti numaralarına kadar çekiliş sonuçları merak konusu olurken, vatandaşlar biletlerine ikramiye çıkıp çıkmadığını araştırmaya başladı.]]></description>
+      <image>
+        <url>news/2027/01/6b36ee1ed9d43_1798762014.jpg</url>
+        <title><![CDATA[Milli Piyango’da kazanan numaralar belli oldu: İşte tam liste]]></title>
+        <link>https://www.gazianteppostasi.com/haber/milli-piyango-da-kazanan-numaralar-belli-oldu-i-ste-tam-liste</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[1 Milyar TL’lik büyük ikramiyeyi kazandıran numara belli oldu!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/1-milyar-tl-lik-buyuk-ikramiyeyi-kazandiran-numara-belli-oldu</link>
+      <guid>https://www.gazianteppostasi.com/haber/1-milyar-tl-lik-buyuk-ikramiyeyi-kazandiran-numara-belli-oldu</guid>
+      <pubDate>Fri, 01 Jan 2027 03:02:00 +0300</pubDate>
+      <description><![CDATA[Milli Piyango’nun 2027 Yılbaşı Özel Çekilişi’nde merakla beklenen büyük ikramiye sonucu açıklandı. Tam 1 milyar TL değerindeki ikramiyeyi kazandıran numara belli olurken, ödülün çeyrek bilete çıktığı duyuruldu.]]></description>
+      <image>
+        <url>news/2027/01/6b36edb37eade_1798761907.jpg</url>
+        <title><![CDATA[1 Milyar TL’lik büyük ikramiyeyi kazandıran numara belli oldu!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/1-milyar-tl-lik-buyuk-ikramiyeyi-kazandiran-numara-belli-oldu</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep'te yılbaşı gecesi 2 bin 537 araç ve 13 bin 155 personel görev başında]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-te-yilbasi-gecesi-2-bin-537-arac-ve-13-bin-155-personel-gorev-basinda</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-te-yilbasi-gecesi-2-bin-537-arac-ve-13-bin-155-personel-gorev-basinda</guid>
+      <pubDate>Fri, 01 Jan 2027 02:59:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Valisi Tuncay Akkoyun, yılbaşı gecesi 2 bin 537 araç ve 13 bin 155 kamu personelinin görevde olduğunu belirtti.]]></description>
+      <image>
+        <url>news/2027/01/6b36ecfbd2667_1798761723.jpg</url>
+        <title><![CDATA[Gaziantep'te yılbaşı gecesi 2 bin 537 araç ve 13 bin 155 personel görev başında]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-te-yilbasi-gecesi-2-bin-537-arac-ve-13-bin-155-personel-gorev-basinda</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[GAZİANTEP BÜYÜKŞEHİR’E 2026’DA ÖDÜL YAĞMURU!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gazi-antep-buyuksehi-r-e-2026-da-odul-yagmuru</link>
+      <guid>https://www.gazianteppostasi.com/haber/gazi-antep-buyuksehi-r-e-2026-da-odul-yagmuru</guid>
+      <pubDate>Thu, 31 Dec 2026 15:35:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Büyükşehir Belediyesi, şehre değer katan projeleri, hayata geçirdiği yenilikçi çalışmalar ve vatandaş odaklı hizmetleriyle 2026 yılında ulusal ve uluslararası alanda birçok prestijli ödüle layık görüldü.]]></description>
+      <image>
+        <url>news/2026/12/6b364cd1cbb83_1798720721.jpg</url>
+        <title><![CDATA[GAZİANTEP BÜYÜKŞEHİR’E 2026’DA ÖDÜL YAĞMURU!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gazi-antep-buyuksehi-r-e-2026-da-odul-yagmuru</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[MERİÇ’TEN BAKANLIĞA MALİ MÜŞAVİR CEZALARI TEPKİSİ!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/meri-c-ten-bakanliga-mali-musavi-r-cezalari-tepki-si</link>
+      <guid>https://www.gazianteppostasi.com/haber/meri-c-ten-bakanliga-mali-musavi-r-cezalari-tepki-si</guid>
+      <pubDate>Thu, 31 Dec 2026 15:26:00 +0300</pubDate>
+      <description><![CDATA[YENİ Parti Gaziantep Milletvekili Melih Meriç, e-Defter ve berat dosyalarını süresinde yükleyemeyen mükelleflere kesilen usulsüzlük cezalarıyla alakalı Hazine ve Maliye Bakanı Mehmet Şimşek'in yanıtlaması istemiyle soru önergesi verdi.]]></description>
+      <image>
+        <url>news/2026/12/6b364a29402fe_1798720041.png</url>
+        <title><![CDATA[MERİÇ’TEN BAKANLIĞA MALİ MÜŞAVİR CEZALARI TEPKİSİ!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/meri-c-ten-bakanliga-mali-musavi-r-cezalari-tepki-si</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Başkan Doğan: 2027, Nizip'in gelişiminde yeni bir dönem olacak]]></title>
+      <link>https://www.gazianteppostasi.com/haber/baskan-dogan-2027-nizip-in-gelisiminde-yeni-bir-donem-olacak</link>
+      <guid>https://www.gazianteppostasi.com/haber/baskan-dogan-2027-nizip-in-gelisiminde-yeni-bir-donem-olacak</guid>
+      <pubDate>Thu, 31 Dec 2026 15:20:00 +0300</pubDate>
+      <description><![CDATA[Nizip Belediye Başkanı Ali Doğan, 2027 yılının sağlık, huzur, barış ve bereket getirmesini dileyerek, yeni yılda ilçenin gelişimi ve vatandaşların yaşam kalitesinin artırılması için çalışmalarını sürdüreceklerini bildirdi.]]></description>
+      <image>
+        <url>news/2026/12/6b3648a652cd6_1798719654.jpg</url>
+        <title><![CDATA[Başkan Doğan: 2027, Nizip'in gelişiminde yeni bir dönem olacak]]></title>
+        <link>https://www.gazianteppostasi.com/haber/baskan-dogan-2027-nizip-in-gelisiminde-yeni-bir-donem-olacak</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[DERYA BAKBAK’TAN 2027 HEDEFİ: GAZİANTEP’E DAHA FAZLA HİZMET, DAHA FAZLA ESER!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/bakbak-tan-2027-mesaji-daha-fazla-hi-zmet-daha-fazla-eser-uretecegi-z</link>
+      <guid>https://www.gazianteppostasi.com/haber/bakbak-tan-2027-mesaji-daha-fazla-hi-zmet-daha-fazla-eser-uretecegi-z</guid>
+      <pubDate>Thu, 31 Dec 2026 15:14:00 +0300</pubDate>
+      <description><![CDATA[AK Parti Gaziantep Milletvekili ve AK Parti Genel Merkez Kadın Kolları Siyasi ve Hukuki İşler Başkanı Doç. Dr. Derya Bakbak, Türkiye’nin ve Gaziantep’in 2026 yılını değerlendirdi, yeni yılın hedeflerini paylaştı.]]></description>
+      <image>
+        <url>news/2026/12/6b36476973ab8_1798719337.png</url>
+        <title><![CDATA[DERYA BAKBAK’TAN 2027 HEDEFİ: GAZİANTEP’E DAHA FAZLA HİZMET, DAHA FAZLA ESER!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/bakbak-tan-2027-mesaji-daha-fazla-hi-zmet-daha-fazla-eser-uretecegi-z</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep ekonomisinde tehlike çanları! Rakamlar açıklandı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-ekonomisinde-tehlike-canlari-rakamlar-aciklandi</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-ekonomisinde-tehlike-canlari-rakamlar-aciklandi</guid>
+      <pubDate>Thu, 31 Dec 2026 15:04:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep ekonomisinin yüzde 1,93 daraldığını açıklayan GTO Başkanı Tuncay Yıldırım, üretim ve istihdamın tehlikeye girdiğine dikkat çekerek kentin 6. Bölge teşvikleri kapsamına alınmasını istedi.]]></description>
+      <image>
+        <url>news/2026/12/6b3644df16150_1798718687.jpg</url>
+        <title><![CDATA[Gaziantep ekonomisinde tehlike çanları! Rakamlar açıklandı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-ekonomisinde-tehlike-canlari-rakamlar-aciklandi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[GTB Başkanlarından 2027’ye Birlik ve Bereket Mesajı!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gtb-baskanlarindan-yeni-yil-mesaji-1798718174</link>
+      <guid>https://www.gazianteppostasi.com/haber/gtb-baskanlarindan-yeni-yil-mesaji-1798718174</guid>
+      <pubDate>Thu, 31 Dec 2026 14:54:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Ticaret Borsası (GTB) Meclis Başkanı Ahmet Tiryakioğlu ve Yönetim Kurulu Başkanı Mehmet Akıncı, yeni yıl dolayısıyla yayımladıkları ortak mesajda, 2027 yılının ülkemizin ekonomik büyümesine, üretim, ticaret ve ihracatımızın daha da güçlenmesine, dünyada ise barış ve huzurun hâkim olmasına vesile olması temennisinde bulundu.]]></description>
+      <image>
+        <url>news/2026/12/6b3642deed31b_1798718174.jpg</url>
+        <title><![CDATA[GTB Başkanlarından 2027’ye Birlik ve Bereket Mesajı!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gtb-baskanlarindan-yeni-yil-mesaji-1798718174</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[GSO Yönetim Kurulu Başkanı Adnan Ünverdi’den yeni yıl mesajı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gso-yonetim-kurulu-baskani-adnan-unverdi-den-yeni-yil-mesaji</link>
+      <guid>https://www.gazianteppostasi.com/haber/gso-yonetim-kurulu-baskani-adnan-unverdi-den-yeni-yil-mesaji</guid>
+      <pubDate>Thu, 31 Dec 2026 14:53:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Sanayi Odası (GSO) Yönetim Kurulu Başkanı Adnan Ünverdi, savaş ve gerilimlerin gölgesinde bir yılı geride bırakırken, 2027 yılının tüm dünyada barış ve huzura, küresel ticaretin normalleşmesine ve ülkemiz ekonomisinde yeni bir ivmelenmeye vesile olması temennisinde bulundu.]]></description>
+      <image>
+        <url>news/2026/12/6b3642779a827_1798718071.jpg</url>
+        <title><![CDATA[GSO Yönetim Kurulu Başkanı Adnan Ünverdi’den yeni yıl mesajı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gso-yonetim-kurulu-baskani-adnan-unverdi-den-yeni-yil-mesaji</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep'ten İcardi'ye: HADDİNİ BİL]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-ten-i-cardi-ye-haddi-ni-bi-l</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-ten-i-cardi-ye-haddi-ni-bi-l</guid>
+      <pubDate>Thu, 31 Dec 2026 14:52:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Futbol Kulübü ile ilgili paylaşım yapan İcardi'ye kentten tepki yağıyor]]></description>
+      <image>
+        <url>news/2026/12/6b36423454889_1798718004.png</url>
+        <title><![CDATA[Gaziantep'ten İcardi'ye: HADDİNİ BİL]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-ten-i-cardi-ye-haddi-ni-bi-l</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep FK'da İcardi olayının perde arkası ortaya çıktı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-fk-da-i-cardi-olayinin-perde-arkasi-ortaya-cikti</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-fk-da-i-cardi-olayinin-perde-arkasi-ortaya-cikti</guid>
+      <pubDate>Thu, 31 Dec 2026 14:50:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Futbol Kulübü ile 3 gündür ismi gündemden düşmeyen İcardi'nin transfer olayının perde arkası ortaya çıktı]]></description>
+      <image>
+        <url>news/2026/12/6b3641e439977_1798717924.png</url>
+        <title><![CDATA[Gaziantep FK'da İcardi olayının perde arkası ortaya çıktı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-fk-da-i-cardi-olayinin-perde-arkasi-ortaya-cikti</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep milletvekilinin acı günü]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-milletvekilinin-aci-gunu</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-milletvekilinin-aci-gunu</guid>
+      <pubDate>Thu, 31 Dec 2026 14:49:00 +0300</pubDate>
+      <description><![CDATA[Ak Parti Gaziantep Milletvekili Derya Bakbak’ın babası Ahmet Aslansoy hayatını kaybetti.]]></description>
+      <image>
+        <url>news/2026/12/6b364171d43d2_1798717809.png</url>
+        <title><![CDATA[Gaziantep milletvekilinin acı günü]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-milletvekilinin-aci-gunu</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[BAŞKAN FEDAİOĞLU: “FETİH RUHU, GÖNÜLLERİ İMAR ETMEK VE MAZLUMLARA UMUT OLMAKTIR”]]></title>
+      <link>https://www.gazianteppostasi.com/haber/baskan-fedai-oglu-feti-h-ruhu-gonulleri-i-mar-etmek-ve-mazlumlara-umut-olmaktir</link>
+      <guid>https://www.gazianteppostasi.com/haber/baskan-fedai-oglu-feti-h-ruhu-gonulleri-i-mar-etmek-ve-mazlumlara-umut-olmaktir</guid>
+      <pubDate>Thu, 31 Dec 2026 13:43:00 +0300</pubDate>
+      <description><![CDATA[AK Parti Gaziantep İl Başkanı Fatih Muhaddis Fedaioğlu, yeni yıl ve Mekke’nin Fethi’nin 1397. yıl dönümü dolayısıyla bir mesaj yayımladı.]]></description>
+      <image>
+        <url>news/2026/12/6b36320dd1e46_1798713869.png</url>
+        <title><![CDATA[BAŞKAN FEDAİOĞLU: “FETİH RUHU, GÖNÜLLERİ İMAR ETMEK VE MAZLUMLARA UMUT OLMAKTIR”]]></title>
+        <link>https://www.gazianteppostasi.com/haber/baskan-fedai-oglu-feti-h-ruhu-gonulleri-i-mar-etmek-ve-mazlumlara-umut-olmaktir</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[BAŞKAN TAHMAZOĞLU’NDAN YENİ YIL MESAJI]]></title>
+      <link>https://www.gazianteppostasi.com/haber/baskan-tahmazoglu-ndan-yeni-yil-mesaji</link>
+      <guid>https://www.gazianteppostasi.com/haber/baskan-tahmazoglu-ndan-yeni-yil-mesaji</guid>
+      <pubDate>Thu, 31 Dec 2026 13:41:00 +0300</pubDate>
+      <description><![CDATA[Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, 2027 yılının sevgi, kardeşlik, hoşgörü, birlik ve beraberlik, dayanışma duygularının hâkim olduğu bir yıl olması temennisinde bulundu.]]></description>
+      <image>
+        <url>news/2026/12/6b3631c754d8a_1798713799.jpg</url>
+        <title><![CDATA[BAŞKAN TAHMAZOĞLU’NDAN YENİ YIL MESAJI]]></title>
+        <link>https://www.gazianteppostasi.com/haber/baskan-tahmazoglu-ndan-yeni-yil-mesaji</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[ŞEHİTKAMİL’DE YILBAŞI DENETİMLERİ]]></title>
+      <link>https://www.gazianteppostasi.com/haber/sehi-tkami-l-de-yilbasi-deneti-mleri</link>
+      <guid>https://www.gazianteppostasi.com/haber/sehi-tkami-l-de-yilbasi-deneti-mleri</guid>
+      <pubDate>Thu, 31 Dec 2026 13:39:00 +0300</pubDate>
+      <description><![CDATA[Şehitkamil Belediyesi Zabıta Müdürlüğü ekipleri tarafından yılbaşı öncesi ilçe genelinde vatandaşların ekonomik haklarını korumak ve alışverişlerde fiyat şeffaflığını sağlamak amacıyla fiyat etiketi denetimleri gerçekleştirdi.]]></description>
+      <image>
+        <url>news/2026/12/6b36315aa041b_1798713690.jpg</url>
+        <title><![CDATA[ŞEHİTKAMİL’DE YILBAŞI DENETİMLERİ]]></title>
+        <link>https://www.gazianteppostasi.com/haber/sehi-tkami-l-de-yilbasi-deneti-mleri</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Başkan Yılmaz’dan yeni yıl mesajı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/baskan-yilmaz-dan-yeni-yil-mesaji-1798713572</link>
+      <guid>https://www.gazianteppostasi.com/haber/baskan-yilmaz-dan-yeni-yil-mesaji-1798713572</guid>
+      <pubDate>Thu, 31 Dec 2026 13:37:00 +0300</pubDate>
+      <description><![CDATA[Şehitkamil Belediye Başkanı Umut Yılmaz, yeni yıl dolayısıyla yayımladığı mesajında 2027 yılının başta Gazze olmak üzere Gaziantep’e, Türkiye’ye ve tüm insanlığa sağlık, huzur, mutluluk ve bereket getirmesini diledi.]]></description>
+      <image>
+        <url>news/2026/12/6b3630e46b427_1798713572.jpg</url>
+        <title><![CDATA[Başkan Yılmaz’dan yeni yıl mesajı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/baskan-yilmaz-dan-yeni-yil-mesaji-1798713572</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[MHP Gaziantep İl Başkanı Kılıç’tan 2027 Mesajı: “Hedefimiz Türk Asrı”]]></title>
+      <link>https://www.gazianteppostasi.com/haber/mhp-gaziantep-i-l-baskani-kilic-tan-2027-mesaji-hedefimiz-turk-asri</link>
+      <guid>https://www.gazianteppostasi.com/haber/mhp-gaziantep-i-l-baskani-kilic-tan-2027-mesaji-hedefimiz-turk-asri</guid>
+      <pubDate>Thu, 31 Dec 2026 13:36:00 +0300</pubDate>
+      <description><![CDATA[Milliyetçi Hareket Partisi Gaziantep İl Başkanı Mehmet Sait Kılıç, 2027 yeni yıl münasebetiyle yayımladığı mesajda birlik ve beraberlik vurgusu yaparak “Terörsüz Türkiye” hedefine ve 7 Şubat 2027’de yapılacak Büyük Kurultay sürecine dikkat çekti.]]></description>
+      <image>
+        <url>news/2026/12/6b36307568972_1798713461.jpg</url>
+        <title><![CDATA[MHP Gaziantep İl Başkanı Kılıç’tan 2027 Mesajı: “Hedefimiz Türk Asrı”]]></title>
+        <link>https://www.gazianteppostasi.com/haber/mhp-gaziantep-i-l-baskani-kilic-tan-2027-mesaji-hedefimiz-turk-asri</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Özel Hatem Hastanesi Yönetim Kurulu Başkanı Aytaç’tan yeni yıl mesajı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/ozel-hatem-hastanesi-yonetim-kurulu-baskani-aytac-tan-yeni-yil-mesaji</link>
+      <guid>https://www.gazianteppostasi.com/haber/ozel-hatem-hastanesi-yonetim-kurulu-baskani-aytac-tan-yeni-yil-mesaji</guid>
+      <pubDate>Thu, 31 Dec 2026 13:34:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Özel Hatem Hastanesi Yönetim Kurulu Başkanı M. Okan Aytaç, yeni yıl dolayısıyla yayımladığı mesajında, 2027 yılının sağlık, huzur, mutluluk ve başarı getirmesi temennisinde bulundu.]]></description>
+      <image>
+        <url>news/2026/12/6b36302125a59_1798713377.jpg</url>
+        <title><![CDATA[Özel Hatem Hastanesi Yönetim Kurulu Başkanı Aytaç’tan yeni yıl mesajı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/ozel-hatem-hastanesi-yonetim-kurulu-baskani-aytac-tan-yeni-yil-mesaji</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SAĞLIK]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Şahin: "2027, her yönüyle Gaziantep’in yılı olacak"]]></title>
+      <link>https://www.gazianteppostasi.com/haber/sahin-2027-her-yonuyle-gaziantep-in-yili-olacak</link>
+      <guid>https://www.gazianteppostasi.com/haber/sahin-2027-her-yonuyle-gaziantep-in-yili-olacak</guid>
+      <pubDate>Thu, 31 Dec 2026 13:33:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Büyükşehir Belediye Başkanı Fatma Şahin, yeni takvim yılı dolayısıyla bir mesaj yayımlayarak, "2027, her yönüyle Gaziantep’in yılı olacak" dedi.]]></description>
+      <image>
+        <url>news/2026/12/6b362fbb201c3_1798713275.jpg</url>
+        <title><![CDATA[Şahin: "2027, her yönüyle Gaziantep’in yılı olacak"]]></title>
+        <link>https://www.gazianteppostasi.com/haber/sahin-2027-her-yonuyle-gaziantep-in-yili-olacak</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Medıcal Poınt Gaziantep Hastanesi, 2027 yılını coşkuyla karşıladı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/medical-point-gaziantep-hastanesi-2027-yilini-coskuyla-karsiladi</link>
+      <guid>https://www.gazianteppostasi.com/haber/medical-point-gaziantep-hastanesi-2027-yilini-coskuyla-karsiladi</guid>
+      <pubDate>Thu, 31 Dec 2026 13:32:00 +0300</pubDate>
+      <description><![CDATA[Medical Point Gaziantep Hastanesi, hekimleri, yöneticileri ve çalışanlarının katılımıyla hastane terasında düzenlediği yılbaşı organizasyonunda 2027 yılını birlik ve beraberlik içerisinde karşıladı.]]></description>
+      <image>
+        <url>news/2026/12/6b362f7a034b4_1798713210.jpg</url>
+        <title><![CDATA[Medıcal Poınt Gaziantep Hastanesi, 2027 yılını coşkuyla karşıladı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/medical-point-gaziantep-hastanesi-2027-yilini-coskuyla-karsiladi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SAĞLIK]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Diyet Uzmanı Özge Başkülekçi: "Yeni yıla sağlıklı başlayın"]]></title>
+      <link>https://www.gazianteppostasi.com/haber/diyet-uzmani-ozge-baskulekci-yeni-yila-saglikli-baslayin</link>
+      <guid>https://www.gazianteppostasi.com/haber/diyet-uzmani-ozge-baskulekci-yeni-yila-saglikli-baslayin</guid>
+      <pubDate>Thu, 31 Dec 2026 13:29:00 +0300</pubDate>
+      <description><![CDATA[ANKA Hastanesi Beslenme ve Diyet Uzmanı Özge Başkülekçi, sağlıklı beslenmenin yalnızca yeni yılın ilk günü başlanıp bırakılan bir diyet olarak görülmemesi gerektiğini belirterek, dengeli beslenmenin yıl boyunca sürdürülebilecek bir yaşam alışkanlığı olması gerektiğini söyledi.]]></description>
+      <image>
+        <url>news/2026/12/6b362f3669b72_1798713142.png</url>
+        <title><![CDATA[Diyet Uzmanı Özge Başkülekçi: "Yeni yıla sağlıklı başlayın"]]></title>
+        <link>https://www.gazianteppostasi.com/haber/diyet-uzmani-ozge-baskulekci-yeni-yila-saglikli-baslayin</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SAĞLIK]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Gaziantep’te 2026 yılına sağlık yatırımları damga vurdu: 4 yeni modern hastane hizmete açıldı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gaziantep-te-2026-yilina-saglik-yatirimlari-damga-vurdu-4-yeni-modern-hastane-hizmete-acildi</link>
+      <guid>https://www.gazianteppostasi.com/haber/gaziantep-te-2026-yilina-saglik-yatirimlari-damga-vurdu-4-yeni-modern-hastane-hizmete-acildi</guid>
+      <pubDate>Thu, 31 Dec 2026 13:26:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep’te 2026 yılına sağlık yatırımları damga vurdu. Kente sağlık hizmetlerinin kapasitesi 2026 yılında önemli ölçüde artırılırken 4 yeni modern hastane hizmete açıldı, il genelinde 36 milyon hasta başvurusuna cevap verildi, uzman hekim sayısı yüzde 33 yükseldi.]]></description>
+      <image>
+        <url>news/2026/12/6b362e8167ca0_1798712961.jpg</url>
+        <title><![CDATA[Gaziantep’te 2026 yılına sağlık yatırımları damga vurdu: 4 yeni modern hastane hizmete açıldı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gaziantep-te-2026-yilina-saglik-yatirimlari-damga-vurdu-4-yeni-modern-hastane-hizmete-acildi</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[SAĞLIK]]></category>
+    </item>
+    <item>
+      <title><![CDATA[SANKO Üniversitesi Rektörü Prof. Dr. Dağlı: "Yeni yıl geçmişi değerlendirmek ve geleceğe yönelik hedefleri gözden geçirmek için önemli bir fırsat"]]></title>
+      <link>https://www.gazianteppostasi.com/haber/sanko-universitesi-rektoru-prof-dr-dagli-yeni-yil-gecmisi-degerlendirmek-ve-gelecege-yonelik-hedefleri-gozden-gecirmek-icin-onemli-bir-firsat</link>
+      <guid>https://www.gazianteppostasi.com/haber/sanko-universitesi-rektoru-prof-dr-dagli-yeni-yil-gecmisi-degerlendirmek-ve-gelecege-yonelik-hedefleri-gozden-gecirmek-icin-onemli-bir-firsat</guid>
+      <pubDate>Thu, 31 Dec 2026 13:24:00 +0300</pubDate>
+      <description><![CDATA[SANKO Üniversitesi Rektörü Prof. Dr. Güner Dağlı, yeni yıl dolayısıyla yayımladığı mesajında, "Yeni yıl geçmişi değerlendirmek, geleceğe yönelik hedefleri gözden geçirmek ve yeni umutlarla yola devam etmek için önemli bir fırsattır" dedi.]]></description>
+      <image>
+        <url>news/2026/12/6b362db8845db_1798712760.jpg</url>
+        <title><![CDATA[SANKO Üniversitesi Rektörü Prof. Dr. Dağlı: "Yeni yıl geçmişi değerlendirmek ve geleceğe yönelik hedefleri gözden geçirmek için önemli bir fırsat"]]></title>
+        <link>https://www.gazianteppostasi.com/haber/sanko-universitesi-rektoru-prof-dr-dagli-yeni-yil-gecmisi-degerlendirmek-ve-gelecege-yonelik-hedefleri-gozden-gecirmek-icin-onemli-bir-firsat</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[ASİD Genel Başkanı Dr. Yıldırım'dan yeni yıl mesajı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/asi-d-genel-baskani-dr-yildirim-dan-yeni-yil-mesaji</link>
+      <guid>https://www.gazianteppostasi.com/haber/asi-d-genel-baskani-dr-yildirim-dan-yeni-yil-mesaji</guid>
+      <pubDate>Thu, 31 Dec 2026 13:22:00 +0300</pubDate>
+      <description><![CDATA[Anadolu Sağlık İşletmeleri Derneği (ASİD) Genel Başkanı Dr. Yusuf Ziya Yıldırım, yeni yıl dolayısıyla mesaj yayımladı.]]></description>
+      <image>
+        <url>news/2026/12/6b362d65054e6_1798712677.png</url>
+        <title><![CDATA[ASİD Genel Başkanı Dr. Yıldırım'dan yeni yıl mesajı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/asi-d-genel-baskani-dr-yildirim-dan-yeni-yil-mesaji</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Motorine yılın son gününde büyük indirim!]]></title>
+      <link>https://www.gazianteppostasi.com/haber/motorine-yilin-son-gununde-buyuk-indirim</link>
+      <guid>https://www.gazianteppostasi.com/haber/motorine-yilin-son-gununde-buyuk-indirim</guid>
+      <pubDate>Thu, 31 Dec 2026 02:12:00 +0300</pubDate>
+      <description><![CDATA[Motorinin litre fiyatına 3 lira 26 kuruş indirim yapıldı. Yılın son gününde gelen indirimle birlikte motorinin litre fiyatı İstanbul'da 85,94 liraya, Ankara'da 87,04 liraya kadar geriledi.]]></description>
+      <image>
+        <url>news/2026/12/6b35922b784fb_1798672939.jpg</url>
+        <title><![CDATA[Motorine yılın son gününde büyük indirim!]]></title>
+        <link>https://www.gazianteppostasi.com/haber/motorine-yilin-son-gununde-buyuk-indirim</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[HÜDA PAR Milletvekili Demir: Elektrik faturalarında geçmişe dönük mağduriyete son verilmeli]]></title>
+      <link>https://www.gazianteppostasi.com/haber/huda-par-milletvekili-demir-elektrik-faturalarinda-gecmise-donuk-magduriyete-son-verilmeli</link>
+      <guid>https://www.gazianteppostasi.com/haber/huda-par-milletvekili-demir-elektrik-faturalarinda-gecmise-donuk-magduriyete-son-verilmeli</guid>
+      <pubDate>Thu, 31 Dec 2026 01:56:00 +0300</pubDate>
+      <description><![CDATA[HÜDA PAR Gaziantep Milletvekili Şahzade Demir, Meclis'te yaptığı açıklamada, EPDK'nın 3 bin kWh elektrik sınırını 2026 yılı tüketimlerine uygulamasının hukuki güvenlikle bağdaşmadığını belirtti. Yılbaşı kutlamaları ve kumar tehlikesine de dikkat çeken Demir, "Yasal bahis, yasa dışı bahisten çok daha tehlikelidir; piyango ve yılbaşı biletleri literatürümüzden çıkmalıdır." dedi.]]></description>
+      <image>
+        <url>news/2026/12/6b358ccbc764c_1798671563.png</url>
+        <title><![CDATA[HÜDA PAR Milletvekili Demir: Elektrik faturalarında geçmişe dönük mağduriyete son verilmeli]]></title>
+        <link>https://www.gazianteppostasi.com/haber/huda-par-milletvekili-demir-elektrik-faturalarinda-gecmise-donuk-magduriyete-son-verilmeli</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[GAGİAD YÖNETİM KURULU BAŞKANI YUNUS KARA’DAN YENİ YIL MESAJI]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gagi-ad-yoneti-m-kurulu-baskani-yunus-kara-dan-yeni-yil-mesaji</link>
+      <guid>https://www.gazianteppostasi.com/haber/gagi-ad-yoneti-m-kurulu-baskani-yunus-kara-dan-yeni-yil-mesaji</guid>
+      <pubDate>Thu, 31 Dec 2026 01:55:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Genç İş İnsanları Derneği (GAGİAD) Yönetim Kurulu Başkanı Yunus Kara’nın Yeni Yıl Mesajı:]]></description>
+      <image>
+        <url>news/2026/12/6b358c34e76a1_1798671412.jpg</url>
+        <title><![CDATA[GAGİAD YÖNETİM KURULU BAŞKANI YUNUS KARA’DAN YENİ YIL MESAJI]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gagi-ad-yoneti-m-kurulu-baskani-yunus-kara-dan-yeni-yil-mesaji</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[GAZİANTEP BÜYÜKŞEHİR’DEN YÜZMEDE BÜYÜK BAŞARI]]></title>
+      <link>https://www.gazianteppostasi.com/haber/gazi-antep-buyuksehi-r-den-yuzmede-buyuk-basari</link>
+      <guid>https://www.gazianteppostasi.com/haber/gazi-antep-buyuksehi-r-den-yuzmede-buyuk-basari</guid>
+      <pubDate>Thu, 31 Dec 2026 01:52:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Büyükşehir Belediyesi Spor Kulübü, Antalya’da düzenlenen Türkiye Sportive Kulüpler Arası Kısa Kulvar Yıldız, Genç ve Açık Yaş Yüzme Şampiyonası’nda önemli bir başarıya imza attı.]]></description>
+      <image>
+        <url>news/2026/12/6b358bd0ad2c1_1798671312.jpg</url>
+        <title><![CDATA[GAZİANTEP BÜYÜKŞEHİR’DEN YÜZMEDE BÜYÜK BAŞARI]]></title>
+        <link>https://www.gazianteppostasi.com/haber/gazi-antep-buyuksehi-r-den-yuzmede-buyuk-basari</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[BÜYÜKŞEHİRDEN 2026’DA ENGELLİ VE YAŞLI BİREYLERE KAPSAMLI DESTEK]]></title>
+      <link>https://www.gazianteppostasi.com/haber/buyuksehi-rden-2026-da-engelli-ve-yasli-bi-reylere-kapsamli-destek</link>
+      <guid>https://www.gazianteppostasi.com/haber/buyuksehi-rden-2026-da-engelli-ve-yasli-bi-reylere-kapsamli-destek</guid>
+      <pubDate>Thu, 31 Dec 2026 01:50:00 +0300</pubDate>
+      <description><![CDATA[Gaziantep Büyükşehir Belediyesi, 2026 yılında engelli ve ileri yaştaki bireylerin yaşam kalitesini artırmak amacıyla sağlık, bakım, eğitim ve rehabilitasyon alanlarında yürüttüğü hizmetlerle binlerce vatandaşın hayatına dokundu.]]></description>
+      <image>
+        <url>news/2026/12/6b358b44ecf9a_1798671172.jpg</url>
+        <title><![CDATA[BÜYÜKŞEHİRDEN 2026’DA ENGELLİ VE YAŞLI BİREYLERE KAPSAMLI DESTEK]]></title>
+        <link>https://www.gazianteppostasi.com/haber/buyuksehi-rden-2026-da-engelli-ve-yasli-bi-reylere-kapsamli-destek</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[Yılmaz, AK Parti Genel Merkezi'nde projelerini anlattı]]></title>
+      <link>https://www.gazianteppostasi.com/haber/yilmaz-ak-parti-genel-merkezi-nde-projelerini-anlatti</link>
+      <guid>https://www.gazianteppostasi.com/haber/yilmaz-ak-parti-genel-merkezi-nde-projelerini-anlatti</guid>
+      <pubDate>Thu, 31 Dec 2026 01:48:00 +0300</pubDate>
+      <description><![CDATA[Şehitkamil Belediye Başkanı Umut Yılmaz, Ankara’da AK Parti Genel Merkezi’nde düzenlenen, gıda ticaretinin düzenlenmesi ve yerel yönetimlerin bu alandaki sorumluluklarının ele alındığı toplantıya katıldı.]]></description>
+      <image>
+        <url>news/2026/12/6b358ab4e0d07_1798671028.jpg</url>
+        <title><![CDATA[Yılmaz, AK Parti Genel Merkezi'nde projelerini anlattı]]></title>
+        <link>https://www.gazianteppostasi.com/haber/yilmaz-ak-parti-genel-merkezi-nde-projelerini-anlatti</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+    <item>
+      <title><![CDATA[YILMAZ: “İYİ GÜNDE HERKES SAHİP ÇIKAR, BEN KÖTÜ GÜNDE SAHİP ÇIKIYORUM”]]></title>
+      <link>https://www.gazianteppostasi.com/haber/yilmaz-i-yi-gunde-herkes-sahi-p-cikar-ben-kotu-gunde-sahi-p-cikiyorum</link>
+      <guid>https://www.gazianteppostasi.com/haber/yilmaz-i-yi-gunde-herkes-sahi-p-cikar-ben-kotu-gunde-sahi-p-cikiyorum</guid>
+      <pubDate>Thu, 31 Dec 2026 01:46:00 +0300</pubDate>
+      <description><![CDATA[Şehitkamil Belediye Başkanı Umut Yılmaz, yoğun Ankara programının ardından Gaziantep’e döner dönmez Büyük Pınar Keklik Sevenler Derneği üyeleriyle bir araya geldi. Belediyeciliğin yalnızca rutin hizmetlerden ibaret olmadığına dikkat çeken Yılmaz, toplumun farklı kesimlerinin ihtiyaçlarına çözüm üretmek için çalıştıklarını söyledi.]]></description>
+      <image>
+        <url>news/2026/12/6b358a4c384a8_1798670924.jpg</url>
+        <title><![CDATA[YILMAZ: “İYİ GÜNDE HERKES SAHİP ÇIKAR, BEN KÖTÜ GÜNDE SAHİP ÇIKIYORUM”]]></title>
+        <link>https://www.gazianteppostasi.com/haber/yilmaz-i-yi-gunde-herkes-sahi-p-cikar-ben-kotu-gunde-sahi-p-cikiyorum</link>
+      </image>
+      <author>UMUT KATIRCI</author>
+      <category><![CDATA[GÜNDEM]]></category>
+    </item>
+  </channel>
+</rss>

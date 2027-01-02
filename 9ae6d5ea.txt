@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel xmlns:atom="http://www.w3.org/2005/Atom">
+    <title>Anadolu Ajansı Güncel Haberler</title>
+    <link>https://www.aa.com.tr/</link>
+    <description>Türkiye'den ve Dünya'dan Güncel Haberler</description>
+    <language>tr</language>
+    <image>
+      <url>https://www.aa.com.tr/images/meta-photo.png</url>
+      <title>Anadolu Ajansı Güncel Haberler</title>
+      <link>https://www.aa.com.tr/</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">4180730</guid>
+      <link>https://www.aa.com.tr/tr/dunya/azerbaycan-irandan-hava-sahasina-giren-5-ihayi-etkisiz-hale-getirdi/4180730</link>
+      <title>Azerbaycan İran'dan hava sahasına giren 5 İHA'yı etkisiz hale getirdi</title>
+      <description>Azerbaycan'da, İran topraklarından ülke hava sahasına giren çeşitli tiplerdeki 5 insansız hava aracının (İHA) etkisiz hale getirildiği bildirildi.</description>
+      <pubDate>Sat, 02 Jan 2027 21:02:34 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_69f9e7ce89dc8dbaef66ed6f7417efd2.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4180715</guid>
+      <link>https://www.aa.com.tr/tr/gundem/yok-iranda-ogrenim-goren-turk-ogrencilerin-turkiyede-egitimlerini-surdurebilmeleri-icin-basvurulari-acti/4180715</link>
+      <title>YÖK, İran'da öğrenim gören Türk öğrencilerin Türkiye'de eğitimlerini sürdürebilmeleri için başvuruları açtı</title>
+      <description>Yükseköğretim Kurulu (YÖK), ABD ve İsrail'in İran'a yönelik saldırılarının ardından, İran'da yükseköğrenim gören Türk öğrencilerin, bahar yarıyılında Türkiye'deki üniversitelerde eğitimlerine devam edebilmeleri için başvuru sistemini erişime açtı.</description>
+      <pubDate>Sat, 02 Jan 2027 20:54:59 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_3fec7a31b033d3584d2acfdd47de9adc.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4180706</guid>
+      <link>https://www.aa.com.tr/tr/gundem/dhmi-istanbul-ve-esenboga-havalimanlarinda-toplam-74-ucus-iptal-edildi/4180706</link>
+      <title>DHMİ: İstanbul ve Esenboğa havalimanlarında toplam 74 uçuş iptal edildi</title>
+      <description>Devlet Hava Meydanları İşletmesi (DHMİ) Genel Müdürlüğü, ABD ve İsrail'in İran'a yönelik saldırıları sonrası hava sahalarındaki kısıtlamalar nedeniyle İstanbul ve Esenboğa havalimanlarında toplam 74 uçuşun iptal edildiğini bildirdi.</description>
+      <pubDate>Sat, 02 Jan 2027 20:49:24 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_5914c89997be6860515ebebf31252a3c.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4180705</guid>
+      <link>https://www.aa.com.tr/tr/dunya/trump-iran-lideri-hamaneyin-olduruldugunu-duyurdu/4180705</link>
+      <title>Trump, İran lideri Hamaney'in öldürüldüğünü duyurdu</title>
+      <description>ABD Başkanı Donald Trump, İran lideri Mücteba Hamaney'in üst düzey generalleri ile öldüğünü duyurdu.</description>
+      <pubDate>Sat, 02 Jan 2027 20:48:12 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_7a4ac76e1962fbced744fdd36749fced.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4180694</guid>
+      <link>https://www.aa.com.tr/tr/ekonomi/iran-meclis-baskani-kuresel-petrol-taban-fiyatinin-130-dolar-seviyesine-cikacagini-one-surdu/4180694</link>
+      <title>İran Meclis Başkanı, küresel petrol taban fiyatının 130 dolar seviyesine çıkacağını öne sürdü</title>
+      <description>İran Meclis Başkanı Muhammed Bakır Kalibaf, ABD ve İsrail’in İran’a yönelik saldırılarının ardından, küresel petrol taban fiyatının 130 dolara çıkacağını ve 160 dolardan fazlasını hedefleyeceklerini savundu.</description>
+      <pubDate>Sat, 02 Jan 2027 20:41:38 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_64de83ee2bc3f5826cedf915e3122867.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4180595</guid>
+      <link>https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-cumhurbaskani-erdogan-abd-baskani-trump-ile-telefonda-gorustu/4180595</link>
+      <title>Dışişleri Bakanı Fidan: Cumhurbaşkanı Erdoğan, ABD Başkanı Trump ile telefonda görüştü</title>
+      <description>Bakan Fidan, Cumhurbaşkanı Erdoğan'ın, ABD Başkanı Trump ile (telefonda) görüştünü bildirdi.</description>
+      <pubDate>Sat, 02 Jan 2027 20:10:38 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_a7b0ae04a1ee87c2d1c74305310a6d45.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4180588</guid>
+      <link>https://www.aa.com.tr/tr/spor/fenerbahce-teknik-direktoru-belozoglu-super-kupa-bizim-icin-net-bir-hedef/4180588</link>
+      <title>Fenerbahçe Teknik Direktörü Belözoğlu: Süper Kupa bizim için net bir hedef</title>
+      <description>Fenerbahçe Teknik Direktörü Emre Belözoğlu, ön blok için transfere öncelik vereceklerini, Süper Kupa'nın kendileri için net bir hedef olduğunu söyledi.</description>
+      <pubDate>Sat, 02 Jan 2027 20:03:42 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_541ff7db3433cff14859c32b705c1c4d.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4180574</guid>
+      <link>https://www.aa.com.tr/tr/dunya/berlinde-filistine-destek-gosterisi-duzenlendi/4180574</link>
+      <title>Berlin'de Filistin'e destek gösterisi düzenlendi</title>
+      <description>Almanya'nın başkenti Berlin'de Filistin'e destek gösterisi yapıldı.</description>
+      <pubDate>Sat, 02 Jan 2027 19:56:11 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_4922752746e206d786c383c0c0501feb.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4180536</guid>
+      <link>https://www.aa.com.tr/tr/bilim-teknoloji/mke-2026da-100-milyondan-fazla-fisek-teslimati-gerceklestirdi/4180536</link>
+      <title>MKE 2026'da 100 milyondan fazla fişek teslimatı gerçekleştirdi</title>
+      <description> Makine ve Kimya Endüstrisi (MKE), 2026'da 100'den fazla ağır silah sistemi, 100 bine yakın hafif silah, 100 milyondan fazla fişek ve 1 milyona yakın mühimmat teslimatı gerçekleştirildiğini bildirdi.</description>
+      <pubDate>Sat, 02 Jan 2027 19:31:54 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_8fe005b45d5a0e137d9f20a21b69a63c.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4180555</guid>
+      <link>https://www.aa.com.tr/tr/dunya/abd-savunma-bakani-hegseth-iran-ile-muzakere-safhasi-kapandi/4180555</link>
+      <title>ABD Savunma Bakanı Hegseth: "İran ile müzakere safhası kapandı"</title>
+      <description>ABD Savunma Bakanı Pete Hegseth, İran'ın ABD ile müzakere safhasının kapandığını belirterek, İsrail ile birlikte İran'ın askeri kapasitesini ve ekonomik yapısını zayıflatmayı hedeflediklerini ileri sürdü.</description>
+      <pubDate>Sat, 02 Jan 2027 19:41:33 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_c8f799c7ad0802935e3ded664c57dba2.jpg</image>
+    </item>
+    <item>
+      <guid isPermaLink="false">4180518</guid>
+      <link>https://www.aa.com.tr/tr/gundem/turkiye-nin-korfez-ulkelerindeki-buyukelciliklerinden-turk-vatandaslarina-guvenlik-uyarisi/4180518</link>
+      <title>Türkiye’nin Körfez ülkelerindeki büyükelçiliklerinden Türk vatandaşlarına güvenlik uyarısı</title>
+      <description> Türkiye’nin Doha, Riyad, Muskat, Kuveyt, Manama ve Abu Dabi büyükelçilikleri, hava ulaşımında yaşanan aksamalar nedeniyle vatandaşlara seyahat öncesinde uçuşlarını teyit etmeleri çağrısında bulundu.</description>
+      <pubDate>Sat, 02 Jan 2027 19:14:34 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_10a3348197c6300862d1afd00da96803.jpg</image>
+    </item>
+  </channel>
+</rss>

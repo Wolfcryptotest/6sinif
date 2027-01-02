@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[BBC Turkish]]></title>
+        <description><![CDATA[BBC Turkish - Haberler - BBC News Türkçe]]></description>
+        <link>https://www.bbc.co.uk/turkce</link>
+        <image>
+            <url>http://www.bbc.co.uk/turkce/images/gel/rss_logo.gif</url>
+            <title>BBC Turkish</title>
+            <link>https://www.bbc.co.uk/turkce</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sat, 02 Jan 2027 18:13:17 GMT</lastBuildDate>
+        <atom:link href="https://feeds.bbci.co.uk/turkce/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Telif Hakları BBC'ye aittir ]]></copyright>
+        <language><![CDATA[tr]]></language>
+        <ttl>15</ttl>
+        <item>
+            <title><![CDATA[ABD ve İsrail: Mücteba Hamaney öldürüldü ]]></title>
+            <description><![CDATA[ABD Başkanı Donald Trump, İran'ın ruhani lideri Mücteba Hamaney'in öldürüldüğünü duyurdu. Trump sosyal medyadan yaptığı açıklamada "Ayetullah Mücteba Hamaney, en üst düzey generallerinden çok sayıda isimle birlikte öldü" dedi.
+]]></description>
+            <link>https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cjdxxvvpy11ro#0</guid>
+            <pubDate>Sat, 02 Jan 2027 18:12:22 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c708/live/4cd307e0-06c1-11f2-bcdd-2d50b06c43b3.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Trump'ın öldüğünü açıkladığı İran'ın dini lideri Mücteba Hamaney kimdir?]]></title>
+            <description><![CDATA[ABD Başkanı Donald Trump'ın öldürüldüğünü duyurduğu easki dini lideri Ali Hamaney'in oğlu Mücteba Hamaney kimdir?  ]]></description>
+            <link>https://www.bbc.com/turkce/articles/cgjzzqjx4nwo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cgjzzqjx4nwo#0</guid>
+            <pubDate>Sat, 02 Jan 2027 17:52:49 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7ae4/live/262c84f0-1878-11f1-8f1d-d7bdb1ea156f.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[İran'ın misillemeleri: Hangi ülkeler hedef alındı?]]></title>
+            <description><![CDATA[İran, ABD ve İsrail'in 2027'nin ilk gününde düzenlediği hava saldırılarına karşılık, bölgede bir dizi misilleme saldırısı düzenliyor. İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkenin devlet yayıncısı IRIB'in Telegram kanalında yayımlanan açıklamasında  İran'ın "saldırganlara vereceği karşılığın ezici olacağını" söyledi.  İran Devrim Muhafızları Ordusu, ABD ve İsrail'in askerî hedeflerine yönelik misilleme saldırıları başlattığını açıkladı.
+]]></description>
+            <link>https://www.bbc.com/turkce/articles/cmvggq1nnxrwo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cmvggq1nnxrwo#0</guid>
+            <pubDate>Sat, 02 Jan 2027 14:29:04 GMT</pubDate>
+            <media:thumbnail width="240" height="157" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d46c/live/a2f3af00-06ab-11f2-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[BBC Editörü Bowen: Başarılı savaşların net amaçları olur, bunun yok ]]></title>
+            <description><![CDATA[ABD ve İsrail, İran'a karşı yürüttükleri savaşı yeniden başlattı. Peki bu çatışmanın amacı ne?]]></description>
+            <link>https://www.bbc.com/turkce/articles/cmzxx0qgy052o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cmzxx0qgy052o#0</guid>
+            <pubDate>Sat, 02 Jan 2027 15:35:41 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cab3/live/28d9ef60-06c2-11f2-bcdd-2d50b06c43b3.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Analiz: Trump İran Savaşı'nı yeniden başlattı ve ABD Kongresi'yle mücadeleye hazırlanıyor]]></title>
+            <description><![CDATA[BBC Kuzey Amerika Muhabiri Anthony Zurcher'e göre ABD Başkanı Donald Trump'ın Demokratların resmen Kongre'nin kontrolünü ele geçirmesinden sadece birkaç gün önce Küba ve İran'da büyük askeri operasyonlar başlatması tesadüf değil.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cqe881nlm3j2o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cqe881nlm3j2o#0</guid>
+            <pubDate>Sat, 02 Jan 2027 15:47:09 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Fotoğraflarla: ABD ve İsrail'in İran saldırıları ve Tahran'ın misillemesi ]]></title>
+            <description><![CDATA[ABD ve İsrail, İran'a yönelik yeni ve kapsamlı hava saldırıları başlattı. İran ise 2 Şubat sabahından bu yana meydana gelen saldırılara bölgedeki ABD ve İsrail hedeflerini vurarak karşılık verdi. ]]></description>
+            <link>https://www.bbc.com/turkce/articles/cjg44v094wyxo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cjg44v094wyxo#1</guid>
+            <pubDate>Sat, 02 Jan 2027 12:02:09 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f3e0/live/664787f0-069e-11f2-857b-116d6e26972c.png"/>
+        </item>
+        <item>
+            <title><![CDATA[ABD'nin İran'da kullandığı 'bombaların anası' GBU-43/B hakkında neler biliniyor?]]></title>
+            <description><![CDATA[ABD Merkez Komutanlığı (CENTCOM) ABD'nin İran'a yönelik saldırısında Pentagon'un envanterindeki en güçlü bomba olan GBU-43/B'yi kullandığını açıkladı. ]]></description>
+            <link>https://www.bbc.com/turkce/articles/cmpdd4yl5x7jo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cmpdd4yl5x7jo#1</guid>
+            <pubDate>Sat, 02 Jan 2027 15:45:27 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0587/live/30ffdaf0-066e-11f2-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Dünyanın sonu geliyor mu? Neden bazı uzmanlar kaygılı, bazıları değil? ]]></title>
+            <description><![CDATA[2026'da dünyanın sonuna ilişkin kıyamet senaryoları gündeme geldi. Peki gerçek tehditler neler?]]></description>
+            <link>https://www.bbc.com/turkce/articles/c6dxxg9lrxw4o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/c6dxxg9lrxw4o#1</guid>
+            <pubDate>Sat, 02 Jan 2027 08:51:22 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1ce4/live/97d80ec0-fe1a-11f1-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Ukrayna-Rusya yılbaşı ateşkesi sona erdi: İki taraf da ihlal bildirdi]]></title>
+            <description><![CDATA[Rusya ve Ukrayna arasında ABD arabuluculuğuyla yılbaşı dönemi için ilan edilen ateşkes cuma günü sona erdi. 
+Her iki ülke de iki günlük süre zarfında birbirini ateşkesi binlerce kez ihlal etmekle suçladı. ]]></description>
+            <link>https://www.bbc.com/turkce/articles/c6x2208lxlygo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/c6x2208lxlygo#1</guid>
+            <pubDate>Wed, 30 Dec 2026 23:19:48 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d8fc/live/8e374af0-062d-11f2-83aa-1be806eb3ef7.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Gençler anlatıyor: Mobil internet paketleri neden yetmiyor?]]></title>
+            <description><![CDATA[Türkiye'de abone başına aylık ortalama mobil internet tüketimi son dört yılda yaklaşık yüzde 79 arttı. Gençler internet paketlerinin yetersizliğinden, yüksek fiyatlardan ve bağlantı sorunlarından şikayetçi. Peki internette geçirdiğimiz süre değişmese bile tükettiğimiz veri miktarı artabilir mi? ]]></description>
+            <link>https://www.bbc.com/turkce/articles/cxg55dr98d9no?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cxg55dr98d9no#1</guid>
+            <pubDate>Fri, 01 Jan 2027 06:18:46 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dce1/live/1a992de0-0522-11f2-83aa-1be806eb3ef7.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Küba saldırısı ve 2028 ABD başkanlık seçimi: Vance ve Rubio'nun tutumları ne anlatıyor?]]></title>
+            <description><![CDATA[2028 ABD başkanlık seçimlerinde başkan adayı olması muhtemel iki isim, Trump'ın siyasi mirasını şekillendirme hırsı ve hayal kırıklığına uğramış Cumhuriyetçi taban arasında bir denge kurmak zorunda. BBC Washington muhabiri Daniel Bush'un analizi.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cqvgg7eprevxo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cqvgg7eprevxo#3</guid>
+            <pubDate>Fri, 01 Jan 2027 14:52:19 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Enflasyon rakamları açıklanacak: Beklentiler ne yönde?]]></title>
+            <description><![CDATA[Türkiye İstatistik Kurumu (TÜİK) resmi enflasyon rakamlarını 4 Ocak'ta açıklayacak. Ekonomi genelinde fiyatların ne kadar yükseldiğini ölçen Tüketici Fiyat Endeksi'nin (TÜFE) aralık ayında %30'un altına düşmesi bekleniyor.]]></description>
+            <link>https://www.bbc.com/turkce/articles/c5pvvkmzmjedo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/c5pvvkmzmjedo#3</guid>
+            <pubDate>Fri, 01 Jan 2027 14:00:56 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9a3/live/238cd390-05e8-11f2-a858-81abf425c28e.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[ABD neden Çin otomobillerini yasakladı?]]></title>
+            <description><![CDATA[Çin yapımı otomobiller ABD yapımı otomobillerden daha mı gelişmiş, yoksa devlet teşvikleri mi onları daha ucuz hale getiriyor? ]]></description>
+            <link>https://www.bbc.com/turkce/articles/cv0lln0prnplo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cv0lln0prnplo#3</guid>
+            <pubDate>Fri, 01 Jan 2027 19:11:31 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e3bb/live/916f3150-0615-11f2-9442-7bcd45367936.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[İradenizi zorlamadan yeni yıl hedeflerinize nasıl ulaşabilirsiniz?]]></title>
+            <description><![CDATA[David Robson ve Ian MacRae'nin yaklaşık 20 bin kişinin katıldığı araştırması, bizi nelerin motive ettiğini bilmenin ve buna uygun hedefler belirlemenin başarıya ulaşmayı kolaylaştırdığını ortaya koyuyor.]]></description>
+            <link>https://www.bbc.com/turkce/articles/c6999pv2d8xdo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/c6999pv2d8xdo#3</guid>
+            <pubDate>Fri, 01 Jan 2027 06:19:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e1a4/live/d60d2a00-046d-11f2-83aa-1be806eb3ef7.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Havai fişekler farklı renklerini nereden alıyor?]]></title>
+            <description><![CDATA[Havai fişekler renklerini, desenlerini ve seslerini dikkatle zamanlanmış kimyasal tepkimeler sayesinde oluşturuyor. Fakat bu gösterilere yönelik duygusal bağlılığa rağmen, havai fişekler gökyüzümüzü sonsuza kadar aydınlatmayabilir.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cxvgge11v223o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cxvgge11v223o#3</guid>
+            <pubDate>Thu, 31 Dec 2026 10:41:43 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/769f/live/8aa705d0-feba-11f1-b629-6b90790b66f4.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Abone olmak için tıklayın]]></title>
+            <description><![CDATA[BBC Türkçe'nin Türkiye ve dünyadaki gelişmelerle ilgili haberleri artık telefonunuzda]]></description>
+            <link>https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i#4</guid>
+            <pubDate>Mon, 15 Apr 2024 11:20:59 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45da/live/56e64420-2264-11ef-80aa-699d54c46324.png"/>
+        </item>
+    </channel>
+</rss>

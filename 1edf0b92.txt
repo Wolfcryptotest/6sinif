@@ -1,0 +1,129 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://www.haber27.com/service/rss.xsl"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<atom:link href="https://www.haber27.com/service/rss.php?feed=atom" rel="self" type="text/xml"/>
+		<title><![CDATA[Haber 27]]></title>
+		<description><![CDATA[Haber27-Son Dakika Haberler, Güncel Haber, Dünya  Haber, İsarel Haber, USA NEWS ,İran News,]]></description>
+		<link>https://www.haber27.com/</link>
+		<pubDate>Sat, 02 Jan 2027 21:16:40 +0300</pubDate>
+		<lastBuildDate>Sat, 02 Jan 2027 21:16:40 +0300</lastBuildDate>
+		<language>tr-TR</language>
+		<generator>CM News 6.0</generator>
+		<!--ttl>5</ttl-->
+		<!--category>Newspaper</category-->
+					
+			<item>
+				<pubDate>Sat, 02 Jan 2027 17:45:18 +0300</pubDate>
+				<title><![CDATA[Solunum Yolu Enfeksiyonu Belirtileri: 2027’ye Hasta Girmeyin]]></title>
+				<link>https://www.haber27.com/saglik/solunum-yolu-enfeksiyonu-belirtileri-2027ye-hasta-girmeyin-13311h</link>
+				<guid isPermaLink="true">https://www.haber27.com/saglik/solunum-yolu-enfeksiyonu-belirtileri-2027ye-hasta-girmeyin-13311h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11328.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Solunum Yolu Enfeksiyonu Belirtileri: 2027’ye Hasta Girmeyin"/>
+						Solunum yolu enfeksiyonu belirtileri arasında ateş, öksürük ve boğaz ağrısı var. Uzmanından kışın korunmak için 5 öneri.
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Sat, 02 Jan 2027 17:45:15 +0300</pubDate>
+				<title><![CDATA[Esrar Bağımlılığından Nasıl Kurtulunur?]]></title>
+				<link>https://www.haber27.com/saglik/esrar-bagimliligindan-nasil-kurtulunur-13310h</link>
+				<guid isPermaLink="true">https://www.haber27.com/saglik/esrar-bagimliligindan-nasil-kurtulunur-13310h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11327.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Esrar Bağımlılığından Nasıl Kurtulunur?"/>
+						Esrar bağımlılığı beyin işlevlerini, ruh sağlığını, aile ve sosyal yaşamı olumsuz etkiliyor. Uzmanı belirtileri ve tedavi yollarını açıkladı.
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Sat, 02 Jan 2027 17:42:46 +0300</pubDate>
+				<title><![CDATA[Fitness Trendleri 2027: Öne Çıkan 6 Başlık]]></title>
+				<link>https://www.haber27.com/saglik/fitness-trendleri-2027-one-cikan-6-baslik-13312h</link>
+				<guid isPermaLink="true">https://www.haber27.com/saglik/fitness-trendleri-2027-one-cikan-6-baslik-13312h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Fitness Trendleri 2027: Öne Çıkan 6 Başlık"/>
+						2027 fitness trendleri belli oldu: uzun yaşam odaklı egzersiz, pilates, kuvvet, hibrit antrenman, grup dersleri ve yapay zeka.
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Fri, 01 Jan 2027 17:36:58 +0300</pubDate>
+				<title><![CDATA[Demokratik Sağlık Sen Genel Başkanı Togan Demircan Maaş Zamları Hakkında Açıklamalarda Bulundu]]></title>
+				<link>https://www.haber27.com/saglik/demokratik-saglik-sen-genel-baskani-togan-demircan-maas-zamlari-hakkinda-13309h</link>
+				<guid isPermaLink="true">https://www.haber27.com/saglik/demokratik-saglik-sen-genel-baskani-togan-demircan-maas-zamlari-hakkinda-13309h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11326.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Demokratik Sağlık Sen Genel Başkanı Togan Demircan Maaş Zamları Hakkında Açıklamalarda Bulundu"/>
+						Togan Demircan, 2027 yılı maaş zamlarını değerlendirdi; memur ve emeklilerin açlık ve yoksulluk sınırının altında ücret almaktan kurtarılması gerektiğini vurguladı.
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Thu, 31 Dec 2026 21:18:33 +0300</pubDate>
+				<title><![CDATA[Yılbaşı Sofrası İçin 9 Önemli Öneri]]></title>
+				<link>https://www.haber27.com/saglik/yilbasi-sofrasi-icin-9-onemli-oneri-13308h</link>
+				<guid isPermaLink="true">https://www.haber27.com/saglik/yilbasi-sofrasi-icin-9-onemli-oneri-13308h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11325.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Yılbaşı Sofrası İçin 9 Önemli Öneri"/>
+						Yılbaşı sofrası için diyetisyenden 9 önemli öneri: porsiyon kontrolü, su tüketimi ve hafif tatlı seçenekleri.
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Thu, 31 Dec 2026 15:22:10 +0300</pubDate>
+				<title><![CDATA[Sağlıkta Kalitenin Altın Gururu]]></title>
+				<link>https://www.haber27.com/saglik/saglikta-kalitenin-altin-gururu-13307h</link>
+				<guid isPermaLink="true">https://www.haber27.com/saglik/saglikta-kalitenin-altin-gururu-13307h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11324.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Sağlıkta Kalitenin Altın Gururu"/>
+						Metropol Hastanesi, Sağlık Bakanlığı TÜSKA Sağlıkta Akreditasyon Standartları (SAS) denetiminde yüzde 98,28'lik standartları karşılama oranıyla Altın Kategoride yer almaya hak kazandı.
+					</p>
+					]]>
+				</description>
+			</item>
+					
+			<item>
+				<pubDate>Thu, 31 Dec 2026 15:18:24 +0300</pubDate>
+				<title><![CDATA[Kalça Kırığı Riski Nasıl Önlenir?]]></title>
+				<link>https://www.haber27.com/saglik/kalca-kirigi-riski-nasil-onlenir-13306h</link>
+				<guid isPermaLink="true">https://www.haber27.com/saglik/kalca-kirigi-riski-nasil-onlenir-13306h</guid>
+								
+				<description>
+					<![CDATA[
+					<p>
+						<img src="https://www.haber27.com/d/news/11323.jpg" style="border: 1px #ccc solid; padding: 3px; float: left; margin-right: 10px" alt="Kalça Kırığı Riski Nasıl Önlenir?"/>
+						Op. Dr. Mehmet Ali Engür, ileri yaşta kalça kırığı riskini artıran etkenleri, ameliyat sonrası süreci ve evde alınabilecek önlemleri anlattı.
+					</p>
+					]]>
+				</description>
+			</item>
+		
+	</channel>
+</rss>

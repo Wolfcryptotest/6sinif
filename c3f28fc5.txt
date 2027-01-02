@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<channel>
+<title>CNN TÜRK</title>
+<link>https://www.cnnturk.com</link>
+<description><![CDATA[Son Haberler]]></description>
+<language>tr</language>
+<managingEditor>internet@cnnturk.com (Internet CNN Türk)</managingEditor>
+<category>Haber</category>
+<image>
+<title>CNN TÜRK</title>
+<link>https://www.cnnturk.com</link>
+<url>https://static.cnnturk.com/images/favicon/cnnturk-logo.png</url>
+</image>
+<item>
+<guid isPermaLink="true">6b391c431d485174d9f4cf91</guid>
+<link>https://www.cnnturk.com/ekonomi/cilgin-sayisal-loto-sonuclari-2-ocak-2027-cilgin-sayisal-loto-sonuclari-aciklandi-mi-saat-kacta-aciklanir-383-7-milyon-tl-buyuk-ikramiye-3520177</link>
+<title><![CDATA[ÇILGIN SAYISAL LOTO SONUÇLARI 2 OCAK 2027 | Çılgın Sayısal Loto sonuçları açıklandı mı, saat kaçta açıklanır? 383,7 milyon TL büyük ikramiye]]></title>
+<description><![CDATA[Çılgın Sayısal Loto sonuçları ile ilgili son dakika açıklaması bugün (2 Ocak 2027 Cumartesi) Milli Piyango Online’da canlı olarak yayınlanacak çekilişte yapılacak. 383,7 milyon TL büyük ikramiyeli çekiliş öncesi pek çok kişi internette “Çılgın Sayısal Loto sonuçları açıklandı mı, saat kaçta açıklanır?" gibi sorulara yanıt arıyor. Peki, 2 Ocak 2027 Çılgın Sayısal Loto sonuçları nasıl öğrenilir?]]></description>
+<pubDate>Sat, 02 Jan 2027 21:04:54 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/ekonomi/cilgin-sayisal-loto-sonuclari-2-ocak-2027-cilgin-sayisal-loto-sonuclari-aciklandi-mi-saat-kacta-aciklanir-383-7-milyon-tl-buyuk-ikramiye-3520177"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b391cf31d485174d9f4cf93.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b39379e1d485174d9f4cfcd</guid>
+<link>https://www.cnnturk.com/dunya/mucteba-hamaney-oldu-mu-iranin-dini-lideri-mucteba-hamaney-kimdir-trumptan-son-dakika-aciklamasi-3520189</link>
+<title><![CDATA[Mücteba Hamaney öldü mü? İran'ın dini lideri Mücteba Hamaney kimdir? Trump'tan son dakika açıklaması!]]></title>
+<description><![CDATA[Mücteba Hamaney öldü mü? Sorunun yanıtı Amerika Birleşik Devletleri Başkanı Donald Trump’ın yaptığı açıklama sonrası merak konusu oldu. Birçok kişi internette İran'ın dini lideri Hamaney hakkında araştırma yapıyor. Peki, Mücteba Hamaney öldü mü? İran'ın dini lideri Mücteba Hamaney kimdir? İşte detaylar…]]></description>
+<pubDate>Sat, 02 Jan 2027 20:48:47 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/dunya/mucteba-hamaney-oldu-mu-iranin-dini-lideri-mucteba-hamaney-kimdir-trumptan-son-dakika-aciklamasi-3520189"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b3938301d485174d9f4cfcf.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b393550fc62bb7aeb0bc017</guid>
+<link>https://www.cnnturk.com/video/turkiye/irana-saldiriya-siyasilerden-tepki-3520185</link>
+<title><![CDATA[İran’a saldırıya siyasilerden tepki]]></title>
+<description><![CDATA[ABD ve İsrail'in İran'a yönelik saldırılarına Türkiye'deki siyasi liderlerden tepki geldi. Devlet Bahçeli ve Ömer Çelik diplomasi çağrısı yaparken, Burhanettin Duran uluslararası hukuk temelinde çözüm vurgusunda bulundu. Kemal Kılıçdaroğlu saldırıları kınayarak Türkiye'nin diplomatik sürecin öncüsü olmasını istedi. Müsavat Dervişoğlu ise saldırıların Türkiye için de büyük bir güvenlik tehdidi oluşturduğunu belirtti.]]></description>
+<pubDate>Sat, 02 Jan 2027 20:39:42 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/turkiye/irana-saldiriya-siyasilerden-tepki-3520185"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b39358cfc62bb7aeb0bc019.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b39347ff433e84a319f174f</guid>
+<link>https://www.cnnturk.com/dunya/son-dakika-trump-mucteba-hamaney-en-ust-duzey-generalleriyle-birlikte-oldu-3520184</link>
+<title><![CDATA[SON DAKİKA | Trump: "Mücteba Hamaney, en üst düzey generalleriyle birlikte öldü"]]></title>
+<description><![CDATA[Son dakika haberi... ABD Başkanı Donald Trump, İran Dini Lideri Ayetullah Mücteba Hamaney’in ve çok sayıda üst düzey İranlı generalin öldürüldüğünü öne sürdü. Sosyal medya hesabı üzerinden açıklama yapan Trump, Hamaney'in ölümünü "muazzam bir askeri zafer ve dünya için bir kazanç" olarak nitelendirirken, savaşın açık ara en büyük ve en önemli anı olduğunu savundu.
+]]></description>
+<pubDate>Sat, 02 Jan 2027 20:45:40 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/dunya/son-dakika-trump-mucteba-hamaney-en-ust-duzey-generalleriyle-birlikte-oldu-3520184"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b39367ef433e84a319f1759.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b392accf433e84a319f173b</guid>
+<link>https://www.cnnturk.com/turkiye/son-dakika-disisleri-bakani-hakan-fidan-abd-iran-gerilimini-ve-turkiyenin-diplomasi-stratejisini-cnn-turkte-degerlendiriyor-3520180</link>
+<title><![CDATA[SON DAKİKA | Dışişleri Bakanı Hakan Fidan, ABD-İran gerilimini ve Türkiye’nin diplomasi stratejisini CNN TÜRK'te değerlendiriyor]]></title>
+<description><![CDATA[Son dakika haberi... ABD ve İsrail, İran'a saldırdı. Bölgede yine savaş alarmları çalıyor. Dışişleri Bakanı Hakan Fidan, yeniden alevlenen savaşın seyrini ve Türkiye'nin pozisyonunu CNN TÜRK'te değerlendiriyor.]]></description>
+<pubDate>Sat, 02 Jan 2027 21:00:38 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/son-dakika-disisleri-bakani-hakan-fidan-abd-iran-gerilimini-ve-turkiyenin-diplomasi-stratejisini-cnn-turkte-degerlendiriyor-3520180"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b392f73f433e84a319f1742.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b257b94b94e96715209d877</guid>
+<link>https://www.cnnturk.com/magazin/survivor-gizem-kimdir-gizem-tokat-kac-yasinda-ve-nereli-iste-meslegi-3509047</link>
+<title><![CDATA[SURVİVOR GİZEM KİMDİR? Gizem Tokat kaç yaşında ve nereli? İşte mesleği!]]></title>
+<description><![CDATA[Gizem Tokat Survivor 2027 seçmelerinde 1. grupta yarıştı. Sidney'de geçirdiği yıllarda ünlü şef Somer Sivrioğlu'nun restoranında çalıştı. Survivor 2027 seyircileri Gizem Tokat hakkında araştırmalarını hızlandırdı. Peki Gizem Tokat kimdir, kaç yaşında ve nereli? Evli mi bekar mı, ne iş yapıyor?]]></description>
+<pubDate>Sat, 02 Jan 2027 20:00:23 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-gizem-kimdir-gizem-tokat-kac-yasinda-ve-nereli-iste-meslegi-3509047"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b257d2fb94e96715209d879.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b2560b8b94e96715209d86a</guid>
+<link>https://www.cnnturk.com/magazin/survivor-bilge-kimdir-bilge-aydin-kac-yasinda-ve-nereli-evli-mi-bekar-mi-iste-meslegi-3509034</link>
+<title><![CDATA[SURVİVOR BİLGE KİMDİR? Bilge Aydın kaç yaşında ve nereli? Evli mi bekar mı? İşte mesleği!]]></title>
+<description><![CDATA[Bilge Aydın Survivor 2027'de yarışıyor. Dikkat çeken isimlerden biri olan Bilge Aydın'nın kim olduğu, kaç yaşında ve ne iş yaptığı merak ediliyor. Bilge Aydın, Survivor 2027 seçmelerinde 1. grupta yarıştı ve parkur performansında yüzde 59 başarı oranı yakaladı. Peki Bilge Aydın kimdir, kaç yaşında ve nereli? Evli mi bekar mı? Ne iş yapıyor? İşte ayrıntılar...]]></description>
+<pubDate>Sat, 02 Jan 2027 20:00:30 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-bilge-kimdir-bilge-aydin-kac-yasinda-ve-nereli-evli-mi-bekar-mi-iste-meslegi-3509034"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b2561fbb94e96715209d86c.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b255a42b94e96715209d862</guid>
+<link>https://www.cnnturk.com/magazin/survivor-beste-turkay-kimdir-beste-turkay-kac-yasinda-ve-nereli-evli-mi-bekar-mi-iste-meslegi-3509030</link>
+<title><![CDATA[SURVİVOR BESTE TÜRKAY KİMDİR? Beste Türkay kaç yaşında ve nereli? Evli mi bekar mı? İşte mesleği!]]></title>
+<description><![CDATA[Beste Türkay kimdir, kaç yaşında ve nereli? sorularının yanıtı merak konusu oldu. Survivor 2027'nin dikkat çeken yarışmacılarından biri olan Beste Türkay İzmirli bir spor eğitmenidir. Beste Türkay hakkında bilinenleri haberimizde derledik. Peki Beste Türkay kimdir, kaç yaşında ve nereli? Evli mi bekar mı? Ne iş yapıyor?]]></description>
+<pubDate>Sat, 02 Jan 2027 20:00:35 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-beste-turkay-kimdir-beste-turkay-kac-yasinda-ve-nereli-evli-mi-bekar-mi-iste-meslegi-3509030"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b255bdcb94e96715209d864.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b245d14b94e96715209d791</guid>
+<link>https://www.cnnturk.com/magazin/survivor-gizem-hikmetova-kimdir-gizem-hikmetova-kac-yasinda-ve-nereli-iste-meslegi-3508645</link>
+<title><![CDATA[SURVİVOR GİZEM HİKMETOVA KİMDİR? Gizem Hikmetova kaç yaşında ve nereli? İşte mesleği!]]></title>
+<description><![CDATA[Survivor Gizem Hikmetova kimdir, Survivor Gizem Hikmetova kaç yaşında, Survivor Gizem Hikmetova evli mi bekar mı, Survivor Gizem Hikmetova nereli sorularının yanıtı gündemdeki yerini aldı. Gizem Hikmetova, parkurda gösterdiği yüzde 100'lük performansla seçmelerin en dikkat çeken isimlerinden biri oldu. İddialı yarışmacıların başında gelen Gizem Hikmetova hakkında detaylar sorgulanıyor. Peki Survivor Gizem Hikmetova kimdir, kaç yaşında ve nereli? Evli mi bekar mı? Ne iş yapıyor?]]></description>
+<pubDate>Sat, 02 Jan 2027 20:00:20 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-gizem-hikmetova-kimdir-gizem-hikmetova-kac-yasinda-ve-nereli-iste-meslegi-3508645"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b245e5ab94e96715209d793.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b244ecfb94e96715209d789</guid>
+<link>https://www.cnnturk.com/magazin/survivor-sude-gul-ayaz-kimdir-kac-yasinda-sude-gul-ayaz-evli-mi-bekar-mi-iste-meslegi-3508642</link>
+<title><![CDATA[SURVİVOR SUDE GÜL AYAZ KİMDİR, KAÇ YAŞINDA? Sude Gül Ayaz evli mi bekar mı? İşte mesleği!]]></title>
+<description><![CDATA[Survivor Sude Gül Ayaz hakkında araştırmalar hızlandı. Yeni sezonda yepyeni yarışmacılarla ekranda olan Survivor yarışmacıları bu sezon dikkat çekiyor. Ayaz, fitness eğitmenliği ve vücut geliştirme geçmişiyle dikkat çekiyor. Survivor'da ise şampiyonluğu hedefliyor. Peki Sude Gül Ayaz kimdir, mesleği ne? Evli mi bekar mı?]]></description>
+<pubDate>Sat, 02 Jan 2027 20:00:27 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-sude-gul-ayaz-kimdir-kac-yasinda-sude-gul-ayaz-evli-mi-bekar-mi-iste-meslegi-3508642"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b2452e0b94e96715209d78b.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b244af2b94e96715209d77b</guid>
+<link>https://www.cnnturk.com/magazin/survivor-murat-ayaz-kimdir-murat-ayaz-kara-kac-yasinda-ve-nereli-iste-meslegi-3508636</link>
+<title><![CDATA[SURVİVOR MURAT AYAZ KİMDİR? Murat Ayaz Kara kaç yaşında ve nereli? İşte mesleği!]]></title>
+<description><![CDATA[Murat Ayaz Kara hakkında detaylar merak ediliyor. Murat Ayaz Kara Survivor 2027'nin erkek yarışmacı kadrosuna dahil oldu. Kara, Acun Medya'nın tercihiyle ana kadroya seçildi. Murat Ayaz Kaya'nın yaşı, memleketi, mesleği ve özel hayatına ilişkin ayrıntıları araştırmaya başladı. Peki Murat Ayaz Kara kaç yaşında ve nereli? Evli mi bekar mı? Ne iş yapıyor?]]></description>
+<pubDate>Sat, 02 Jan 2027 20:00:12 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-murat-ayaz-kimdir-murat-ayaz-kara-kac-yasinda-ve-nereli-iste-meslegi-3508636"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b244c84b94e96715209d77d.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b21accdb94e96715209d537</guid>
+<link>https://www.cnnturk.com/magazin/survivor-kagan-ersoz-kimdir-kagan-ersoz-kac-yasinda-ve-nereli-iste-meslegi-3507632</link>
+<title><![CDATA[SURVİVOR KAĞAN ERSÖZ KİMDİR? Kağan Ersöz kaç yaşında ve nereli? İşte mesleği!]]></title>
+<description><![CDATA[Survivor Kağan Ersöz hakkında detaylar merak ediliyor. Parkurda yüzde 76,5'lik başarı oranı yakalayan Kağan Ersöz Survivor 2027'de şampiyonluğu hedefliyor. Peki Kağan Ersöz evli mi bekar mı? Kaç yaşında ve nereli? Ne iş yapıyor? Detaylar haberimizde...]]></description>
+<pubDate>Sat, 02 Jan 2027 20:00:06 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-kagan-ersoz-kimdir-kagan-ersoz-kac-yasinda-ve-nereli-iste-meslegi-3507632"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b21ae20b94e96715209d53b.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1eedf4a35955c3598c17e0</guid>
+<link>https://www.cnnturk.com/magazin/survivor-ilknur-kimdir-ilknur-kurt-kac-yasinda-ve-nereli-iste-meslegi-3506505</link>
+<title><![CDATA[SURVİVOR İLKNUR KİMDİR? İlknur Kurt kaç yaşında ve nereli? İşte mesleği!]]></title>
+<description><![CDATA[İlknur Kurt, Survivor 2027 yarışması ile adını geniş kitlelere duyurdu. Sporcu geçmişi olan iddialı yarışmacı İlknur Kurt hakkında ayrıntılar merak konusu oldu. 25 yaşındaki Kurt'un lakabı “Golden Girl”. Peki İlknur Kurt kaç yaşında ve nereli? Ne iş yapıyor? Detaylar haberimizde...]]></description>
+<pubDate>Sat, 02 Jan 2027 20:00:16 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-ilknur-kimdir-ilknur-kurt-kac-yasinda-ve-nereli-iste-meslegi-3506505"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1eef42a35955c3598c17e3.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b21be0fb94e96715209d549</guid>
+<link>https://www.cnnturk.com/magazin/survivor-koray-polat-kimdir-koray-polat-kac-yasinda-ve-nereli-iste-meslegi-3507634</link>
+<title><![CDATA[SURVİVOR KORAY POLAT KİMDİR? Koray Polat kaç yaşında ve nereli? İşte mesleği!]]></title>
+<description><![CDATA[TV8 ekranlarının popüler yarışma programı Survivor'da yerini alan isimlerden biri de Koray Polat oldu. Parkurda yüzde 66,7'lik başarı oranı yakalayan Koray Polat'ın istikrarlı parkur performansı dikkat çekti. Peki Survivor Koray Polat kimdir? Koray Polat kaç yaşında ve ne iş yapıyor? Nereli? Evli mi bekar mı?]]></description>
+<pubDate>Sat, 02 Jan 2027 19:59:52 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-koray-polat-kimdir-koray-polat-kac-yasinda-ve-nereli-iste-meslegi-3507634"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b21bf4db94e96715209d54b.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b21a4ceb94e96715209d52b</guid>
+<link>https://www.cnnturk.com/magazin/survivor-ali-yagiz-durmus-kimdir-ali-yagiz-durmuskac-yasinda-ve-nereli-iste-meslegi-3507624</link>
+<title><![CDATA[SURVİVOR ALİ YAĞIZ DURMUŞ KİMDİR? Ali Yağız DurmuşKaç yaşında ve nereli? İşte mesleği!]]></title>
+<description><![CDATA[Ali Yağız Durmuş Survivor erkekler kadrosunda yerini aldı. Spor bilimleri eğitimi alan Ali Yağız Durmuş 1,90 boyundadır. İddialı isimlerden biri olan Ali Yağız Durmuş hakkında merak edilen detayları haberimizde derledik. Peki Ali Yağız Durmuş evli mi bekar mı? Kaç yaşında ve nereli? Ne iş yapıyor? Durmuş, Manisa Celal Bayar Üniversitesi Spor Bilimleri Fakültesi'nde eğitim aldı. İşte ayrıntılar...]]></description>
+<pubDate>Sat, 02 Jan 2027 19:59:56 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-ali-yagiz-durmus-kimdir-ali-yagiz-durmuskac-yasinda-ve-nereli-iste-meslegi-3507624"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b21a681b94e96715209d530.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b21a27db94e96715209d519</guid>
+<link>https://www.cnnturk.com/magazin/survivor-emre-kimdir-emre-sariaydin-kac-yasinda-nereli-evli-mi-bekar-mi-iste-meslegi-3507622</link>
+<title><![CDATA[SURVİVOR EMRE KİMDİR? Emre Sarıaydın kaç yaşında, nereli, evli mi bekar mı? İşte mesleği!]]></title>
+<description><![CDATA[Survivor 2027 erkekler kadrosunda yer alan isimlerden biri de Emre Sarıaydın oldu. Oldukça iddialı yarışmacıların yer aldığı Survivor 2027'de Emre Sarıaydın da kendine güveni ile dikkat çekti. Hedefinin şampiyonluk olduğunu söyleyen Emre Sarıaydın hakkında detaylar merak ediliyor. Peki Emre Sarıaydın kaç yaşında, nereli ve ne iş yapıyor? İşte Emre Sarıaydın hakkında ayrıntılar...]]></description>
+<pubDate>Sat, 02 Jan 2027 19:59:38 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-emre-kimdir-emre-sariaydin-kac-yasinda-nereli-evli-mi-bekar-mi-iste-meslegi-3507622"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b21a497b94e96715209d520.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b2193a09d0a5877d1f78781</guid>
+<link>https://www.cnnturk.com/magazin/survivor-tugra-kimdir-tugra-tekes-nereli-ve-kac-yasinda-iste-meslegi-3507598</link>
+<title><![CDATA[SURVİVOR TUĞRA KİMDİR? Tuğra Tekeş nereli ve kaç yaşında? İşte mesleği!]]></title>
+<description><![CDATA[Survivor yarışmacısı Tuğra Tekeş kimdir, kaç yaşında ve nereli? sorularının yanıtı merak konusu oldu. Tuğra Tekeş, Survivor 2027 erkek kadrosuna girmeyi başardı. Sezonun iddialı yarışmacılarından biri olan Tuğra Tekeş kimdir sorgulanıyor. Peki Survivor Tuğra kimdir? Tuğra Tekeş kaç yaşında ve nereli? Ne iş yapıyor? Detaylar haberimizde...]]></description>
+<pubDate>Sat, 02 Jan 2027 19:59:24 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-tugra-kimdir-tugra-tekes-nereli-ve-kac-yasinda-iste-meslegi-3507598"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b219750b94e96715209d50d.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1eef58a35955c3598c17ea</guid>
+<link>https://www.cnnturk.com/magazin/survivor-omer-kimdir-omer-aslan-kac-yasinda-ve-nereli-iste-meslegi-3506507</link>
+<title><![CDATA[SURVİVOR ÖMER KİMDİR? Ömer Aslan kaç yaşında ve nereli? İşte mesleği!]]></title>
+<description><![CDATA[İnternet ünlüsü Ömer Aslan Survivor'da dikkat çeken yarışmacılardan biri oldu. John Wick benzerliğiyle ünlenen Ömer Aslan hakkında detaylar sorgulanıyor. “Konyalı John Wick” olarak tanınan Ömer Aslan spor öğretmenidir. Peki Survivor Ömer kimdir? Ömer Aslan kaç yaşında ve nereli? Ne iş yapıyor?
+
+]]></description>
+<pubDate>Sat, 02 Jan 2027 19:59:43 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-omer-kimdir-omer-aslan-kac-yasinda-ve-nereli-iste-meslegi-3506507"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1ef097a35955c3598c17ec.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1eec7fa35955c3598c17d8</guid>
+<link>https://www.cnnturk.com/magazin/survivor-alperen-kimdir-alperen-kacan-kac-yasinda-ve-nereli-iste-meslegi-3506504</link>
+<title><![CDATA[SURVİVOR ALPEREN KİMDİR? Alperen Kaçan kaç yaşında ve nereli? İşte mesleği!]]></title>
+<description><![CDATA[Alperen Kaçan hakkındaki ayrıntılar merak konusu oldu. Sezonun iddialı yarışmacılarından biri olan Alperen Kaçan 8 yıl güreş yaptı ama çok yenildiği için bıraktı. Peki Alperen Kaçan kaç yaşında ve nereli? Ne iş yapıyor? Detaylar haberimizde...]]></description>
+<pubDate>Sat, 02 Jan 2027 19:59:48 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-alperen-kimdir-alperen-kacan-kac-yasinda-ve-nereli-iste-meslegi-3506504"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1eedd4a35955c3598c17da.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1c78eb9f1f3657696c3ed8</guid>
+<link>https://www.cnnturk.com/magazin/survivor-ekin-kimdir-elif-ekin-ileli-kac-yasinda-ve-nereli-iste-meslegi-3505857</link>
+<title><![CDATA[SURVİVOR EKİN KİMDİR? Elif Ekin İleli kaç yaşında ve nereli? İşte mesleği!]]></title>
+<description><![CDATA[Survivor yarışmacısı Elif Ekin İleli hakkında ayrıntılar merak konusu oldu.Takımlar yavaş yavaş belli olurken Elif Ekin İleli Gönüllüler takımında yerini aldı. Peki Survivor Ekin kimdir? Elif Ekin İleli ne iş yapıyor? Kaç yaşında ve nereli?]]></description>
+<pubDate>Sat, 02 Jan 2027 19:59:17 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-ekin-kimdir-elif-ekin-ileli-kac-yasinda-ve-nereli-iste-meslegi-3505857"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1c78ef9f1f3657696c3eda.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1c6fdb9f1f3657696c3ecb</guid>
+<link>https://www.cnnturk.com/magazin/survivor-muhammed-kimdir-muhammed-mustafa-nereli-ve-kac-yasinda-iste-meslegi-3505854</link>
+<title><![CDATA[SURVİVOR MUHAMMED KİMDİR? Muhammed Mustafa nereli ve kaç yaşında? İşte mesleği!]]></title>
+<description><![CDATA[Survivor için geri sayım başladı. Acun Ilıcalı, Survivor kadrosunda yer alacak yarışmacıların bazılarının kimler olduğunu duyurdu. Muhammed Mustafa da Survivor yarışmacılarından biri oldu. Peki Survivor Muhammed kimdir? Muhammed Mustafa nereli ve kaç yaşında? Ne iş yapıyor? Detaylar haberimizde...]]></description>
+<pubDate>Sat, 02 Jan 2027 19:59:33 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-muhammed-kimdir-muhammed-mustafa-nereli-ve-kac-yasinda-iste-meslegi-3505854"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1c6fdf9f1f3657696c3ecd.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1c6df19f1f3657696c3ec4</guid>
+<link>https://www.cnnturk.com/magazin/survivor-dilek-kocak-kimdir-dilek-kocak-nereli-ve-kac-yasinda-iste-meslegi-3505853</link>
+<title><![CDATA[SURVİVOR DİLEK KOÇAK KİMDİR? Dilek Koçak nereli ve kaç yaşında? İşte mesleği!]]></title>
+<description><![CDATA[Dilek Koçak hakkında detaylar sorgulanıyor. Survivor 2027 sezonunda büyük ödül 10 milyon TL olarak belirlendi. Yarışmacılar yeni sezonda şampiyonluk ve 10 milyon TL'lik büyük ödül için Survivor'da olacak. Bu yarışmacılardan biri de Dilek Koçak oldu. İşte Survivor 2027 yarışmacısı Dilek Koçak hakkındaki ayrıntılar...]]></description>
+<pubDate>Sat, 02 Jan 2027 19:59:29 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-dilek-kocak-kimdir-dilek-kocak-nereli-ve-kac-yasinda-iste-meslegi-3505853"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1c6f789f1f3657696c3ec6.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1c6c7d9f1f3657696c3eb5</guid>
+<link>https://www.cnnturk.com/magazin/survivor-dogukan-kimdir-dogukan-dal-kac-yasinda-ve-nereli-iste-meslegi-3505852</link>
+<title><![CDATA[SURVİVOR DOĞUKAN KİMDİR? Doğukan Dal kaç yaşında ve nereli? İşte mesleği!]]></title>
+<description><![CDATA[Survivor Doğukan hakkında detaylar yakından takip ediliyor. Yarışmacılar yeni sezonda büyük ödül 10 milyon TL için mücadele edecek. Acun Ilıcalı, birbirinden iddialı yarışmacıları açıkladı. Gönüllüler takımında yer alan Doğukan Dal, dikkat çeken isimlerden biri oldu. Peki Survivor Doğukan kimdir? Doğukan Dal kaç yaşında ve nereli? Ne iş yapıyor? Detaylar haberimizde...]]></description>
+<pubDate>Sat, 02 Jan 2027 19:59:20 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-dogukan-kimdir-dogukan-dal-kac-yasinda-ve-nereli-iste-meslegi-3505852"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1c6db39f1f3657696c3ebc.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1c6a839f1f3657696c3ea9</guid>
+<link>https://www.cnnturk.com/magazin/survivor-yeliz-kimdir-survivor-yeliz-karatas-nereli-ve-kac-yasinda-gonulluler-takiminda-yer-aliyor-3505849</link>
+<title><![CDATA[SURVİVOR YELİZ KİMDİR? Survivor Yeliz Karataş nereli ve kaç yaşında? Gönüllüler takımında yer alıyor]]></title>
+<description><![CDATA[Survivor yarışmacısı Yeliz Karataş hakkında ayrıntılar sorgulanıyor. Survivor yeni sezon 1 Ocak 2027 Cuma günü başlayacak. Yepyeni yarışmacılar ile heyecan dolu sezon geçirilecek. Bu sene bilindiği üzere büyük ödül 10 milyon TL oldu. Yeliz Karataş, Survivor Gönüllüler takımında büyük ödülü kazanabilmek için yarışacak. Peki Survivor Yeliz kimdir? Survivor Yeliz Karataş kaç yaşında ve nereli? Detaylar haberimizde...]]></description>
+<pubDate>Sat, 02 Jan 2027 19:59:13 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-yeliz-kimdir-survivor-yeliz-karatas-nereli-ve-kac-yasinda-gonulluler-takiminda-yer-aliyor-3505849"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1c6bd19f1f3657696c3eab.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b3919c3fc62bb7aeb0bbfe8</guid>
+<link>https://www.cnnturk.com/video/dunya/abd-ve-israilin-iran-saldirisi-hedefte-hangi-isimler-ve-tesisler-var-3520174</link>
+<title><![CDATA[ABD ve İsrail'in İran saldırısı: Hedefte hangi isimler ve tesisler var?]]></title>
+<description><![CDATA[ABD ve İsrail, yaklaşık 6,5 aylık aranın ardından İran'a yönelik geniş çaplı saldırı başlattı. İran ise İsrail ve Körfez ülkelerindeki ABD hedeflerine füze ve İHA'larla karşılık verdi. CNN TÜRK Muhabiri Mehmet Şimşek, İran'ın petrol tesislerinin bulunduğu adaların da hedef alındığını aktarırken Gazeteci Güngör Yavuzaslan, saldırıların askeri komutanları, füze depolarını ve nükleer tesisleri hedef alan planlı bir operasyon olduğunu değerlendirdi.]]></description>
+<pubDate>Sat, 02 Jan 2027 19:39:38 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/dunya/abd-ve-israilin-iran-saldirisi-hedefte-hangi-isimler-ve-tesisler-var-3520174"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b391bfefc62bb7aeb0bbff3.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b391fff1d485174d9f4cf98</guid>
+<link>https://www.cnnturk.com/magazin/kylian-mbappe-ve-ester-exposito-aska-geldi-instagram-pozlarina-begeni-yagdi-3520178</link>
+<title><![CDATA[Kylian Mbappe ve Ester Exposito aşka geldi! Instagram pozlarına beğeni yağdı]]></title>
+<description><![CDATA[La Liga takımı Real Madrid ve Fransa millî futbol takımında forma giyen Kamerun asıllı Fransız futbolcu Kylian Mbappe bir süredir İspanyol oyuncu Ester Exposito ile aşk yaşıyor. Ünlü çift sık sık gündem oluyor. Ester Exposito’dan çok konuşulacak bir paylaşım geldi. Öte yandan Mbappe de sevgilinin yayımladığı Instagram gönderisine kayıtsız kalamadı.]]></description>
+<pubDate>Sat, 02 Jan 2027 19:09:54 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/kylian-mbappe-ve-ester-exposito-aska-geldi-instagram-pozlarina-begeni-yagdi-3520178"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b3921501d485174d9f4cf9e.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b3918cdfc62bb7aeb0bbfe2</guid>
+<link>https://www.cnnturk.com/video/dunya/trump-haritayi-paylasti-iranda-hedef-alinan-noktalar-belli-oldu-3520172</link>
+<title><![CDATA[Trump haritayı paylaştı! İran'da hedef alınan noktalar belli oldu]]></title>
+<description><![CDATA[ABD ve İsrail, İran'da 27 vilayette toplam 159 noktayı hedef aldı. Tahran, Meşhed ve İsfahan'da patlamalar yaşanırken askeri tesisler, füze noktaları, hava savunma sistemleri ve Natanz'daki nükleer tesis saldırıların hedefi oldu. İran devlet medyası can kayıpları ve yaralılar olduğunu açıkladı.]]></description>
+<pubDate>Sat, 02 Jan 2027 18:59:36 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/dunya/trump-haritayi-paylasti-iranda-hedef-alinan-noktalar-belli-oldu-3520172"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b391e48fc62bb7aeb0bc001.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b39198ffc62bb7aeb0bbfe6</guid>
+<link>https://www.cnnturk.com/video/dunya/netanyahu-gitti-eisenkot-geldi-iran-savasinda-ne-degisecek-3520173</link>
+<title><![CDATA[Netanyahu gitti, Eisenkot geldi! İran savaşında ne değişecek?]]></title>
+<description><![CDATA[ABD ve İsrail'in İran'a saldırıları, Tahran'ın misillemeleriyle Orta Doğu'da gerilimi artırdı. Uzmanlar, saldırıların ortak bir karar doğrultusunda gerçekleştirildiğini ve İran'ın karşılığının sürebileceğini değerlendiriyor. İsrail'de Netanyahu'nun ardından Gadi Eisenkot'un göreve gelmesi ise yeni bir tartışma başlattı. Eisenkot'un İran savaşı karşısındaki performansının hem ülkenin güvenliğini hem de İsrail iç siyasetindeki geleceğini belirleyebileceği ifade ediliyor.]]></description>
+<pubDate>Sat, 02 Jan 2027 18:51:11 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/dunya/netanyahu-gitti-eisenkot-geldi-iran-savasinda-ne-degisecek-3520173"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b391cb7fc62bb7aeb0bbff6.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b391c33f433e84a319f1722</guid>
+<link>https://www.cnnturk.com/turkiye/iletisim-baskani-durandan-cagri-muzakere-masasina-donun-3520176</link>
+<title><![CDATA[İletişim Başkanı Duran'dan çağrı: Müzakere masasına dönün!]]></title>
+<description><![CDATA[Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, ABD ve İsrail'in İran'a yönelik saldırıları ile İran'ın bölge ülkelerine gerçekleştirdiği misilleme saldırılarını bölgesel ve küresel barış açısından derin endişeyle takip ettiklerini bildirdi. Duran, çatışmaların daha geniş bir coğrafyaya yayılmasının önlenmesi için tüm taraflara saldırılara son verme ve müzakere masasına dönme çağrısında bulundu.]]></description>
+<pubDate>Sat, 02 Jan 2027 18:51:07 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/iletisim-baskani-durandan-cagri-muzakere-masasina-donun-3520176"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b391c4bf433e84a319f1724.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b391ac3f433e84a319f171b</guid>
+<link>https://www.cnnturk.com/turkiye/bakan-fidandan-r4-ulkeleri-ile-acil-diplomasi-toplantisi-3520175</link>
+<title><![CDATA[Bakan Fidan'dan "R4 ülkeleri" ile acil diplomasi toplantısı]]></title>
+<description><![CDATA[Dışişleri Bakanı Hakan Fidan, diğer R4 ülkeleri olan Mısır, Pakistan ve Suudi Arabistan’ın dışişleri bakanlarıyla acil bir çevrim içi toplantı gerçekleştirdi. Görüşmede bölgedeki sıcak gelişmeler değerlendirilirken, ortak tutum belirlenmesine yönelik istişarelerde bulunuldu.]]></description>
+<pubDate>Sat, 02 Jan 2027 18:45:04 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/turkiye/bakan-fidandan-r4-ulkeleri-ile-acil-diplomasi-toplantisi-3520175"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6596fd1ad06f3bf4548248f9.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b3916e6f433e84a319f1716</guid>
+<link>https://www.cnnturk.com/dunya/detay-haber-israilde-lider-degisti-saldiri-politikasi-degismedi-eisenkotun-netanyahudan-farki-ne-3520171</link>
+<title><![CDATA[DETAY HABER | İsrail'de lider değişti, saldırı politikası değişmedi: Eisenkot'un Netanyahu'dan farkı ne?]]></title>
+<description><![CDATA[İsrail'de Binyamin Netanyahu döneminin sona ermesinin ardından 10 Aralık 2026'da başbakanlık koltuğuna oturan eski Genelkurmay Başkanı Gadi Eisenkot, görevdeki ilk ayında ABD ile birlikte İran'a yönelik kapsamlı bir askeri operasyon başlattı. "Gerçek İttifak" (Operation True Alliance) adı verilen harekatla İran'ın nükleer ve askeri kapasitesini hedef alan Eisenkot'un saldırı politikası, Netanyahu'nun "rejim değişikliği" söyleminden ayrışarak doğrudan askeri altyapıyı zayıflatmaya odaklanıyor.]]></description>
+<pubDate>Sat, 02 Jan 2027 18:52:46 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/dunya/detay-haber-israilde-lider-degisti-saldiri-politikasi-degismedi-eisenkotun-netanyahudan-farki-ne-3520171"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b3918b8f433e84a319f1718.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b390a661d485174d9f4cf20</guid>
+<link>https://www.cnnturk.com/magazin/esin-moralioglunun-en-aci-gunu-annesine-boyle-veda-etti-3520165</link>
+<title><![CDATA[Esin Moralıoğlu'nu yıkan ölüm! 'Benim annem melek oldu!' İşte cenaze bilgileri...]]></title>
+<description><![CDATA[Bir dönemin podyumlara damga vuran isimlerinden Esin Moralıoğlu, yeni yılın ilk gününde annesi Ayşe Moralıoğlu'nu kaybetti. Yaşadığı büyük acıyı sosyal medya hesabından duyuran eski mankenin annesine veda ederken kullandığı ifadeler yürek burktu. Moralıoğlu'na sanat ve magazin dünyasının tanınmış isimlerinden çok sayıda başsağlığı mesajı geldi.]]></description>
+<pubDate>Sat, 02 Jan 2027 18:25:06 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/esin-moralioglunun-en-aci-gunu-annesine-boyle-veda-etti-3520165"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b390a751d485174d9f4cf22.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b1fac6eca61aabc4554ad1f</guid>
+<link>https://www.cnnturk.com/magazin/survivor-2027-yarismacilari-kimdir-yarismacilarin-yaslari-meslekleri-ve-survivor-gecmisleri-kirmizi-takim-kaptani-turabi-camkiran-3506698</link>
+<title><![CDATA[SURVİVOR 2027 YARIŞMACILARI KİMDİR? Yarışmacıların yaşları, meslekleri ve Survivor geçmişleri - Kırmızı takım kaptanı Turabi Çamkıran ve takım arkadaşları]]></title>
+<description><![CDATA[Survivor 2027 yarışmacıları, Survivor 2027 kadrosu, Survivor yeni sezon ve Dominik'e gidecek isimler televizyon izleyicilerinin gündeminde yer alıyor. Acun Ilıcalı'nın yeni formatıyla TV8 ekranlarına dönmeye hazırlanan Survivor'da yarışmacı seçmeleri tamamlandı. 28 Kasım 2026 tarihinde başlayan elemelerde 40 aday, Dominik Cumhuriyeti'ne gitmek için mücadele etti. Kadın ve erkek yarışmacıların belirlenmesiyle birlikte yeni sezonun 20 kişilik kadrosu netleşti.]]></description>
+<pubDate>Sat, 02 Jan 2027 18:23:52 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-2027-yarismacilari-kimdir-yarismacilarin-yaslari-meslekleri-ve-survivor-gecmisleri-kirmizi-takim-kaptani-turabi-camkiran-3506698"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b1fac73ca61aabc4554ad21.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b244cf7b94e96715209d781</guid>
+<link>https://www.cnnturk.com/magazin/survivor-sevde-mavi-yar-kimdir-sevde-mavi-var-kac-yasinda-ve-nereli-ne-is-yapiyor-meslegi-ne-evli-mi-bekar-mi-3508638</link>
+<title><![CDATA[SURVİVOR SEVDE MAVİ YAR KİMDİR? Sevde Mavi Var kaç yaşında ve nereli? İşte mesleği!]]></title>
+<description><![CDATA[Sevde Mavi Var mesleği nedir, Sevde Mavi Var kimdir, Sevde Mavi Var kaç yaşında, Sevde Mavi Var nereli sorularının yanıtı merak konusu oldu. Prof. Dr. Sevde Mavi Var, Kırşehir Ahi Evran Üniversitesi Spor Bilimleri Fakültesi Antrenörlük Eğitimi Bölümü'nde öğretim üyesi olarak görev yapıyor. 2013 yılında bu üniversitede öğretim görevlisi olarak akademik kariyerine başlayan Var, 2019'da doçent, 2026'da ise profesör unvanını aldı. Akademisyenliğinin yanı sıra yaklaşık 20 yıl milli tekvandocu olarak Türkiye'yi temsil eden Var, Survivor 2027'de yarışacak isimler arasında yer alıyor. Peki Sevde Mavi Var kaç yaşında ve nereli? Ne iş yapıyor, mesleği ne? Evli mi bekar mı?]]></description>
+<pubDate>Sat, 02 Jan 2027 18:21:18 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/magazin/survivor-sevde-mavi-yar-kimdir-sevde-mavi-var-kac-yasinda-ve-nereli-ne-is-yapiyor-meslegi-ne-evli-mi-bekar-mi-3508638"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b244e98b94e96715209d785.jpg</image>
+</item>
+<item>
+<guid isPermaLink="true">6b391352fc62bb7aeb0bbfda</guid>
+<link>https://www.cnnturk.com/video/dunya/trumptan-irana-gozdagi-bir-daha-ayaga-kalkmalari-zor-3520170</link>
+<title><![CDATA[Trump'tan İran'a gözdağı: “Bir daha ayağa kalkmaları zor"]]></title>
+<description><![CDATA[ABD Başkanı Donald Trump, İran'a yönelik askeri operasyonların başarılı olduğunu savunarak saldırıların ve ekonomik baskının süreceğini açıkladı. İran'ı nükleer silah geliştirmekle, suikast planları yapmakla ve Avrupa'yı hedef alabilecek füzelere sahip olmakla suçlayan Trump, "Savaşı falan bırakmıyoruz" dedi.]]></description>
+<pubDate>Sat, 02 Jan 2027 18:14:01 GMT</pubDate>
+<atom:link href="https://www.cnnturk.com/video/dunya/trumptan-irana-gozdagi-bir-daha-ayaga-kalkmalari-zor-3520170"/>
+<image>https://image.cnnturk.com/i/cnnturk/75/720x490/6b39141ffc62bb7aeb0bbfdc.jpg</image>
+</item>
+</channel>
+</rss>

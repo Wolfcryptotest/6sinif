@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCXjEo88xEwWlx9BdoYWeEgQ"/>
+ <id>yt:channel:XjEo88xEwWlx9BdoYWeEgQ</id>
+ <yt:channelId>XjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+ <title>Gün Özeti</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ"/>
+ <author>
+  <name>Gün Özeti</name>
+  <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+ </author>
+ <published>2026-10-06T19:09:57+00:00</published>
+ <entry>
+  <id>yt:video:AlVcSTGAhM0</id>
+  <yt:videoId>AlVcSTGAhM0</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Kredi kartı borcu olanlar dikkat: Faiz sınırları değişti</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/AlVcSTGAhM0"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2027-01-01T15:39:12+00:00</published>
+  <updated>2027-01-01T15:39:42+00:00</updated>
+  <media:group>
+   <media:title>Kredi kartı borcu olanlar dikkat: Faiz sınırları değişti</media:title>
+   <media:content url="https://www.youtube.com/v/AlVcSTGAhM0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/AlVcSTGAhM0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Oranlar aylık en yüksek akdi faizdir, 1 Ocak 2027'de başladı; kaynak Merkez Bankası. Bilgi amaçlıdır, tavsiye değildir. Fotoğraflar arşiv ya da temsilîdir: Yuri Samoilov (CC BY 2.0), Shixart1985 (CC BY 2.0), Aykhan Zayedzadeh (CC BY 4.0), Modern primat (CC BY-SA 4.0), Santeri Viinamäki (CC BY-SA 4.0), Jorge Franganillo (CC BY 2.0), European Commission (CC BY 4.0), Wikimedia Commons. Seslendirme yapay zekâ ile üretilmiştir. #KrediKartı #Faiz #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="979"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:pai_iUgXvpo</id>
+  <yt:videoId>pai_iUgXvpo</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Arabanız varsa dikkat: Köprü, muayene ve vergi zamlandı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/pai_iUgXvpo"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2027-01-01T15:37:51+00:00</published>
+  <updated>2027-01-01T17:46:58+00:00</updated>
+  <media:group>
+   <media:title>Arabanız varsa dikkat: Köprü, muayene ve vergi zamlandı</media:title>
+   <media:content url="https://www.youtube.com/v/pai_iUgXvpo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/pai_iUgXvpo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Tutarlar 1 Ocak 2027'de başladı, otomobiller içindir. Vergi örneği, motoru 1.300 cc'ye kadar olan 1-3 yaşındaki otomobillerdir. Fotoğraflar arşiv ya da temsilîdir, plakalar bulanıklaştırıldı: Sadrettin (CC BY-SA 4.0), Joseolgon (CC BY 4.0), Wiki leylek (CC BY 4.0), CeeGee (CC BY-SA 4.0), Vikiçizer (CC BY-SA 4.0), Shixart1985 (CC BY 2.0), Jorge Franganillo (CC BY 2.0), TheRunnerUp (CC BY-SA 4.0), Wikimedia Commons. Seslendirme yapay zekâ ile üretilmiştir. #MTV #Köprü #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="1012"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:hOTSSIzFDzs</id>
+  <yt:videoId>hOTSSIzFDzs</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Markette tavuk bulmak zorlaşacak mı?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/hOTSSIzFDzs"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2027-01-01T15:36:15+00:00</published>
+  <updated>2027-01-01T23:51:57+00:00</updated>
+  <media:group>
+   <media:title>Markette tavuk bulmak zorlaşacak mı?</media:title>
+   <media:content url="https://www.youtube.com/v/hOTSSIzFDzs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/hOTSSIzFDzs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bilgiler 1 Ocak 2027 akşamına aittir; rakamlar üretici birliğinin ve Tarım ve Orman Bakanlığı'nın kendi açıklamalarıdır. Fotoğraflar arşiv ya da temsilîdir: Otwarte Klatki (CC BY 2.0), Juan Emilio Prades Bel (CC BY 4.0), Modern primat (CC BY-SA 4.0), Jorge Franganillo (CC BY 2.0), Wikimedia Commons. Seslendirme yapay zekâ ile üretilmiştir. #Tavuk #Gıda #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="1405"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:pxaFPLUvTsI</id>
+  <yt:videoId>pxaFPLUvTsI</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Tavuk üretimi durdu mu? Araç sahiplerine yeni yıl zamları | 1 Ocak</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=pxaFPLUvTsI"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2027-01-01T15:34:45+00:00</published>
+  <updated>2027-01-01T15:34:46+00:00</updated>
+  <media:group>
+   <media:title>Tavuk üretimi durdu mu? Araç sahiplerine yeni yıl zamları | 1 Ocak</media:title>
+   <media:content url="https://www.youtube.com/v/pxaFPLUvTsI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/pxaFPLUvTsI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Tavuk eti üreticilerinin birliği üretimi durdurduğunu açıkladı, Bakanlık kesinti beklemiyor. Araç sahiplerine yeni yıl zamları ve kredi kartı borcunda değişen faiz sınırları da bu videoda.
+
+BÖLÜMLER
+00:00 Günün öne çıkanı
+00:10 Tavukta üretim durdu mu?
+01:07 Vergi, köprü ve muayene zamları
+01:57 Kredi kartında yeni faiz sınırları
+
+Bilgiler 1 Ocak 2027 akşamına aittir. Katılımla ilgili rakamlar üretici birliğinin ve Tarım ve Orman Bakanlığı'nın kendi açıklamalarıdır. Vergi örneği, motoru 1.300 cc'ye kadar olan 1-3 yaşındaki otomobiller içindir. Akaryakıt fiyatı şehre ve dağıtım şirketine göre değişir. Kart faizleri aylık en yüksek akdi faizdir. Fotoğraflar arşiv ya da temsilîdir, haberin geçtiği anı göstermez.
+Fotoğraflar (Wikimedia Commons, kırpılarak kullanıldı, üç fotoğrafta plakalar bulanıklaştırıldı): Otwarte Klatki (CC BY 2.0), Juan Emilio Prades Bel (CC BY 4.0), Modern primat (CC BY-SA 4.0), Dosseman (CC BY-SA 4.0), Sadrettin (CC BY-SA 4.0), Ray Swi-hymn (CC BY-SA 2.0), Joseolgon (CC BY 4.0), Erdmkiliic (CC BY-SA 4.0), Wiki leylek (CC BY 4.0), CeeGee (CC BY-SA 4.0), Vikiçizer (CC BY-SA 4.0), Shixart1985 (CC BY 2.0), Yuri Samoilov (CC BY 2.0), Aykhan Zayedzadeh (CC BY 4.0), Santeri Viinamäki (CC BY-SA 4.0), Bogdan Hoyaux / European Commission (CC BY 4.0), Bernard Gagnon (CC BY-SA 3.0), Jorge Franganillo (CC BY 2.0), European Commission (CC BY 4.0), TheRunnerUp (CC BY-SA 4.0). Diğerleri kamu malı ya da CC0.
+Lisanslar: creativecommons.org/licenses
+Haritalar: Natural Earth. Müzik bu kanal için üretilmiştir.
+Bu videodaki bilgiler en az iki kaynaktan teyit edilmiştir.
+Seslendirme yapay zekâ ile üretilmiştir.
+
+#GünÖzeti #Tavuk #KrediKartı</media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="422"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:keFMcGP40W0</id>
+  <yt:videoId>keFMcGP40W0</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Benzine vergi zammı yok, sigarada hesap başka</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/keFMcGP40W0"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-31T15:06:45+00:00</published>
+  <updated>2026-12-31T15:06:50+00:00</updated>
+  <media:group>
+   <media:title>Benzine vergi zammı yok, sigarada hesap başka</media:title>
+   <media:content url="https://www.youtube.com/v/keFMcGP40W0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/keFMcGP40W0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kararlar 31 Aralık 2026 tarihli Resmî Gazete'de yayımlandı. Motorindeki indirim beklentidir. Sigaradaki yeni vergi 4 Ocak'ta başlıyor. Fotoğraflar arşiv ya da temsilîdir: Bernard Gagnon (CC BY-SA 3.0), Shixart1985 (CC BY 2.0), European Commission (CC BY 4.0), Tomasz Sienicki (CC BY 2.5), Aykhan Zayedzadeh (CC BY 4.0), Jorge Franganillo (CC BY 2.0), Wikimedia Commons. Seslendirme yapay zekâ ile üretilmiştir. #Akaryakıt #ÖTV #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="957"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:sypraPjwBns</id>
+  <yt:videoId>sypraPjwBns</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Ev ya da arsa alacaklar dikkat: Ödeme kuralı değişti</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/sypraPjwBns"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-31T15:04:52+00:00</published>
+  <updated>2026-12-31T15:04:54+00:00</updated>
+  <media:group>
+   <media:title>Ev ya da arsa alacaklar dikkat: Ödeme kuralı değişti</media:title>
+   <media:content url="https://www.youtube.com/v/sypraPjwBns?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/sypraPjwBns/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Güvenli Ödeme Sistemi 1 Ocak 2027'de zorunlu oluyor. Banka kredisi sistemin dışında kalıyor. Fotoğraflar arşiv ya da temsilîdir: Shixart1985 (CC BY 2.0), Modern primat (CC BY-SA 4.0), Santeri Viinamäki (CC BY-SA 4.0), Bogdan Hoyaux / European Commission (CC BY 4.0), Sadrettin (CC BY-SA 4.0), Jorge Franganillo (CC BY 2.0), Gargarapalvin (CC BY-SA 4.0), Aykhan Zayedzadeh (CC BY 4.0), Wikimedia Commons. Seslendirme yapay zekâ ile üretilmiştir. #Tapu #Konut #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="1024"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:XcIWdF5yfhQ</id>
+  <yt:videoId>XcIWdF5yfhQ</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Erzurum'da tur otobüsü kazası: 23 kişi hayatını kaybetti</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/XcIWdF5yfhQ"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-31T15:02:25+00:00</published>
+  <updated>2026-12-31T15:51:58+00:00</updated>
+  <media:group>
+   <media:title>Erzurum'da tur otobüsü kazası: 23 kişi hayatını kaybetti</media:title>
+   <media:content url="https://www.youtube.com/v/XcIWdF5yfhQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/XcIWdF5yfhQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bilgiler 31 Aralık 2026 akşamına aittir, soruşturma sürüyor. Fotoğraflar arşiv ya da temsilîdir: Muhammed Yahya Kaya (CC BY-SA 4.0), Ootsukarcı (CC BY-SA 4.0), Reyhancagac (CC BY-SA 4.0), Saskia Heijltjes (CC BY-SA 2.0), Zalasem1 (CC BY 4.0), Azerbaycan Cumhurbaşkanlığı Basın Servisi (CC BY 4.0), Zeynel Cebeci (CC BY-SA 4.0), Wikimedia Commons. Seslendirme yapay zekâ ile üretilmiştir. #Erzurum #Tortum #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="15" average="5.00" min="1" max="5"/>
+    <media:statistics views="11789"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:gUchJVpLfoE</id>
+  <yt:videoId>gUchJVpLfoE</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Erzurum'da otobüs kazası, tapuda yeni dönem | 31 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=gUchJVpLfoE"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-31T15:01:46+00:00</published>
+  <updated>2026-12-31T15:01:49+00:00</updated>
+  <media:group>
+   <media:title>Erzurum'da otobüs kazası, tapuda yeni dönem | 31 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/gUchJVpLfoE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/gUchJVpLfoE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Erzurum'da tur otobüsü şarampole devrildi, 23 kişi hayatını kaybetti. Ev ve arsa satışında zorunlu olan Güvenli Ödeme Sistemi ile akaryakıt ve sigara vergisindeki değişiklik de bu videoda.
+
+BÖLÜMLER
+00:00 Günün öne çıkanı
+00:10 Erzurum'da tur otobüsü kazası
+01:07 Ev ve arsa satışında güvenli ödeme
+01:56 Akaryakıt ve sigara vergisi
+
+Bilgiler 31 Aralık 2026 akşamına aittir; kazayla ilgili soruşturma sürüyor. Motorindeki indirim beklentidir, kesin fiyatı dağıtım şirketleri açıklar. Fotoğraflar arşiv ya da temsilîdir, haberin geçtiği anı göstermez.
+Fotoğraflar (Wikimedia Commons, kırpılarak kullanıldı): Robot8A (CC BY-SA 4.0), Muhammed Yahya Kaya (CC BY-SA 4.0), Ootsukarcı (CC BY-SA 4.0), Reyhancagac (CC BY-SA 4.0), Saskia Heijltjes (CC BY-SA 2.0), Zalasem1 (CC BY 4.0), Azerbaycan Cumhurbaşkanlığı Basın Servisi (CC BY 4.0), VVVN (CC BY 3.0), Zeynel Cebeci (CC BY-SA 4.0), Shixart1985 (CC BY 2.0), Modern primat (CC BY-SA 4.0), Santeri Viinamäki (CC BY-SA 4.0), Bogdan Hoyaux / European Commission (CC BY 4.0), Bernard Gagnon (CC BY-SA 3.0), European Commission (CC BY 4.0), Tomasz Sienicki (CC BY 2.5), buzkozan (CC BY 3.0), Jose A. (CC BY 2.0), Sadrettin (CC BY-SA 4.0), Yılmaz Alpaslan (CC BY-SA 4.0), Jorge Franganillo (CC BY 2.0), Gargarapalvin (CC BY-SA 4.0), Aykhan Zayedzadeh (CC BY 4.0), Ex13 (CC BY-SA 4.0). Diğerleri kamu malı ya da CC0.
+Lisanslar: creativecommons.org/licenses
+Haritalar: Natural Earth. Müzik bu kanal için üretilmiştir.
+Bu videodaki bilgiler en az iki kaynaktan teyit edilmiştir.
+Seslendirme yapay zekâ ile üretilmiştir.
+
+#GünÖzeti #Erzurum #Tapu</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="248"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:VgBolJE76-Q</id>
+  <yt:videoId>VgBolJE76-Q</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>S-400'ler Türkiye'den ayrıldı, peki nereye gitti?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/VgBolJE76-Q"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-30T15:13:17+00:00</published>
+  <updated>2026-12-30T17:13:51+00:00</updated>
+  <media:group>
+   <media:title>S-400'ler Türkiye'den ayrıldı, peki nereye gitti?</media:title>
+   <media:content url="https://www.youtube.com/v/VgBolJE76-Q?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/VgBolJE76-Q/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Millî Savunma Bakanlığı 30 Aralık'ta duyurdu, adres vermedi. Bilgiler 30 Aralık 2026 akşamına aittir. Fotoğraflar arşivdir: Vitaly V. Kuzmin (CC BY-SA 4.0), Vyacheslav Argenberg (CC BY 4.0), Modern primat (CC BY-SA 4.0), Gunawan Kartapranata (CC BY-SA 3.0), Niels Johannes (CC BY-SA 4.0), Юрий Д.К. (CC BY 4.0), Jorge Franganillo (CC BY 2.0), Wikimedia Commons. Seslendirme yapay zekâ ile üretilmiştir. #S400 #F35 #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="10" average="5.00" min="1" max="5"/>
+    <media:statistics views="1971"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:NZc0etQiALU</id>
+  <yt:videoId>NZc0etQiALU</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Pasaport yenileyecekler dikkat: 1 Ocak'ta zam var</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/NZc0etQiALU"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-30T15:12:57+00:00</published>
+  <updated>2026-12-30T15:13:01+00:00</updated>
+  <media:group>
+   <media:title>Pasaport yenileyecekler dikkat: 1 Ocak'ta zam var</media:title>
+   <media:content url="https://www.youtube.com/v/NZc0etQiALU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/NZc0etQiALU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Harçlar %27,83 artarsa ortaya çıkacak tutarlar. Cumhurbaşkanı harçlarda oranı düşürebiliyor; bilgiler 30 Aralık 2026 akşamına aittir. Fotoğraflar arşiv ya da temsilîdir: Elgaard (CC BY-SA 4.0), Sharon Hahn Darlin (CC BY 2.0), Santeri Viinamäki (CC BY-SA 4.0), Nalson-driving28 (CC BY-SA 4.0), Ex13 (CC BY-SA 4.0), Jorge Franganillo (CC BY 2.0), Aykhan Zayedzadeh (CC BY 4.0), Wikimedia Commons. Seslendirme yapay zekâ ile üretilmiştir. #Pasaport #Ehliyet #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="926"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:r3vatPWRfSw</id>
+  <yt:videoId>r3vatPWRfSw</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Evin gerçek değeri haritada görülecek</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/r3vatPWRfSw"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-30T15:11:24+00:00</published>
+  <updated>2026-12-30T15:11:30+00:00</updated>
+  <media:group>
+   <media:title>Evin gerçek değeri haritada görülecek</media:title>
+   <media:content url="https://www.youtube.com/v/r3vatPWRfSw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/r3vatPWRfSw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Değer Bilgi Merkezi yönetmeliği 30 Aralık'ta Resmî Gazete'de yayımlandı. Harita henüz açılmadı, açılış tarihi açıklanmadı. Fotoğraflar arşiv ya da temsilîdir: Santeri Viinamäki (CC BY-SA 4.0), Xuthoria (CC BY-SA 4.0), Jorge Franganillo (CC BY 2.0), Jose A. (CC BY 2.0), Sadrettin (CC BY-SA 4.0), Yılmaz Alpaslan (CC BY-SA 4.0), buzkozan (CC BY 3.0), Gargarapalvin (CC BY-SA 4.0), Wikimedia Commons. Seslendirme yapay zekâ ile üretilmiştir. #Konut #Tapu #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="1062"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:soT2SYELciI</id>
+  <yt:videoId>soT2SYELciI</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Pasaporta ve ehliyete 1 Ocak zammı | 30 Aralık</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=soT2SYELciI"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-30T15:10:35+00:00</published>
+  <updated>2026-12-30T15:10:36+00:00</updated>
+  <media:group>
+   <media:title>Pasaporta ve ehliyete 1 Ocak zammı | 30 Aralık</media:title>
+   <media:content url="https://www.youtube.com/v/soT2SYELciI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/soT2SYELciI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Pasaport alacaksanız takvime bakın: harçlar 1 Ocak'ta zamlanıyor. Evin gerçek değerini haritada gösterecek Değer Bilgi Merkezi ve Türkiye'den ayrılan S-400'ler de bu videoda.
+
+BÖLÜMLER
+00:00 Günün öne çıkanı
+00:10 Pasaport, ehliyet ve trafik cezası zammı
+01:07 Evin gerçek değeri haritada
+01:47 S-400'ler Türkiye'den ayrıldı
+
+2027 harç tutarları, açıklanan %27,83 oranı aynen uygulanırsa ortaya çıkacak rakamlardır. Cumhurbaşkanı harçlarda ve MTV'de oranı değiştirebilir; bilgiler 30 Aralık 2026 akşamına aittir. Fotoğraflar arşiv ya da temsilîdir, haberin geçtiği anı göstermez.
+Fotoğraflar (Wikimedia Commons, kırpılarak kullanıldı): Elgaard (CC BY-SA 4.0), Sharon Hahn Darlin (CC BY 2.0), Santeri Viinamäki (CC BY-SA 4.0), Xuthoria (CC BY-SA 4.0), Nalson-driving28 (CC BY-SA 4.0), Jorge Franganillo (CC BY 2.0), Jose A. (CC BY 2.0), Sadrettin (CC BY-SA 4.0), Yılmaz Alpaslan (CC BY-SA 4.0), TheRunnerUp (CC BY-SA 4.0), Vitaly V. Kuzmin (CC BY-SA 4.0), Vyacheslav Argenberg (CC BY 4.0), Modern primat (CC BY-SA 4.0), Ex13 (CC BY-SA 4.0), Gunawan Kartapranata (CC BY-SA 3.0), Niels Johannes (CC BY-SA 4.0), Юрий Д.К. (CC BY 4.0), Aykhan Zayedzadeh (CC BY 4.0), buzkozan (CC BY 3.0), Gargarapalvin (CC BY-SA 4.0). F-35: U.S. Air Force. Diğerleri kamu malı ya da CC0.
+Lisanslar: creativecommons.org/licenses
+Haritalar: Natural Earth. Müzik bu kanal için üretilmiştir.
+Bu videodaki bilgiler en az iki kaynaktan teyit edilmiştir.
+Seslendirme yapay zekâ ile üretilmiştir.
+
+#GünÖzeti #Pasaport #S400</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="6"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:uDNw-5vLN0I</id>
+  <yt:videoId>uDNw-5vLN0I</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Muzlu bisküvide gerçekten muz var mı?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/uDNw-5vLN0I"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-29T15:40:31+00:00</published>
+  <updated>2026-12-29T15:40:33+00:00</updated>
+  <media:group>
+   <media:title>Muzlu bisküvide gerçekten muz var mı?</media:title>
+   <media:content url="https://www.youtube.com/v/uDNw-5vLN0I?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/uDNw-5vLN0I/hqdefault.jpg" width="480" height="360"/>
+   <media:description>1 Ocak'ta gıda etiketlerinde ve menülerde değişenler. Fotoğraflar arşiv ya da temsilîdir: WikiGrower1 (CC BY-SA 4.0), Tessa Bury (CC BY 4.0), Samizambak (CC BY-SA 4.0), Mr.jackal1880 (CC BY-SA 4.0), Another Believer (CC BY-SA 4.0), the opoponax (CC BY 2.0), Jorge Franganillo (CC BY 2.0), Wikimedia Commons. Seslendirme yapay zekâ ile üretilmiştir. #Gıda #Market #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="17"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:wxMi7wbbyXE</id>
+  <yt:videoId>wxMi7wbbyXE</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>Rus füzesi Finlandiya'ya girdi, Putin kabul etti</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/wxMi7wbbyXE"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-29T15:40:08+00:00</published>
+  <updated>2026-12-29T18:38:37+00:00</updated>
+  <media:group>
+   <media:title>Rus füzesi Finlandiya'ya girdi, Putin kabul etti</media:title>
+   <media:content url="https://www.youtube.com/v/wxMi7wbbyXE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/wxMi7wbbyXE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>23 Aralık'taki olayda Putin teknik arıza diyor, soruşturma sürüyor. Bilgiler 29 Aralık akşamına aittir. Fotoğraflar arşivdir: Kremlin Basın Servisi (CC BY 4.0), Bogdan Hoyaux / Avrupa Komisyonu (CC BY 4.0), Юрий Д.К. (CC BY 4.0), Marit Henriksson (CC BY-SA 4.0), Jorge Franganillo (CC BY 2.0), Wikimedia Commons. F/A-18: U.S. Air National Guard. Seslendirme yapay zekâ ile üretilmiştir. #Finlandiya #Rusya #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="1052"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:QntCM0CqMbo</id>
+  <yt:videoId>QntCM0CqMbo</yt:videoId>
+  <yt:channelId>UCXjEo88xEwWlx9BdoYWeEgQ</yt:channelId>
+  <title>1 metreküp doğalgaz, faturada 2.300 TL fark</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/QntCM0CqMbo"/>
+  <author>
+   <name>Gün Özeti</name>
+   <uri>https://www.youtube.com/channel/UCXjEo88xEwWlx9BdoYWeEgQ</uri>
+  </author>
+  <published>2026-12-29T15:38:11+00:00</published>
+  <updated>2026-12-29T15:39:48+00:00</updated>
+  <media:group>
+   <media:title>1 metreküp doğalgaz, faturada 2.300 TL fark</media:title>
+   <media:content url="https://www.youtube.com/v/QntCM0CqMbo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/QntCM0CqMbo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kademeli tarifede sınırı aşınca o ayın tamamı pahalı tarifeden yazılıyor. İstanbul için yaklaşık hesap, İGDAŞ aralık fiyatları, KDV dahil. Fotoğraflar arşiv ya da temsilîdir: BogTar201213 (CC BY-SA 4.0), Gargarapalvin (CC BY-SA 4.0), Jeuwre (CC BY-SA 4.0), Aykhan Zayedzadeh (CC BY 4.0), buzkozan (CC BY 3.0), Kadı (CC BY 4.0), Jorge Franganillo (CC BY 2.0), Wikimedia Commons. Seslendirme yapay zekâ ile üretilmiştir. #Doğalgaz #DoğalgazFaturası #GünÖzeti</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="1015"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

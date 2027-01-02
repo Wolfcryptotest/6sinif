@@ -1,0 +1,559 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCeMQiXmFNTtN3OHlNJxnnUw"/>
+ <id>yt:channel:eMQiXmFNTtN3OHlNJxnnUw</id>
+ <yt:channelId>eMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+ <title>BBC News Türkçe</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw"/>
+ <author>
+  <name>BBC News Türkçe</name>
+  <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+ </author>
+ <published>2009-10-22T11:19:37+00:00</published>
+ <entry>
+  <id>yt:video:VbRnOB90fHo</id>
+  <yt:videoId>VbRnOB90fHo</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>‘Bombaların anası’: ABD’nin İran’a attığı GBU 43/B nedir?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/VbRnOB90fHo"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2027-01-02T14:03:07+00:00</published>
+  <updated>2027-01-02T17:20:33+00:00</updated>
+  <media:group>
+   <media:title>‘Bombaların anası’: ABD’nin İran’a attığı GBU 43/B nedir?</media:title>
+   <media:content url="https://www.youtube.com/v/VbRnOB90fHo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/VbRnOB90fHo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD Merkez Komutanlığı (CENTCOM) İran'a yönelik saldırılarda Amerikan Savunma Bakanlığı'nın (Pentagon) envanterindeki en güçlü bomba olan GBU-43/B'yi kullanıldığını açıkladı. Kamuoyuna yansıdığı kadarıyla  bu bomba tarihte ikinci kez kullanıyor. Peki neden bu mühimmata 'bombaların anası' deniyor ve Saddam Hüseyin ile ilgilisi ne?
+
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="299" average="5.00" min="1" max="5"/>
+    <media:statistics views="16072"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:b-8NW0Xzwdw</id>
+  <yt:videoId>b-8NW0Xzwdw</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>ABD ve İsrail'den İran'a yeni saldırı: 'Bombaların anası' adlı mühimmat da kullanıldı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/b-8NW0Xzwdw"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2027-01-02T09:48:43+00:00</published>
+  <updated>2027-01-02T09:49:08+00:00</updated>
+  <media:group>
+   <media:title>ABD ve İsrail'den İran'a yeni saldırı: 'Bombaların anası' adlı mühimmat da kullanıldı</media:title>
+   <media:content url="https://www.youtube.com/v/b-8NW0Xzwdw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/b-8NW0Xzwdw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail, İran'a yönelik yeni saldırılar düzenledi. İran kızılayı’nın açıklamasına göre ülkedeki 31 vilayetin 27’sinde patlama meydana geldiği rapor edildi. Tahran yönetimi saldırılara misilleme yaptı. İran devlet medyasına göre, saldırılarda ülkenin dini lideri Mücteba Hamaney'in danışmanlarından Said Celili de öldürüldü. Cumhurbaşkanı Mesud Pezeşkiyan ise saldırılara verilecek yanıtın &quot;ezici&quot; olacağını söyledi.
+
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="630" average="5.00" min="1" max="5"/>
+    <media:statistics views="56640"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:6L4wYq3Ovks</id>
+  <yt:videoId>6L4wYq3Ovks</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Türkiye'de mobil internet paketleri neden çabuk tükeniyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=6L4wYq3Ovks"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2027-01-01T15:00:24+00:00</published>
+  <updated>2027-01-01T16:20:15+00:00</updated>
+  <media:group>
+   <media:title>Türkiye'de mobil internet paketleri neden çabuk tükeniyor?</media:title>
+   <media:content url="https://www.youtube.com/v/6L4wYq3Ovks?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/6L4wYq3Ovks/hqdefault.jpg" width="480" height="360"/>
+   <media:description>&quot;50 GB'ye yakın internetim var ama sanki 10 GB gibi. Ayın yarısında bitmiş oluyor.&quot;
+ BBC Türkçe'ye konuşan İstanbul Üniversitesi öğrencisi İlayda, aylık mobil internet paketi yetmediği için yaklaşık 300 TL karşılığında 10 gigabaytlık (GB) ek internet paketi satın aldığını söylüyor.
+
+
+Gençlerin mobil internet kullanırken yaşadığı sorunlar yalnızca paketlerin erken tükenmesiyle sınırlı değil. Paket fiyatları, bağlantı hızı ve çekim gücü de öğrencilerin şikayetleri arasında.
+
+
+Bilgi Teknolojileri ve İletişim Kurumu'nun (BTK) verilerine göre Türkiye'de mobil genişbant abonesi başına aylık ortalama internet tüketimi son dört yılda yaklaşık yüzde 79 arttı.
+
+
+Peki mobil internet paketleri neden daha hızlı tükeniyor? Telefonlarımız ve kullandığımız uygulamalar veri tüketimini nasıl etkiliyor? Bağlantı kalitesindeki farklılıkların bunda payı var mı?
+
+
+BBC Türkçe, bu soruların yanıtlarını gençlerin deneyimlerinden, haberleşme teknolojileri uzmanı Prof. Dr. Tuna Tuğcu'nun değerlendirmelerinden ve mobil operatörlerin açıklamalarından yola çıkarak araştırdı.
+
+
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="670" average="5.00" min="1" max="5"/>
+    <media:statistics views="50359"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:M0EoB0w-wuY</id>
+  <yt:videoId>M0EoB0w-wuY</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Kraliçe fare dişi rakiplerinin üremesini nasıl engelliyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/M0EoB0w-wuY"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2027-01-01T12:00:29+00:00</published>
+  <updated>2027-01-01T12:00:30+00:00</updated>
+  <media:group>
+   <media:title>Kraliçe fare dişi rakiplerinin üremesini nasıl engelliyor?</media:title>
+   <media:content url="https://www.youtube.com/v/M0EoB0w-wuY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/M0EoB0w-wuY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Tüysüz köstebek faresi kolonilerinde yalnızca kraliçe fare üreyebiliyor. Kraliçe diğer dişilerin doğurganlığını geçici olarak baskılayabiliyor. Uzun süredir bunun nasıl olduğunu çözmeye çalışan araştırmacılar kraliçenin kolonideki diğer dişilerin üremesini önlemek için ne yaptığını keşfettiler.
+
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="204" average="5.00" min="1" max="5"/>
+    <media:statistics views="12866"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:mkP1wec0LcE</id>
+  <yt:videoId>mkP1wec0LcE</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>İyi seneler! 2026'nın ilginç, komik ve gülümseten olayları</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/mkP1wec0LcE"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-31T12:00:17+00:00</published>
+  <updated>2027-01-01T08:08:41+00:00</updated>
+  <media:group>
+   <media:title>İyi seneler! 2026'nın ilginç, komik ve gülümseten olayları</media:title>
+   <media:content url="https://www.youtube.com/v/mkP1wec0LcE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/mkP1wec0LcE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İyi seneler! Her yıl gibi 2026 da oldukça olaylı geçti ama sadece kötü şeyler olmadı. Güzel, ilginç ve komik şeyler de oldu. İşte bu haberlerden bazıları…
+
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="749" average="5.00" min="1" max="5"/>
+    <media:statistics views="37154"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:S-lOnxCqrsQ</id>
+  <yt:videoId>S-lOnxCqrsQ</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Erzurum'da tur otobüsü şarampole devrildi: 23 kişi hayatını kaybetti #erzurum</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/S-lOnxCqrsQ"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-31T08:27:57+00:00</published>
+  <updated>2027-01-01T09:01:34+00:00</updated>
+  <media:group>
+   <media:title>Erzurum'da tur otobüsü şarampole devrildi: 23 kişi hayatını kaybetti #erzurum</media:title>
+   <media:content url="https://www.youtube.com/v/S-lOnxCqrsQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/S-lOnxCqrsQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="159" average="5.00" min="1" max="5"/>
+    <media:statistics views="15271"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:i40Z28HAHIY</id>
+  <yt:videoId>i40Z28HAHIY</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>11 yaşında Moğolistan'ın yeni Budist lideri oldu</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/i40Z28HAHIY"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-30T17:00:08+00:00</published>
+  <updated>2026-12-31T07:54:59+00:00</updated>
+  <media:group>
+   <media:title>11 yaşında Moğolistan'ın yeni Budist lideri oldu</media:title>
+   <media:content url="https://www.youtube.com/v/i40Z28HAHIY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/i40Z28HAHIY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD doğumlu 11 yaşındaki bir çocuk, Moğolistan'ın başkenti Ulan Batur'daki bir manastırda düzenlenen törenin ardından ülkenin en üst düzey Budist dini lideri oldu.
+Erkek çocuk, Moğolistan'da yaygın olarak Bogd adıyla bilinen, Tibet Budizminin önemli isimlerinden Jebtsundamba Khutuktu'nun 10'uncu reenkarnasyonu (yeniden dünyaya gelişi) olarak tanındı.
+Tibet Budistlerinin ruhani lideri Dalay Lama, üç yıl önce söz konusu çocuğu kamuoyu önünde Bogd neslinin son temsilcisi olarak kabul etmişti. Ancak bu durum Çin'in tepkisini çekti. 
+
+#moğolistan #budizm #dalaylama #din 
+
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="1532" average="5.00" min="1" max="5"/>
+    <media:statistics views="133862"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:hwVTo7PeYFc</id>
+  <yt:videoId>hwVTo7PeYFc</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Rusya'dan S-400 açıklaması: 'Sistem Türkiye'ye ait'</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/hwVTo7PeYFc"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-30T14:35:29+00:00</published>
+  <updated>2026-12-31T07:29:52+00:00</updated>
+  <media:group>
+   <media:title>Rusya'dan S-400 açıklaması: 'Sistem Türkiye'ye ait'</media:title>
+   <media:content url="https://www.youtube.com/v/hwVTo7PeYFc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/hwVTo7PeYFc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Milli Savunma Bakanlığı, Rus yapımı S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını açıkladı.
+
+Bakanlıktan yapılan açıklamada sistemlerin artık Türkiye'de olmadığı ve Milli Savunma Bakanı Yaşar Güler'in konuya dair ABD'li mevkidaşı Pete Hegseth'e mektup gönderdiği de kaydedildi.
+
+MSB 24 Aralık'ta hava savunma sistemlerinin transfer sürecinin başladığını ilan etmiş ancak S-400'lerin nereye gidecekleri duyurulmamıştı.
+
+Son açıklamada da bu bilgi yer almadı.
+
+Bakanlık açıklaması Kremlin Sözcüsü Dimitri Peskov'a da soruldu.
+
+Peskov S-400 hava savunma sistemlerinin Türkiye'den ayrıldığının açıklanmasına ilişkin, &quot;Bunlar Rusya'ya ait S-400 hava savunma sistemleri değil, Rus yapımı sistemler. Bunlar Türkiye'ye ait S-400 hava savunma sistemleri&quot; yanıtını verdi.
+
+Peskov, yanıtını &quot;Bu ayrım, aslında her şeyi açıklıyor&quot; ifadesiyle bitirdi.
+
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="1111" average="5.00" min="1" max="5"/>
+    <media:statistics views="141654"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:iaT8oyklZ80</id>
+  <yt:videoId>iaT8oyklZ80</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Uydu görüntüleri: ABD Küba’da tam olarak nereyi vurdu?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/iaT8oyklZ80"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-30T08:42:24+00:00</published>
+  <updated>2026-12-31T06:56:43+00:00</updated>
+  <media:group>
+   <media:title>Uydu görüntüleri: ABD Küba’da tam olarak nereyi vurdu?</media:title>
+   <media:content url="https://www.youtube.com/v/iaT8oyklZ80?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/iaT8oyklZ80/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="301" average="5.00" min="1" max="5"/>
+    <media:statistics views="23279"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:flzruQsHVfA</id>
+  <yt:videoId>flzruQsHVfA</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Atölyeden okula, okuldan terzi dükkânına</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=flzruQsHVfA"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-29T15:00:20+00:00</published>
+  <updated>2026-12-29T15:00:21+00:00</updated>
+  <media:group>
+   <media:title>Atölyeden okula, okuldan terzi dükkânına</media:title>
+   <media:content url="https://www.youtube.com/v/flzruQsHVfA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/flzruQsHVfA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Henüz 12 yaşında tekstil sektöründe çalışmaya başlayan Özlem Can, yıllar sonra kendi terzi dükkânını açtı. 
+
+ Yarım kalan eğitimini açık öğretimle tamamladı ve ustalık belgelerini aldı. Bugün dükkânında hem tadilat yapıyor hem de başka kadınlara dikiş öğretiyor. 
+
+ Terzi Özlem Can iş kurma sürecini, karşılaştığı engelleri ve gelecek planlarını BBC Türkçe’ye anlattı.
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="157" average="5.00" min="1" max="5"/>
+    <media:statistics views="17106"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:c-kTJQMMHLw</id>
+  <yt:videoId>c-kTJQMMHLw</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Küba Devlet Başkanı Miguel Diaz-Canel: &quot;Burada kimse teslim olmuyor&quot; #küba #abd</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/c-kTJQMMHLw"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-29T12:40:43+00:00</published>
+  <updated>2026-12-30T10:48:19+00:00</updated>
+  <media:group>
+   <media:title>Küba Devlet Başkanı Miguel Diaz-Canel: &quot;Burada kimse teslim olmuyor&quot; #küba #abd</media:title>
+   <media:content url="https://www.youtube.com/v/c-kTJQMMHLw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/c-kTJQMMHLw/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="890" average="5.00" min="1" max="5"/>
+    <media:statistics views="45679"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:o0DDgsLOD_I</id>
+  <yt:videoId>o0DDgsLOD_I</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>ABD'deki Kübalılar saldırıyı kutladı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/o0DDgsLOD_I"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-28T18:00:20+00:00</published>
+  <updated>2026-12-31T21:07:05+00:00</updated>
+  <media:group>
+   <media:title>ABD'deki Kübalılar saldırıyı kutladı</media:title>
+   <media:content url="https://www.youtube.com/v/o0DDgsLOD_I?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/o0DDgsLOD_I/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD Başkanı Donald Trump’ın Küba’ya “nokta atış saldırı” düzenlediklerini açıklamasının ardından, ABD’de yaşayan bazı Kübalılar kutlama için sokaklara çıktı. 
+ 
+Miami’de Kübalıların yoğun olarak yaşadığı “Küçük Havana”daki ikonik Cafe Versailles önünde toplanan Kübalılar özgürlük sloganları attı, bazıları Trump’a teşekkürlerini gönderdi. 
+ 
+ABD’de yaklaşık 3 milyon Küba kökenlinin yaşadığı tahmin ediliyor. 
+ 
+#miami #abd #küba 
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="484" average="5.00" min="1" max="5"/>
+    <media:statistics views="40639"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:7CwT9ue3y78</id>
+  <yt:videoId>7CwT9ue3y78</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Amazon Ormanları'ndaki yeni keşif bize ne anlatıyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=7CwT9ue3y78"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-28T15:00:13+00:00</published>
+  <updated>2026-12-31T21:06:41+00:00</updated>
+  <media:group>
+   <media:title>Amazon Ormanları'ndaki yeni keşif bize ne anlatıyor?</media:title>
+   <media:content url="https://www.youtube.com/v/7CwT9ue3y78?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/7CwT9ue3y78/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Amazonlar’da toprağa kazılmış, devasa, yüzlerce şekil lazerli tarama tekniğiyle keşfedildi. 
+Kalın orman örtüsü altında keşfedilen bu yapılar, Amazonlar’da M.Ö. 600 ile M.S. 850 yılları arasında yaşamış olan Aquiry uygarlığına ait. 
+
+Peki bu şekiller bize ne anlatıyor? 
+
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="1064" average="5.00" min="1" max="5"/>
+    <media:statistics views="256532"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:I3fJdWSs4HM</id>
+  <yt:videoId>I3fJdWSs4HM</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>Esenyurt'ta yıkımı süren bina D-100 Karayolu'na doğru çöktü</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/I3fJdWSs4HM"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-28T14:32:24+00:00</published>
+  <updated>2026-12-31T21:04:37+00:00</updated>
+  <media:group>
+   <media:title>Esenyurt'ta yıkımı süren bina D-100 Karayolu'na doğru çöktü</media:title>
+   <media:content url="https://www.youtube.com/v/I3fJdWSs4HM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/I3fJdWSs4HM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İstanbul'un Esenyurt ilçesinde kentsel dönüşüm kapsamında yıkılan 11 katlı bir binanın bir bölümü D-100 Karayolu'na doğru çöktü.
+
+Yoldan geçen araçlar enkaz altında kalmaktan son anda kurtuldu.
+
+Olayda ölen ya da yaralanan olmadı. İstanbul Valiliği olayla ilgili soruşturma başlatıldığını duyurdu.
+
+#esenyurt #enkaz 
+
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="492" average="5.00" min="1" max="5"/>
+    <media:statistics views="31280"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:0KpsjkKVsH0</id>
+  <yt:videoId>0KpsjkKVsH0</yt:videoId>
+  <yt:channelId>UCeMQiXmFNTtN3OHlNJxnnUw</yt:channelId>
+  <title>ABD, Küba'ya 'nokta atış' saldırı düzenlendiğini duyurdu</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/0KpsjkKVsH0"/>
+  <author>
+   <name>BBC News Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCeMQiXmFNTtN3OHlNJxnnUw</uri>
+  </author>
+  <published>2026-12-28T10:58:06+00:00</published>
+  <updated>2026-12-31T21:07:45+00:00</updated>
+  <media:group>
+   <media:title>ABD, Küba'ya 'nokta atış' saldırı düzenlendiğini duyurdu</media:title>
+   <media:content url="https://www.youtube.com/v/0KpsjkKVsH0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/0KpsjkKVsH0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD Başkanı Donald Trump, 28 Aralık'ta yaptığı açıklamada, ABD'nin Küba'ya yönelik bir &quot;nokta atış&quot; saldırı düzenlediğini duyurdu. Başkent Havana'daki bir askeri tesis ile donanmaya ait bir tersanenin imha edildiğini açıkladı.
+
+Donald Trump, saldırının Küba'nın &quot;saldırı amaçlı insansız hava aracı ve füze programını ortadan kaldırmak üzere&quot; yapıldığını kaydetti.
+
+Saldırı sırasında Florida'da olan Trump, Küba'nın misillemede bulunması halinde yeni saldırılar düzenleyecekleri uyarısında bulundu.
+
+Küba Dışişleri Bakan Yardımcısı Carlos Fernández de Cossío, saldırının ardından X hesabından yaptığı paylaşımda, &quot;Vatan ya da ölüm, kazanacağız&quot; ifadelerini kullandı.
+
+Küba kökenli ABD Dışişleri Bakanı Marco Rubio da bir açıklama yaptı ve &quot;Başkan bu gece, Küba'daki rejim tarafından geliştirilen ve Amerika Birleşik Devletleri'nin ulusal güvenliğine tehdit oluşturan tehlikeli insansız hava aracı programına yönelik, hedef odaklı ve başarılı bir saldırı emri verdi&quot; dedi.
+
+#küba #abd #cuba 
+
+
+BBC Türkçe'nin mobil uygulaması: 
+Android cihazlar için: https://play.google.com/store/apps/details?id=uk.co.bbc.wsuniversal&amp;pli=1 
+Apple cihazlar için: https://apps.apple.com/us/app/bbc-world-service/id6761256736 
+
+BBC Türkçe internet sayfası: http://www.bbc.co.uk/turkce
+Facebook: http://facebook.com/bbcturkceservisi
+Twitter: http://twitter.com/bbcturkce
+Instagram: http://instagram.com/bbcturkce
+TikTok: https://www.tiktok.com/@bbcnewsturkce
+WhatsApp kanalı: https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i</media:description>
+   <media:community>
+    <media:starRating count="328" average="5.00" min="1" max="5"/>
+    <media:statistics views="40956"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

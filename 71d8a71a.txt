@@ -1,0 +1,599 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC5avms4sytWlJ5HEpMLNXWg"/>
+ <id>yt:channel:5avms4sytWlJ5HEpMLNXWg</id>
+ <yt:channelId>5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+ <title>HalkTelevizyonu</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg"/>
+ <author>
+  <name>HalkTelevizyonu</name>
+  <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+ </author>
+ <published>2026-11-02T20:36:57+00:00</published>
+ <entry>
+  <id>yt:video:n397t2bht3Q</id>
+  <yt:videoId>n397t2bht3Q</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>Şükrü Erbaş’tan Özcan Alper’e, Nebil Özgentürk’e… Görkemli Hatıralar’da özel buluşma</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=n397t2bht3Q"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2027-01-02T18:08:28+00:00</published>
+  <updated>2027-01-02T18:08:33+00:00</updated>
+  <media:group>
+   <media:title>Şükrü Erbaş’tan Özcan Alper’e, Nebil Özgentürk’e… Görkemli Hatıralar’da özel buluşma</media:title>
+   <media:content url="https://www.youtube.com/v/n397t2bht3Q?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/n397t2bht3Q/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Şiir, sinema, edebiyat ve kültür sanat dünyasının üç önemli ismi Görkemli Hatıralar’da buluşuyor!
+
+Şair Şükrü Erbaş, yönetmen Özcan Alper ve gazeteci-belgeselci Nebil Özgentürk, Serhan Asker’in sunduğu Görkemli Hatıralar’ın konuğu oluyor.
+
+Şiirin insanla kurduğu bağ, sinemanın anlattığı hikâyeler, geçmişten bugüne kültür ve sanatın belleğimizde bıraktığı izler…
+
+Serhan Asker’le samimi sohbetler ve özel anlatılarla Görkemli Hatıralar, Halk Televizyonu’nda.
+
+📺 Yayını izleyin, beğenin, paylaşın, yorum yapın ve Halk Televizyonu’na abone olun.
+
+🔴 YouTube: https://www.youtube.com/@halktelevizyonucom
+🔴 X: https://x.com/HalkTelevizy0nu
+🔴 Instagram: https://www.instagram.com/halktelevizyonu/
+🔴 Facebook: https://facebook.com/halktelevizyonu
+
+#ŞükrüErbaş #ÖzcanAlper #NebilÖzgentürk #GörkemliHatıralar #SerhanAsker #HalkTelevizyonu #KültürSanat #Edebiyat #Sinema
+
+🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/6578938397130752</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="0"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:pMrcZSoo8fY</id>
+  <yt:videoId>pMrcZSoo8fY</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>Sanatın, edebiyatın ve hayatın içinden… Zülfü Livaneli Görkemli Hatıralar’da!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=pMrcZSoo8fY"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2027-01-02T10:00:13+00:00</published>
+  <updated>2027-01-02T16:02:14+00:00</updated>
+  <media:group>
+   <media:title>Sanatın, edebiyatın ve hayatın içinden… Zülfü Livaneli Görkemli Hatıralar’da!</media:title>
+   <media:content url="https://www.youtube.com/v/pMrcZSoo8fY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/pMrcZSoo8fY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Zülfü Livaneli, Serhan Asker’le Görkemli Hatıralar’da!
+
+Evrensel sanat insanı, yazar, müzisyen ve düşünce insanı Zülfü Livaneli, Serhan Asker’in sunduğu Görkemli Hatıralar’ın konuğu oluyor.
+
+Sanatın, edebiyatın, müziğin ve yaşamın izinde; Zülfü Livaneli ile özel bir buluşma…
+
+Geçmişten bugüne uzanan anılar, kültür ve sanat üzerine sohbetler, unutulmayacak değerlendirmeler…
+
+📺 Görkemli Hatıralar, Serhan Asker’le Halk Televizyonu’nda!
+
+Yayını beğenmeyi, paylaşmayı, yorum yapmayı ve Halk Televizyonu’na abone olmayı unutmayın.
+
+🔴 YouTube: https://www.youtube.com/@halktelevizyonucom
+🔴 X: https://x.com/HalkTelevizy0nu
+🔴 Instagram: https://www.instagram.com/halktelevizyonu/
+
+#ZülfüLivaneli #SerhanAsker #GörkemliHatıralar #HalkTelevizyonu #KültürSanat #Edebiyat #Müzik</media:description>
+   <media:community>
+    <media:starRating count="2914" average="5.00" min="1" max="5"/>
+    <media:statistics views="58756"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:EUplL8zNTyc</id>
+  <yt:videoId>EUplL8zNTyc</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>“HAKKIMI HELAL ETMİYORUM!” Fon mağdurundan gözyaşları içinde isyan</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=EUplL8zNTyc"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-31T17:43:36+00:00</published>
+  <updated>2027-01-01T09:07:25+00:00</updated>
+  <media:group>
+   <media:title>“HAKKIMI HELAL ETMİYORUM!” Fon mağdurundan gözyaşları içinde isyan</media:title>
+   <media:content url="https://www.youtube.com/v/EUplL8zNTyc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/EUplL8zNTyc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Fon mağdurlarının yaşadığı büyük hayal kırıklığı ve çaresizlik ekrana yansıdı. Birikimlerini kaybeden vatandaşların isyanı, fon skandalının arkasındaki soruları bir kez daha gündeme taşıdı.
+
+“Hakkımı helal etmiyorum!” sözleriyle yaşadığı acıyı anlatan mağdurun açıklamaları…
+
+Beğenmeyi, paylaşmayı, yorum yapmayı ve Halk Televizyonu’na abone olmayı unutmayın!
+
+YouTube: https://www.youtube.com/@halktelevizyonucom
+X: https://x.com/HalkTelevizy0nu
+Instagram: https://www.instagram.com/halktelevizyonu/
+Facebook: https://facebook.com/halktelevizyonu
+
+#FonMağdurları #FonSkandalı #HalkTelevizyonu #Ekonomi #Yatırım #Mağduriyet #TürkiyeGündemi #Shorts</media:description>
+   <media:community>
+    <media:starRating count="573" average="5.00" min="1" max="5"/>
+    <media:statistics views="12736"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:h0akq54jBFw</id>
+  <yt:videoId>h0akq54jBFw</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>“19 MART OPERASYONLARINDA ROLÜ VAR” Merdan Yanardağ’dan Kılıçdaroğlu hakkında olay açıklama!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=h0akq54jBFw"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-31T09:23:21+00:00</published>
+  <updated>2027-01-01T08:40:17+00:00</updated>
+  <media:group>
+   <media:title>“19 MART OPERASYONLARINDA ROLÜ VAR” Merdan Yanardağ’dan Kılıçdaroğlu hakkında olay açıklama!</media:title>
+   <media:content url="https://www.youtube.com/v/h0akq54jBFw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/h0akq54jBFw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Gazeteci Merdan Yanardağ, Halk Televizyonu yayınında 19 Mart operasyonları ve Kemal Kılıçdaroğlu hakkında gündem yaratacak açıklamalarda bulundu.
+
+Yanardağ, Ekrem İmamoğlu ile cezaevinde yaptığı değerlendirmeye de değinerek şu ifadeleri kullandı:
+
+“19 Mart operasyonlarının başından itibaren Kemal Bey’in (Kılıçdaroğlu) bir rolünün, bir onayının, bir bilgisinin olduğuna dair çok güçlü veriler, hatta teyit edilmiş bilgiler olduğunu bile söyleyebilirim.”
+
+Merdan Yanardağ’ın bu sözleri siyasette yeni bir tartışmanın kapısını aralayacak mı?
+
+Açıklamanın tamamı Halk Televizyonu’nda!
+
+Beğenmeyi, paylaşmayı, yorum yapmayı ve Halk Televizyonu’na abone olmayı unutmayın!
+
+🔴 YouTube: https://www.youtube.com/@halktelevizyonucom
+🔴 X: https://x.com/HalkTelevizy0nu
+🔴 Instagram: https://www.instagram.com/halktelevizyonu/
+🔴 Facebook: https://facebook.com/halktelevizyonu
+
+#MerdanYanardağ #KemalKılıçdaroğlu #Ekremİmamoğlu #19MartOperasyonları #CHP #Siyaset #HalkTelevizyonu #SonDakika #Gündem</media:description>
+   <media:community>
+    <media:starRating count="5097" average="5.00" min="1" max="5"/>
+    <media:statistics views="142216"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:klgkXjhr_n4</id>
+  <yt:videoId>klgkXjhr_n4</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>#CANLI | MERDAN YANARDAĞ'DAN HALK TELEVİZYONU'NDA | Gökhan Kayış ile Günaydın Türkiye | Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=klgkXjhr_n4"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-31T08:12:36+00:00</published>
+  <updated>2027-01-01T08:59:10+00:00</updated>
+  <media:group>
+   <media:title>#CANLI | MERDAN YANARDAĞ'DAN HALK TELEVİZYONU'NDA | Gökhan Kayış ile Günaydın Türkiye | Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/klgkXjhr_n4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/klgkXjhr_n4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı
+
+🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/6578938397130752</media:description>
+   <media:community>
+    <media:starRating count="3809" average="5.00" min="1" max="5"/>
+    <media:statistics views="65587"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:qv0Wao8-JbU</id>
+  <yt:videoId>qv0Wao8-JbU</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>Saadet Partisi’nden “Bu Ses Türkiye”: Dört Ses Yükseldi, Hiçbir Koltuk Dönmedi!</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/qv0Wao8-JbU"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-30T17:04:14+00:00</published>
+  <updated>2026-12-31T06:49:40+00:00</updated>
+  <media:group>
+   <media:title>Saadet Partisi’nden “Bu Ses Türkiye”: Dört Ses Yükseldi, Hiçbir Koltuk Dönmedi!</media:title>
+   <media:content url="https://www.youtube.com/v/qv0Wao8-JbU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/qv0Wao8-JbU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Saadet Partisi, “Bu Ses Türkiye” başlıklı videosuyla Türkiye’nin ekonomik ve sosyal sorunlarını ses yarışması formatında gündeme taşıdı.
+
+Emeklinin boş filesi, asgari ücretlinin kiraya yetmeyen maaşı, esnafın fon iddialarına ilişkin soruları ve gençlerin işsizlik kaygısı…
+
+Dört ses yükseldi, hiçbir jüri koltuğu dönmedi!
+
+Video, Saadet Partisi Genel Başkanı Mahmut Arıkan’ın “Bu düzen değişecek” mesajıyla sona erdi.
+
+Sizce Türkiye’nin en çok duyulması gereken sesi hangisi?
+
+Beğenmeyi, paylaşmayı, yorum yapmayı ve Halk Televizyonu’na abone olmayı unutmayın!
+
+🔴 Halk Televizyonu
+YouTube: https://www.youtube.com/@halktelevizyonucom
+X: https://x.com/HalkTelevizy0nu
+Instagram: https://www.instagram.com/halktelevizyonu/
+Facebook: https://facebook.com/halktelevizyonu
+
+#SaadetPartisi #BuSesTürkiye #MahmutArıkan #Ekonomi #Emekli #AsgariÜcret #İşsizlik #HalkTelevizyonu #Shorts</media:description>
+   <media:community>
+    <media:starRating count="1561" average="5.00" min="1" max="5"/>
+    <media:statistics views="34421"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:K7KC0bhr2os</id>
+  <yt:videoId>K7KC0bhr2os</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>30 ARALIK GÖKHAN KAYIŞ İLE GÜNAYDIN TÜRKİYE</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=K7KC0bhr2os"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-30T07:48:02+00:00</published>
+  <updated>2026-12-31T23:45:19+00:00</updated>
+  <media:group>
+   <media:title>30 ARALIK GÖKHAN KAYIŞ İLE GÜNAYDIN TÜRKİYE</media:title>
+   <media:content url="https://www.youtube.com/v/K7KC0bhr2os?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/K7KC0bhr2os/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Manşetler özel haberler yorumlar</media:description>
+   <media:community>
+    <media:starRating count="1241" average="5.00" min="1" max="5"/>
+    <media:statistics views="13322"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:lm55IFh7FHs</id>
+  <yt:videoId>lm55IFh7FHs</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=lm55IFh7FHs"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-29T07:51:07+00:00</published>
+  <updated>2026-12-30T11:31:32+00:00</updated>
+  <media:group>
+   <media:title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/lm55IFh7FHs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/lm55IFh7FHs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="1297" average="5.00" min="1" max="5"/>
+    <media:statistics views="31322"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:v641NT4Ul2w</id>
+  <yt:videoId>v641NT4Ul2w</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>BİR VİDEO İKTİDARIN BÜTÜN HİKAYESİNİ ORTAYA SERDİ! Gökhan Kayış’tan Dikkat Çeken Değerlendirme...</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=v641NT4Ul2w"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-28T19:24:51+00:00</published>
+  <updated>2026-12-29T09:51:31+00:00</updated>
+  <media:group>
+   <media:title>BİR VİDEO İKTİDARIN BÜTÜN HİKAYESİNİ ORTAYA SERDİ! Gökhan Kayış’tan Dikkat Çeken Değerlendirme...</media:title>
+   <media:content url="https://www.youtube.com/v/v641NT4Ul2w?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/v641NT4Ul2w/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bir belediye başkanının paylaştığı video gündem oldu. Karabük Eskipazar'daki bir evin görüntüleri, Türkiye'de yoksulluğu ve vatandaşın yaşam koşullarını yeniden tartışmaya açtı.
+
+Gökhan Kayış, Serkan Civa'nın paylaştığı görüntüleri canlı yayında değerlendirdi. “Türkiye Yüzyılı” söylemiyle vatandaşın yaşadığı gerçekler arasındaki uçuruma dikkat çekti.
+
+O görüntüler ne anlatıyor? Vatandaşın yaşam koşullarından kim sorumlu?
+
+Siz ne düşünüyorsunuz? Yorumlarda buluşalım.
+
+🔴 Halk Televizyonu'na abone olun, videoyu beğenin ve paylaşın.
+
+📺 https://www.youtube.com/@halktelevizyonucom
+X: https://x.com/HalkTelevizy0nu
+Instagram: https://www.instagram.com/halktelevizyonu/
+Facebook: https://facebook.com/halktelevizyonu
+
+#GökhanKayış #Eskipazar #SerkanCiva #Yoksulluk #TürkiyeYüzyılı #HalkTelevizyonu</media:description>
+   <media:community>
+    <media:starRating count="1034" average="5.00" min="1" max="5"/>
+    <media:statistics views="26504"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:4wHFGk6rg40</id>
+  <yt:videoId>4wHFGk6rg40</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>DEMİRTAŞ DENKLEMİ ERDOĞAN'IN YENİDEN ADAYLIĞI MI? YENİ Partili Yücetürk'ten çok konuşulacak tepki!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=4wHFGk6rg40"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-28T18:15:07+00:00</published>
+  <updated>2026-12-29T23:59:55+00:00</updated>
+  <media:group>
+   <media:title>DEMİRTAŞ DENKLEMİ ERDOĞAN'IN YENİDEN ADAYLIĞI MI? YENİ Partili Yücetürk'ten çok konuşulacak tepki!</media:title>
+   <media:content url="https://www.youtube.com/v/4wHFGk6rg40?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/4wHFGk6rg40/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Selahattin Demirtaş neden hâlâ cezaevinde? Barış sürecinde Demirtaş'ın siyasi konumu neden tartışılıyor? Öcalan, Bahçeli ve iktidar arasındaki siyasi denklem nasıl şekilleniyor?
+
+Hukukçu ve Yeni Parti Parti Meclisi Üyesi Bülent Yücetürk, Gökhan Kayış ile Günaydın Türkiye'de Türkiye siyasetinin en önemli tartışma başlıklarından birini değerlendirdi.
+
+Yücetürk, Selahattin Demirtaş'ın yalnızca Kürt seçmenler açısından değil, Türkiye'nin farklı siyasi kesimlerinde de karşılık bulan bir siyasi figür olduğuna dikkat çekti. Demirtaş'ın siyasi etkisi ile Abdullah Ocalan'ın süreçteki konumu arasındaki ilişkiyi değerlendirdi.
+
+2015 süreci, Demirtaş'ın siyasi tutumu, iktidarın geleceğine ilişkin hesaplar ve çözüm sürecinin demokrasi boyutu… 
+Yücetürk'ün değerlendirmelerini izleyin. Siz de görüşünüzü yorumlarda paylaşın.
+
+🔴 HALK TELEVİZYONU'NA ABONE OLUN
+
+Yayını beğenin, paylaşın ve bildirim zilini açın. Görüşlerinizi yorumlarda paylaşarak tartışmaya katılın.
+
+❤️ Katıl üyeliği, Süper Chat ve Süper Etiket ile Halk Televizyonu'na destek olabilirsiniz.
+
+📺 YouTube: https://www.youtube.com/@halktelevizyonucom
+X: https://x.com/HalkTelevizy0nu
+Instagram: https://www.instagram.com/halktelevizyonu/
+Facebook: https://facebook.com/halktelevizyonu/
+
+#SelahattinDemirtaş #Demirtaş #AbdullahÖcalan #BarışSüreci #ÇözümSüreci #BülentYücetürk #GökhanKayış #HalkTelevizyonu #GünaydınTürkiye #TürkiyeSiyaseti #Demokrasi #HukukDevleti #Siyaset #sondakika</media:description>
+   <media:community>
+    <media:starRating count="320" average="5.00" min="1" max="5"/>
+    <media:statistics views="7283"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:TLNKhXrAc0s</id>
+  <yt:videoId>TLNKhXrAc0s</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>VATANDAŞLA ALAY ETTİ! GÖKHAN KAYIŞ CANLI YAYINDA SERT ÇIKTI</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/TLNKhXrAc0s"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-28T17:55:11+00:00</published>
+  <updated>2026-12-31T21:05:49+00:00</updated>
+  <media:group>
+   <media:title>VATANDAŞLA ALAY ETTİ! GÖKHAN KAYIŞ CANLI YAYINDA SERT ÇIKTI</media:title>
+   <media:content url="https://www.youtube.com/v/TLNKhXrAc0s?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/TLNKhXrAc0s/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Vatandaşla alay eden belediye başkanına Gökhan Kayış'tan canlı yayında çok sert tepki!
+
+Kayış, yaşananları değerlendirirken “AKP'nin gerçek yüzü” sözleriyle dikkat çekti.
+
+Siz ne düşünüyorsunuz? Yorumlarda buluşalım.
+
+🔴 Halk Televizyonu'na abone olun, videoyu beğenin ve paylaşın!
+
+#GökhanKayış #AKP #BelediyeBaşkanı #HalkTelevizyonu #Shorts</media:description>
+   <media:community>
+    <media:starRating count="339" average="5.00" min="1" max="5"/>
+    <media:statistics views="5650"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:hpfPgODs0Vc</id>
+  <yt:videoId>hpfPgODs0Vc</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>#SONDAKİKA | YENİ Parti'den fon vurgunuyla ilgili flaş açıklama! Rapor rapor veri veri açıkladılar..</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=hpfPgODs0Vc"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-28T11:25:11+00:00</published>
+  <updated>2026-12-29T09:08:25+00:00</updated>
+  <media:group>
+   <media:title>#SONDAKİKA | YENİ Parti'den fon vurgunuyla ilgili flaş açıklama! Rapor rapor veri veri açıkladılar..</media:title>
+   <media:content url="https://www.youtube.com/v/hpfPgODs0Vc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/hpfPgODs0Vc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="1442" average="5.00" min="1" max="5"/>
+    <media:statistics views="33722"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Csq9YsRYtHw</id>
+  <yt:videoId>Csq9YsRYtHw</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Csq9YsRYtHw"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-28T08:07:43+00:00</published>
+  <updated>2026-12-28T11:11:31+00:00</updated>
+  <media:group>
+   <media:title>Halk Televizyonu Canlı Yayını İzle! | Halk Haberciliğinden Vazgeçmiyoruz - Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/Csq9YsRYtHw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/Csq9YsRYtHw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="1441" average="5.00" min="1" max="5"/>
+    <media:statistics views="27059"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:HMQb9DnTj0I</id>
+  <yt:videoId>HMQb9DnTj0I</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>Mazlum Çimen, Başak Sayan ve Nebil Özgentürk Görkemli Hatıralar’da!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=HMQb9DnTj0I"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-27T09:57:54+00:00</published>
+  <updated>2026-12-28T17:53:47+00:00</updated>
+  <media:group>
+   <media:title>Mazlum Çimen, Başak Sayan ve Nebil Özgentürk Görkemli Hatıralar’da!</media:title>
+   <media:content url="https://www.youtube.com/v/HMQb9DnTj0I?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/HMQb9DnTj0I/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bir ekran klasiği Görkemli Hatıralar Serhan Asker’in sunumuyla Halk Televizyonu’nda izleyiciyle buluşuyor.
+
+Bu bölümün konukları müzisyen Mazlum Çimen, yazar Başak Sayan ve gazeteci-belgeselci Nebil Özgentürk.
+
+Müzikten edebiyata, sinemadan kültür ve sanat dünyasına uzanan sohbetin merkezinde yaşamdan izler, sanatın hafızası ve insan hikâyeleri var.
+
+Serhan Asker ile Görkemli Hatıralar’ı Halk Televizyonu’nda izleyin.
+
+Halk Televizyonu’na abone olmayı, videoyu beğenmeyi, paylaşmayı ve yorum yapmayı unutmayın.
+
+YouTube: https://www.youtube.com/@halktelevizyonucom
+X: https://x.com/HalkTelevizy0nu
+Instagram: https://www.instagram.com/halktelevizyonu/
+Facebook: https://facebook.com/halktelevizyonu
+
+Halk haberciliğinden vazgeçmiyoruz!
+
+#GörkemliHatıralar #SerhanAsker #MazlumÇimen #BaşakSayan #NebilÖzgentürk #HalkTelevizyonu #KültürSanat #Edebiyat #Müzik #Sinema</media:description>
+   <media:community>
+    <media:starRating count="3025" average="5.00" min="1" max="5"/>
+    <media:statistics views="63373"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:vKseGWtqUN0</id>
+  <yt:videoId>vKseGWtqUN0</yt:videoId>
+  <yt:channelId>UC5avms4sytWlJ5HEpMLNXWg</yt:channelId>
+  <title>#SONDAKİKA | YENİ Parti Lideri Özel'e Kırşehir'de Yoğun ilgi: yolda yürüyemedi... - Full HD</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=vKseGWtqUN0"/>
+  <author>
+   <name>HalkTelevizyonu</name>
+   <uri>https://www.youtube.com/channel/UC5avms4sytWlJ5HEpMLNXWg</uri>
+  </author>
+  <published>2026-12-26T17:14:11+00:00</published>
+  <updated>2026-12-28T06:22:08+00:00</updated>
+  <media:group>
+   <media:title>#SONDAKİKA | YENİ Parti Lideri Özel'e Kırşehir'de Yoğun ilgi: yolda yürüyemedi... - Full HD</media:title>
+   <media:content url="https://www.youtube.com/v/vKseGWtqUN0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/vKseGWtqUN0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Halk haberciliğinden vazgeçmiyoruz.
+
+Halk Televizyonu'nu YouTube'da takip edin, kanala abone olun ve canlı yayın bildirimlerini açın.
+
+👍 Beğenmeyi  
+💬 Yorum yapmayı  
+↗️ Paylaşmayı  
+🔔 Kanala abone olmayı unutmayın.
+
+📌 Halk Televizyonu’nu destekleyin 
+
+Halk haberciliğinden vazgeçmiyoruz.
+
+Bizi takip edin:
+
+👉 YouTube:    / @halktelevizyonucom    
+👉 X: https://x.com/HalkTelevizy0nu  
+👉 Facebook:   / halktelevizyonu    
+👉 Instagram:   / halktelevizyonu  
+
+#HalkTelevizyonu #HalkHaberciliği #Vazgeçmiyoruz #CanlıYayın #İlkYayın #Gazetecilik #Haber #Gündem #Türkiye #SonDakika #Canlı #YouTubeCanlı</media:description>
+   <media:community>
+    <media:starRating count="1626" average="5.00" min="1" max="5"/>
+    <media:statistics views="32879"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

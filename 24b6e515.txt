@@ -1,0 +1,723 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCOulx_rep5O4i9y6AyDqVvw"/>
+ <id>yt:channel:Oulx_rep5O4i9y6AyDqVvw</id>
+ <yt:channelId>Oulx_rep5O4i9y6AyDqVvw</yt:channelId>
+ <title>SÖZCÜ Televizyonu</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw"/>
+ <author>
+  <name>SÖZCÜ Televizyonu</name>
+  <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+ </author>
+ <published>2016-08-19T09:01:38+00:00</published>
+ <entry>
+  <id>yt:video:psLPLgFIqWk</id>
+  <yt:videoId>psLPLgFIqWk</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>#CANLI Nedim Bayhan ile Haber Bülteni</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=psLPLgFIqWk"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2027-01-01T19:35:04+00:00</published>
+  <updated>2027-01-02T17:51:42+00:00</updated>
+  <media:group>
+   <media:title>#CANLI Nedim Bayhan ile Haber Bülteni</media:title>
+   <media:content url="https://www.youtube.com/v/psLPLgFIqWk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/psLPLgFIqWk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Made with Restream. Livestream on 30+ platforms at once via https://restream.io
+
+Nedim Bayhan ile Haber Bülteni | 2 Ocak
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#canlı #sözcütv #canlıyayın</media:description>
+   <media:community>
+    <media:starRating count="5" average="5.00" min="1" max="5"/>
+    <media:statistics views="354"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:V1ow7ciDeBY</id>
+  <yt:videoId>V1ow7ciDeBY</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>İpek Yezdani | Dünya Hattı 2 Ocak</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=V1ow7ciDeBY"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2027-01-01T19:33:14+00:00</published>
+  <updated>2027-01-02T17:52:28+00:00</updated>
+  <media:group>
+   <media:title>İpek Yezdani | Dünya Hattı 2 Ocak</media:title>
+   <media:content url="https://www.youtube.com/v/V1ow7ciDeBY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/V1ow7ciDeBY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İpek Yezdani | Dünya Hattı 2 Ocak
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="905"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:6A-719dT4yY</id>
+  <yt:videoId>6A-719dT4yY</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Nagihan Turhan ile Haber Bülteni | 2 Ocak</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=6A-719dT4yY"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2027-01-01T19:32:32+00:00</published>
+  <updated>2027-01-02T16:43:41+00:00</updated>
+  <media:group>
+   <media:title>Nagihan Turhan ile Haber Bülteni | 2 Ocak</media:title>
+   <media:content url="https://www.youtube.com/v/6A-719dT4yY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/6A-719dT4yY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Nagihan Turhan ile Haber Bülteni | 2 Ocak
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#canlı #sözcütv #canlıyayın</media:description>
+   <media:community>
+    <media:starRating count="29" average="5.00" min="1" max="5"/>
+    <media:statistics views="6297"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:zLdV-SrDSYI</id>
+  <yt:videoId>zLdV-SrDSYI</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>İran Basra ve Umman Körfezi'ni Kapattı! Ortadoğu Topyekûn Savaşa mı Sürükleniyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=zLdV-SrDSYI"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2027-01-02T16:30:03+00:00</published>
+  <updated>2027-01-02T16:37:23+00:00</updated>
+  <media:group>
+   <media:title>İran Basra ve Umman Körfezi'ni Kapattı! Ortadoğu Topyekûn Savaşa mı Sürükleniyor?</media:title>
+   <media:content url="https://www.youtube.com/v/zLdV-SrDSYI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/zLdV-SrDSYI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail'in İran'a yönelik yeniden başlattığı saldırılar ve İran'ın Körfez ülkelerindeki ABD üslerine misillemeleri Ortadoğu'da bölgesel savaş endişesini zirveye taşıdı. İran'ın Basra ve Umman Körfezi'ni gemilere kapatma kararını, Dışişleri Bakanlığı'nın &quot;Derin endişe duyuyoruz&quot; açıklamasını ve krizin Türkiye ekonomisine milyarlarca dolarlık faturasını Amasya Üniversitesi Öğretim Üyesi Dr. Yusuf Bahadır Keskin, Nagihan Turhan'a değerlendirdi.
+
+00:00 Giriş ve Ortadoğu'da Bölgesel Savaş Tehlikesi
+
+00:55 Savaş Bölgeye Yayılıyor mu? Körfez Ülkeleri ve ABD Üsleri
+
+03:07 ABD Körfez'i Savunamıyor mu? Patriot Bataryaları ve Husiler Detayı
+
+04:27 İran'dan Petrol Tankerlerine Uyarı: Körfez Ülkeleri Savaşın Dışında Kalabilir mi?
+
+06:16 Hürmüz Boğazı Krizi ve &quot;ABD'nin Dostu Olmak Ölümcüldür&quot; Analizi
+
+07:14 Saldırıların İsrail, ABD ve Körfez Ülkelerine Siyasi ve Ekonomik Faturası
+
+08:34 İran Basra ve Umman Körfezi'ni Gemilere Kapattı
+
+09:56 Dışişleri Bakanlığı'ndan &quot;Derin Endişe&quot; Açıklaması ve Ateşkes İhtimali
+
+11:42 Savaşın Türkiye Ekonomisine, Akaryakıt Fiyatlarına ve Enflasyona Etkisi
+
+13:45 ABD İslamabad Mutabakatını Nasıl Bozdu? Uluslararası Hukuk ve İran'ın Hataları
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="14" average="5.00" min="1" max="5"/>
+    <media:statistics views="566"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:0rI7nijZxO8</id>
+  <yt:videoId>0rI7nijZxO8</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>İran İçin Korkunç Senaryo! Çin ve Rusya Neden Müdahale Etmiyor? Hüseyin Bağcı Anlattı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=0rI7nijZxO8"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2027-01-02T16:00:26+00:00</published>
+  <updated>2027-01-02T16:38:21+00:00</updated>
+  <media:group>
+   <media:title>İran İçin Korkunç Senaryo! Çin ve Rusya Neden Müdahale Etmiyor? Hüseyin Bağcı Anlattı</media:title>
+   <media:content url="https://www.youtube.com/v/0rI7nijZxO8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/0rI7nijZxO8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail'in İran'a yönelik saldırıları, MOAB bombası iddiaları ve bölgedeki sıcak gelişmeleri Nagihan Turhan sordu; ODTÜ Öğretim Üyesi Prof. Dr. Hüseyin Bağcı yanıtladı. Trump yönetiminin askeri stratejisi, İran'da rejim değişikliği ihtimali ve Çin ile Rusya'nın tavrı bu yayında.
+
+00:00 MOAB bombaları ve Hürmüz Boğazı mesajı
+
+00:27 Ekonomik ve siyasi etkiler, Irak-Afganistan hatırlatması
+
+01:55 GBU-43/B MOAB teknik özellikleri ve askeri üstünlük
+
+03:11 Trump'ın İran stratejisi ve rejim değişikliği ihtimali
+
+05:49 Askeri gücün diplomasinin önüne geçmesi ve küresel yansımalar
+
+07:01 Gövde gösterisi, kıtalararası füze tartışması ve misilleme
+
+10:40 İran rejimi değişirse Ortadoğu'da ne olur?
+
+13:10 Çin ve Rusya'nın tavrı, 3. Dünya Savaşı uyarısı
+
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="41" average="5.00" min="1" max="5"/>
+    <media:statistics views="2450"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:SNbzniwO1f8</id>
+  <yt:videoId>SNbzniwO1f8</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>'ORDULARINI YOK ETTİK!' Trump Hem İran'a Hem Demokratlara Meydan Okudu!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=SNbzniwO1f8"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2027-01-02T13:09:56+00:00</published>
+  <updated>2027-01-02T18:09:19+00:00</updated>
+  <media:group>
+   <media:title>'ORDULARINI YOK ETTİK!' Trump Hem İran'a Hem Demokratlara Meydan Okudu!</media:title>
+   <media:content url="https://www.youtube.com/v/SNbzniwO1f8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/SNbzniwO1f8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#iran #abd #sondakika</media:description>
+   <media:community>
+    <media:starRating count="43" average="5.00" min="1" max="5"/>
+    <media:statistics views="14947"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:uA7qgoB9NCg</id>
+  <yt:videoId>uA7qgoB9NCg</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>“ORDULARINI YOK ETTİK!' Trump Saldırı Sonrası İlk Kez Konuştu! İran'a Resti Çekti!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=uA7qgoB9NCg"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2027-01-02T15:07:05+00:00</published>
+  <updated>2027-01-02T18:00:06+00:00</updated>
+  <media:group>
+   <media:title>“ORDULARINI YOK ETTİK!' Trump Saldırı Sonrası İlk Kez Konuştu! İran'a Resti Çekti!</media:title>
+   <media:content url="https://www.youtube.com/v/uA7qgoB9NCg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/uA7qgoB9NCg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD Başkanı Donald Trump, İran’a yönelik askeri operasyonlar, nükleer program iddiaları, bölgesel saldırılar ve ABD iç siyasetindeki Demokratlara yönelik eleştirilerine ilişkin açıklamalarda bulundu. Konuşmada “kalıcı zarar” vurgusu, üslere yönelik saldırı iddiaları ve diplomasi sürecine dair değerlendirmeler öne çıktı.
+
+00:00 Açılış ve Kayıpların Gündeme Getirilmesi
+
+00:17 İran’a Yönelik Saldırı İddiası ve Rejim Eleştirisi
+
+00:46 Bölgesel Üsler, Gemicilik Hatları ve 7 Ekim Vurgusu
+
+01:33 Nükleer Program, Anlaşmalar ve Müzakere Değerlendirmesi
+
+03:22 Askeri Altyapı, Abluka ve Ekonomik Baskı İddiaları
+
+04:27 Demokratlara Yönelik Siyasi Eleştiriler
+
+06:07 Ekonomik Yaptırımlar ve Diplomasi Kanalı
+
+08:33 Suikast İddiaları, İstihbarat Belgeleri ve Tehditler
+
+11:32 Sınır Güvenliği, Ticari Gemiler ve Nükleer Hedef
+
+13:11 Uzun Menzilli Füze İddiası ve Operasyonun Gerekçesi
+
+15:03 Kapanış: Değerlendirmeler ve Siyasi Ayrışma Mesajı
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#trump #iran #sondakika</media:description>
+   <media:community>
+    <media:starRating count="17" average="5.00" min="1" max="5"/>
+    <media:statistics views="3113"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:-XYVd0WSy6c</id>
+  <yt:videoId>-XYVd0WSy6c</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Trump'ın İran'daki Gizli Hedefi! Hamaney'i Bekleyen Korkunç Tehlike! Hüseyin Bağcı Anlattı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=-XYVd0WSy6c"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2027-01-02T14:30:32+00:00</published>
+  <updated>2027-01-02T14:30:32+00:00</updated>
+  <media:group>
+   <media:title>Trump'ın İran'daki Gizli Hedefi! Hamaney'i Bekleyen Korkunç Tehlike! Hüseyin Bağcı Anlattı</media:title>
+   <media:content url="https://www.youtube.com/v/-XYVd0WSy6c?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/-XYVd0WSy6c/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Sözcü Televizyonu yayınında Nagihan Turhan'ın sorularını yanıtlayan ODTÜ Öğretim Üyesi Prof. Dr. Hüseyin Bağcı; ABD ve İsrail'in İran'a yönelik saldırılarının arka planını, MOAB bombası tartışmasını, diplomasi ihtimalini ve Trump'ın ara seçimler sonrası siyasi hedeflerini değerlendirdi. Ortadoğu'daki sıcak gelişmeler ve bölgesel etkiler bu analizde.
+
+00:00 Giriş ve konuğun takdimi: Prof. Dr. Hüseyin Bağcı
+
+00:22 &quot;Karamserliğim 4 saat sonra doğrulandı&quot;: Savaşın seyri ve diplomasi
+
+01:56 ABD'nin İran saldırısı, MOAB bombası ve nükleer gerekçe
+
+03:27 Ara seçimler, 2028 hesabı ve &quot;namus savaşı&quot; yorumu
+
+05:14 Hamaney tartışması, üst düzey hedefler ve İsrail politikası
+
+06:56 Trump'ın zafer tanımı: Rejim değişikliği mi, kapasite mi?
+
+08:30 İran'ın dayanma gücü, altyapı saldırıları ve kapanış
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="20" average="5.00" min="1" max="5"/>
+    <media:statistics views="5835"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:N6H8AWSH7NQ</id>
+  <yt:videoId>N6H8AWSH7NQ</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>27 Şehir 159 Hedef! ABD İran'ı &quot;Bombaların Anası&quot; ile Vurdu! Reza Talebi'den Kara Harekatı Uyarısı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=N6H8AWSH7NQ"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2027-01-02T14:00:06+00:00</published>
+  <updated>2027-01-02T16:26:09+00:00</updated>
+  <media:group>
+   <media:title>27 Şehir 159 Hedef! ABD İran'ı &quot;Bombaların Anası&quot; ile Vurdu! Reza Talebi'den Kara Harekatı Uyarısı</media:title>
+   <media:content url="https://www.youtube.com/v/N6H8AWSH7NQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/N6H8AWSH7NQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail'in İran'a yönelik başlattığı geniş çaplı saldırılar Orta Doğu'da tansiyonu zirveye çıkardı. Sözcü Televizyonu canlı yayınında Gülinay Selçuk'un konuğu olan Gazeteci Reza Talebi; Donald Trump'ın paylaştığı 27 eyalet ve 159 hedefli saldırı haritasını, Meşhed saldırısında Mücteba Hamaney ve General Ahmed Vahidi iddialarını, &quot;Bombaların Anası&quot; (MOAB) hamlesini, Kazma Dağı operasyon ihtimalini ve Irak üzerinden kara harekatı riskini değerlendirdi.
+
+
+00:00 – 28 Şubat sonrası 40 günlük çatışma ile bugünkü saldırıların karşılaştırılması
+
+00:40 – Reza Talebi: &quot;Acının ve kötülüğün normalleşmesi&quot; ve İran'daki güvenlik zafiyeti
+
+02:58 – Meşhed saldırısı: Mücteba Hamaney ve Ahmed Vahidi iddiaları
+
+03:45 – Trump'ın 27 eyalet ve 159 hedef açıklaması, yapay zeka hedeflemeleri
+
+04:24 – ABD öncülüğündeki saldırı ve Irak'ta Haşdi Şabi hedefleri
+
+04:57 – Gadi Eisenkot mu, Netanyahu mu? İsrail'in taktik ve doktrin farkları
+
+07:14 – ABD içindeki savaş dengesi: Pete Hegseth, Marco Rubio ve Trump'ın kararı
+
+09:10 – &quot;Bombaların Anası&quot; ve &quot;Füzelerin Babası&quot; yarışı, yeni silah iddiaları
+
+10:22 – Kimyasal silah iddiaları, Serdeşt mağduriyeti ve Colin Powell benzetmesi
+
+12:34 – Farsi Adası'na MOAB saldırısı ve &quot;Suriyeleştirme&quot; uyarısı
+
+13:59 – Trump'ın Kazma Dağı çıkışı: Taktik nükleer bomba senaryosu mu?
+
+17:55 – Natanz yakınlarındaki indirme operasyonu ve Kazakistan &quot;Yakut&quot; benzetmesi
+
+18:27 – Trump'ın paylaştığı İran saldırı haritası ve vurulan 27 eyalet
+
+21:16 – Nokta atışı tartışması, sivil kayıplar ve Irak üzerinden kara harekatı riski
+
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#iran #abd #sondakika</media:description>
+   <media:community>
+    <media:starRating count="32" average="5.00" min="1" max="5"/>
+    <media:statistics views="5244"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:xbXzWOSXKiA</id>
+  <yt:videoId>xbXzWOSXKiA</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>ORTA DOĞU'DA TOPYEKÛN SAVAŞ! İran, İsrail, ABD ve Körfez Hattı Kızıştı! Ölü ve Yaralılar Var</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=xbXzWOSXKiA"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2027-01-02T13:30:20+00:00</published>
+  <updated>2027-01-02T16:31:12+00:00</updated>
+  <media:group>
+   <media:title>ORTA DOĞU'DA TOPYEKÛN SAVAŞ! İran, İsrail, ABD ve Körfez Hattı Kızıştı! Ölü ve Yaralılar Var</media:title>
+   <media:content url="https://www.youtube.com/v/xbXzWOSXKiA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/xbXzWOSXKiA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail'in İran'a yönelik ağır hava saldırılarının ardından Orta Doğu'da çatışmalar Körfez hattına yayıldı. İran'ın İsrail, Suudi Arabistan, Birleşik Arap Emirlikleri ve Bahreyn'deki ABD hedeflerine yönelik misillemeleri sürerken; Dışişleri Bakanı Hakan Fidan da İran Dışişleri Bakanı Abbas Arakçi ile kritik bir telefon görüşmesi gerçekleştirdi.
+
+00:00 İran'ın Misilleme Saldırıları: İsrail ve Körfez Ülkelerinde Son Durum
+
+02:04 Prof. Dr. Hüseyin Bağcı: İran'ın Misillemeleri Ne Kadar Etkili Olur?
+
+03:33 &quot;1945'ten Beri Böylesi Yaşanmadı&quot;: 200 Uçaklık Operasyon
+
+04:00 ABD İran'da Yeni Silahlar mı Deniyor? B-2 Uçakları ve 9,5 Tonluk MOAB
+
+04:36 Diplomasinin Sonu ve Donald Trump'ın Askeri Güç Stratejisi
+
+05:41 İran'ın Hava Savunması Çöktü mü? Yeni Saldırı Dalgası İhtimali
+
+07:04 Hakan Fidan - Abbas Arakçi Görüşmesi: Türkiye Arabulucu Olabilir mi?
+
+09:00 BM Güvenlik Konseyi Çağrısı: Çin ve Rusya Devreye Girecek mi?
+
+09:58 Trump'ın &quot;Zafer&quot; ve Rövanş Arayışı: Hedef Rejim Değişikliği mi?
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#ortadoğu #abd #sondakika</media:description>
+   <media:community>
+    <media:starRating count="68" average="5.00" min="1" max="5"/>
+    <media:statistics views="11259"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:tijSU2pOpBo</id>
+  <yt:videoId>tijSU2pOpBo</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>SON DAKİKA! ABD ve İsrail İran'a Saldırdı! Onlarca Ölü ve Yaralı!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=tijSU2pOpBo"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2027-01-02T13:23:25+00:00</published>
+  <updated>2027-01-02T17:16:28+00:00</updated>
+  <media:group>
+   <media:title>SON DAKİKA! ABD ve İsrail İran'a Saldırdı! Onlarca Ölü ve Yaralı!</media:title>
+   <media:content url="https://www.youtube.com/v/tijSU2pOpBo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/tijSU2pOpBo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#iran #abd #sondakika</media:description>
+   <media:community>
+    <media:starRating count="86" average="5.00" min="1" max="5"/>
+    <media:statistics views="32942"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:cgMVfdRm_yA</id>
+  <yt:videoId>cgMVfdRm_yA</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>ABD-İran Hattında Tehlikeli Eşik! Nükleer Sızıntı Riski Var mı? Fordo ve Kazmadağı İçin Kritik Uyarı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=cgMVfdRm_yA"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2027-01-02T13:00:05+00:00</published>
+  <updated>2027-01-02T13:51:00+00:00</updated>
+  <media:group>
+   <media:title>ABD-İran Hattında Tehlikeli Eşik! Nükleer Sızıntı Riski Var mı? Fordo ve Kazmadağı İçin Kritik Uyarı</media:title>
+   <media:content url="https://www.youtube.com/v/cgMVfdRm_yA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/cgMVfdRm_yA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail’in İran’a yönelik saldırıları, Fordo Nükleer Tesisi iddiaları ve bölgedeki son dakika gelişmeleri Sözcü Televizyonu’nda masaya yatırıldı. Gülinay Selçuk’un sorularını yanıtlayan Dr. Öğr. Üyesi Ufuk Necat Taşçı; 10 tonluk mühimmat tartışmalarını, bölgesel gerilimi ve İsrail siyasetindeki olası değişimleri değerlendirdi.
+
+00:00 “Bombaların Anası” (MOAB) ve yer altı hedefleri tartışması
+
+01:23 Fordo ve Kazmadağı derinliği: GBU-57 ve nükleer tesis analizi
+
+02:49 Uluslararası hukuk, NPT ve küresel nükleer dengeler
+
+05:14 Saldırıların süresi, can kayıpları ve bölgesel yayılma riski
+
+08:36 İsrail’de siyaset, Eisenkot profili ve ABD ile ilişkiler
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="3144"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:rfI-bS4jXRA</id>
+  <yt:videoId>rfI-bS4jXRA</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Hürmüz ve Petrol Tesisleri Tehlikede! Trump’tan Hedef Paylaşımı! Dolar–Petrol Dengesi!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=rfI-bS4jXRA"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2027-01-02T12:30:10+00:00</published>
+  <updated>2027-01-02T14:33:30+00:00</updated>
+  <media:group>
+   <media:title>Hürmüz ve Petrol Tesisleri Tehlikede! Trump’tan Hedef Paylaşımı! Dolar–Petrol Dengesi!</media:title>
+   <media:content url="https://www.youtube.com/v/rfI-bS4jXRA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/rfI-bS4jXRA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail’in İran’a yönelik saldırıları, İran’ın 10 ülkeye misilleme iddiaları ve Mücteba Hamaney’in akıbetine ilişkin tartışmalar Gülay Selçuk’un sunumu, Dış Haberler Müdürü Burak Tatari’nin analizleriyle Sözcü Televizyonu canlı yayınında ele alındı. Trump’ın paylaştığı hedef haritası, ABD Kongresi’nin savaş yetkisi adımı, Mesud Pezeşkiyan’ın açıklamaları ve Brent/ham petrolde üç haneli senaryoların tüm ayrıntıları bu yayında.
+
+00:00 Giriş ve Burak Tatari ile bağlantının açılması
+
+00:14 İran’ın misillemeleri, Irak/Kerbela ve Erbil görüntüleri
+
+01:42 Mücteba Hamaney mesajı, liderlik ve rejim analizi
+
+03:30 Trump’ın 159 hedef haritası ve bölgesel etki
+
+04:20 2027 savaş gündemi, Küba saldırısı ve Hürmüz hattı
+
+07:15 Meşhed ve Fars eyaleti can kaybı/yaralı bilgileri
+
+09:55 ABD iç siyaseti, MAGA tabanı ve 2028 hesapları
+
+13:29 VTR: ABD Kongresi’nde Demokratların savaş yetkisi adımı
+
+14:57 3 Ocak gündemi, petrol fiyatları ve “bombaların anası” (MOAB)
+
+20:50 Piyasaların açılışı, Reuters iddiası ve Pezeşkiyan’ın paylaşımı
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#iran #abd #sondakika</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="1792"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Bq09wM9o5Sc</id>
+  <yt:videoId>Bq09wM9o5Sc</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>Gülinay Selçuk ile Haber Bülteni | 2 Ocak</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Bq09wM9o5Sc"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2027-01-02T12:23:24+00:00</published>
+  <updated>2027-01-02T16:35:09+00:00</updated>
+  <media:group>
+   <media:title>Gülinay Selçuk ile Haber Bülteni | 2 Ocak</media:title>
+   <media:content url="https://www.youtube.com/v/Bq09wM9o5Sc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/Bq09wM9o5Sc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Gülinay Selçuk ile Haber Bülteni | 2 Ocak
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#canlı #sözcütv #canlıyayın</media:description>
+   <media:community>
+    <media:starRating count="18" average="5.00" min="1" max="5"/>
+    <media:statistics views="6590"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:1QRrBBcFpcM</id>
+  <yt:videoId>1QRrBBcFpcM</yt:videoId>
+  <yt:channelId>UCOulx_rep5O4i9y6AyDqVvw</yt:channelId>
+  <title>TRUMP EMRİ VERDİ! İran'da 27 İl 159 Hedef Vuruldu! Hürmüz'de Alarm! &quot;Büyük Savaşa Adım Adım&quot; Uyarısı</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=1QRrBBcFpcM"/>
+  <author>
+   <name>SÖZCÜ Televizyonu</name>
+   <uri>https://www.youtube.com/channel/UCOulx_rep5O4i9y6AyDqVvw</uri>
+  </author>
+  <published>2027-01-02T12:05:10+00:00</published>
+  <updated>2027-01-02T17:06:58+00:00</updated>
+  <media:group>
+   <media:title>TRUMP EMRİ VERDİ! İran'da 27 İl 159 Hedef Vuruldu! Hürmüz'de Alarm! &quot;Büyük Savaşa Adım Adım&quot; Uyarısı</media:title>
+   <media:content url="https://www.youtube.com/v/1QRrBBcFpcM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/1QRrBBcFpcM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Gülnay Selçuk'un sunduğu yayında gazeteci Reza Talebi; ABD ve İsrail'in İran'a yönelik saldırı iddialarını, Trump'ın harita paylaşımını, Çin'in kınama mesajını, Hürmüz ve Körfez hattındaki riskleri ile olası kara harekatı senaryolarını değerlendirdi.
+
+00:00 Trump'ın Fox News çıkışı ve Kazmadağı tartışması
+
+01:33 Reza Talebi: &quot;Mantıklı bir savaşla karşı karşıya değiliz&quot;
+
+04:28 Harita analizi: 27 il ve 159 hedef iddiası
+
+10:02 İran'da &quot;il&quot; ve &quot;şehir&quot; ayrımı düzeltmesi
+
+10:48 Çin'den kınama, Devrim Muhafızları ve Hamaney mesajı
+
+13:18 Küresel denge, Hürmüz riski ve kara harekatı uyarısı
+
+Türkiye ve dünya gündeminden son dakika haberleri, sıcak gelişmeler, tarafsız analizler ve özel yayınlar Sözcü TV farkıyla anında ekranınızda.
+
+Abone olmak için: https://www.youtube.com/@Sozcutelevizyonu?sub_confirmation=1
+
+Sosyal Medya Hesaplarımız;
+
+https://www.youtube.com/@Sozcutelevizyonu
+https://www.instagram.com/sozcutelevizyonu/
+https://www.facebook.com/sozcutelevizyonu
+https://twitter.com/szctelevizyonu
+https://www.tiktok.com/@sozcutelevizyonu
+
+#haber #gündem #sondakika</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="2679"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

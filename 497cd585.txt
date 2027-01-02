@@ -1,0 +1,673 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UC9TDTjbOjFB9jADmPhSAPsw"/>
+ <id>yt:channel:9TDTjbOjFB9jADmPhSAPsw</id>
+ <yt:channelId>9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+ <title>NTV</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw"/>
+ <author>
+  <name>NTV</name>
+  <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+ </author>
+ <published>2006-03-23T06:24:02+00:00</published>
+ <entry>
+  <id>yt:video:CA8Vucq9pYs</id>
+  <yt:videoId>CA8Vucq9pYs</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: ABD Dışişleri Bakanı Rubio Gizli Raporları İfşa Etti! İran Operasyonu Neden Başladı?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=CA8Vucq9pYs"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2027-01-02T16:03:03+00:00</published>
+  <updated>2027-01-02T17:32:13+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: ABD Dışişleri Bakanı Rubio Gizli Raporları İfşa Etti! İran Operasyonu Neden Başladı?</media:title>
+   <media:content url="https://www.youtube.com/v/CA8Vucq9pYs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/CA8Vucq9pYs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD Dışişleri Bakanı Marco Rubio, Başkan Donald Trump yönetiminin İran rejimine yönelik askeri operasyonların gerekçelerini ve diplomatik sürecin nasıl tıkandığını kamuoyuna açıkladı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #MarcoRubio #İran</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="729"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:lqu1iB0wjgY</id>
+  <yt:videoId>lqu1iB0wjgY</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: Trump, İran'a Yönelik Operasyonun Gerekçesini Açıkladı 'Görülmemiş Bir Saldırı Yaptık'</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=lqu1iB0wjgY"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2027-01-02T15:29:45+00:00</published>
+  <updated>2027-01-02T17:23:49+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: Trump, İran'a Yönelik Operasyonun Gerekçesini Açıkladı 'Görülmemiş Bir Saldırı Yaptık'</media:title>
+   <media:content url="https://www.youtube.com/v/lqu1iB0wjgY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/lqu1iB0wjgY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD Başkanı Donald Trump, Amerikan ordusunun İsrail ile ortaklaşa gerçekleştirdiği geniş çaplı askeri operasyonun İran'ın nükleer kapasitesini ve askeri altyapısını hedef aldığını açıkladı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #ABD #İran</media:description>
+   <media:community>
+    <media:starRating count="47" average="5.00" min="1" max="5"/>
+    <media:statistics views="5266"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:fY-_oudM49c</id>
+  <yt:videoId>fY-_oudM49c</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: Meşhed'deki Konut Vuruldu, İran Dışişleri Bakanı Arakçi Hamaney Hakkında İlk Kez Konuştu</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=fY-_oudM49c"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2027-01-02T14:06:48+00:00</published>
+  <updated>2027-01-02T14:59:15+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: Meşhed'deki Konut Vuruldu, İran Dışişleri Bakanı Arakçi Hamaney Hakkında İlk Kez Konuştu</media:title>
+   <media:content url="https://www.youtube.com/v/fY-_oudM49c?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/fY-_oudM49c/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İran Dışişleri Bakanı Abbas Arakçı, ABD basınına verdiği mülakatta Müşteba Hamaney'in hayatta olduğu bilgisini aldığını belirtirken, Said Celili ve Ali Bakıri'nin saldırılarda öldürüldüğünü doğruladı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #İran #OrtaDoğu</media:description>
+   <media:community>
+    <media:starRating count="24" average="5.00" min="1" max="5"/>
+    <media:statistics views="4505"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:MJduDXH7YNc</id>
+  <yt:videoId>MJduDXH7YNc</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: Güney Kıbrıs'ta Peş Peşe Üç Büyük Patlama! Bir Köy Tedbir Amacıyla Boşaltılıyor | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=MJduDXH7YNc"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2027-01-02T13:44:35+00:00</published>
+  <updated>2027-01-02T16:52:11+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: Güney Kıbrıs'ta Peş Peşe Üç Büyük Patlama! Bir Köy Tedbir Amacıyla Boşaltılıyor | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/MJduDXH7YNc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/MJduDXH7YNc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Güney Kıbrıs Rum Yönetimi'nde bulunan İngiliz Ağrotur üssünde meydana gelen üç şiddetli patlamanın ardından bölgedeki köy tedbir amaçlı tahliye edildi.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #GüneyKıbrıs #AğroturÜssü</media:description>
+   <media:community>
+    <media:starRating count="126" average="5.00" min="1" max="5"/>
+    <media:statistics views="29513"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:G1pbMi1K1bw</id>
+  <yt:videoId>G1pbMi1K1bw</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: Hakan Fidan, Suriyeli Mevkidaşı ile Telefonda Görüştü | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=G1pbMi1K1bw"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2027-01-02T13:23:51+00:00</published>
+  <updated>2027-01-02T13:39:48+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: Hakan Fidan, Suriyeli Mevkidaşı ile Telefonda Görüştü | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/G1pbMi1K1bw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/G1pbMi1K1bw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Dışişleri Bakanı Hakan Fidan, İran ve Suriye'deki mevkidaşlarıyla görüşerek bölgedeki çatışmaların yayılma riskine karşı Ankara'nın endişelerini ve diplomatik çözüm desteğini iletti. Eş zamanlı olarak İran, İsrail, Suudi Arabistan ve Suriye başta olmak üzere bölge ülkelerindeki Türk büyükelçilikleri güvenlik uyarıları yayımlarken, İran hava sahasının kapatılması nedeniyle kara sınırları işaret edildi
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #HakanFidan #İran</media:description>
+   <media:community>
+    <media:starRating count="5" average="5.00" min="1" max="5"/>
+    <media:statistics views="1095"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:EGKyDGrlaUg</id>
+  <yt:videoId>EGKyDGrlaUg</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: İran Saldırıları Sonrası Devlet Bahçeli'den Kritik Arabuluculuk Mesajı! | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=EGKyDGrlaUg"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2027-01-02T13:01:19+00:00</published>
+  <updated>2027-01-02T13:03:49+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: İran Saldırıları Sonrası Devlet Bahçeli'den Kritik Arabuluculuk Mesajı! | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/EGKyDGrlaUg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/EGKyDGrlaUg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Milliyetçi Hareket Partisi Genel Başkanı Devlet Bahçeli, yeni yılın başında ABD ve İsrail'in İran'a yönelik saldırılarını yeniden başlatmasına ilişkin yazılı bir açıklama yaparak çatışma yerine diplomasi çağrısında bulundu.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #DevletBahçeli #OrtaDoğu</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="763"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:S4QzsgoTBuQ</id>
+  <yt:videoId>S4QzsgoTBuQ</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: Bakan Uraloğlu Açıkladı: İran Hava Sahası Kapandı, 12 Türk Uçağı Yerde Kaldı | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=S4QzsgoTBuQ"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2027-01-02T12:47:57+00:00</published>
+  <updated>2027-01-02T13:27:23+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: Bakan Uraloğlu Açıkladı: İran Hava Sahası Kapandı, 12 Türk Uçağı Yerde Kaldı | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/S4QzsgoTBuQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/S4QzsgoTBuQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail'in İran'a yönelik hava saldırılarının ardından bölgedeki hava sahalarının kapanması üzerine Türk hava sahasındaki uçuşlar alternatif meydanlara yönlendirildi.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #HavaSahası</media:description>
+   <media:community>
+    <media:starRating count="36" average="5.00" min="1" max="5"/>
+    <media:statistics views="6174"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:0MLJmgDEO2g</id>
+  <yt:videoId>0MLJmgDEO2g</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: Hakan Fidan, İranlı Mevkidaşı Abbas Arakçi ile Telefonda Görüştü | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=0MLJmgDEO2g"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2027-01-02T12:33:43+00:00</published>
+  <updated>2027-01-02T14:00:20+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: Hakan Fidan, İranlı Mevkidaşı Abbas Arakçi ile Telefonda Görüştü | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/0MLJmgDEO2g?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/0MLJmgDEO2g/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail'in İran'ın başkenti Tahran başta olmak üzere birçok kentteki hedeflere yönelik saldırılarının ardından Ankara'da diplomasi ve güvenlik trafiği hız kazandı. Dışişleri Bakanı Hakan Fidan İranlı mevkidaşı Abbas Arakçı ile telefon görüşmesi gerçekleştirirken, bölgedeki Türk büyükelçilikleri güvenlik duyuruları yayımladı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #İran</media:description>
+   <media:community>
+    <media:starRating count="10" average="5.00" min="1" max="5"/>
+    <media:statistics views="1332"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:G92TgMT118w</id>
+  <yt:videoId>G92TgMT118w</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: İsrail, İran'daki Natanz Nükleer Tesisini Vurduğunu Açıkladı | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=G92TgMT118w"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2027-01-02T12:21:58+00:00</published>
+  <updated>2027-01-02T14:10:37+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: İsrail, İran'daki Natanz Nükleer Tesisini Vurduğunu Açıkladı | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/G92TgMT118w?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/G92TgMT118w/hqdefault.jpg" width="480" height="360"/>
+   <media:description>İran'ın İsfahan eyaletinde bulunan Natanz Nükleer Tesisi'ne yönelik saldırı iddiaları, bölgedeki güvenlik ve siyasi dengeleri yeniden gündeme taşıdı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #Natanz #İran</media:description>
+   <media:community>
+    <media:starRating count="41" average="5.00" min="1" max="5"/>
+    <media:statistics views="12806"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:QFKiUAJn5c0</id>
+  <yt:videoId>QFKiUAJn5c0</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: Mücteba Hamaney Öldü Mü? İran ve İsrail Basınından Dini Lider İçin Çelişkili Açıklamalar</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=QFKiUAJn5c0"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2027-01-02T12:05:34+00:00</published>
+  <updated>2027-01-02T13:16:38+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: Mücteba Hamaney Öldü Mü? İran ve İsrail Basınından Dini Lider İçin Çelişkili Açıklamalar</media:title>
+   <media:content url="https://www.youtube.com/v/QFKiUAJn5c0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/QFKiUAJn5c0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail, &quot;Gerçek İttifak&quot; adı verilen ortak operasyonla İran'ın 27 vilayetini ve nükleer tesislerini hedef alarak bir yıl içinde ikinci kez savaş başlattı. Meşhed'deki konutu vurulan dini lider Müçteba Hamaney'in akıbetine ilişkin çelişkili iddialar gündemdeki yerini korurken, saldırılarda Said Celili ve Ali Bakıri Kani'nin öldürüldüğü duyuruldu.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #İran #MüçtebaHamaney</media:description>
+   <media:community>
+    <media:starRating count="71" average="5.00" min="1" max="5"/>
+    <media:statistics views="7185"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:79S7PH1_n8Y</id>
+  <yt:videoId>79S7PH1_n8Y</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: İran 'Bombaların Anası' ile Vuruldu! Üst Düzey İsimler Öldürüldü | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=79S7PH1_n8Y"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2027-01-02T11:45:08+00:00</published>
+  <updated>2027-01-02T17:50:50+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: İran 'Bombaların Anası' ile Vuruldu! Üst Düzey İsimler Öldürüldü | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/79S7PH1_n8Y?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/79S7PH1_n8Y/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail'e ait yaklaşık 200 savaş uçağı, İran genelinde belirlenen 500 hedefi vururken operasyonda &quot;tüm bombaların anası&quot; olarak bilinen 10 tonluk GBU-43B bombası da kullanıldı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #İran #OrtaDoğu</media:description>
+   <media:community>
+    <media:starRating count="117" average="5.00" min="1" max="5"/>
+    <media:statistics views="12234"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:3_nJidxIMBk</id>
+  <yt:videoId>3_nJidxIMBk</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Son Dakika: ABD ve İsrail Yeniden İran'a Saldırdı! 27 Kent Hedef Alındı, Üst Düzey İsimler Vuruldu</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=3_nJidxIMBk"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2027-01-02T10:46:14+00:00</published>
+  <updated>2027-01-02T13:35:55+00:00</updated>
+  <media:group>
+   <media:title>Son Dakika: ABD ve İsrail Yeniden İran'a Saldırdı! 27 Kent Hedef Alındı, Üst Düzey İsimler Vuruldu</media:title>
+   <media:content url="https://www.youtube.com/v/3_nJidxIMBk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/3_nJidxIMBk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD ve İsrail, 3 Kasım 2026'daki ara seçimleri kazanan Demokratların yeni kongre dönemine başlamasından bir gün önce İran'daki 27 kenti hedef alan geniş kapsamlı bir saldırı başlattı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #İran #ABD</media:description>
+   <media:community>
+    <media:starRating count="100" average="5.00" min="1" max="5"/>
+    <media:statistics views="21764"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:QvxQdGlW7rI</id>
+  <yt:videoId>QvxQdGlW7rI</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Emel Sayın'dan Yıllar Sonra Gelen Tarık Akan İtirafı! | Bambaşka Sohbetler</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=QvxQdGlW7rI"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2027-01-01T16:59:45+00:00</published>
+  <updated>2027-01-02T08:03:16+00:00</updated>
+  <media:group>
+   <media:title>Emel Sayın'dan Yıllar Sonra Gelen Tarık Akan İtirafı! | Bambaşka Sohbetler</media:title>
+   <media:content url="https://www.youtube.com/v/QvxQdGlW7rI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/QvxQdGlW7rI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Usta sanatçı Emel Sayın, katıldığı programda ilk evliliği ve merhum oyuncu Tarık Akan ile yaşadığı dört yıllık büyük aşkına dair bilinmeyenleri anlattı.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #EmelSayın #TarıkAkan</media:description>
+   <media:community>
+    <media:starRating count="174" average="5.00" min="1" max="5"/>
+    <media:statistics views="35253"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:YQroIRSZ5H8</id>
+  <yt:videoId>YQroIRSZ5H8</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Erzurum'daki Otobüs Faciasına Neler Sebep Oldu? | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=YQroIRSZ5H8"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2027-01-01T14:58:16+00:00</published>
+  <updated>2027-01-02T07:22:52+00:00</updated>
+  <media:group>
+   <media:title>Erzurum'daki Otobüs Faciasına Neler Sebep Oldu? | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/YQroIRSZ5H8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/YQroIRSZ5H8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının ardından aşırı hız, kaygan zemin ve takograf cihazında başka bir sürücünün kartının bulunması gibi ihmal iddiaları gündeme geldi.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #ErzurumOtobüsKazası #TrafikGüvenliği</media:description>
+   <media:community>
+    <media:starRating count="133" average="5.00" min="1" max="5"/>
+    <media:statistics views="40345"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:hIBKkxtKVh0</id>
+  <yt:videoId>hIBKkxtKVh0</yt:videoId>
+  <yt:channelId>UC9TDTjbOjFB9jADmPhSAPsw</yt:channelId>
+  <title>Cumhurbaşkanı Erdoğan'dan Bahçeli'ye 79 Gül Jesti | NTV</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=hIBKkxtKVh0"/>
+  <author>
+   <name>NTV</name>
+   <uri>https://www.youtube.com/channel/UC9TDTjbOjFB9jADmPhSAPsw</uri>
+  </author>
+  <published>2027-01-01T13:14:25+00:00</published>
+  <updated>2027-01-02T10:14:17+00:00</updated>
+  <media:group>
+   <media:title>Cumhurbaşkanı Erdoğan'dan Bahçeli'ye 79 Gül Jesti | NTV</media:title>
+   <media:content url="https://www.youtube.com/v/hIBKkxtKVh0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/hIBKkxtKVh0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cumhurbaşkanı Recep Tayyip Erdoğan, yeni yılı memleketi Rize'nin Güneysu ilçesinde karşılarken MHP Genel Başkanı Devlet Bahçeli ile bir telefon görüşmesi gerçekleştirerek 79. yaş gününü kutladı ve 79 gülden oluşan bir çiçek gönderdi.
+
+Türkiye ve dünyadan son dakika haberleri NTV canlı yayınında sizlerle buluşuyor.
+
+NTV YouTube Kanalına Abone Olun → youtube.com/@NTV 
+
+Son Dakika Haberleri İçin → https://www.youtube.com/playlist?list=PLW6WtLG3vGgRyaJ7RQlB2yWTu5xzL81BG
+
+Güncel Haberler İçin → https://www.youtube.com/playlist?list=PLOAfqvvDeobY
+
+NTV Canlı Yayın → https://www.ntv.com.tr/canli-yayin/ntv
+
+NTV Web Sitesi → https://www.ntv.com.tr
+
+👇 DAHA FAZLASI İÇİN 👇 
+
+X: https://x.com/ntv 
+Instagram: http://instagram.com/ntv 
+Facebook: http://facebook.com/NTV  
+Google News:  http://bit.ly/ntvgoogle
+
+#haber #gündem #sondakika #RecepTayyipErdoğan #DevletBahçeli</media:description>
+   <media:community>
+    <media:starRating count="42" average="5.00" min="1" max="5"/>
+    <media:statistics views="6192"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

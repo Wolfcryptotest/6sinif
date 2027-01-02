@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCtTiOaItUMyfD2G3PA5eXDg"/>
+ <id>yt:channel:tTiOaItUMyfD2G3PA5eXDg</id>
+ <yt:channelId>tTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+ <title>Habertürk Shorts</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg"/>
+ <author>
+  <name>Habertürk Shorts</name>
+  <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+ </author>
+ <published>2023-10-03T12:33:56+00:00</published>
+ <entry>
+  <id>yt:video:r2VWQvLGcK0</id>
+  <yt:videoId>r2VWQvLGcK0</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Noel Baba aslında kimdi? Kırmızı kıyafetinin şaşırtıcı hikayesi</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=r2VWQvLGcK0"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2027-01-01T21:00:37+00:00</published>
+  <updated>2027-01-01T21:00:37+00:00</updated>
+  <media:group>
+   <media:title>Noel Baba aslında kimdi? Kırmızı kıyafetinin şaşırtıcı hikayesi</media:title>
+   <media:content url="https://www.youtube.com/v/r2VWQvLGcK0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/r2VWQvLGcK0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bildiğimiz Noel Baba nasıl ortaya çıktı?
+Noel Baba'nın Türkiye ile bağlantısı ne?
+Aziz Nikola'dan Noel Baba'ya: Gerçek hikaye ne?
+
+Bugün kırmızı kıyafeti ve beyaz sakalıyla tanıdığımız Noel Baba figürü nasıl ortaya çıktı? Tarihsel bir şahsiyet olan Aziz Nikola ile modern Noel Baba arasında nasıl bir bağlantı var?
+
+Başka Meseleler programında Noel Baba'nın popüler kültürdeki dönüşümü, reklam endüstrisinin bu figür üzerindeki etkisi, Antalya'nın Demre ilçesi ve İtalya'nın Bari kentindeki Aziz Nikola anlatıları tartışılıyor.
+
+Noel Baba'nın tarihsel kimliği ve günümüze ulaşan gelenekler üzerine dikkat çekici bir sohbet.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="176"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:UD9qKde6Lcg</id>
+  <yt:videoId>UD9qKde6Lcg</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>“Milletvekilim deyip durma, hocam diyeceksin!” Yaşar Nuri Öztürk anlatıyor</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/UD9qKde6Lcg"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2027-01-01T20:00:06+00:00</published>
+  <updated>2027-01-01T20:00:06+00:00</updated>
+  <media:group>
+   <media:title>“Milletvekilim deyip durma, hocam diyeceksin!” Yaşar Nuri Öztürk anlatıyor</media:title>
+   <media:content url="https://www.youtube.com/v/UD9qKde6Lcg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/UD9qKde6Lcg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kendisine “sayın milletvekilim” denilince neden itiraz edildi? Prof. Dr. Yaşar Nuri Öztürk, bir iş adamının yanında yaşadığı ve unutamadığı olayı anlatıyor. Babanın oğluna verdiği esprili cevap, Öztürk’ün hocalık kimliğinin insanların gözündeki yerini ortaya koyuyor.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="8" average="5.00" min="1" max="5"/>
+    <media:statistics views="228"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ViMKZ1cIr4k</id>
+  <yt:videoId>ViMKZ1cIr4k</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Cennet ve cehennem şu anda var mı? Yaşar Nuri Öztürk açıklıyor.</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=ViMKZ1cIr4k"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2027-01-01T17:45:04+00:00</published>
+  <updated>2027-01-02T08:26:43+00:00</updated>
+  <media:group>
+   <media:title>Cennet ve cehennem şu anda var mı? Yaşar Nuri Öztürk açıklıyor.</media:title>
+   <media:content url="https://www.youtube.com/v/ViMKZ1cIr4k?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/ViMKZ1cIr4k/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cennet ve cehennem şu anda mevcut mu, yoksa kıyametten sonra mı kurulacak? Prof. Dr. Yaşar Nuri Öztürk, Fatih Altaylı'nın ahiret hayatı hakkındaki sorularına cevap veriyor. Kur'an'daki cennet ve cehennem tasvirleri, kıyamet, ölümden sonraki yaşam ve dünyanın geleceği üzerine dikkat çeken değerlendirmeler.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="83" average="5.00" min="1" max="5"/>
+    <media:statistics views="21093"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:8NdqVpv-gnE</id>
+  <yt:videoId>8NdqVpv-gnE</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Cem Yılmaz'ın Russell Crowe anısı! 😂</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/8NdqVpv-gnE"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-31T20:00:28+00:00</published>
+  <updated>2026-12-31T20:00:29+00:00</updated>
+  <media:group>
+   <media:title>Cem Yılmaz'ın Russell Crowe anısı! 😂</media:title>
+   <media:content url="https://www.youtube.com/v/8NdqVpv-gnE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/8NdqVpv-gnE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Russell Crowe'un kendisine yönelik övgüsünü ve sosyal medyada karşılaştığı eleştirileri Cem Yılmaz mizahi bir dille karşılaştırıyor.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="36" average="5.00" min="1" max="5"/>
+    <media:statistics views="3040"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:UkNviZLOkUk</id>
+  <yt:videoId>UkNviZLOkUk</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Cem Yılmaz'ı annesi bile tanıyamadı!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=UkNviZLOkUk"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-31T17:00:25+00:00</published>
+  <updated>2026-12-31T17:00:25+00:00</updated>
+  <media:group>
+   <media:title>Cem Yılmaz'ı annesi bile tanıyamadı!</media:title>
+   <media:content url="https://www.youtube.com/v/UkNviZLOkUk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/UkNviZLOkUk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cem Yılmaz, oyunculuk kariyerinden ilginç anılarını ve Kara Komik Filmler için geçirdiği fiziksel değişimi anlattı. Zafer Algöz'ün kendisini film setinde tanıyamadığını söyleyen sanatçı, annesinin de çekilen fotoğraftaki kişiyi tanımadığını dile getirdi. Ayrıca lise yıllarında tiyatro ekibinden neden kovulduğunu anlattı.
+
+#cemyılmaz
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="586"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:EptLP6e3SPI</id>
+  <yt:videoId>EptLP6e3SPI</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>California'da yoğun kar yağışı: Soda Springs ve Tahoe Gölü çevresi beyaza büründü</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/EptLP6e3SPI"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-31T06:42:56+00:00</published>
+  <updated>2027-01-01T08:33:54+00:00</updated>
+  <media:group>
+   <media:title>California'da yoğun kar yağışı: Soda Springs ve Tahoe Gölü çevresi beyaza büründü</media:title>
+   <media:content url="https://www.youtube.com/v/EptLP6e3SPI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/EptLP6e3SPI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>ABD'nin California eyaletinde yer alan Tahoe Gölü çevresinde yoğun kar yağışı etkili oldu. California eyaletine bağlı Soda Springs, South Lake Tahoe ve Donner Zirvesi bölgelerinde etkisini gösteren kar yağışı, çevreyi tamamen beyaza bürüdü. Eyaletteki Tahoe Gölü çevresinde yaşanan hava olayı kapsamında yer alan South Lake Tahoe mevkisi, Donner Zirvesi ve Soda Springs genelinde kar yağışı yoğun şekilde kaydedildi. Amerika Birleşik Devletleri'nin California eyaletindeki bu bölgelerde kar yağışının etkisiyle yerleşim yerleri ve yüksek kesimler beyaz örtüyle kaplandı. Eyalette etkili olan yağışlar sonucunda Tahoe Gölü etrafındaki Soda Springs, Donner Zirvesi ve South Lake Tahoe alanlarında kar yağışı gözlemlendi.
+
+&quot;Gücü Özgürlüğünde&quot;
+Doğru Haber, Dinamik Sunum, Kaliteli Program, Güçlü Yorum
+➤ YouTube Kanalına Abone Ol  http://hbr.tk/QNhqSs
+➤ YouTube http://youtube.com/HaberturkTV DAHA FAZLASI İÇİN ABONE OL
+➤ Web Site https://www.haberturk.com
+➤ X http://twitter.com/HaberturkTV
+➤ Facebook http://facebook.com/HaberturkTV
+➤ Instagram http://instagram.com/HaberturkTV
+➤ TikTok http://www.tiktok.com/@haberturktv
+➤ Google News https://gez.io/2yD2RD
+
+#HabertürkTV #Haber #Canlı #HabertürkCanlı</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="1017"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:biL1XGRFk7w</id>
+  <yt:videoId>biL1XGRFk7w</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Türkiye'deki tarikat liderleri Mehdi mi?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/biL1XGRFk7w"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-30T20:00:25+00:00</published>
+  <updated>2026-12-30T20:00:29+00:00</updated>
+  <media:group>
+   <media:title>Türkiye'deki tarikat liderleri Mehdi mi?</media:title>
+   <media:content url="https://www.youtube.com/v/biL1XGRFk7w?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/biL1XGRFk7w/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Türkiye'deki tarikat liderleri Mehdi mi?
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="10" average="5.00" min="1" max="5"/>
+    <media:statistics views="3159"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:2Gto-ujAyac</id>
+  <yt:videoId>2Gto-ujAyac</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Minik öğrencilerden Atatürk büstüne büyük vefa 🇹🇷 #vefa #atatürk #türkiye</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/2Gto-ujAyac"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-30T06:45:01+00:00</published>
+  <updated>2026-12-31T07:42:40+00:00</updated>
+  <media:group>
+   <media:title>Minik öğrencilerden Atatürk büstüne büyük vefa 🇹🇷 #vefa #atatürk #türkiye</media:title>
+   <media:content url="https://www.youtube.com/v/2Gto-ujAyac?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/2Gto-ujAyac/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Mardin'de çocukların Atatürk büstünü yağmurdan koruması kamerada
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="138" average="5.00" min="1" max="5"/>
+    <media:statistics views="2846"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:nIlPj6MjxMU</id>
+  <yt:videoId>nIlPj6MjxMU</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Ozan Güven'den Cem Yılmaz'a güldüren sitem! 😀</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/nIlPj6MjxMU"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-29T20:00:31+00:00</published>
+  <updated>2026-12-29T20:00:35+00:00</updated>
+  <media:group>
+   <media:title>Ozan Güven'den Cem Yılmaz'a güldüren sitem! 😀</media:title>
+   <media:content url="https://www.youtube.com/v/nIlPj6MjxMU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/nIlPj6MjxMU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Şener Şen'in fiziksel görünümü üzerinden başlayan sohbet, Ozan Güven'in hayran kitlesine ve Cem Yılmaz'ın kendisine robot rolleri vermesine ilişkin esprilerine dönüşüyor.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="349" average="5.00" min="1" max="5"/>
+    <media:statistics views="65717"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:U3z52f2cvK0</id>
+  <yt:videoId>U3z52f2cvK0</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Yılbaşı kutlamak haram mı? Caner Taslaman'dan Noel tartışmasına dikkat çeken yanıt</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=U3z52f2cvK0"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-29T17:30:09+00:00</published>
+  <updated>2026-12-30T12:01:51+00:00</updated>
+  <media:group>
+   <media:title>Yılbaşı kutlamak haram mı? Caner Taslaman'dan Noel tartışmasına dikkat çeken yanıt</media:title>
+   <media:content url="https://www.youtube.com/v/U3z52f2cvK0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/U3z52f2cvK0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Müslümanlar yılbaşı kutlayabilir mi? Caner Taslaman açıklıyor
+Noel kutlamak günah mı?
+Yılbaşı kutlamanın dinen bir sakıncası var mı?
+
+Yılbaşı kutlamak haram mı? Müslümanların Noel ve yılbaşı kutlamalarına katılmasının İslam açısından bir sakıncası var mı?
+
+Başka Meseleler programında Prof. Dr. Caner Taslaman, Prof. Dr. Zafer Duygu ve Ümit Özdemir, Noel ve yılbaşı arasındaki farkları, dini hükümleri ve kültürel gelenekleri ele alıyor.
+
+Kur'an'da haram kavramı, başka toplumların geleneklerine benzemek ve yılbaşı kutlamalarının dini boyutu üzerine farklı görüşlerin aktarıldığı bu tartışmayı izleyebilirsiniz.
+
+Sizce yılbaşı kutlamak dini bir mesele mi, kültürel bir gelenek mi? Görüşlerinizi yorumlarda paylaşabilirsiniz.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="12" average="5.00" min="1" max="5"/>
+    <media:statistics views="3104"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:H-sYJpVvdYw</id>
+  <yt:videoId>H-sYJpVvdYw</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Eve yıldırım böyle isabet etti! #yıldırım #hakkari #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/H-sYJpVvdYw"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-29T11:00:06+00:00</published>
+  <updated>2026-12-30T11:32:03+00:00</updated>
+  <media:group>
+   <media:title>Eve yıldırım böyle isabet etti! #yıldırım #hakkari #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/H-sYJpVvdYw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/H-sYJpVvdYw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Hakkari'de yıldırımın isabet ettiği iki katlı evde hasar oluştu.
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="5" average="5.00" min="1" max="5"/>
+    <media:statistics views="1079"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:s8c7ByhWqSI</id>
+  <yt:videoId>s8c7ByhWqSI</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Kars'ta sağlık görevlisi yaşlı hastayı sırtında taşıyarak ambulansa ulaştırdı #kars #yardım #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/s8c7ByhWqSI"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-29T07:30:39+00:00</published>
+  <updated>2026-12-31T21:08:12+00:00</updated>
+  <media:group>
+   <media:title>Kars'ta sağlık görevlisi yaşlı hastayı sırtında taşıyarak ambulansa ulaştırdı #kars #yardım #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/s8c7ByhWqSI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/s8c7ByhWqSI/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Kars'ta sağlık görevlisi yaşlı hastayı sırtında taşıyarak ambulansa ulaştırdı.
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="64" average="5.00" min="1" max="5"/>
+    <media:statistics views="3196"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:pmfgEW5zuIg</id>
+  <yt:videoId>pmfgEW5zuIg</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Cem Yılmaz sosyal medyada yaşadıklarını anlattı!</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=pmfgEW5zuIg"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-28T17:00:09+00:00</published>
+  <updated>2026-12-28T17:00:10+00:00</updated>
+  <media:group>
+   <media:title>Cem Yılmaz sosyal medyada yaşadıklarını anlattı!</media:title>
+   <media:content url="https://www.youtube.com/v/pmfgEW5zuIg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/pmfgEW5zuIg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cem Yılmaz, sosyal medyada karşılaştığı eleştirileri, ünlü olmanın zorluklarını ve takipçileriyle kurduğu ilişkiyi Fatih Altaylı'ya anlattı. Instagram ve Twitter üzerine konuşan sanatçı, sosyal medya fenomenliği hakkındaki düşüncelerini de paylaştı.
+
+#cemyılmaz #teketek 
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="48" average="5.00" min="1" max="5"/>
+    <media:statistics views="16415"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:6G8jjqBNRJ8</id>
+  <yt:videoId>6G8jjqBNRJ8</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Mutluluk beklentilerimize mi bağlı? | Sinan Canan</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/6G8jjqBNRJ8"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-28T16:15:00+00:00</published>
+  <updated>2026-12-31T21:06:12+00:00</updated>
+  <media:group>
+   <media:title>Mutluluk beklentilerimize mi bağlı? | Sinan Canan</media:title>
+   <media:content url="https://www.youtube.com/v/6G8jjqBNRJ8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/6G8jjqBNRJ8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Aynı şey bir anda mutluluk, başka bir anda rahatsızlık verebilir mi? Sinan Canan, günlük örneklerle mutluluk ve beklenti ilişkisini anlatıyor.
+
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="18" average="5.00" min="1" max="5"/>
+    <media:statistics views="1639"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:SkBa7j7aTKM</id>
+  <yt:videoId>SkBa7j7aTKM</yt:videoId>
+  <yt:channelId>UCtTiOaItUMyfD2G3PA5eXDg</yt:channelId>
+  <title>Ardahan'da kurt sürüsü böyle görüntülendi! #wolf #hayvanlar #sohrts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/SkBa7j7aTKM"/>
+  <author>
+   <name>Habertürk Shorts</name>
+   <uri>https://www.youtube.com/channel/UCtTiOaItUMyfD2G3PA5eXDg</uri>
+  </author>
+  <published>2026-12-28T08:00:18+00:00</published>
+  <updated>2026-12-31T21:01:44+00:00</updated>
+  <media:group>
+   <media:title>Ardahan'da kurt sürüsü böyle görüntülendi! #wolf #hayvanlar #sohrts</media:title>
+   <media:content url="https://www.youtube.com/v/SkBa7j7aTKM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/SkBa7j7aTKM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Ardahan’da karla kaplı arazide kurt sürüsü görüntülendi.
+
+İlginizi çekebilecek diğer içeriklerimiz için ⬇️
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnmjEw_vkldp4LNSzGBPlg27
+
+https://www.youtube.com/playlist?list=PLtN7QHbKsMnm0MQ0zIj66KkEZmwYgARUX
+
+Daha fazla tarih içeriği ve çarpıcı sohbetler için kanalımıza abone olmayı ve videoyu beğenmeyi unutmayın! 
+
+🔔https://hbr.tk/MEQwv2</media:description>
+   <media:community>
+    <media:starRating count="27" average="5.00" min="1" max="5"/>
+    <media:statistics views="1397"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

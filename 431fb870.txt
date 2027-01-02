@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCpi_jv70749NkAmkdugyiPQ"/>
+ <id>yt:channel:pi_jv70749NkAmkdugyiPQ</id>
+ <yt:channelId>pi_jv70749NkAmkdugyiPQ</yt:channelId>
+ <title>DW Türkçe</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ"/>
+ <author>
+  <name>DW Türkçe</name>
+  <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+ </author>
+ <published>2011-04-19T12:22:54+00:00</published>
+ <entry>
+  <id>yt:video:PSAWDp4blDQ</id>
+  <yt:videoId>PSAWDp4blDQ</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Trump “Erdoğan dostum” diyor ama… Bu kişiler Türkiye’ye engel mi?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/PSAWDp4blDQ"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2027-01-02T15:00:07+00:00</published>
+  <updated>2027-01-02T17:19:57+00:00</updated>
+  <media:group>
+   <media:title>Trump “Erdoğan dostum” diyor ama… Bu kişiler Türkiye’ye engel mi?</media:title>
+   <media:content url="https://www.youtube.com/v/PSAWDp4blDQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/PSAWDp4blDQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨AKP lideri ve Cumhurbaşkanı Erdoğan ile ABD Başkanı Donald Trump’ın arasında yakın bir ilişki var. Trump, Türkiye'nin F-35 programına dönüşüne yeşil ışık yaktı. Ancak bu karar, ABD Kongresi’ne mi takılacak? Çünkü 3 Ocak'ta göreve başlayan yeni Kongre'de Türkiye'ye mesafeli isimler var. Peki, kim onlar? 
+
+❓S-400’ler Türkiye ile ABD arasında kriz çıkarmıştı. S-400’lere ne oldu?
+❓ Türkiye F-35'lere kavuşacak mı?
+❓Türkiye’ye mesafeli isimler kim? 
+
+Gündem haberinin detayları DW Türkçe videosunda! #türkiye #erdoğan #abd #trump #keşfet #dwtürkçe2026 
+
+📌 Türkiye ve dünya gündemini takip et: 
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="396" average="5.00" min="1" max="5"/>
+    <media:statistics views="19611"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:GhDy9a_bOSo</id>
+  <yt:videoId>GhDy9a_bOSo</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>İki ülkeyi karıştırdı! ‘Demir leydi’ Şeyh Hasina kimdir?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/GhDy9a_bOSo"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2027-01-02T13:00:12+00:00</published>
+  <updated>2027-01-02T17:53:33+00:00</updated>
+  <media:group>
+   <media:title>İki ülkeyi karıştırdı! ‘Demir leydi’ Şeyh Hasina kimdir?</media:title>
+   <media:content url="https://www.youtube.com/v/GhDy9a_bOSo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/GhDy9a_bOSo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨 Bangladeş'in devrik Başbakanı Şeyh Hasina, sürgünde yaşadığı Hindistan'dan ülkesine dönmek için harekete geçti. Yüzlerce destekçisiyle birlikte Hindistan Bangladeş sınırına geldi. Ancak olağanüstü güvenlik önlemleriyle karşılanan Şeyh Hasina Vecid'in Bangladeş'e girişine izin verilmedi; ortalık karıştı, iki ülke arasında gerilim tırmandı. Yaklaşık 20 yıl başbakanlık yapan Hasina, 2024 yılında öğrenci protestolarının ardından Hindistan'a kaçmış ve &quot;insanlığa karşı suçlardan&quot; idama mahkum edilmişti. Peki Hasina neden ülkesine dönmek istiyor? 
+
+❓ Şeyh Hasina kimdir? 
+❓Bangladeş'in eski Başbakanı neyle suçlanıyor?
+❓Hindistan ve Bangladeş arasında neler oluyor? 
+
+Detaylar DW Türkçe videosunda! #sondakika #bangladeş #hindistan #dünya #haber #gündem #shorts #keşfet  #dwtürkçe2026
+
+📌 Dünya gündemini DW Türkçe'den takip edin! 
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="487" average="5.00" min="1" max="5"/>
+    <media:statistics views="29429"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:9XI2GO9GyEY</id>
+  <yt:videoId>9XI2GO9GyEY</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Fon toplama skandalı neden bu bakanı koltuğundan etti?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/9XI2GO9GyEY"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2027-01-02T10:00:26+00:00</published>
+  <updated>2027-01-02T17:43:26+00:00</updated>
+  <media:group>
+   <media:title>Fon toplama skandalı neden bu bakanı koltuğundan etti?</media:title>
+   <media:content url="https://www.youtube.com/v/9XI2GO9GyEY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/9XI2GO9GyEY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨Japonya'nın Eğitim Bakanı Yoshihiro Seki, siyasi fon skandalı nedeniyle istifa etti. Japon Bakan, bağış gecesine devlet memurlarını davet etti. Şirket temsilcilerine hükümet politikaları hakkında bilgi vermelerini istedi. Muhalefet partileri fon olayını eleştirince, “Kendi irademle istifa ettim” dedi. Peki, Japonya’yı sarsan fon skandalı ne?
+
+❓ Japon Bakan Yoshihiro Seki kimdir, neden istifa etti?
+❓Japonya’daki fon olayı nedir? 
+❓Japonya’daki siyasi fon tartışması hakkında neler biliniyor? 
+
+Detaylar, DW Türkçe’nin videosunda! #shorts #keşfet #viral #haber #sondakika #gündem #japonya #dwtürkçe2026 
+
+📌 Dünya gündemini takip et: 
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="204" average="5.00" min="1" max="5"/>
+    <media:statistics views="7059"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:h2cIzLQdk-8</id>
+  <yt:videoId>h2cIzLQdk-8</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Türkiye'den sonra Arjantin: Parayı verene 140 ülkeye vize!</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/h2cIzLQdk-8"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2027-01-02T06:30:08+00:00</published>
+  <updated>2027-01-02T14:52:29+00:00</updated>
+  <media:group>
+   <media:title>Türkiye'den sonra Arjantin: Parayı verene 140 ülkeye vize!</media:title>
+   <media:content url="https://www.youtube.com/v/h2cIzLQdk-8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/h2cIzLQdk-8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨Türkiye 400 bin dolar, Arjantin 500 bin dolar istiyor. Arjantin, &quot;altın pasaport&quot; programında yatırım tutarına zam yaptı; 350 bin dolardan 500 bin dolara çıkardı. Arjantin’e göç etmek ve Arjantin’de yaşamak isteyen yabancıların, ya 500 bin dolar yatırım yapması ya da 1 milyon dolarlık devlet tahvili satın alması gerek. Arjantin pasaportu, 140'tan fazla ülkeye vizesiz seyahat imkânı sağlıyor. Öte yandan “altın vize” ise Yunanistan ve Portekiz’le gündemdeydi.
+
+❓Arjantin’de hayat koşulları nasıl?
+❓Arjantin'e taşınmak için aranan şartlar ne?
+❓Yurtdışına göç etmek isteyenler neden Arjantin’e yöneliyor? 
+
+Detaylar DW Türkçe videosunda! #arjantin #gündem #sondakika #keşfet #viral #shorts #dwtürkçe2026
+
+📌 Dünya gündemini takip et! 
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="531" average="5.00" min="1" max="5"/>
+    <media:statistics views="43154"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:sCWnD3DD2wY</id>
+  <yt:videoId>sCWnD3DD2wY</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>23 yaşında, Almanya peşinde! Rus Olga Evstratova kimdir?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/sCWnD3DD2wY"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2027-01-01T16:45:00+00:00</published>
+  <updated>2027-01-02T08:27:34+00:00</updated>
+  <media:group>
+   <media:title>23 yaşında, Almanya peşinde! Rus Olga Evstratova kimdir?</media:title>
+   <media:content url="https://www.youtube.com/v/sCWnD3DD2wY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/sCWnD3DD2wY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Almanya bu yazılım geliştiricisinin peşinde. Adı Olga Evstratova, 23 yaşında bir Rus. Onun için “Avrupa'yı karıştırdı, milyon dolarlık zarara neden oldu” deniyor. Almanya Federal Kriminal Dairesi her yerde onu arıyor. Rus hacker grubuyla bağlantılı olduğu iddia ediliyor. Fransa başta olmak üzere Avrupa'da market alışverişi yapılacak yerlerin soğutma sistemine sızmışlardı. Tonlarca gıda da bozulmuştu.  
+
+❓ Rus hacker Olga Evstratova kimdir ve nerede? 
+❓ Bilgisayar korsanları Avrupa’yı nasıl birbirine kattı? 
+❓Almanya’da neler oluyor?
+
+Detaylar DW Türkçe’nin videosunda! #almanya #rusya #fransa #keşfet #shorts #sondakika #gündem #viral #avrupa #dwtürkçe2026 
+
+📌 Almanya gündemini takip et: 
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="1664" average="5.00" min="1" max="5"/>
+    <media:statistics views="126344"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:f6MvofMO9mA</id>
+  <yt:videoId>f6MvofMO9mA</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Başbakan tatilini yarıda kesti, ülke şokta! ‘Tek suçu…’</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/f6MvofMO9mA"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2027-01-01T13:30:03+00:00</published>
+  <updated>2027-01-02T07:14:05+00:00</updated>
+  <media:group>
+   <media:title>Başbakan tatilini yarıda kesti, ülke şokta! ‘Tek suçu…’</media:title>
+   <media:content url="https://www.youtube.com/v/f6MvofMO9mA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/f6MvofMO9mA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨Macaristan'da 9 yaşındaki Roman bir kız çocuğu, komşusu tarafından vurularak hayatını kaybetti. Olayın ırkçı nedenlerle gerçekleştirildiği değerlendiriliyor. Üstelik aile, olaydan bir gün önce polise şikâyette bulunmuştu. Yaşanan olay Macaristan’ı sarstı. Avusturya'daki kayak tatilini yarıda kesen Başbakan Péter Magyar, olayın yaşandığı Macaristan köyünü ziyaret etti. 
+
+❓Macaristan'da 9 yaşındaki Roman kıza ne oldu?
+❓Macaristan’da neler oluyor?
+❓Macaristan'da Romanlar neyle karşı karşıya? 
+
+Detaylar DW Türkçe’nin videosunda! #shorts #sondakika #gündem #keşfet #haber #avrupa #macaristan #roman #dwtürkçe2026
+
+📌 Dünya gündemini takip et: 
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="2054" average="5.00" min="1" max="5"/>
+    <media:statistics views="130456"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:6C8IlsVggSY</id>
+  <yt:videoId>6C8IlsVggSY</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Isınmak için şişelere sarıldılar! İçeride neler yaşanıyor?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/6C8IlsVggSY"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-31T14:34:29+00:00</published>
+  <updated>2027-01-01T08:59:38+00:00</updated>
+  <media:group>
+   <media:title>Isınmak için şişelere sarıldılar! İçeride neler yaşanıyor?</media:title>
+   <media:content url="https://www.youtube.com/v/6C8IlsVggSY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/6C8IlsVggSY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔴 DW Türkçe için de çalışan serbest gazeteci Tuğba Tekerek, 101 gün tutuklu kaldığı cezaevindeki gözlemlerini anlattı. 24 kişilik koğuşta 49 kişi, ısınma yok, adım atacak yer yok, tuvalete gitmek bile mesele...&quot;Daha önce hiç tanımadığım insanlarla bir yaşam sürdürdüm. Ve onların dünyasına girdim, bana hikayelerini anlattılar. Gördüğüm şey adaletsizliğin çok yoğun olduğuydu ve yoksulluğun insanları suça sürüklediğiydi. Ve ayrıca hakkını savunamadığı için orada olan çok fazla insan da vardı.&quot; 
+
+❓ Isınmak için ne yaptılar?
+❓ Koğuşunda kimler vardı?
+
+Detaylar DW Türkçe videosunda!
+📌 Gündemi takip etmek için:
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+
+#TuğbaTekerek #Türkiye #Haber #Gündem #DWTürkçe2026
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="3021" average="5.00" min="1" max="5"/>
+    <media:statistics views="120525"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:XGaugLk5Fhc</id>
+  <yt:videoId>XGaugLk5Fhc</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Erdoğan onu seçti! İlk başörtülü üye Şükran Doğan kim?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/XGaugLk5Fhc"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-31T12:52:40+00:00</published>
+  <updated>2027-01-01T08:04:48+00:00</updated>
+  <media:group>
+   <media:title>Erdoğan onu seçti! İlk başörtülü üye Şükran Doğan kim?</media:title>
+   <media:content url="https://www.youtube.com/v/XGaugLk5Fhc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/XGaugLk5Fhc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨 Erdoğan kararını verdi, Anayasa Mahkemesi'nde bir ilk yaşandı! Geçmişte başörtüsünü reddeden mahkemeye ilk başörtülü üye seçildi. 
+#başörtüsü #gündem #türkiye #sondakika #shorts #güncelhaberler  #haberler #aymgüncelhabe #receptayyiperdoğan 
+
+📌 51 oy alan değil, 24 oy alan seçildi, peki neden?
+📌 Ayasofya hakimini geride bırakan isim Şükran Doğan kim?
+📌 AYM'nin tartışmalı başörtüsü kararları: 1989 ve 2008'de ne oldu?
+
+Tüm detaylar videoda 👇
+
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="1406" average="5.00" min="1" max="5"/>
+    <media:statistics views="114387"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:HPJwr3BZ5to</id>
+  <yt:videoId>HPJwr3BZ5to</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Erzurum'da otobüs kazası, yolcular &quot;dur&quot; diye bağırmış</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/HPJwr3BZ5to"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-31T11:52:44+00:00</published>
+  <updated>2027-01-01T08:18:46+00:00</updated>
+  <media:group>
+   <media:title>Erzurum'da otobüs kazası, yolcular &quot;dur&quot; diye bağırmış</media:title>
+   <media:content url="https://www.youtube.com/v/HPJwr3BZ5to?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/HPJwr3BZ5to/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨 Son dakika haberi! Erzurum’da en az 23 kişinin hayatını kaybettiği otobüs kazasından sağ kurtulan yolcular, sürücünün hızlı gittiğini ve otobüsün kazadan önce birkaç kez savrulduğunu anlattı. Kazazedelerin iddiasına göre sürücü, durması yönündeki uyarılara rağmen, yolculara bağırarak yoluna devam etti.
+
+Yılbaşı tatili için Diyarbakır’dan Gürcistan’ın başkenti Tiflis’e giden tur otobüsünün Erzurum-Tortum kara yolunda şarampole yuvarlanması sonucu 26 kişi de yaralandı.
+
+Kazadan kurtulan yolcuların anlattıkları DW Türkçe videosunda!
+📌 Gündemi takip etmek için:
+👍 Beğen | 💬 Yorum yap | 📢 Paylaş
+
+#sondakika #erzurum #tortum #gündem #haber #dwtürkçe2026
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="3998" average="5.00" min="1" max="5"/>
+    <media:statistics views="525558"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:FgvT0jOqRq0</id>
+  <yt:videoId>FgvT0jOqRq0</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Ülker ve ŞOK patronu boykota isyan etti! 'Hak etmiyorum…'</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/FgvT0jOqRq0"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-31T09:36:20+00:00</published>
+  <updated>2027-01-01T08:59:07+00:00</updated>
+  <media:group>
+   <media:title>Ülker ve ŞOK patronu boykota isyan etti! 'Hak etmiyorum…'</media:title>
+   <media:content url="https://www.youtube.com/v/FgvT0jOqRq0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/FgvT0jOqRq0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨 Murat Ülker, boykot iddialarına yanıt verdi! Yıldız Holding Yönetim Kurulu Başkanı Murat Ülker, Gazze saldırıları nedeniyle başlatılan boykot çağrılarına bizzat röportaj yaparak cevap verdi. #ülker #şok #muratülker #gazze #boykot #israil #shorts #sondakika #güncelhaberler #haberler  
+
+📌 Starbucks ziyaretinin perde arkası
+📌 İsrail ordusuna ürün gönderildiği iddiasına yanıt
+📌 ŞOK Marketler'den boykot kararı
+📌 Ülker: &quot;Bu boykot söylentisini hak etmiyoruz!&quot;
+
+Tüm detaylar videoda 👇
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="5800" average="5.00" min="1" max="5"/>
+    <media:statistics views="492308"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:IVzOiNGtwtw</id>
+  <yt:videoId>IVzOiNGtwtw</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Onlar istedi belediyede Cuma namazı yasaklandı</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/IVzOiNGtwtw"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-30T15:53:16+00:00</published>
+  <updated>2026-12-31T06:40:07+00:00</updated>
+  <media:group>
+   <media:title>Onlar istedi belediyede Cuma namazı yasaklandı</media:title>
+   <media:content url="https://www.youtube.com/v/IVzOiNGtwtw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/IVzOiNGtwtw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨 Almanya gündemi! Almanya'da, göç ve İslam karşıtı aşırı sağcı AfD partisinin önergesiyle Müslümanların üç yıldır Cuma namazı kıldığı Velten kentindeki belediyeye ait salonun ibadet amacıyla kullanılması yasaklandı. Belediye Meclisi'nde alınan karara bağımsız belediye başkanı itiraz etti ancak sonuç değişmedi. Karara farklı kesimlerden tepkiler var?
+
+❓ Müslüman cemaati ne yapacak? Dava açacak mı?
+❓ Cuma namazları nerede kılıncak?
+❓ Kiliseden gelen beklenmedik teklif ne?
+
+#Almanya #AfD #CumaNamazı #İslam #DWTürkçe2026 #Haber #Gündem
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="1681" average="5.00" min="1" max="5"/>
+    <media:statistics views="126999"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:cjPGPn-d6Xc</id>
+  <yt:videoId>cjPGPn-d6Xc</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>'Daha çok Türk istiyoruz! Vize kolaylığı ne için?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/cjPGPn-d6Xc"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-30T14:39:06+00:00</published>
+  <updated>2026-12-31T07:26:30+00:00</updated>
+  <media:group>
+   <media:title>'Daha çok Türk istiyoruz! Vize kolaylığı ne için?</media:title>
+   <media:content url="https://www.youtube.com/v/cjPGPn-d6Xc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/cjPGPn-d6Xc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>'Daha çok Türk'ü neden istiyorlar? Bir ülke harekete geçti. Bulgaristan kapıda vize hazırlığında! Hedef Türk turist çekmek. Peki neden? Bulgaristan Euro'ya geçince Edirne alışveriş rotası değişti. Şimdi yeni hamle ne? #sondakika #haberler #haber #bulgaristan #shorts #türkiyegündemi #dwhaber #dwtürkçe2026
+Detaylar DW Türkçe videosunda 👇
+💬 Sen ne düşünüyorsun? Yoruma yaz!
+🔔 Bildirimleri aç, gelişmeleri kaçırma!
+Haber: Dilek Şen
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="2070" average="5.00" min="1" max="5"/>
+    <media:statistics views="170460"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:gWAWM_gj3ac</id>
+  <yt:videoId>gWAWM_gj3ac</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>İsmail Bayram'a ne oldu? Çelişkili iddialar!</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/gWAWM_gj3ac"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-30T13:30:28+00:00</published>
+  <updated>2026-12-31T07:25:36+00:00</updated>
+  <media:group>
+   <media:title>İsmail Bayram'a ne oldu? Çelişkili iddialar!</media:title>
+   <media:content url="https://www.youtube.com/v/gWAWM_gj3ac?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/gWAWM_gj3ac/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚨 İstanbul Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ö*lümüyle ilgili yürütülen şan*taj soruşturmasında yeni iddialar ortaya çıktı.
+
+Bir okul memuru ve bir öğrencinin tutuklandığı soruşturmada, milyonlarca liralık şan*taj, t*aciz ve okul müdürüne tuzak kurulduğu yönündeki iddialar araştırılıyor. Kullanılan görüntülerin gerçek mi yoksa yapay zekâ ürünü mü olduğu ise henüz netlik kazanmadı.
+
+❓ İsmail Bayram'ın ö*lümüne ilişkin şimdiye kadar neler biliniyor? 
+❓ Ortaya atılan iddialar neler? 
+❓ Hangi sorular hâlâ cevapsız?
+
+#SonDakika #İsmailBayram #Pendik #İstanbul #Türkiye #Haber #Gündem #DWTürkçe2026
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="1367" average="5.00" min="1" max="5"/>
+    <media:statistics views="116757"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:1Wx1hIHfDHA</id>
+  <yt:videoId>1Wx1hIHfDHA</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>İsrail’de ‘en çok parayı Türkiye kazanacak’ endişesi…</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/1Wx1hIHfDHA"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-30T12:44:35+00:00</published>
+  <updated>2026-12-31T07:35:18+00:00</updated>
+  <media:group>
+   <media:title>İsrail’de ‘en çok parayı Türkiye kazanacak’ endişesi…</media:title>
+   <media:content url="https://www.youtube.com/v/1Wx1hIHfDHA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/1Wx1hIHfDHA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>'En çok parayı Türkiye kazanacak! 3 büyük olay var.' Peki bunu söyleyen kim? Bu tespitler Türkiye için ne anlama geliyor. Türkiye'ye dair bu tespitlere kim nerede yer verdi? Türkiye'ye para kazandıracak bu üç fırsat İsrail'i nasıl etkileyecek? Ayrıntılar videoda! 👇💬 Sen ne düşünüyorsun? Yoruma yaz! #sondakika #haberler #gündem #erdoğan #israil #shorts #viral #dwtürkçe2026 
+🔔 Bildirimleri aç, gelişmeleri kaçırma!
+Haber: Dora Mengüç 
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="1631" average="5.00" min="1" max="5"/>
+    <media:statistics views="128567"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:A7jadjYD_R0</id>
+  <yt:videoId>A7jadjYD_R0</yt:videoId>
+  <yt:channelId>UCpi_jv70749NkAmkdugyiPQ</yt:channelId>
+  <title>Berat Albayrak'ın hayali... Erdoğan neyi 'Halledin' dedi?</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/A7jadjYD_R0"/>
+  <author>
+   <name>DW Türkçe</name>
+   <uri>https://www.youtube.com/channel/UCpi_jv70749NkAmkdugyiPQ</uri>
+  </author>
+  <published>2026-12-30T09:28:59+00:00</published>
+  <updated>2026-12-31T07:02:06+00:00</updated>
+  <media:group>
+   <media:title>Berat Albayrak'ın hayali... Erdoğan neyi 'Halledin' dedi?</media:title>
+   <media:content url="https://www.youtube.com/v/A7jadjYD_R0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/A7jadjYD_R0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cumhurbaşkanı Recep Tayyip Erdoğan, Berat Albayrak'ın hayalini gerçekleştirecek adımı atıyor. &quot;Artık bu iş bitsin&quot; dedi. Yapılacak değişiklik binlerce vatandaşın cebini etkileyecek. Peki nedir bu hayal? Erdoğan neden harekete geçti? #sondakika #gündem #haberler #haber #receptayyiperdoğan #dwhaber #shorts #dwtürkçe2026 #TürkiyeGündem Detaylar DW Türkçe videosunda 👇
+💬 Sen ne düşünüyorsun? Yoruma yaz!
+🔔 Bildirimleri aç, gelişmeleri kaçırma!
+
+Haber: Kıvanç El
+
+YouTube kanalımıza abone olmayı unutmayın!
+
+Tiktok: @dw.turkce https://www.tiktok.com/@dw.turkce
+X: @dw_turkce https://twitter.com/dw_turkce 
+Facebook: @dwturkce https://www.facebook.com/dwturkce/
+Instagram: @dw_turkce https://www.instagram.com/dw_turkce/</media:description>
+   <media:community>
+    <media:starRating count="3520" average="5.00" min="1" max="5"/>
+    <media:statistics views="314552"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>
