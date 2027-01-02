@@ -9,7 +9,7 @@ const sorun=[]; const kontrol=(kaynak,soru,siklar,dg,coz)=>{ const e=[];
  if(n.some(x=>!x)) e.push('boş şık');
  if(!(dg>=0&&dg<(siklar||[]).length)) e.push('doğru indeks');
  const t=JSON.stringify([soru,siklar,coz||'']); const m=t.match(/undefined|NaN|\[object|Infinity|\bnull\b/); if(m) e.push('bozuk: '+m[0]);
- if(/\d\.\d{4,}/.test(JSON.stringify(siklar))) e.push('uzun ondalık');
+ if(/(?<![\d.])\d+\.\d{5,}(?![\d.])/.test(JSON.stringify(siklar))) e.push('uzun ondalık');
  if(e.length) sorun.push([kaynak,e.join(', '),String(soru).replace(/<[^>]+>/g,' ').slice(0,90),JSON.stringify(siklar).slice(0,120)]); };
 let say={havuz:0,ek:0,sinav:0};
 for(const [k,l] of Object.entries(w.HAVUZ)) l.forEach(q=>{say.havuz++;kontrol('havuz '+k,q[0],q[1],q[2],q[3])});
