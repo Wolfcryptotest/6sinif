@@ -67,7 +67,13 @@
       ["Kas kasılmasının başlaması için hücre içinde serbest kalması gereken iyon hangisidir?", "Ca²⁺", "Na⁺", "Cl⁻", "Fe²⁺", "Ca²⁺ serbest kalınca miyozin başları aktine bağlanabilir."],
       ["Kası kemiğe bağlayan yapı hangisidir?", "Tendon (kiriş)", "Ligament (bağ)", "Eklem sıvısı", "Kemik iliği", "Tendon kası kemiğe, ligament kemiği kemiğe bağlar."],
       ["Kalp kası için hangisi doğrudur?", "Çizgilidir ve istemsiz çalışır", "Düzdür ve istemli çalışır", "Çizgilidir ve istemli çalışır", "Yalnızca sinir uyarısıyla ve istemli kasılır", "Kalp kası çizgili görünümlüdür ama isteğimiz dışında çalışır."],
-      ["Kan hücrelerinin üretildiği yer hangisidir?", "Kırmızı kemik iliği", "Sarı kemik iliği", "Kıkırdak doku", "Eklem kapsülü", "Kırmızı kemik iliği alyuvar, akyuvar ve kan pulcuklarını üretir."]
+      ["Kan hücrelerinin üretildiği yer hangisidir?", "Kırmızı kemik iliği", "Sarı kemik iliği", "Kıkırdak doku", "Eklem kapsülü", "Kırmızı kemik iliği alyuvar, akyuvar ve kan pulcuklarını üretir."],
+      ["Kemiği kemiğe bağlayan yapı hangisidir?", "Ligament (bağ)", "Tendon (kiriş)", "Periost (kemik zarı)", "Sarı kemik iliği", "Ligament kemiği kemiğe, tendon kası kemiğe bağlar."],
+      ["Kafatası kemikleri arasındaki eklemler hangi türdendir?", "Oynamaz eklem", "Oynar eklem", "Yarı oynar eklem", "Menteşe eklem", "Kafatası kemikleri birbirine sıkıca bağlıdır, hareket etmez."],
+      ["Omurlar arasındaki eklemler hangi türdendir?", "Yarı oynar eklem", "Oynamaz eklem", "Oynar eklem", "Küresel eklem", "Omurlar arasındaki kıkırdak diskler sınırlı harekete izin verir."],
+      ["Kemiğin enine büyümesini (kalınlaşmasını) sağlayan, kemiği dıştan saran zar hangisidir?", "Periost (kemik zarı)", "Büyüme kıkırdağı", "Kırmızı kemik iliği", "Eklem kapsülü", "Periost enine, büyüme (epifiz) kıkırdağı boyca büyümeyi sağlar."],
+      ["Uzun kemiklerin boyca uzamasını sağlayan yapı hangisidir?", "Büyüme (epifiz) kıkırdağı", "Periost (kemik zarı)", "Sarı kemik iliği", "Eklem sıvısı", "Büyüme kıkırdağı kemiğin boyca uzamasını sağlar; ergenlik sonunda kemikleşir."],
+      ["Kasılma sırasında sarkomerde kısalan bölgeler hangileridir?", "H bandı ve I bandı", "Yalnızca A bandı", "A bandı ve H bandı", "Aktin ve miyozin iplikleri", "İplikler kısalmaz, üst üste kayar; H ve I bantları kısalır, A bandı değişmez."]
     ],
     acik: [
       ["Kasların karşıt (antagonist) çalışmasını kolun bükülüp açılması örneğiyle açıklayınız.", "Kaslar yalnızca çekebilir. Kol bükülürken ön koldaki kas kasılır, arkadaki gevşer; kol açılırken arkadaki kas kasılır, öndeki gevşer."],
@@ -717,7 +723,13 @@
       ["Türkiye'de idari fonksiyonuyla öne çıkan şehir hangisidir?", "Ankara", "Antalya", "Mersin", "Kocaeli", "Başkent olduğu için idari fonksiyonu baskındır."],
       ["Aşağıdakilerden hangisi bir şehrin etki alanını genişletir?", "Büyük bir havalimanı ve üniversite bulunması", "Nüfusunun azalması", "Ulaşım bağlantılarının kesilmesi", "Hizmetlerin kapanması", "Bölgesel hizmetler etki alanını büyütür."],
       ["Türkiye'de şehirleşmenin hızlanmasının temel nedeni hangisidir?", "Kırdan kente göç", "Doğum oranlarının azalması", "Tarımın gelişmesi", "Kıyıların terk edilmesi", "1950'lerden sonra kırdan kente göç hızlandı."],
-      ["Liman fonksiyonu öne çıkan şehir hangisidir?", "Mersin", "Ankara", "Nevşehir", "Konya", "Mersin Akdeniz'in önemli limanlarındandır."]
+      ["Liman fonksiyonu öne çıkan şehir hangisidir?", "Mersin", "Ankara", "Nevşehir", "Konya", "Mersin Akdeniz'in önemli limanlarındandır."],
+      ["Turizm fonksiyonu öne çıkan şehir hangisidir?", "Antalya", "Zonguldak", "Kocaeli", "Ankara", "Antalya kıyı turizmiyle öne çıkar."],
+      ["Sanayi fonksiyonu öne çıkan şehir hangisidir?", "Kocaeli", "Nevşehir", "Muğla", "Artvin", "Kocaeli Türkiye'nin önemli sanayi şehirlerindendir."],
+      ["Maden (taş kömürü) fonksiyonuyla öne çıkan şehir hangisidir?", "Zonguldak", "Antalya", "Edirne", "Nevşehir", "Zonguldak taş kömürü çıkarımıyla tanınır."],
+      ["Ülke genelinde en geniş etki alanına sahip şehir hangisidir?", "İstanbul", "Kars", "Sinop", "Bilecik", "İstanbul nüfusu, ekonomisi ve hizmetleriyle bütün ülkeyi etkiler."],
+      ["Bir şehrin ekonomik ve sosyal hayatında ağırlığı olan başlıca faaliyete ne ad verilir?", "Şehrin fonksiyonu", "Etki alanı", "Nüfus yoğunluğu", "Kentsel dönüşüm", "Sanayi, ticaret, turizm, idare gibi baskın faaliyetler şehrin fonksiyonudur."],
+      ["Kırsal yerleşmelerde nüfusun çoğunluğunun uğraştığı faaliyet hangisidir?", "Tarım ve hayvancılık", "Sanayi", "Bankacılık", "Dış ticaret", "Kırsal yerleşmelerde ekonomi çoğunlukla tarım ve hayvancılığa dayanır."]
     ],
     acik: [
       ["Hızlı ve plansız şehirleşmenin üç sorununu yazınız.", "Çarpık yapılaşma, trafik sıkışıklığı, altyapı yetersizliği, çevre kirliliği, yeşil alan azlığı, afet riskinin artması."],
@@ -795,7 +807,13 @@
       ["Her canlının kendi başına değerli olduğunu savunan yaklaşım hangisidir?", "Canlı merkezci (biyosantrik) etik", "İnsan merkezci etik", "Faydacılık", "Pozitif hukuk", "Biyosantrik etik canlıların içsel değerini savunur."],
       ["'Yaşama saygı' ilkesiyle tanınan düşünür kimdir?", "Albert Schweitzer", "Aldo Leopold", "Descartes", "Thomas Hobbes", "Schweitzer canlı merkezci etiğin öncülerindendir."],
       ["Bir şeyin başka bir amaç için değil, kendi başına değerli olmasına ne ad verilir?", "İçsel değer", "Araçsal değer", "Piyasa değeri", "Kullanım değeri", "İçsel değer kendinde değerli olmaktır."],
-      ["Ekosistemin bütünlüğünü, canlı ve cansız doğayı birlikte değerli gören yaklaşım hangisidir?", "Çevre (ekosistem) merkezci etik", "İnsan merkezci etik", "Hazcılık", "Mutlakiyetçilik", "Aldo Leopold'un toprak etiği bu yaklaşımın örneğidir."]
+      ["Ekosistemin bütünlüğünü, canlı ve cansız doğayı birlikte değerli gören yaklaşım hangisidir?", "Çevre (ekosistem) merkezci etik", "İnsan merkezci etik", "Hazcılık", "Mutlakiyetçilik", "Canlı ve cansız doğayı bir bütün olarak değerli gören yaklaşım çevre (ekosistem) merkezci etiktir."],
+      ["\"Toprak etiği\" (land ethic) kavramıyla tanınan düşünür kimdir?", "Aldo Leopold", "Albert Schweitzer", "Immanuel Kant", "Platon", "Aldo Leopold toprak etiğiyle çevre merkezci yaklaşımın öncülerindendir."],
+      ["\"Derin ekoloji\" kavramını ortaya atan Norveçli filozof kimdir?", "Arne Naess", "Aldo Leopold", "Peter Singer", "Thomas Hobbes", "Derin ekoloji kavramı Arne Naess'e aittir."],
+      ["Hayvanların acı çekebildikleri için ahlaki ilgiyi hak ettiğini savunan \"Hayvan Özgürleşmesi\" kitabının yazarı kimdir?", "Peter Singer", "Descartes", "Thomas Hobbes", "Arne Naess", "Peter Singer, acı çekebilme yetisini ahlaki ilginin ölçütü sayar."],
+      ["Bir ormanı yalnızca kereste kaynağı olarak görmek, ormana hangi tür değer biçmektir?", "Araçsal değer", "İçsel değer", "Mutlak değer", "Evrensel değer", "Bir şeyi başka bir amaca hizmet ettiği için değerli görmek araçsal değerdir."],
+      ["Bugünün ihtiyaçlarını gelecek kuşakların ihtiyaçlarını tehlikeye atmadan karşılamaya ne ad verilir?", "Sürdürülebilirlik", "Küreselleşme", "Sanayileşme", "Tüketim toplumu", "Bu tanım sürdürülebilirliktir."],
+      ["Aşağıdakilerden hangisi insan merkezci bir gerekçedir?", "Arılar korunmalıdır, çünkü tarımda ürün verimini artırırlar.", "Arılar kendi başına değerli canlılar olduğu için korunmalıdır.", "Ekosistem bir bütün olarak korunmaya değerdir.", "Her canlının yaşama hakkı vardır.", "Gerekçe insanın yararı olduğu için insan merkezcidir; diğerleri canlı ya da çevre merkezcidir."]
     ],
     acik: [
       ["İnsan merkezci ve canlı merkezci etiği karşılaştırınız.", "İnsan merkezci etikte doğa insan için araçsal değere sahiptir. Canlı merkezci etikte her canlının insandan bağımsız içsel değeri vardır."],

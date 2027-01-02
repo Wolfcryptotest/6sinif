@@ -20,7 +20,14 @@
       ["İslam düşüncesinde bilgi kaynakları arasında sayılmayan hangisidir?", "Batıl inançlar", "Duyular", "Akıl", "Vahiy", "Batıl inançlar bilgi kaynağı değildir."],
       ["İslam'a göre varlık hangi iki kısma ayrılır?", "Yaratan ve yaratılan", "Canlı ve cansız", "Görünen ve hayalî", "Eski ve yeni", "Allah yaratandır; âlem yaratılandır."],
       ["Akıl ile vahiy ilişkisi için hangisi doğrudur?", "Birbirini tamamlar", "Birbirine tamamen zıttır", "Akıl vahyi gereksiz kılar", "Vahiy aklı kullanmayı yasaklar", "Akıl vahyi anlamanın aracıdır."],
-      ["Abbasiler döneminde Bağdat'ta kurulan, çeviri ve bilim merkezi olarak bilinen kurum hangisidir?", "Beytü'l-Hikme", "Nizamiye Medresesi", "Darülfünun", "Süleymaniye Külliyesi", "Beytü'l-Hikme bir bilim ve çeviri merkezidir."]],
+      ["Abbasiler döneminde Bağdat'ta kurulan, çeviri ve bilim merkezi olarak bilinen kurum hangisidir?", "Beytü'l-Hikme", "Nizamiye Medresesi", "Darülfünun", "Süleymaniye Külliyesi", "Beytü'l-Hikme bir bilim ve çeviri merkezidir."],
+      ["Kur'an'da insanın çevresindeki varlıklar üzerinde düşünmeye çağrılması ve sık sık \"Hiç akıl erdirmez misiniz?\" diye sorulması neyi teşvik eder?", "Aklı kullanmayı ve düşünmeyi", "Yalnızca ezberlemeyi", "Soru sormaktan kaçınmayı", "Gelenekleri sorgusuz sürdürmeyi", "Kur'an insanı evrendeki düzen üzerinde düşünmeye ve aklını kullanmaya çağırır."],
+      ["Aşağıdakilerden hangisi duyularla algılanabilen şehadet âlemine örnektir?", "Dağlar ve denizler", "Melekler", "Ahiret", "Cennet", "Şehadet âlemi gözle görülüp duyularla algılanan varlıklardır; melekler, ahiret ve cennet gayb âlemine aittir."],
+      ["Peygamberlere Allah tarafından bildirilen, yanılma ihtimali olmayan bilgi kaynağı hangisidir?", "Vahiy", "Duyular", "Sezgi", "Deneyim", "Vahiy, Allah'ın peygamberlerine bildirdiği bilgidir."],
+      ["Tıp alanındaki \"El-Kânûn fi't-Tıb\" adlı eseri Batı'da yüzyıllarca ders kitabı olarak okutulan İslam bilgini kimdir?", "İbn Sina", "Farabi", "Gazali", "Harezmi", "El-Kânûn fi't-Tıb İbn Sina'nın eseridir."],
+      ["Cebir alanındaki çalışmalarıyla tanınan ve Bağdat'taki Beytü'l-Hikme'de çalışmış bilgin kimdir?", "Harezmi", "İbn Sina", "Biruni", "Uluğ Bey", "Harezmi, cebirin kurucularından sayılır ve Beytü'l-Hikme'de çalışmıştır."],
+      ["İslam'a göre akıl ve duyular için hangisi doğrudur?", "Bilgi edinmenin araçlarıdır ama sınırlıdırlar.", "Her konuda yanılmaz bilgi verirler.", "Dinî bilgiyle hiçbir ilgileri yoktur.", "Kullanılmaları dinen yasaklanmıştır.", "Akıl ve duyular bilgi kaynağıdır; gayb gibi alanlarda sınırlıdırlar, bu yüzden vahiyle tamamlanırlar."]
+    ],
     acik: [["İslam'da bilgi kaynaklarını sayarak birini örnekle açıklayınız.", "Duyular, akıl, vahiy ve sezgi. Örneğin akıl, evrendeki düzenden bir yaratıcının varlığına çıkarım yapmamızı sağlar."]] });
   K({ id: "din10d", ad: "Din, Çevre ve Teknoloji",
     ozet: ["İslam'a göre insan yeryüzünün sorumlu bir varlığıdır; doğa insana emanettir",
@@ -119,7 +126,14 @@
       ["The pharmacy is ___ the bank and the post office.", "between", "next", "opposite", "behind", "'… and …' ile iki yer arasını anlatan edat: between."],
       ["A film with lots of jokes that makes people laugh is a ___.", "comedy", "horror film", "documentary", "thriller", "İnsanları güldüren film türü: comedy."],
       ["My mother is a teacher. She ___ at a primary school.", "works", "work", "working", "is work", "Geniş zamanda he/she/it ile fiil -s alır: works."],
-      ["Science fiction films are usually about ___.", "the future, space and technology", "real events in history", "funny people and jokes", "wild animals in nature", "Bilim kurgu filmleri gelecek, uzay ve teknoloji üzerinedir."]],
+      ["Science fiction films are usually about ___.", "the future, space and technology", "real events in history", "funny people and jokes", "wild animals in nature", "Bilim kurgu filmleri gelecek, uzay ve teknoloji üzerinedir."],
+      ["Maria is from Spain. She speaks ___.", "Spanish", "Spain", "Spainish", "Spanian", "Spain → Spanish (dil ve milliyet)."],
+      ["The capital city of Germany is ___.", "Berlin", "Munich", "Vienna", "Hamburg", "Almanya'nın başkenti Berlin'dir; Viyana Avusturya'nın başkentidir."],
+      ["___ design buildings and houses.", "Architects", "Dentists", "Waiters", "Farmers", "Binaları tasarlayan kişiler: architects (mimarlar)."],
+      ["\"Is there a park near your house?\" — \"Yes, there ___.\"", "is", "are", "has", "have", "Tekil isimle (a park) 'there is' kullanılır; kısa cevap: Yes, there is."],
+      ["The bank is ___ the supermarket. They are face to face across the street.", "opposite", "between", "behind", "under", "Karşı karşıya olan yerler için: opposite (karşısında)."],
+      ["A film that gives real information about nature, history or science is a ___.", "documentary", "comedy", "horror film", "science fiction film", "Gerçek bilgileri anlatan film türü: documentary (belgesel)."]
+    ],
     acik: [["Write three sentences about your neighbourhood. Use 'there is', 'there are' and 'between'.", "Örnek: There is a big park in my neighbourhood. There are two supermarkets near my house. The bakery is between the school and the pharmacy."],
       ["Write about a family member's job: what is the job, where does he/she work and what does he/she do every day?", "Örnek: My uncle is a chef. He works in a restaurant. He cooks delicious meals every day and starts work at ten in the morning."]] });
   K({ id: "ing10c", ad: "Classroom Life & Learning (Modals, Pronouns, Learning Styles)",
@@ -139,7 +153,14 @@
       ["\"___ I open the window, please?\" — \"Of course.\"", "Can", "Must", "Ought", "Have", "İzin istemek için 'Can I …?' kullanılır."],
       ["Ece learns best when she draws diagrams and colourful mind maps. She is a ___ learner.", "visual", "auditory", "lazy", "noisy", "Görselleri ve zihin haritalarını kullanarak öğrenen: visual learner."],
       ["To ___ means to give the main points of a text in a short way.", "summarise", "analyse", "delete", "upload", "Bir metnin ana noktalarını kısaca vermek: summarise (özetlemek)."],
-      ["You ought to ___ your notes before the test.", "revise", "revising", "to revise", "revised", "'ought to'dan sonra fiil yalın gelir: ought to revise."]],
+      ["You ought to ___ your notes before the test.", "revise", "revising", "to revise", "revised", "'ought to'dan sonra fiil yalın gelir: ought to revise."],
+      ["You ___ bring your laptop tomorrow. The teacher will give us tablets.", "don't have to", "mustn't", "must", "have to", "Getirmek zorunlu değil → don't have to. 'mustn't' yasak anlamı verir."],
+      ["Nobody helped Elif. She made the poster ___.", "herself", "her", "hers", "she", "İşi kendisinin yaptığını anlatan dönüşlü zamir: herself."],
+      ["This isn't my pencil case. ___ is blue.", "Mine", "My", "Me", "Myself", "İsmin yerine tek başına kullanılan iyelik zamiri: Mine (benimki)."],
+      ["Look at those dark clouds. It ___ rain later.", "might", "mustn't", "has to", "ought", "Olasılık anlatmak için might kullanılır."],
+      ["Students share many ideas quickly in a group before writing. This activity is called ___.", "brainstorming", "role-play", "self-assessment", "repetition", "Grupça hızlıca fikir üretme: brainstorming (beyin fırtınası)."],
+      ["To enter the school website with your username and password, you ___.", "log in", "log out", "delete", "switch off", "Kullanıcı adı ve şifreyle sisteme girmek: log in."]
+    ],
     acik: [["Write three classroom rules using 'must', 'mustn't' and 'don't have to'.", "Örnek: We must listen to the teacher carefully. We mustn't eat in the classroom. We don't have to bring our laptops every day."],
       ["What is your learning style? Write two sentences and give one piece of advice to a friend with 'should'.", "Örnek: I am a visual learner because I remember things better with pictures and mind maps. I usually take colourful notes. You should make a mind map before the exam."]] });
   K({ id: "ing10p", ad: "Personal Life & Well-Being (Health, Advice, Comparison, Fashion)",
@@ -159,7 +180,14 @@
       ["When I was five, I ___ swim, but I couldn't ride a bike.", "could", "can", "should", "must", "Geçmişteki yetenek: could."],
       ["A shirt with lines on it is ___.", "striped", "floral", "plain", "spotted", "Çizgili: striped. Floral çiçekli, plain düz desensizdir."],
       ["Spending a weekend without your phone and social media is called a ___.", "digital detox", "time management", "global citizenship", "allergic reaction", "Bir süre dijital araçlardan uzak durmaya digital detox denir."],
-      ["If you have a toothache, you should see a ___.", "dentist", "vet", "pilot", "lawyer", "Diş ağrısında diş hekimine (dentist) gidilir."]],
+      ["If you have a toothache, you should see a ___.", "dentist", "vet", "pilot", "lawyer", "Diş ağrısında diş hekimine (dentist) gidilir."],
+      ["My throat hurts when I swallow. I have a ___.", "sore throat", "toothache", "backache", "broken arm", "Yutkunurken boğaz ağrıyorsa: sore throat."],
+      ["When I was a baby, I ___ walk.", "couldn't", "can't", "shouldn't", "mustn't", "Geçmişteki yeteneğin olmaması: couldn't."],
+      ["The twins have the same face. They look ___.", "alike", "like", "same", "as", "Birbirine benzeyen kişiler için cümle sonunda 'look alike' kullanılır."],
+      ["This book is very ___. I can't stop reading it.", "interesting", "interested", "interest", "interestingly", "Duyguya yol açan şey (kitap) -ing sıfatıyla anlatılır: interesting."],
+      ["A dress with flowers on it is ___.", "floral", "striped", "plain", "checked", "Çiçek desenli: floral."],
+      ["Understanding and sharing the feelings of another person is called ___.", "empathy", "digital detox", "self-care", "allergy", "Başkasının duygularını anlamak ve paylaşmak: empathy (empati)."]
+    ],
     acik: [["Your friend says: \"I have a headache and I feel dizzy.\" Write three pieces of advice using 'should' and 'shouldn't'.", "Örnek: You should drink some water. You should lie down and rest. You shouldn't look at your phone screen for a long time. (Ağrı geçmezse bir doktora gitmesi de önerilebilir.)"],
       ["Compare yourself with a family member. Use 'as … as', 'the same … as' and 'like'.", "Örnek: I am as tall as my brother. My eyes are the same colour as my mother's. I look like my father."]] });
 
